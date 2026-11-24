@@ -14,12 +14,6 @@ use Modules\Geo\Filament\Forms\Components\CoordinatePickerHelpers;
  * Rule: No "Default" prefixes for configuration methods.
  * Rule: Unified state {latitude, longitude}.
  *
- * @phpstan-type NumericCoordinate float|int|string
- * @phpstan-type MapDefaultViewInput array{
- *     lat: NumericCoordinate,
- *     lng: NumericCoordinate,
- *     zoom: NumericCoordinate,
- * }
  */
 trait HasCoordinatePicker
 {
@@ -95,10 +89,7 @@ trait HasCoordinatePicker
     }
 
     /**
-     * Set the initial map center.
-     * Supports both center(lat, lng) and center(['lat' => ..., 'lng' => ...]).
-     *
-     * @phpstan-param float|array<string, float|int|string|null> $latitude
+     * @param float|array{latitude?: float|int|string, lat?: float|int|string, longitude?: float|int|string, lng?: float|int|string} $latitude
      */
     public function center(float|array $latitude, ?float $longitude = null): static
     {
@@ -182,11 +173,7 @@ trait HasCoordinatePicker
     }
 
     /**
-     * Vista di partenza della mappa quando non c'e' un punto: territorio dell'ente (`geo.config.map.default_view`), mai il mondo.
-     * Un valore non valido (env sbagliata, config in cache vecchia) ricade sulla panoramica d'Italia: la pagina non si rompe.
-     * Il nome evita `getDefaultView()`, che in Filament e' la vista Blade del componente.
-     *
-     * @phpstan-return array{lat: float, lng: float, zoom: int}
+     * @return array{lat: float, lng: float, zoom: int}
      */
     public function getMapDefaultView(): array
     {
@@ -229,10 +216,7 @@ trait HasCoordinatePicker
     }
 
     /**
-     * Cerca indirizzi tramite Nominatim lato server (rate limit e User-Agent rispettati).
-     * Logica unica in {@see CoordinatePickerHelpers::searchAddress()}, condivisa con XotBaseCoordinateField.
-     *
-     * @phpstan-return list<array<string, mixed>>
+     * @return list<array<string, mixed>>
      */
     #[Exposed]
     #[Renderless]
@@ -242,9 +226,7 @@ trait HasCoordinatePicker
     }
 
     /**
-     * Geocodifica inversa delle coordinate in un indirizzo strutturato.
-     *
-     * @phpstan-return array<string, mixed>|null
+     * @return array<string, mixed>|null
      */
     #[Exposed]
     #[Renderless]
@@ -254,8 +236,8 @@ trait HasCoordinatePicker
     }
 
     /**
-     * @phpstan-param array<string, mixed> $data
-     * @phpstan-return array<string, mixed>
+     * @param array<string, mixed> $data
+     * @return array<string, mixed>
      */
     public static function extractCoordinates(array $data, string $field = 'coordinates', string $latColumn = 'latitude', string $lngColumn = 'longitude'): array
     {
@@ -263,9 +245,7 @@ trait HasCoordinatePicker
     }
 
     /**
-     * Keep the config boundary honest before reading its named values.
-     *
-     * @phpstan-return MapDefaultViewInput|null
+     * @return array{lat: float|int|string, lng: float|int|string, zoom: float|int|string}|null
      */
     private static function mapDefaultViewInput(mixed $view): ?array
     {
@@ -300,7 +280,7 @@ trait HasCoordinatePicker
     }
 
     /**
-     * @phpstan-assert-if-true NumericCoordinate $value
+     * @phpstan-assert-if-true float|int|string $value
      */
     private static function isNumericCoordinate(mixed $value): bool
     {

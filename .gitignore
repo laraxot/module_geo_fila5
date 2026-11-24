@@ -135,8 +135,8 @@ geo.code-workspace
 # Forbidden parallel documentation archive
 docs/archive/
 .git/
-<<<<<<< HEAD
-=======
 tests/coverage-*.*
 docs/screenshots/
->>>>>>> laraxot/dev
+
+# graphify lanciato su tests/ scrive tests/graphify-out/: output rigenerabile, mai committare
+tests/graphify-out/

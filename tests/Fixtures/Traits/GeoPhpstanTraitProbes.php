@@ -29,6 +29,7 @@ final class GeoTraitPhpstanProbe extends GeoPhpstanProbeModel
 
 final class GeographicalScopesPhpstanProbe extends GeoPhpstanProbeModel
 {
+    /** @use GeographicalScopes<self> */
     use GeographicalScopes;
 }
 
@@ -39,6 +40,7 @@ final class HasPlaceTraitPhpstanProbe extends GeoPhpstanProbeModel
 
 final class HasAddressesPhpstanProbe extends GeoPhpstanProbeModel
 {
+    /** @use HasAddresses<self> */
     use HasAddresses;
 }
 
