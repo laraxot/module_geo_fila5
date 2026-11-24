@@ -5,46 +5,44 @@ declare(strict_types=1);
 namespace Modules\Geo\Models\Traits;
 
 use Illuminate\Database\Eloquent\Builder;
+use Illuminate\Database\Eloquent\Model;
+
 trait GeographicalScopes
 {
+    private const string DISTANCE_SQL = '6371 * acos(cos(radians(?)) * cos(radians(latitude)) * cos(radians(longitude) - radians(?)) + sin(radians(?)) * sin(radians(latitude)))';
+
+    private const string SELECT_DISTANCE_SQL = '*, 6371 * acos(cos(radians(?)) * cos(radians(latitude)) * cos(radians(longitude) - radians(?)) + sin(radians(?)) * sin(radians(latitude))) AS distance';
+
+    private const string SELECT_DISTANCE_WITH_COLUMNS_SQL = '6371 * acos(cos(radians(?)) * cos(radians(latitude)) * cos(radians(longitude) - radians(?)) + sin(radians(?)) * sin(radians(latitude))) AS distance';
+
     /**
      * Scope per calcolare la distanza (km, Haversine) da un punto: espone la colonna `distance`.
      *
      * `*` si aggiunge solo se la query non ha gia' colonne: `*, expr` dopo altre colonne e' un syntax error
      * su MariaDB (stessa regola di GeoTrait::scopeWithDistance).
      *
-     * @param  Builder<static>  $query
-     * @return Builder<static>
+     * @param  Builder<Model>  $query
+     * @return Builder<Model>
      */
     public function scopeWithDistance(Builder $query, float $latitude, float $longitude): Builder
     {
-        $prefix = empty($query->getQuery()->columns) ? '*, ' : '';
+        $bindings = [$latitude, $longitude, $latitude];
 
-        return $query->selectRaw(
-            $prefix.$this->distanceSql().' AS distance',
-            [$latitude, $longitude, $latitude],
-        );
+        if (empty($query->getQuery()->columns)) {
+            return $query->selectRaw(self::SELECT_DISTANCE_SQL, $bindings);
+        }
+
+        return $query->selectRaw(self::SELECT_DISTANCE_WITH_COLUMNS_SQL, $bindings);
     }
 
     /**
      * Scope per ordinare i risultati per distanza da un punto.
      *
-     * @param  Builder<static>  $query
-     * @return Builder<static>
+     * @param  Builder<Model>  $query
+     * @return Builder<Model>
      */
     public function scopeOrderByDistance(Builder $query, float $latitude, float $longitude): Builder
     {
-        return $query->orderByRaw($this->distanceSql(), [$latitude, $longitude, $latitude]);
-    }
-
-    /**
-     * Formula di Haversine con tre segnaposto (latitudine, longitudine, latitudine): i valori vanno
-     * sempre passati come binding, mai interpolati nel testo SQL.
-     *
-     * @return literal-string
-     */
-    protected function distanceSql(): string
-    {
-        return '6371 * acos(cos(radians(?)) * cos(radians(latitude)) * cos(radians(longitude) - radians(?)) + sin(radians(?)) * sin(radians(latitude)))';
+        return $query->orderByRaw(self::DISTANCE_SQL, [$latitude, $longitude, $latitude]);
     }
 }

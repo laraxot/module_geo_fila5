@@ -12,7 +12,6 @@ use function Safe\json_encode;
 
 use Sushi\Sushi;
 
-/** @phpstan-ignore trait.unused */
 trait SushiToJsons
 {
     use Sushi;
@@ -141,8 +140,23 @@ trait SushiToJsons
             return [];
         }
 
-        /** @var array<int, array<string, mixed>> $result */
-        $result = $data;
+        $result = [];
+        foreach ($data as $item) {
+            if (! is_array($item)) {
+                return [];
+            }
+
+            $row = [];
+            foreach ($item as $key => $value) {
+                if (! is_string($key)) {
+                    return [];
+                }
+
+                $row[$key] = $value;
+            }
+
+            $result[] = $row;
+        }
 
         return $result;
     }
