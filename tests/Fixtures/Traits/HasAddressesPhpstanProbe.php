@@ -8,5 +8,6 @@ use Modules\Geo\Traits\HasAddresses;
 
 final class HasAddressesPhpstanProbe extends GeoPhpstanProbeModel
 {
+    /** @use HasAddresses<self> */
     use HasAddresses;
 }

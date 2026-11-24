@@ -98,7 +98,7 @@ trait HasCoordinatePicker
      * Set the initial map center.
      * Supports both center(lat, lng) and center(['lat' => ..., 'lng' => ...]).
      *
-     * @param  float|array<string, float|int|string|null>  $latitude
+     * @phpstan-param float|array<string, float|int|string|null> $latitude
      */
     public function center(float|array $latitude, ?float $longitude = null): static
     {
@@ -186,7 +186,7 @@ trait HasCoordinatePicker
      * Un valore non valido (env sbagliata, config in cache vecchia) ricade sulla panoramica d'Italia: la pagina non si rompe.
      * Il nome evita `getDefaultView()`, che in Filament e' la vista Blade del componente.
      *
-     * @return array{lat: float, lng: float, zoom: int}
+     * @phpstan-return array{lat: float, lng: float, zoom: int}
      */
     public function getMapDefaultView(): array
     {
@@ -232,7 +232,7 @@ trait HasCoordinatePicker
      * Cerca indirizzi tramite Nominatim lato server (rate limit e User-Agent rispettati).
      * Logica unica in {@see CoordinatePickerHelpers::searchAddress()}, condivisa con XotBaseCoordinateField.
      *
-     * @return list<array<string, mixed>>
+     * @phpstan-return list<array<string, mixed>>
      */
     #[Exposed]
     #[Renderless]
@@ -244,7 +244,7 @@ trait HasCoordinatePicker
     /**
      * Geocodifica inversa delle coordinate in un indirizzo strutturato.
      *
-     * @return array<string, mixed>|null
+     * @phpstan-return array<string, mixed>|null
      */
     #[Exposed]
     #[Renderless]
@@ -254,8 +254,8 @@ trait HasCoordinatePicker
     }
 
     /**
-     * @param  array<string, mixed>  $data
-     * @return array<string, mixed>
+     * @phpstan-param array<string, mixed> $data
+     * @phpstan-return array<string, mixed>
      */
     public static function extractCoordinates(array $data, string $field = 'coordinates', string $latColumn = 'latitude', string $lngColumn = 'longitude'): array
     {
@@ -265,7 +265,7 @@ trait HasCoordinatePicker
     /**
      * Keep the config boundary honest before reading its named values.
      *
-     * @return MapDefaultViewInput|null
+     * @phpstan-return MapDefaultViewInput|null
      */
     private static function mapDefaultViewInput(mixed $view): ?array
     {

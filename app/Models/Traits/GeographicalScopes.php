@@ -7,6 +7,9 @@ namespace Modules\Geo\Models\Traits;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Model;
 
+/**
+ * @template TModel of Model
+ */
 trait GeographicalScopes
 {
     private const string DISTANCE_SQL = '6371 * acos(cos(radians(?)) * cos(radians(latitude)) * cos(radians(longitude) - radians(?)) + sin(radians(?)) * sin(radians(latitude)))';
@@ -21,8 +24,8 @@ trait GeographicalScopes
      * `*` si aggiunge solo se la query non ha gia' colonne: `*, expr` dopo altre colonne e' un syntax error
      * su MariaDB (stessa regola di GeoTrait::scopeWithDistance).
      *
-     * @param  Builder<Model>  $query
-     * @return Builder<Model>
+     * @param  Builder<TModel>  $query
+     * @return Builder<TModel>
      */
     public function scopeWithDistance(Builder $query, float $latitude, float $longitude): Builder
     {
@@ -38,8 +41,8 @@ trait GeographicalScopes
     /**
      * Scope per ordinare i risultati per distanza da un punto.
      *
-     * @param  Builder<Model>  $query
-     * @return Builder<Model>
+     * @param  Builder<TModel>  $query
+     * @return Builder<TModel>
      */
     public function scopeOrderByDistance(Builder $query, float $latitude, float $longitude): Builder
     {

@@ -12,6 +12,7 @@ use Modules\Geo\Traits\HasAddresses;
  */
 final class HasAddressesTestModel extends BaseModel
 {
+    /** @use HasAddresses<self> */
     use HasAddresses;
 
     protected $table = 'test_models';

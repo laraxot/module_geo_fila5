@@ -12,6 +12,7 @@ use Modules\Geo\Models\Traits\GeographicalScopes;
  */
 final class GeographicalScopesTestModel extends Model
 {
+    /** @use GeographicalScopes<self> */
     use GeographicalScopes;
 
     protected $table = 'places';

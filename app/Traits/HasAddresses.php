@@ -15,40 +15,42 @@ use Webmozart\Assert\Assert;
  * Trait HasAddresses.
  *
  * Questo trait fornisce funzionalità per gestire indirizzi multipli su qualsiasi modello.
+ *
+ * @template TDeclaringModel of \Illuminate\Database\Eloquent\Model
  */
 trait HasAddresses
 {
-    /** @return MorphMany<Address, $this> */
+    /** @return MorphMany<Address, TDeclaringModel> */
     public function addresses(): MorphMany
     {
         return $this->morphMany(Address::class, 'model');
     }
 
-    /** @return MorphOne<Address, $this> */
+    /** @return MorphOne<Address, TDeclaringModel> */
     public function primaryAddress(): MorphOne
     {
         return $this->morphOne(Address::class, 'model')->where('is_primary', true);
     }
 
-    /** @return MorphOne<Address, $this> */
+    /** @return MorphOne<Address, TDeclaringModel> */
     public function homeAddress(): MorphOne
     {
         return $this->morphOne(Address::class, 'model')->where('type', AddressTypeEnum::HOME->value);
     }
 
-    /** @return MorphOne<Address, $this> */
+    /** @return MorphOne<Address, TDeclaringModel> */
     public function workAddress(): MorphOne
     {
         return $this->morphOne(Address::class, 'model')->where('type', AddressTypeEnum::WORK->value);
     }
 
-    /** @return MorphOne<Address, $this> */
+    /** @return MorphOne<Address, TDeclaringModel> */
     public function billingAddress(): MorphOne
     {
         return $this->morphOne(Address::class, 'model')->where('type', AddressTypeEnum::BILLING->value);
     }
 
-    /** @return MorphOne<Address, $this> */
+    /** @return MorphOne<Address, TDeclaringModel> */
     public function shippingAddress(): MorphOne
     {
         return $this->morphOne(Address::class, 'model')->where('type', AddressTypeEnum::SHIPPING->value);
