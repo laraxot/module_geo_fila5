@@ -48,15 +48,12 @@ story copre il resto del gate: phpmd, phpinsights (verificato non disponibile), 
 - `Modules/Geo` stesso portava già drift di una sessione concorrente ("riduzione mixed", vedi
   `docs/coverage.md`) su 7 file mai toccati da questa sessione — non aggiunti a git, vedi sotto.
 
-<<<<<<< HEAD
 ### Follow-up docs markers 2026-11-23
 
 - Sweep `Modules/Geo/docs/**/*.md`: **56** file con conflitti annidati ripuliti; grep `.md` → **0**.
 - Dominio invariato: geocoding/mappe (AddressInput, Leaflet, driver `geo.driver`) — nessuna nuova architettura.
 - Residuo atteso: script sotto `docs/git/**` e simili che *cercano* i marker (non conflitti commessi).
 
-=======
->>>>>>> laraxot/dev
 ## Cosa e' stato trovato
 - `php -l` su 545 file `.php` del modulo: nessun errore di sintassi.
 - PHPStan baseline (cache pulita, con path arg, memoria 4096M): **0 errori** confermato via
@@ -113,10 +110,6 @@ oggi assenti.
 - `app/Models/Locality.php`
 - `app/Models/Policies/GeoBasePolicy.php`
 - `docs/coverage.md`
-<<<<<<< HEAD
-- `docs/stories/quality-gate-closure-.story.md` (questo file)
-- `docs/stories/quality-gate-closure.story.md` (questo file)
-=======
 <<<<<<< .merge_file_liitxG
 - `docs/stories/quality-gate-closure.story.md` (questo file)
 =======
@@ -126,7 +119,6 @@ oggi assenti.
 - `docs/stories/quality-gate-closure.story.md` (questo file)
 >>>>>>>> 89a7b91a9c (pull moduli e sync):laravel/Modules/Geo/docs/stories/quality-gate-closure.story.md
 >>>>>>> .merge_file_bKFsva
->>>>>>> laraxot/dev
 
 Non aggiunti (drift di sessioni concorrenti, non toccato da questa sessione): `app/Datas/RouteData.php`,
 `app/Datas/Routing/RouteData.php`, `app/Filament/Forms/Components/AddressInput.php`,

@@ -20,61 +20,37 @@ trait HasAddresses
     /** @return MorphMany<Address, $this> */
     public function addresses(): MorphMany
     {
-<<<<<<< HEAD
         return $this->morphMany(Address::class, 'model'); // @phpstan-ignore return.type
-=======
-        return $this->morphMany(Address::class, 'model');
->>>>>>> laraxot/dev
     }
 
     /** @return MorphOne<Address, $this> */
     public function primaryAddress(): MorphOne
     {
-<<<<<<< HEAD
         return $this->morphOne(Address::class, 'model')->where('is_primary', true); // @phpstan-ignore return.type
-=======
-        return $this->morphOne(Address::class, 'model')->where('is_primary', true);
->>>>>>> laraxot/dev
     }
 
     /** @return MorphOne<Address, $this> */
     public function homeAddress(): MorphOne
     {
-<<<<<<< HEAD
         return $this->morphOne(Address::class, 'model')->where('type', AddressTypeEnum::HOME->value); // @phpstan-ignore return.type
-=======
-        return $this->morphOne(Address::class, 'model')->where('type', AddressTypeEnum::HOME->value);
->>>>>>> laraxot/dev
     }
 
     /** @return MorphOne<Address, $this> */
     public function workAddress(): MorphOne
     {
-<<<<<<< HEAD
         return $this->morphOne(Address::class, 'model')->where('type', AddressTypeEnum::WORK->value); // @phpstan-ignore return.type
-=======
-        return $this->morphOne(Address::class, 'model')->where('type', AddressTypeEnum::WORK->value);
->>>>>>> laraxot/dev
     }
 
     /** @return MorphOne<Address, $this> */
     public function billingAddress(): MorphOne
     {
-<<<<<<< HEAD
         return $this->morphOne(Address::class, 'model')->where('type', AddressTypeEnum::BILLING->value); // @phpstan-ignore return.type
-=======
-        return $this->morphOne(Address::class, 'model')->where('type', AddressTypeEnum::BILLING->value);
->>>>>>> laraxot/dev
     }
 
     /** @return MorphOne<Address, $this> */
     public function shippingAddress(): MorphOne
     {
-<<<<<<< HEAD
         return $this->morphOne(Address::class, 'model')->where('type', AddressTypeEnum::SHIPPING->value); // @phpstan-ignore return.type
-=======
-        return $this->morphOne(Address::class, 'model')->where('type', AddressTypeEnum::SHIPPING->value);
->>>>>>> laraxot/dev
     }
 
     /**

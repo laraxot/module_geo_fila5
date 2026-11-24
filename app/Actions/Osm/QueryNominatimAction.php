@@ -22,11 +22,8 @@ use function Safe\preg_match;
  * parametri ammessi passano; il formato e' sempre `json`, come lo leggono le mappe.
  *
  * @contract docs/contracts/query-nominatim-action.md
-<<<<<<< HEAD
  * Contratto di comportamento (sei sezioni: input, output, invarianti, effetti
  * collaterali, errori, non fa).
-=======
->>>>>>> laraxot/dev
  */
 final class QueryNominatimAction
 {

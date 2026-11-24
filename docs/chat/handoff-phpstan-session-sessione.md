@@ -6,11 +6,7 @@ discussions: []
 title: handoff sessione PHPStan 2026-07-08
 type: chat
 tags: [phpstan, session, lang, job, marker-git, blade-component]
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-updated: 2026-07-08
->>>>>>> laraxot/dev
 ---
 
 # Handoff — Sessione PHPStan 2026-07-08

@@ -30,11 +30,8 @@ use function Safe\strtotime;
  * Il chiamante valida z/x/y (OsmTileController); qui si assume un tile esistente.
  *
  * @contract docs/contracts/fetch-osm-tile-action.md
-<<<<<<< HEAD
  * Contratto di comportamento (sei sezioni: input, output, invarianti, effetti
  * collaterali, errori, non fa).
-=======
->>>>>>> laraxot/dev
  */
 final class FetchOsmTileAction
 {

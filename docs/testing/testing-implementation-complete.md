@@ -3,11 +3,7 @@ title: "testing implementation complete"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-updated: 2026-09-26
->>>>>>> laraxot/dev
 qmd: "testing implementation complete"
 issues: []
 discussions: []
@@ -316,10 +312,7 @@ jobs:
 - [Strategia di Testing Moduli](testing-strategy-modules.md) - Strategia completa
 - [Test Autenticazione](../../../../tests/Feature/Auth) - Pattern di riferimento esistenti
 - [Documentazione <nome progetto>](../modules/<nome progetto>/docs/README.md) - Funzionalità business
-<<<<<<< HEAD
-=======
 - [Documentazione <nome progetto>](../modules/<nome progetto>/docs/README.md) - Funzionalità business
->>>>>>> laraxot/dev
 - [Documentazione User](../../../User/docs/README.md) - Modulo core
 
 ## Stato Implementazione

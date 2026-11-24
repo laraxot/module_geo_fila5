@@ -2,11 +2,7 @@
 title: "Mappa di migrazione della radice di docs"
 type: migration-map
 status: proposed
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-updated: 2026-10-14
->>>>>>> laraxot/dev
 tags: [docs, migration-map, geo, p4-docs-geo]
 qmd: "geo docs migration map root cleanup"
 ---
@@ -261,10 +257,7 @@ Motivo del gruppo: report puntuale di una sessione di correzione: obsoleto, stor
 | `phpstan-fixes-.md` | `phpstan/phpstan-fixes-.md` | Correzioni PHPStan Modulo Geo - 2025-01-27 | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-fixes-.md`; omonimo con contenuto diverso: `phpstan-fixes.md`; link in ingresso: 0 | proposto |
 | `phpstan-fixes-2.md` | `phpstan/phpstan-fixes-2.md` | PHPStan Fixes for Geo Module | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-fixes-2.md`; link in ingresso: 0 | proposto |
 | `phpstan-fixes-3.md` | `phpstan/phpstan-fixes-3.md` | Correzioni PHPStan Modulo Geo - (DATE) | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-fixes-3.md`; link in ingresso: 0 | proposto |
-<<<<<<< HEAD
 | `phpstan-fixes-gennaio.md` | `phpstan/phpstan-fixes-gennaio.md` | PHPStan Fixes - Modulo Geo - Gennaio 2025 | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-fixes-gennaio.md`; link in ingresso: 1 | proposto |
-=======
->>>>>>> laraxot/dev
 | `phpstan-fixes-gennaio-2025.md` | `phpstan/phpstan-fixes-gennaio-2025.md` | PHPStan Fixes - Modulo Geo - Gennaio 2025 | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-fixes-gennaio-2025.md`; link in ingresso: 1 | proposto |
 | `phpstan-fixes-gennaio.md` | `phpstan/phpstan-fixes-gennaio.md` | PHPStan Fixes - Modulo Geo - Gennaio 2025 | DESTINAZIONE GIA OCCUPATA da un file diverso: confrontare prima di spostare; link in ingresso: 0 | proposto |
 | `phpstan-fixes-january.md` | `phpstan/phpstan-fixes-january.md` | PHPStan Fixes - Modulo Geo - Gennaio 2025 | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-fixes-january.md`; link in ingresso: 0 | proposto |
@@ -483,10 +476,7 @@ Motivo del gruppo: modello dati geografico: casa naturale models/. Stato di tutt
 | `address-model-italian.md` | `models/address-model-italian.md` | Modello Address per Indirizzi Italiani | canonico delle copie byte-identiche; link in ingresso: 3 | proposto |
 | `address-relationships.md` | `models/address-relationships.md` | Relazioni del Modello Address | canonico delle copie byte-identiche; link in ingresso: 0 | proposto |
 | `address-translation-fixes-.md` | `models/address-translation-fixes-.md` | Correzioni Traduzioni Address - Gennaio 2025 | omonimo con contenuto diverso: `address-translation-fixes.md`; link in ingresso: 0 | proposto |
-<<<<<<< HEAD
 | `address-translation-fixes.md` | `models/address-translation-fixes.md` | Correzioni Traduzioni Address - Gennaio 2025 | nome corrotto o sospetto; link in ingresso: 0 | proposto |
-=======
->>>>>>> laraxot/dev
 | `address-translation-fixes-1.md` | `models/address-translation-fixes-1.md` | Correzioni Traduzioni Address - Gennaio 2025 | nome corrotto o sospetto; link in ingresso: 0 | proposto |
 | `address-translation-fixes.md` | `models/address-translation-fixes.md` | Correzioni Traduzioni Address - Gennaio 2025 | omonimo con contenuto diverso: `address-translation-fixes-.md`; link in ingresso: 1 | proposto |
 | `address-translationes.md` | `models/address-translationes.md` | Correzioni Traduzioni Address - Gennaio 2025 | nome corrotto o sospetto; link in ingresso: 0 | proposto |
@@ -527,10 +517,7 @@ Motivo del gruppo: modello dati geografico: casa naturale models/. Stato di tutt
 | `factory-creation-geo-module.md` | `models/factory-creation-geo-module.md` | Factory Creation - Geo Module | link in ingresso: 1 | proposto |
 | `factory-seeder-consolidated.md` | `models/factory-seeder-consolidated.md` | Factory e Seeder Consolidati - Progetto nome progetto | link in ingresso: 0 | proposto |
 | `geo-entities.md` | `wiki/_archive/duplicates/geo-entities.md` | Entità Geografiche | copia byte-identica di `geo_entities.md`; link in ingresso: 2 | proposto |
-<<<<<<< HEAD
 | `geo-json-model.md` | `models/geo-json-model.md` | Modello GeoJsonModel (ispirato a Squire) per Laravel | nome corrotto o sospetto; link in ingresso: 0 | proposto |
-=======
->>>>>>> laraxot/dev
 | `geo-json-model-1.md` | `models/geo-json-model-1.md` | Modello GeoJsonModel (ispirato a Squire) per Laravel | nome corrotto o sospetto; link in ingresso: 0 | proposto |
 | `geo-json-model.md` | `models/geo-json-model.md` | geo json model | stub (<200 caratteri); omonimo con contenuto diverso: `geo_json_model.md`; link in ingresso: 33 | proposto |
 | `geo-json-vs-sushi-comparison.md` | `models/geo-json-vs-sushi-comparison.md` | GeoJsonModel vs Laravel Sushi: Analisi e Confronto | canonico delle copie byte-identiche; link in ingresso: 9 | proposto |
@@ -622,10 +609,7 @@ Motivo del gruppo: componente/risorsa Filament, picker, mappa: casa naturale fil
 | `address-field.md` | `filament/address-field.md` | Address Field Component - Geolocalizzazione con Reverse Geocoding | link in ingresso: 1 | proposto |
 | `address-input-component.md` | `filament/address-input-component.md` | AddressInput Component - Filament Field con Geolocalizzazione | link in ingresso: 3 | proposto |
 | `address-input-implementation-summary.md` | `filament/address-input-implementation-summary.md` | AddressInput Component Implementation Summary | link in ingresso: 0 | proposto |
-<<<<<<< HEAD
 | `address-resource.md` | `filament/address-resource.md` | Risorsa Filament per il Modello Address | nome corrotto o sospetto; link in ingresso: 0 | proposto |
-=======
->>>>>>> laraxot/dev
 | `address-resource-1.md` | `filament/address-resource-1.md` | Risorsa Filament per il Modello Address | nome corrotto o sospetto; link in ingresso: 0 | proposto |
 | `address-resource-analysis.md` | `filament/address-resource-analysis.md` | Analisi AddressResource.php | omonimo con contenuto diverso: `addressresource-analysis.md`; link in ingresso: 0 | proposto |
 | `address-resource-improvements.md` | `filament/address-resource-improvements.md` | Suggerimenti di Miglioramento per AddressResource.php | omonimo con contenuto diverso: `addressresource-improvements.md`; link in ingresso: 0 | proposto |
@@ -841,10 +825,7 @@ Motivo del gruppo: scratch di prova (file di test vuoti o quasi) o nome malforma
 |---|---|---|---|---|
 | `--eloquent.md` | `wiki/_archive/duplicates/--eloquent.md` | eloquent | copia byte-identica di `__eloquent.md`; nome corrotto o sospetto; link in ingresso: 0 | proposto |
 | `__eloquent.md` | `_integration/__eloquent.md` | eloquent | DESTINAZIONE GIA OCCUPATA da un file diverso: confrontare prima di spostare; canonico delle copie byte-identiche; nome corrotto o sospetto; link in ingresso: 3 | proposto |
-<<<<<<< HEAD
 | `test.md` | `wiki/_archive/unclassified/test-27.md` | test 27 02 2024 | identico anche a `raw/root-import/test-27.md`; stub (<200 caratteri); link in ingresso: 0 | proposto |
-=======
->>>>>>> laraxot/dev
 | `test.md` | `wiki/_archive/unclassified/test-27-02.md` | test 27 02 2024 | identico anche a `raw/root-import/test-27-02.md`; stub (<200 caratteri); link in ingresso: 0 | proposto |
 | `test.md` | `wiki/_archive/unclassified/test.md` | test | identico anche a `raw/root-import/test.md`; stub (<200 caratteri); link in ingresso: 0 | proposto |
 | `test1.md` | `wiki/_archive/unclassified/test1.md` | test1 | identico anche a `raw/root-import/test1.md`; stub (<200 caratteri); link in ingresso: 0 | proposto |

@@ -6,11 +6,7 @@ discussions: []
 title: handoff sessione Job Lang merge PHPStan
 type: chat
 tags: [handoff, job, lang, phpstan, merge-conflicts, confidence]
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-updated: 2026-05-26
->>>>>>> laraxot/dev
 related:
   - ../wiki/how-to/git-merge-marker-sweep.md
   - ../wiki/memories/phpstan-modules-inventory.md

@@ -3,7 +3,6 @@ title: "geo json model"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
 qmd: "geo json model"
 issues: []
@@ -307,8 +306,6 @@ title: "geo json model"
 type: note
 tags: [documentation]
 created: 2026-09-26
-=======
->>>>>>> laraxot/dev
 updated: 2026-09-26
 qmd: "geo json model"
 issues: []

@@ -12,10 +12,7 @@ use function Safe\json_encode;
 
 use Sushi\Sushi;
 
-<<<<<<< HEAD
 /** @phpstan-ignore trait.unused */
-=======
->>>>>>> laraxot/dev
 trait SushiToJsons
 {
     use Sushi;

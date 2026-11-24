@@ -58,10 +58,6 @@ Se esegui `migrate --force` in produzione:
 
 ## Regole Correlate
 
-<<<<<<< HEAD
-- [Forward-Only Philosophy](docs/claude/project-rules-summary.md)
-- [qwen.md](qwen.md) - Sezione 7: Database SACRO
-=======
 <<<<<<< .merge_file_0fOKfh
 - [Forward-Only Philosophy](../claude/project-rules-summary.md)
 - [QWEN.md](qwen.md) - Sezione 7: Database SACRO
@@ -69,7 +65,6 @@ Se esegui `migrate --force` in produzione:
 - [Forward-Only Philosophy](docs/claude/project-rules-summary.md)
 - [qwen.md](qwen.md) - Sezione 7: Database SACRO
 >>>>>>> .merge_file_UZiUHv
->>>>>>> laraxot/dev
 - [AGENTS.md](AGENTS.md) - Regola Critica
 
 ---

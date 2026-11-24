@@ -299,11 +299,8 @@ Geo module possiede TUTTE le concern geospaziali:
 ## Documenti Correlati
 
 - [Geo Models Domain Analysis](./geo-models-domain-analysis.md)
-<<<<<<< HEAD
 - [Map Component Architecture](./map-component-architecture.md)
 - [Geocoding Provider Integration](./geocoding-providers.md)
-=======
->>>>>>> laraxot/dev
 - [Leaflet/Lit Map Reconstruction](./wiki/concepts/geo-map-lit-reconstruction-guide.md)
 - [PHPStan Configuration](../../../phpstan.neon)
 

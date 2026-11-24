@@ -415,9 +415,5 @@ git bisect start
 
 ---
 
-<<<<<<< HEAD
 *GSD Command Reference v1.0.0*  
-=======
-*GSD Command Reference v1.0.0*
->>>>>>> laraxot/dev
 *Last Updated: 2026-03-18*
