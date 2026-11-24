@@ -11,8 +11,6 @@ use Modules\Geo\Tests\LightTestCase;
 use PHPUnit\Framework\Assert;
 
 uses(LightTestCase::class);
-<<<<<<< HEAD
-=======
 
 /*
  * L'action prova più provider; gli ultimi (Nominatim, Open-Meteo) non chiedono chiavi, quindi senza fake i test andavano in rete
@@ -27,7 +25,6 @@ beforeEach(function (): void {
     ]);
 });
 
->>>>>>> laraxot/dev
 it('returns null for empty address', function (): void {
     $action = new GetCoordinatesByAddressAction;
 
@@ -35,11 +32,8 @@ it('returns null for empty address', function (): void {
     $result = $action->execute('');
 
     Assert::assertNull($result);
-<<<<<<< HEAD
-=======
     // Nessun provider interpellato per un indirizzo vuoto.
     Http::assertNothingSent();
->>>>>>> laraxot/dev
 });
 
 it('returns null when google api key not configured', function (): void {
@@ -49,15 +43,12 @@ it('returns null when google api key not configured', function (): void {
     Config::set('services.bing.maps_api_key', null);
     Config::set('services.opencage.api_key', null);
 
-<<<<<<< HEAD
     // Azzerare le chiavi non spegne la catena: `GetCoordinatesByAddressAction`
     // prova cinque fornitori, e gli ultimi due — Nominatim e open-meteo — non
     // vogliono chiavi. Senza questo finto il test uscuiva in rete davvero e
     // falliva per timeout (base_quaeris_fila5#241).
     Http::fake(['*' => Http::response([], 200)]);
 
-=======
->>>>>>> laraxot/dev
     $result = $action->execute('Fake Address XYZ');
 
     Assert::assertNull($result);
@@ -70,22 +61,15 @@ it('returns null for non-existent address with mock', function (): void {
     Config::set('services.bing.maps_api_key', null);
     Config::set('services.opencage.api_key', null);
 
-<<<<<<< HEAD
     // Il finto su Google non bastava: una richiesta che nessuna regola
     // intercetta passa alla rete vera, e la catena arriva fino a open-meteo,
     // che non vuole chiavi. La regola `*` in coda chiude il buco.
-=======
-    // Mock empty results from Google
->>>>>>> laraxot/dev
     Http::fake([
         'maps.googleapis.com/*' => Http::response([
             'status' => 'ZERO_RESULTS',
             'results' => [],
         ], 200),
-<<<<<<< HEAD
         '*' => Http::response([], 200),
-=======
->>>>>>> laraxot/dev
     ]);
 
     $result = $action->execute('asdfghjklqwertyuizxcvbnm123456789');

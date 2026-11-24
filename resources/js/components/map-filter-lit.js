@@ -36,7 +36,6 @@ class MapFilterLit extends LitElement {
     connectedCallback() {
         super.connectedCallback();
         this._readFilters();
-<<<<<<< HEAD
         this._initialSelected = this._readInitialSelected();
         this._onGeoMapLoaded = () => {
             this._initFromMap();
@@ -65,11 +64,6 @@ class MapFilterLit extends LitElement {
         this._updateResultsCount(this._initialSelected);
     }
 
-=======
-        this._initFromMap();
-    }
-
->>>>>>> laraxot/dev
     _readFilters() {
         try {
             const parsed = JSON.parse(this.filters || '[]');
@@ -167,14 +161,11 @@ class MapFilterLit extends LitElement {
                 `)}
             </ul>`;
     }
-<<<<<<< HEAD
 
     disconnectedCallback() {
         document.removeEventListener('geo-map-loaded', this._onGeoMapLoaded);
         super.disconnectedCallback();
     }
-=======
->>>>>>> laraxot/dev
 }
 
 if (!customElements.get('map-filter-lit')) {

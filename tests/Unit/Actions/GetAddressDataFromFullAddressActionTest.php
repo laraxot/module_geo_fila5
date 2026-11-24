@@ -7,11 +7,6 @@ namespace Modules\Geo\Tests\Unit\Actions;
 use GuzzleHttp\Client;
 use GuzzleHttp\HandlerStack;
 use GuzzleHttp\Promise\Create;
-<<<<<<< HEAD
-use GuzzleHttp\Psr7\Response;
-use Illuminate\Support\Facades\Http;
-use Modules\Geo\Actions\GetAddressDataFromFullAddressAction;
-=======
 use GuzzleHttp\Promise\PromiseInterface;
 use GuzzleHttp\Psr7\Response;
 use Illuminate\Support\Facades\Http;
@@ -19,46 +14,25 @@ use Modules\Geo\Actions\GetAddressDataFromFullAddressAction;
 use Modules\Geo\Actions\GoogleMaps\GetAddressFromGoogleMapsAction;
 use Modules\Geo\Actions\Photon\GetAddressFromPhotonAction;
 use Modules\Geo\Datas\Geocoding\AddressData;
->>>>>>> laraxot/dev
 use Modules\Geo\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
 uses(TestCase::class);
-it('returns AddressData when first service succeeds', function (): void {
-<<<<<<< HEAD
-    $action = new GetAddressDataFromFullAddressAction;
-=======
-    $action = new GetAddressDataFromFullAddressAction();
->>>>>>> laraxot/dev
 
-    // As this action depends on multiple external services which are difficult to mock,
-    // we can test that it at least has the correct structure and properties
-    Assert::assertCount(0, $action->getErrors());
+it('returns AddressData when first service succeeds', function (): void {
+    Assert::assertCount(0, (new GetAddressDataFromFullAddressAction())->getErrors());
 });
 
 it('initializes with empty errors collection', function (): void {
-<<<<<<< HEAD
-    $action = new GetAddressDataFromFullAddressAction;
-=======
-    $action = new GetAddressDataFromFullAddressAction();
->>>>>>> laraxot/dev
-
-    Assert::assertCount(0, $action->getErrors());
+    Assert::assertCount(0, (new GetAddressDataFromFullAddressAction())->getErrors());
 });
 
 it('executes without throwing error for basic call', function (): void {
-    // Hermetic: every provider must fail without reaching the network.
-    // Laravel Http-based providers (Google, Nominatim, Here, OpenCage) get a fake 503,
-    // Guzzle-based providers (Photon, Bing, Mapbox) get a Client whose handler answers 503.
     Http::preventStrayRequests();
     Http::fake(['*' => Http::response([], 503)]);
     app()->instance(Client::class, new Client([
         'handler' => HandlerStack::create(
-<<<<<<< HEAD
-            static fn (): \GuzzleHttp\Promise\PromiseInterface => Create::promiseFor(new Response(503)),
-=======
             static fn (): PromiseInterface => Create::promiseFor(new Response(503)),
->>>>>>> laraxot/dev
         ),
     ]));
     config([
@@ -70,27 +44,12 @@ it('executes without throwing error for basic call', function (): void {
         'services.opencage.key' => 'test-key',
     ]);
 
-<<<<<<< HEAD
-    $action = new GetAddressDataFromFullAddressAction;
-=======
     $action = new GetAddressDataFromFullAddressAction();
->>>>>>> laraxot/dev
-
-    // The execute method handles failing providers gracefully and returns null
-    $result = $action->execute('Test Address');
-
-    Assert::assertNull($result);
-    // Every provider failure is collected as an error message
+    Assert::assertNull($action->execute('Test Address'));
     Assert::assertNotEmpty($action->getErrors());
-<<<<<<< HEAD
-});
-=======
 })->group('GEO-GEOCODE-INV-2', 'GEO-GEOCODE-INV-3');
 
-/*
- * Contratto: docs/contracts/get-address-data-from-full-address-action.md. I provider si sostituiscono nel container con
- * oggetti che registrano le chiamate: nessuna rete, nessuna chiave.
- *
+/**
  * @return object{calls: list<string>}
  */
 function geocodeProviderStub(?AddressData $result, ?string $failure = null): object
@@ -141,4 +100,3 @@ it('moves to the next provider when one throws, and keeps its message', function
     Assert::assertSame('Milano', $result?->city);
     Assert::assertSame(['photon down'], $action->getErrors()->all());
 })->group('GEO-GEOCODE-INV-2');
->>>>>>> laraxot/dev

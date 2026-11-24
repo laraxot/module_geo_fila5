@@ -4,17 +4,13 @@ declare(strict_types=1);
 
 namespace Modules\Geo\Tests;
 
-<<<<<<< HEAD
 use Illuminate\Support\Facades\Http;
-=======
->>>>>>> laraxot/dev
 use Modules\Xot\Tests\XotBaseTestCase;
 
 /**
  * LightTestCase - Base test class for Geo module.
  * Extends XotBaseTestCase for common test functionality.
  */
-<<<<<<< HEAD
 abstract class LightTestCase extends XotBaseTestCase
 {
     /**
@@ -50,6 +46,3 @@ abstract class LightTestCase extends XotBaseTestCase
         Http::preventStrayRequests();
     }
 }
-=======
-abstract class LightTestCase extends XotBaseTestCase {}
->>>>>>> laraxot/dev

@@ -21,22 +21,16 @@ return [
         'Modules\Geo\Models\ComuneJson',
         'Modules\Geo\Models\GeoJsonModel',
         'Modules\Geo\Models\Traits\SushiToJsons',
-<<<<<<< HEAD
-        'Modules\Geo\View\Components\PointMap',
-    ],
-    // classi in un namespace Services (regola No Services, DCP-270); NoServicesTest le vede come cartelle
-    //
-    // Vuota dal 2026-11-20: le otto classi erano copie morte senza chiamanti di
-    // produzione, ognuna con un'Action successore che dichiara nel proprio
-    // docblock quale metodo ha sostituito (base_quaeris_fila5#247). La chiave
-    // resta per documentare la regola e rendere esplicito lo zero.
-    'services' => [],
-=======
         'Modules\Geo\Services\BaseGeoService',
         'Modules\Geo\Services\GoogleMapsService',
         'Modules\Geo\View\Components\PointMap',
     ],
     // classi in un namespace Services (regola No Services, DCP-270); NoServicesTest le vede come cartelle
+    //
+    // Le otto classi hanno gia' un'Action successore (il docblock dell'Action dice quale metodo sostituisce,
+    // base_quaeris_fila5#247) e nessun chiamante di produzione, ma sono ancora sul disco insieme a
+    // tests/Unit/Services: la lista descrive il disco di oggi. Quando le cartelle verranno cancellate la chiave
+    // diventa [] e le due voci Services di 'security' spariscono.
     'services' => [
         'Modules\Geo\Services\BaseGeoService',
         'Modules\Geo\Services\GeoDataService',
@@ -47,5 +41,4 @@ return [
         'Modules\Geo\Services\HereService',
         'Modules\Geo\Services\MapService',
     ],
->>>>>>> laraxot/dev
 ];

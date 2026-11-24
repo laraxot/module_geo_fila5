@@ -58,11 +58,7 @@ it('serves a tile from our domain with a contactable User-Agent, the forwarded R
     Http::assertSent(fn (Request $request): bool => $request->url() === 'https://tile.openstreetmap.org/13/4350/2985.png'
         && $request->header('User-Agent')[0] === 'CivicApp/osm-proxy (+https://civic.example; ops@civic.example)'
         && $request->header('Referer')[0] === 'https://civic.example/it/tickets');
-<<<<<<< HEAD
-});
-=======
 })->group('GEO-TILE-INV-3');
->>>>>>> laraxot/dev
 
 it('keeps a tile at least 7 days even when OSM says one hour, then revalidates it with a conditional request', function (): void {
     Http::fakeSequence('tile.openstreetmap.org/*')
@@ -81,11 +77,7 @@ it('keeps a tile at least 7 days even when OSM says one hour, then revalidates i
     expect($response->getContent())->toBe(osmPng());
     Http::assertSentCount(2);
     Http::assertSent(fn (Request $request): bool => $request->hasHeader('If-None-Match', '"v1"'));
-<<<<<<< HEAD
-});
-=======
 })->group('GEO-TILE-INV-1', 'GEO-TILE-INV-2', 'GEO-TILE-INV-4');
->>>>>>> laraxot/dev
 
 it('serves the stale copy when OSM is down', function (): void {
     Http::fakeSequence('tile.openstreetmap.org/*')
@@ -98,11 +90,7 @@ it('serves the stale copy when OSM is down', function (): void {
     $response = $this->get('/api/geo/tiles/osm/3/1/1.png');
     $response->assertOk();
     expect($response->getContent())->toBe(osmPng());
-<<<<<<< HEAD
-});
-=======
 })->group('GEO-TILE-INV-5');
->>>>>>> laraxot/dev
 
 it('answers 404 outside the tile grid without asking OSM', function (string $path): void {
     Http::fake();
@@ -129,11 +117,7 @@ it('proxies an address search in json, in the page language, and caches it', fun
         && ! isset($request['polygon_geojson'])
         && is_string($userAgent = $request->header('User-Agent')[0] ?? null)
         && str_starts_with($userAgent, 'CivicApp/osm-proxy'));
-<<<<<<< HEAD
-});
-=======
 })->group('GEO-NOMINATIM-INV-2', 'GEO-NOMINATIM-INV-3', 'GEO-NOMINATIM-INV-4', 'GEO-NOMINATIM-INV-6');
->>>>>>> laraxot/dev
 
 it('rejects invalid geocoding requests without calling Nominatim', function (string $path, int $status): void {
     Http::fake();
@@ -144,11 +128,7 @@ it('rejects invalid geocoding requests without calling Nominatim', function (str
     'query too short' => ['/api/geo/nominatim/search?q=ab', 422],
     'latitude out of range' => ['/api/geo/nominatim/reverse?lat=95&lon=11', 422],
     'unknown endpoint' => ['/api/geo/nominatim/lookup?osm_ids=R1', 404],
-<<<<<<< HEAD
-]);
-=======
 ])->group('GEO-NOMINATIM-INV-5');
->>>>>>> laraxot/dev
 
 it('can be switched off without a software update, as the Nominatim policy requires', function (): void {
     config(['geo.config.osm_proxy.nominatim.enabled' => false]);
@@ -156,11 +136,7 @@ it('can be switched off without a software update, as the Nominatim policy requi
 
     $this->getJson('/api/geo/nominatim/reverse?lat=43.7&lon=11.2')->assertStatus(503);
     Http::assertNothingSent();
-<<<<<<< HEAD
-});
-=======
 })->group('GEO-NOMINATIM-INV-7');
->>>>>>> laraxot/dev
 
 it('never sends Nominatim more than one request per second for the whole site', function (): void {
     Http::fake(['nominatim.openstreetmap.org/*' => Http::response([])]);
@@ -171,8 +147,4 @@ it('never sends Nominatim more than one request per second for the whole site', 
 
     Http::assertSentCount(1);
     Sleep::assertSlept(fn (CarbonInterval $duration): bool => $duration->totalSeconds === 1.0, 1);
-<<<<<<< HEAD
-});
-=======
 })->group('GEO-NOMINATIM-INV-1');
->>>>>>> laraxot/dev

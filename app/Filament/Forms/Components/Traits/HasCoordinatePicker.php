@@ -13,6 +13,13 @@ use Modules\Geo\Filament\Forms\Components\CoordinatePickerHelpers;
  * Trait HasCoordinatePicker - Shared logic for geographic components.
  * Rule: No "Default" prefixes for configuration methods.
  * Rule: Unified state {latitude, longitude}.
+ *
+ * @phpstan-type NumericCoordinate float|int|string
+ * @phpstan-type MapDefaultViewInput array{
+ *     lat: NumericCoordinate,
+ *     lng: NumericCoordinate,
+ *     zoom: NumericCoordinate,
+ * }
  */
 trait HasCoordinatePicker
 {
@@ -91,13 +98,20 @@ trait HasCoordinatePicker
      * Set the initial map center.
      * Supports both center(lat, lng) and center(['lat' => ..., 'lng' => ...]).
      *
-     * @param  float|array<string, float>  $latitude
+     * @param  float|array<string, float|int|string|null>  $latitude
      */
     public function center(float|array $latitude, ?float $longitude = null): static
     {
         if (\is_array($latitude)) {
-            $this->centerLatitude = $latitude['latitude'] ?? $latitude['lat'] ?? $this->centerLatitude;
-            $this->centerLongitude = $latitude['longitude'] ?? $latitude['lng'] ?? $this->centerLongitude;
+            $centerLatitude = CoordinatePickerHelpers::normalizeCoordinate($latitude['latitude'] ?? $latitude['lat'] ?? null);
+            if ($centerLatitude !== null) {
+                $this->centerLatitude = $centerLatitude;
+            }
+
+            $centerLongitude = CoordinatePickerHelpers::normalizeCoordinate($latitude['longitude'] ?? $latitude['lng'] ?? null);
+            if ($centerLongitude !== null) {
+                $this->centerLongitude = $centerLongitude;
+            }
 
             return $this;
         }
@@ -176,11 +190,10 @@ trait HasCoordinatePicker
      */
     public function getMapDefaultView(): array
     {
-        $view = config('geo.config.map.default_view');
-        $lat = \is_array($view) ? CoordinatePickerHelpers::normalizeCoordinate($view['lat'] ?? null) : null;
-        $lng = \is_array($view) ? CoordinatePickerHelpers::normalizeCoordinate($view['lng'] ?? null) : null;
-        $rawZoom = \is_array($view) ? ($view['zoom'] ?? null) : null;
-        $zoom = is_numeric($rawZoom) ? (float) $rawZoom : null;
+        $view = self::mapDefaultViewInput(config('geo.config.map.default_view'));
+        $lat = $view === null ? null : CoordinatePickerHelpers::normalizeCoordinate($view['lat']);
+        $lng = $view === null ? null : CoordinatePickerHelpers::normalizeCoordinate($view['lng']);
+        $zoom = $view === null ? null : CoordinatePickerHelpers::normalizeCoordinate($view['zoom']);
 
         if ($lat === null || $lng === null || $zoom === null
             || abs($lat) > 90 || abs($lng) > 180 || $zoom !== floor($zoom) || $zoom < 1 || $zoom > 19) {
@@ -207,22 +220,12 @@ trait HasCoordinatePicker
 
     public function getLatitude(): ?float
     {
-        $state = $this->getState();
-        if (! \is_array($state)) {
-            return null;
-        }
-
-        return CoordinatePickerHelpers::normalizeCoordinate($state['latitude'] ?? null);
+        return self::normalizeStateCoordinate($this->getState(), 'latitude');
     }
 
     public function getLongitude(): ?float
     {
-        $state = $this->getState();
-        if (! \is_array($state)) {
-            return null;
-        }
-
-        return CoordinatePickerHelpers::normalizeCoordinate($state['longitude'] ?? null);
+        return self::normalizeStateCoordinate($this->getState(), 'longitude');
     }
 
     /**
@@ -257,5 +260,50 @@ trait HasCoordinatePicker
     public static function extractCoordinates(array $data, string $field = 'coordinates', string $latColumn = 'latitude', string $lngColumn = 'longitude'): array
     {
         return CoordinatePickerHelpers::extractCoordinates($data, $field, $latColumn, $lngColumn);
+    }
+
+    /**
+     * Keep the config boundary honest before reading its named values.
+     *
+     * @return MapDefaultViewInput|null
+     */
+    private static function mapDefaultViewInput(mixed $view): ?array
+    {
+        if (! \is_array($view)) {
+            return null;
+        }
+
+        $lat = $view['lat'] ?? null;
+        $lng = $view['lng'] ?? null;
+        $zoom = $view['zoom'] ?? null;
+
+        if (! self::isNumericCoordinate($lat)
+            || ! self::isNumericCoordinate($lng)
+            || ! self::isNumericCoordinate($zoom)) {
+            return null;
+        }
+
+        return ['lat' => $lat, 'lng' => $lng, 'zoom' => $zoom];
+    }
+
+    private static function normalizeStateCoordinate(mixed $state, string $key): ?float
+    {
+        if (! \is_array($state)) {
+            return null;
+        }
+
+        $value = $state[$key] ?? null;
+
+        return self::isNumericCoordinate($value)
+            ? CoordinatePickerHelpers::normalizeCoordinate($value)
+            : null;
+    }
+
+    /**
+     * @phpstan-assert-if-true NumericCoordinate $value
+     */
+    private static function isNumericCoordinate(mixed $value): bool
+    {
+        return \is_int($value) || \is_float($value) || \is_string($value);
     }
 }
