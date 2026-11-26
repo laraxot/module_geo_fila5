@@ -53,12 +53,12 @@ class GeoServiceProvider extends XotBaseServiceProvider
             $assets[] = Css::make('leaflet-css', asset('themes/Geo/css/leaflet.css'));
         }
 
-        $sixteenBundleUrl = $this->getSixteenThemeAppBundleUrl();
+        $themeBundleUrl = $this->getActiveThemeAppBundleUrl();
 
-        if ($sixteenBundleUrl !== null) {
+        if ($themeBundleUrl !== null) {
             // Admin Filament non carica automaticamente il bundle frontoffice del tema,
             // ma il CoordinatePicker Lit e i suoi controlli sono definiti li'.
-            $assets[] = Js::make('sixteen-coordinate-picker-bundle', $sixteenBundleUrl)->module();
+            $assets[] = Js::make('theme-coordinate-picker-bundle', $themeBundleUrl)->module();
         }
 
         if ($assets !== []) {
@@ -66,26 +66,41 @@ class GeoServiceProvider extends XotBaseServiceProvider
         }
     }
 
-    protected function getSixteenThemeAppBundleUrl(): ?string
+    protected function getActiveThemeAppBundleUrl(): ?string
     {
-        $manifestPath = public_path('themes/Sixteen/manifest.json');
+        // Il tema pubblicato e' configurabile per tenant (xra.pub_theme): il bundle
+        // del coordinate picker segue il tema attivo, con fallback a Sixteen.
+        $candidates = array_values(array_unique(array_filter([
+            (string) config('xra.pub_theme', 'Sixteen'),
+            'Sixteen',
+        ])));
 
-        if (! is_file($manifestPath)) {
-            return null;
+        foreach ($candidates as $theme) {
+            $theme = (string) preg_replace('/[^A-Za-z0-9_-]/', '', $theme);
+
+            if ($theme === '') {
+                continue;
+            }
+
+            $manifestPath = public_path('themes/'.$theme.'/manifest.json');
+
+            if (! is_file($manifestPath)) {
+                continue;
+            }
+
+            $manifestRaw = file_get_contents($manifestPath);
+
+            /** @var array<string, array{file?: string}>|null $manifest */
+            $manifest = json_decode($manifestRaw, true);
+
+            $entry = $manifest['resources/js/app.js']['file'] ?? null;
+
+            if (is_string($entry) && $entry !== '') {
+                return asset('themes/'.$theme.'/'.$entry);
+            }
         }
 
-        $manifestRaw = file_get_contents($manifestPath);
-
-        /** @var array<string, array{file?: string}> $manifest */
-        $manifest = json_decode($manifestRaw, true);
-
-        $entry = $manifest['resources/js/app.js']['file'] ?? null;
-
-        if (! is_string($entry) || $entry === '') {
-            return null;
-        }
-
-        return asset('themes/Sixteen/'.$entry);
+        return null;
     }
 
     // REMOVED: public function register(): void

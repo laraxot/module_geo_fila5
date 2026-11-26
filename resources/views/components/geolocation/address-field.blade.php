@@ -1,5 +1,5 @@
 @php
-    $sprite = $sprite ?? '/themes/Sixteen/design-comuni/assets/bootstrap-italia/dist/svg/sprites.svg';
+    $sprite = $sprite ?? '/themes/'.config('xra.pub_theme', 'Sixteen').'/design-comuni/assets/bootstrap-italia/dist/svg/sprites.svg';
 @endphp
 
 {{-- Address field with geolocation button - Design Comuni parity --}}

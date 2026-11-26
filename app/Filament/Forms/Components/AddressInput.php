@@ -23,8 +23,8 @@ class AddressInput extends XotBaseField
 {
     protected string $view = 'geo::filament.forms.components.address-input';
 
-    /** Path to the SVG sprite for icons */
-    protected string $spritePath = '/themes/Sixteen/design-comuni/assets/bootstrap-italia/dist/svg/sprites.svg';
+    /** Path to the SVG sprite for icons; null = resolve from active theme */
+    protected ?string $spritePath = null;
 
     protected function setUp(): void
     {
@@ -50,6 +50,8 @@ class AddressInput extends XotBaseField
 
     public function getSpritePath(): string
     {
-        return $this->spritePath;
+        // Il tema pubblicato e' configurabile per tenant (xra.pub_theme).
+        return $this->spritePath
+            ?? '/themes/'.(string) config('xra.pub_theme', 'Sixteen').'/design-comuni/assets/bootstrap-italia/dist/svg/sprites.svg';
     }
 }
