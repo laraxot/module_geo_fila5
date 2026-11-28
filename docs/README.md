@@ -7,97 +7,19 @@ type: documentation
 tags: [module, documentation, geospatial, mapping]
 created: 2026-07-14
 updated: 2026-11-19
-<<<<<<< .merge_file_0HiDIq
 ---
 
 <!-- Indice unico della documentazione del modulo Geo (issue #64): INDEX.md, 00-INDEX.md, 00-index.md e index.md sono stati rimossi. -->
-=======
----
-
-<!-- Indice unico della documentazione del modulo Geo (issue #64): index-2.md, 00-index-2.md, 00-index.md e index.md sono stati rimossi. -->
-
-> **Archivio (issue #97):** la documentazione storica e' stata spostata in [`../archive/docs-legacy/`](../archive/README.md) per mantenere `docs/` sotto il limite di 100 file `.md`. In questa cartella restano: questo indice, `adr/`, `contracts/`, `rules/`, `architecture/`, le story attive in `stories/` e la parte corrente della wiki in `wiki/`. I link che puntano a `../archive/docs-legacy/...` fanno riferimento a documenti archiviati.
 
 ## Navigazione
 
 - [Story BMAD](./stories/index.md) - cronologia e backlog delle story del modulo; audit qualita' in [stories/audit-qualita.story.md](./stories/audit-qualita.story.md)
-- [Wiki del modulo](./wiki/index.md) - concept, regole e troubleshooting ([log](../archive/docs-legacy/wiki/log.md))
-- [Coordinate picker](../archive/docs-legacy/wiki/coordinate-picker.md) - componente Lit/Leaflet, build Vite in `public/` servita da `public_html/assets/geo`
-- [Ricostruzione mappa Leaflet/Lit](../archive/docs-legacy/wiki/concepts/geo-map-lit-reconstruction-guide.md)
-- [Analisi dei modelli](../archive/docs-legacy/root/geo-models-domain-analysis.md)
-- [Registro decisioni](../archive/docs-legacy/root/decision-log.md)
-- [Mappa di migrazione della radice di docs/](../archive/docs-legacy/root/DOCS-MIGRATION-MAP.md) - proposta di riordino dei file in radice
-
-### Asset front-end
-
-Gli asset vengono serviti solo da `Modules/Geo/public` (build Vite, link simbolico `public_html/assets/geo`):
-`AssetAction` non copia piu' file da `resources/`. Il vecchio layout `geo::layouts.plane` (con i partial
-`htmlheader`/`scripts`/`sidebar` e la vista `geo::home.index`) caricava `geo::css/geo.css` e `geo::js/*.js`
-da `resources/` e quindi rispondeva 404; nessuna rotta, vista o classe lo usava, ed e' stato rimosso
-insieme a `resources/css/geo.css` e `resources/js/jquery-3.3.1.js`, rimasti senza riferimenti.
-
-updated: 2026-07-14
----
-
-updated: 2026-11-19
----
-
-<!-- Indice unico della documentazione del modulo Geo (issue #64): index-2.md, 00-index-2.md, 00-index.md e index.md sono stati rimossi. -->
-updated: 2026-07-14
----
-
-updated: 2026-07-14
----
-
-updated: 2026-11-19
----
-
-<!-- Indice unico della documentazione del modulo Geo (issue #64): index-2.md, 00-index-2.md, 00-index.md e index.md sono stati rimossi. -->
-updated: 2026-07-14
----
-
-updated: 2026-07-14
----
-
-updated: 2026-11-19
----
-
-<!-- Indice unico della documentazione del modulo Geo (issue #64): index-2.md, 00-index-2.md, 00-index.md e index.md sono stati rimossi. -->
-updated: 2026-07-14
----
-
-updated: 2026-11-19
----
-
-<!-- Indice unico della documentazione del modulo Geo (issue #64): index-2.md, 00-index-2.md, 00-index.md e index.md sono stati rimossi. -->
->>>>>>> .merge_file_Ik4hM1
-
-## Navigazione
-
-- [Story BMAD](./stories/index.md) - cronologia e backlog delle story del modulo; audit qualita' in [stories/audit-qualita.story.md](./stories/audit-qualita.story.md)
-<<<<<<< .merge_file_0HiDIq
 - [Wiki del modulo](./wiki/index.md) - concept, regole e troubleshooting ([log](./wiki/log.md))
 - [Coordinate picker](./wiki/coordinate-picker.md) - componente Lit/Leaflet, build Vite in `public/` servita da `public_html/assets/geo`
 - [Ricostruzione mappa Leaflet/Lit](./wiki/concepts/geo-map-lit-reconstruction-guide.md)
 - [Analisi dei modelli](./geo-models-domain-analysis.md)
 - [Registro decisioni](./decision-log.md)
 - [Mappa di migrazione della radice di docs/](./DOCS-MIGRATION-MAP.md) - proposta di riordino dei file in radice
-=======
-- [Wiki del modulo](./wiki/index.md) - concept, regole e troubleshooting ([log](../archive/docs-legacy/wiki/log.md))
-- [Coordinate picker](../archive/docs-legacy/wiki/coordinate-picker.md) - componente Lit/Leaflet, build Vite in `public/` servita da `public_html/assets/geo`
-- [Ricostruzione mappa Leaflet/Lit](../archive/docs-legacy/wiki/concepts/geo-map-lit-reconstruction-guide.md)
-- [Analisi dei modelli](../archive/docs-legacy/root/geo-models-domain-analysis.md)
-- [Registro decisioni](../archive/docs-legacy/root/decision-log.md)
-- [Mappa di migrazione della radice di docs/](../archive/docs-legacy/root/DOCS-MIGRATION-MAP.md) - proposta di riordino dei file in radice
->>>>>>> .merge_file_Ik4hM1
-
-### Asset front-end
-
-Gli asset vengono serviti solo da `Modules/Geo/public` (build Vite, link simbolico `public_html/assets/geo`):
-`AssetAction` non copia piu' file da `resources/`. Il vecchio layout `geo::layouts.plane` (con i partial
-`htmlheader`/`scripts`/`sidebar` e la vista `geo::home.index`) caricava `geo::css/geo.css` e `geo::js/*.js`
-da `resources/` e quindi rispondeva 404; nessuna rotta, vista o classe lo usava, ed e' stato rimosso
-insieme a `resources/css/geo.css` e `resources/js/jquery-3.3.1.js`, rimasti senza riferimenti.
 
 # Modulo Geo
 
@@ -304,10 +226,7 @@ LeafletMarkerMapInput::make('map')
 ./vendor/bin/pest Modules/Geo/tests
 
 # Run specific test
-<<<<<<< .merge_file_0HiDIq
-=======
 ./vendor/bin/pest Modules/Geo/tests/Feature/GeocodingTest.php
->>>>>>> .merge_file_Ik4hM1
 ./vendor/bin/pest Modules/Geo/tests/Unit/Actions/Bing/GetAddressFromBingMapsActionTest.php
 
 # With coverage
@@ -316,10 +235,6 @@ LeafletMarkerMapInput::make('map')
 
 ## Quality Standards
 
-<<<<<<< .merge_file_0HiDIq
-=======
-- **PHPStan**: Level 10 (zero baseline)
->>>>>>> .merge_file_Ik4hM1
 - **PHPStan**: livello max con Larastan e thecodingmachine/safe (0 errori, nessuna baseline)
 - **Test Coverage**: Minimum 80%
 - **Code Style**: PSR-12 via Pint
@@ -362,15 +277,8 @@ Geo module possiede TUTTE le concern geospaziali:
 
 ## Documenti Correlati
 
-<<<<<<< .merge_file_0HiDIq
 - [Geo Models Domain Analysis](./geo-models-domain-analysis.md)
 - [Leaflet/Lit Map Reconstruction](./wiki/concepts/geo-map-lit-reconstruction-guide.md)
-=======
-- [Geo Models Domain Analysis](../archive/docs-legacy/root/geo-models-domain-analysis.md)
-- [Map Component Architecture](./map-component-architecture.md)
-- [Geocoding Provider Integration](./geocoding-providers.md)
-- [Leaflet/Lit Map Reconstruction](../archive/docs-legacy/wiki/concepts/geo-map-lit-reconstruction-guide.md)
->>>>>>> .merge_file_Ik4hM1
 - [PHPStan Configuration](../../../phpstan.neon)
 
 ## Regole Critiche
@@ -378,11 +286,6 @@ Geo module possiede TUTTE le concern geospaziali:
 1. **Always extend Xot base classes** — Never extend Laravel/Filament directly
 2. **Use namespace `Modules\Geo`** — Never `app\Geo`
 3. **Strict typing** — `declare(strict_types=1);` in all files
-<<<<<<< .merge_file_0HiDIq
-=======
-4. **One geocoding service** — All geocoding via service, not direct API calls
-5. **Type-safe LocationDTO** — Use DTO for coordinate transfer
->>>>>>> .merge_file_Ik4hM1
 4. **Geocoding tramite Actions** — tutte le chiamate ai provider passano dalle Action di `app/Actions/` (niente Services)
 5. **Datas tipizzate** — le coordinate viaggiano in classi `app/Datas/` (Spatie Data), non in array
 6. **No Log statements** — Let Laravel handle exceptions
@@ -390,12 +293,6 @@ Geo module possiede TUTTE le concern geospaziali:
 
 ## Standard Rules & Workflow
 
-<<<<<<< .merge_file_0HiDIq
-=======
-- [[BMAD Method](../../../../docs/wiki/concepts/bmad-method.md)]
-- [[Context Engineering](../../../../docs/wiki/concepts/context-engineering.md)]
-- [[LLM Wiki Governance](../../../../docs/wiki/concepts/llm-wiki-governance.md)]
->>>>>>> .merge_file_Ik4hM1
 - Bootstrap agenti e regole: `bashscripts/ai/wiki/concepts/agent-bootstrap-compact.md`, `bashscripts/ai/wiki/rules/00-TRIGGER_MAP.md`
 
 ---
@@ -1307,12 +1204,6 @@ Geo module possiede TUTTE le concern geospaziali:
 **Status**: ✅ Production  
 **Status**: ✅ Production  
 **Status**: ✅ Production  
-<<<<<<< .merge_file_0HiDIq
-=======
-**Last Updated**: 2026-07-14  
-**Requirements**: PHP 8.3+, Laravel 12  
-**PHPStan Level**: 10 (Compliant)
->>>>>>> .merge_file_Ik4hM1
 **Last Updated**: 2026-11-19  
 **Requirements**: PHP 8.4+, Laravel 13, Filament 5  
 **PHPStan Level**: max (0 errori)

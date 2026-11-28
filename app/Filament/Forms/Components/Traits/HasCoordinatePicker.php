@@ -7,10 +7,7 @@ namespace Modules\Geo\Filament\Forms\Components\Traits;
 use Filament\Support\Components\Attributes\Exposed;
 use Illuminate\Database\Eloquent\Model;
 use Livewire\Attributes\Renderless;
-<<<<<<< .merge_file_HeyGCW
-=======
 use Modules\Geo\Filament\Forms\Components\Contracts\CoordinatePickerArrayShapes;
->>>>>>> .merge_file_Lk8E85
 use Modules\Geo\Filament\Forms\Components\CoordinatePickerHelpers;
 
 /**
@@ -207,12 +204,6 @@ trait HasCoordinatePicker
      */
     public function getMapDefaultView(): array
     {
-<<<<<<< .merge_file_HeyGCW
-        $view = config('geo.config.map.default_view');
-        $lat = \is_array($view) ? CoordinatePickerHelpers::normalizeCoordinate($view['lat'] ?? null) : null;
-        $lng = \is_array($view) ? CoordinatePickerHelpers::normalizeCoordinate($view['lng'] ?? null) : null;
-        $rawZoom = \is_array($view) ? ($view['zoom'] ?? null) : null;
-=======
         $configuredView = config('geo.config.map.default_view');
         if (! \is_array($configuredView)) {
             $view = null;
@@ -223,7 +214,6 @@ trait HasCoordinatePicker
         $lat = $view === null ? null : CoordinatePickerHelpers::normalizeCoordinate($view['lat']);
         $lng = $view === null ? null : CoordinatePickerHelpers::normalizeCoordinate($view['lng']);
         $rawZoom = $view === null ? null : $view['zoom'];
->>>>>>> .merge_file_Lk8E85
         $zoom = is_numeric($rawZoom) ? (float) $rawZoom : null;
 
         if ($lat === null || $lng === null || $zoom === null
@@ -261,10 +251,7 @@ trait HasCoordinatePicker
             return null;
         }
 
-<<<<<<< .merge_file_HeyGCW
-=======
         /** @var array<string, mixed> $state */
->>>>>>> .merge_file_Lk8E85
         return CoordinatePickerHelpers::normalizeCoordinate($state['latitude'] ?? null);
     }
 
@@ -280,10 +267,7 @@ trait HasCoordinatePicker
             return null;
         }
 
-<<<<<<< .merge_file_HeyGCW
-=======
         /** @var array<string, mixed> $state */
->>>>>>> .merge_file_Lk8E85
         return CoordinatePickerHelpers::normalizeCoordinate($state['longitude'] ?? null);
     }
 

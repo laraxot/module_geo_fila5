@@ -19,11 +19,8 @@ use Spatie\QueueableAction\QueueableAction;
 /**
  * Classe per ottenere i dati dell'indirizzo utilizzando diversi servizi di geocoding.
  *
-<<<<<<< .merge_file_GffpgL
-=======
  * @see docs/contracts/get-address-data-from-full-address-action.md
  *
->>>>>>> .merge_file_DLx0z2
  * @contract docs/contracts/get-address-data-from-full-address-action.md
  */
 class GetAddressDataFromFullAddressAction

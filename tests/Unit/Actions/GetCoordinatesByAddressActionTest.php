@@ -34,11 +34,7 @@ it('returns null for empty address', function (): void {
     Assert::assertNull($result);
     // Nessun provider interpellato per un indirizzo vuoto.
     Http::assertNothingSent();
-<<<<<<< .merge_file_J8CYGJ
-});
-=======
 })->group('GEO-BYADDRESS-INV-1');
->>>>>>> .merge_file_zD6JnR
 
 it('returns null when google api key not configured', function (): void {
     $action = new GetCoordinatesByAddressAction;
