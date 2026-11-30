@@ -8,6 +8,7 @@ use Filament\Support\Assets\Css;
 use Filament\Support\Assets\Js;
 use Filament\Support\Facades\FilamentAsset;
 use Illuminate\Support\Facades\Blade;
+use Illuminate\Support\Str;
 use Modules\Geo\Actions\CalculateDistanceAction;
 use Modules\Geo\Contracts\CalculateDistanceActionContract;
 use Modules\Xot\Providers\XotBaseServiceProvider;
@@ -66,17 +67,24 @@ class GeoServiceProvider extends XotBaseServiceProvider
         }
     }
 
+    /**
+     * URL del bundle JS del tema attivo (poi Sixteen) letto dal suo manifest Vite; null se nessun tema ne ha uno.
+     *
+     * Il nome del tema e' ripulito dai caratteri fuori da [A-Za-z0-9_-] prima di entrare nel percorso.
+     *
+     * @see Modules/Xot/docs/stories/phpstan-modules-zero-remediation.story.md perche' config()->string() e Str::replaceMatches()
+     */
     protected function getActiveThemeAppBundleUrl(): ?string
     {
         // Il tema pubblicato e' configurabile per tenant (xra.pub_theme): il bundle
         // del coordinate picker segue il tema attivo, con fallback a Sixteen.
         $candidates = array_values(array_unique(array_filter([
-            (string) config('xra.pub_theme', 'Sixteen'),
+            config()->string('xra.pub_theme', 'Sixteen'),
             'Sixteen',
         ])));
 
         foreach ($candidates as $theme) {
-            $theme = (string) preg_replace('/[^A-Za-z0-9_-]/', '', $theme);
+            $theme = Str::of($theme)->replaceMatches('/[^A-Za-z0-9_-]/', '')->toString();
 
             if ($theme === '') {
                 continue;

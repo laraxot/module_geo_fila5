@@ -48,10 +48,19 @@ class AddressInput extends XotBaseField
         return $this;
     }
 
+    /**
+     * Sprite SVG dell'icona di geolocalizzazione: quello impostato, altrimenti quello del tema attivo (xra.pub_theme).
+     *
+     * `xra.pub_theme` deve essere una stringa: un valore non stringa lancia InvalidArgumentException invece di
+     * produrre un URL senza tema.
+     *
+     * @see Modules/Geo/docs/components/index.md componente AddressInput
+     * @see Modules/Xot/docs/stories/phpstan-modules-zero-remediation.story.md perche' config()->string()
+     */
     public function getSpritePath(): string
     {
         // Il tema pubblicato e' configurabile per tenant (xra.pub_theme).
         return $this->spritePath
-            ?? '/themes/'.(string) config('xra.pub_theme', 'Sixteen').'/design-comuni/assets/bootstrap-italia/dist/svg/sprites.svg';
+            ?? '/themes/'.config()->string('xra.pub_theme', 'Sixteen').'/design-comuni/assets/bootstrap-italia/dist/svg/sprites.svg';
     }
 }
