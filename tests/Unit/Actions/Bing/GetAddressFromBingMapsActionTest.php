@@ -27,9 +27,8 @@ it('throws exception for invalid latitude range', function (): void {
     config(['services.bing.maps_api_key' => 'test_key']);
 
     Http::fake();
-    $action = new GetAddressFromBingMapsAction;
     try {
-        $action->execute(91.0, 9.1900);
+        (new GetAddressFromBingMapsAction)->execute(91.0, 9.1900);
         Assert::fail('Expected InvalidLocationException was not thrown');
     } catch (InvalidLocationException $exception) {
         // Il `catch` era vuoto, quindi il test non registrava nessuna

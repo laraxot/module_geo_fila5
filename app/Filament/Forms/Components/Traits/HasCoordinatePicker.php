@@ -272,8 +272,8 @@ trait HasCoordinatePicker
     }
 
     /**
-     * Searches for addresses matching the query string via Nominatim.
-     * Server-side to respect rate-limiting and User-Agent policies.
+     * Cerca indirizzi tramite Nominatim lato server (rate limit e User-Agent rispettati).
+     * Logica unica in {@see CoordinatePickerHelpers::searchAddress()}, condivisa con XotBaseCoordinateField.
      *
      * @return list<array<string, mixed>>
      *
@@ -287,8 +287,7 @@ trait HasCoordinatePicker
     }
 
     /**
-     * Reverse geocodes coordinates to a structured address.
-     * Returns a rich array for better form integration.
+     * Geocodifica inversa delle coordinate in un indirizzo strutturato.
      *
      * @return array<string, mixed>|null
      *

@@ -47,7 +47,7 @@ it('executes without throwing error for basic call', function (): void {
         'services.opencage.key' => 'test-key',
     ]);
 
-    $action = new GetAddressDataFromFullAddressAction;
+    $action = new GetAddressDataFromFullAddressAction();
 
     // The execute method handles failing providers gracefully and returns null
     Assert::assertNull($action->execute('Test Address'));
