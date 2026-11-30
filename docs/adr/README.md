@@ -3,11 +3,7 @@ title: "ADR del modulo Geo"
 type: index
 tags: [adr, decisioni, geo]
 created: 2026-11-18
-<<<<<<< HEAD
-updated: 2026-11-24
-=======
 updated: 2026-11-26
->>>>>>> laraxot/dev
 ---
 
 # ADR del modulo Geo
@@ -15,13 +11,8 @@ updated: 2026-11-26
 Il **perche'** delle forme di codice di Geo che sembrano strane e che un agente rischia di "semplificare": il proxy
 OpenStreetMap lato server (privacy e policy di OSMF) e la sua cache delle rotte, la mappa dei provider di geocodifica scritta
 dentro l'Action (vincolo di PHPStan), i componenti mappa Lit in Light DOM (stabilita' nei wizard Livewire), le integrazioni
-<<<<<<< HEAD
-HTTP come Actions invece che Services. Una decisione per file, con le alternative scartate; il nome del file e' l'argomento,
-senza date ne' numeri (la data sta nella frontmatter).
-=======
 HTTP come Actions invece che Services. Una decisione per file, con le alternative scartate; il nome del file e' `NNNN-argomento.md`,
 senza date (la data sta nella frontmatter).
->>>>>>> laraxot/dev
 
 Leggili prima di: far chiamare al browser un servizio di mappe esterno, spostare la scelta dei provider in config o
 aggiungerne uno, scrivere o copiare un componente mappa JS, aggiungere una classe in `app/Services`.
@@ -30,61 +21,9 @@ aggiungerne uno, scrivere o copiare un componente mappa JS, aggiungere una class
 
 Scrivere un ADR solo per una scelta difficile da invertire, sorprendente o fondata su un trade-off reale; non e' un diario ne'
 una spiegazione retroattiva inventata. Le decisioni si verificano contro codice e test correnti. Una modifica sostanziale crea
-<<<<<<< HEAD
-un nuovo ADR e segna il precedente `superseded` o `deprecated`. Regole: [action-behavioral-contract](../../../Xot/docs/rules/action-behavioral-contract.md)
-e [ADR di Xot](../../../Xot/docs/adr/README.md).
-
-## Formato
-
-```markdown
----
-title: "ADR - <decisione in una riga>"
-type: decision
-status: proposed | accepted | superseded | deprecated
-created: AAAA-MM-GG
-updated: AAAA-MM-GG
----
-
-# ADR: <decisione>
-
-## Contesto
-Fatti e vincoli che hanno reso necessaria la scelta (misure, norme, policy, incidenti).
-
-## Decisione
-Cosa si fa, in concreto, e dove sta nel codice.
-
-## Alternative scartate
-Ogni alternativa seria, con il motivo per cui non e' stata scelta.
-
-## Conseguenze
-Pro, contro, debito che resta, cosa misurare. Chi cambia la decisione scrive un nuovo ADR e segna questo `superseded`.
-
-## Verifica
-Comandi o test che esistono e falliscono se la decisione viene violata; solo cio' che si puo' ripetere.
-```
-
-Un ADR "sostanziale" aggiunge `## Driver della decisione` e `## Conferma`.
-
-## Decisioni
-
-- [Tile e geocoding OpenStreetMap passano dal nostro server](osm-proxy-tile-nominatim.md) — il browser parla solo con il nostro dominio; il server rispetta cache, User-Agent e 1 richiesta/s di OSMF.
-- [Geocoding e tile OSM passano dal proxy](geo-uses-proxy-for-osm.md) — versione breve della stessa decisione: throttling, cache, validazione e disattivazione del provider in un punto solo.
-- [Il proxy Geo resta nella cache delle rotte](route-cache-includes-proxy.md) — il deploy rigenera la cache con `route:trans:cache`; un 404 HTML su una tile segnala una cache obsoleta.
-- [Geocodifica: provider preferito da configurazione, poi fallback letterale](geocoding-preferred-provider-with-fallback.md) — `geo.driver` sceglie il primo provider; la mappa resta nel metodo per restare tipizzata.
-- [Componenti mappa Lit in Light DOM con pane Leaflet protetto](map-components-lit-light-dom.md) — `createRenderRoot`, `guard([])` e `ResizeObserver` per mappe che sopravvivono a step, tab e Livewire.
-- [Le integrazioni HTTP geografiche sono Actions, non Services](no-service-geo-integrations.md) — `BaseGeoService` va rimosso; use case solo in Queueable Actions con contratto in `docs/contracts/`.
-
-## Decisioni precedenti (formato libero, non ancora ADR)
-
-- [geo-geocoding-driver-consolidation](../wiki/decisions/geo-geocoding-driver-consolidation.md)
-- [standardized-geo-architecture](../wiki/decisions/standardized-geo-architecture.md)
-=======
 un nuovo ADR e segna il precedente `superseded` o `deprecated`. Se il codice di oggi contraddice la decisione, l'ADR non si
 riscrive: si aggiunge `## Stato attuale` con la prova (file e riga). Regole: [action-behavioral-contract](../../../Xot/docs/rules/action-behavioral-contract.md)
 e [ADR di Xot](../../../Xot/docs/adr/README.md).
-
-Leggili prima di: far chiamare al browser un servizio di mappe esterno, spostare la scelta dei provider in config o
-aggiungerne uno, scrivere o copiare un componente mappa JS.
 
 Frontmatter: `title`, `type: decision`, `status`, `module`, `decision-makers`, `created`, `updated`. Sezioni in quest'ordine
 ([modello](0000-template.md)):
@@ -126,12 +65,6 @@ Frontmatter: `title`, `type: decision`, `status`, `module`, `decision-makers`, `
   Serve una decisione del lead: cancellarli oppure segnare l'ADR superseded.
 - **0002**: esiste un secondo dispatcher, `GetCoordinatesByAddressAction`, che ignora `geo.driver` (senza chiamanti di produzione).
 
-## Indice
-
-- [Tile e geocoding OpenStreetMap passano dal nostro server](0003-osm-proxy-tile-nominatim.md) — il browser parla solo con il nostro dominio; il server rispetta cache, User-Agent e 1 richiesta/s di OSMF.
-- [Geocodifica: provider preferito da configurazione, poi fallback letterale](0002-geocoding-preferred-provider-with-fallback.md) — `geo.driver` sceglie il primo provider; la mappa resta nel metodo per restare tipizzata.
-- [Componenti mappa Lit in Light DOM con pane Leaflet protetto](0001-map-components-lit-light-dom.md) — `createRenderRoot`, `guard([])` e `ResizeObserver` per mappe che sopravvivono a step, tab e Livewire.
-
 ## Harness minimo: ownership, evidenza e recupero (2026-11-27)
 
 Questo indice appartiene a **module_geo_fila5**: ogni decisione su codice, dominio o tema va nell'ADR del package owner; il root registra soltanto i vincoli di composizione. Un ADR richiede una scelta reale con alternative e conseguenze, più una **Conferma** ripetibile (oppure la dichiarazione esplicita che manca). Non creare ADR fittizi per riempire un indice.
@@ -140,4 +73,3 @@ Questo indice appartiene a **module_geo_fila5**: ogni decisione su codice, domin
 - **BMAD**: la story owner-local conserva `scope`, `must_not_change`, `evidence`, `approval_required` nei cambi rischiosi.
 - **ECC**: nessun marker di merge; distinguere la prova eseguita dal semplice riferimento a un test; se la conferma non è disponibile segnare `non eseguita`.
 - **Second Brain**: QMD/Graphify e `.harness/memory/{facts,lessons}.md` sono puntatori a evidenza datata, non copie degli ADR. [Runbook](https://github.com/laraxot/base_ptvx_fila5/blob/dev/docs/harness/README.md) · [Rollout #15](https://github.com/laraxot/base_ptvx_fila5/issues/15).
->>>>>>> laraxot/dev

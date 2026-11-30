@@ -56,11 +56,7 @@ function comuneModelFixturePath(): string
     return storage_path('framework/testing/geo/comuni-model-test.json');
 }
 
-<<<<<<< HEAD
-uses(\Modules\Geo\Tests\TestCase::class);
-=======
 uses(TestCase::class);
->>>>>>> laraxot/dev
 
 beforeEach(function (): void {
     File::ensureDirectoryExists(\dirname(comuneModelFixturePath()));

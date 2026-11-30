@@ -12,10 +12,7 @@ use Modules\Geo\Traits\HasAddresses;
  */
 final class HasAddressesTestModel extends BaseModel
 {
-<<<<<<< HEAD
     /** @use HasAddresses<self> */
-=======
->>>>>>> laraxot/dev
     use HasAddresses;
 
     protected $table = 'test_models';

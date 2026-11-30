@@ -39,11 +39,8 @@ return [
         'delete' => [
             'label' => 'Elimina Location Map',
         ],
-<<<<<<< HEAD
-=======
         'logout' => [
             'label' => 'logout',
         ],
->>>>>>> laraxot/dev
     ],
 ];

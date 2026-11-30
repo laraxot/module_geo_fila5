@@ -3,21 +3,12 @@ title: "business logic consolidated"
 type: note
 tags: [documentation]
 created: 2026-09-26
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-updated: 2026-09-26
->>>>>>> laraxot/dev
 qmd: "business logic consolidated"
 issues: []
 discussions: []
 ---
 
-# 🏥 Business Logic Consolidata - Progetto <nome progetto>
-
-## 📋 Panoramica del Sistema
-
-<nome progetto> è un sistema completo di gestione sanitaria modulare basato su Laravel 12, progettato per gestire studi medici, pazienti, appuntamenti e servizi sanitari. Il sistema utilizza un'architettura modulare con classi base condivise per garantire coerenza e riutilizzabilità.
 # 🏥 Business Logic Consolidata - Progetto <nome progetto>
 
 ## 📋 Panoramica del Sistema
@@ -34,11 +25,6 @@ discussions: []
 - **Funzionalità**: Autenticazione, autorizzazione, migrazioni, componenti Filament base
 - **Posizione**: `Modules/Xot/`
 
-#### 2. **<nome progetto>** - Modulo Core Sanitario
-- **Scopo**: Gestione completa del sistema sanitario
-- **Modelli Principali**: User, Doctor, Patient, Admin, Studio, Appointment, Service
-- **Funzionalità**: Gestione utenti sanitari, appuntamenti, servizi medici
-- **Posizione**: `Modules/<nome progetto>/`
 #### 2. **<nome progetto>** - Modulo Core Sanitario
 - **Scopo**: Gestione completa del sistema sanitario
 - **Modelli Principali**: User, Doctor, Patient, Admin, Studio, Appointment, Service
@@ -254,22 +240,9 @@ User (base)
 
 ### Documentazione Moduli
 - [<nome progetto>](../modules/<nome progetto>/docs/README.md)
-<<<<<<< HEAD
-<<<<<<< HEAD
 - [User](../../User/docs/README.md)
 - [Geo](README.md)
-- [Media](../../Media/docs/readme.md)
-=======
-=======
->>>>>>> laraxot/dev
-- [<nome progetto>](../modules/<nome progetto>/docs/README.md)
-- [User](../../User/docs/README.md)
-- [Geo](README.md)
-- [Media](../../Media/docs/README.md)
-<<<<<<< HEAD
->>>>>>> laraxot/dev
-=======
->>>>>>> laraxot/dev
+- [Media](../../Media/README.md)
 - [UI](../../UI/docs/README.md)
 - [Xot](../../Xot/docs/README.md)
 
@@ -281,14 +254,6 @@ User (base)
 
 ---
 
-title: "business logic consolidated"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "business logic consolidated"
-issues: []
-discussions: []
 **Versione**: 2.0
 **Autore**: AI Assistant
 **Stato**: Consolidata e Rifattorizzata

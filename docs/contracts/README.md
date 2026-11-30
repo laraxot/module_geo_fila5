@@ -3,20 +3,13 @@ title: "Contratti del modulo Geo"
 type: index
 tags: [contracts, actions, interfaces, geo]
 created: 2026-11-18
-<<<<<<< HEAD
-updated: 2026-11-24
-=======
 updated: 2026-11-26
->>>>>>> laraxot/dev
 ---
 
 # Contratti del modulo Geo
 
 Cosa promettono le Action di Geo che parlano con servizi esterni (OpenStreetMap, Nominatim, provider di geocodifica) o
 scrivono coordinate nel DB, e soprattutto cosa **non** fanno. Le due Action del proxy OSM sono nell'elenco `REQUIRED` di
-<<<<<<< HEAD
-`Modules/Xot/tests/Unit/Docs/ActionContractsAreCompleteTest.php`: il loro contratto è obbligatorio.
-=======
 `Modules/Xot/tests/Unit/Docs/ActionContractsAreCompleteTest.php`: il loro contratto e' obbligatorio. Vale lo stesso per le
 interfacce (`app/Contracts`): promettono la superficie pubblica del pacchetto.
 
@@ -26,49 +19,11 @@ Un contratto descrive il comportamento **di oggi**, con i suoi limiti: un compor
 
 Formato (sei sezioni, tabella invarianti con ID, `@contract` nel docblock):
 [action-behavioral-contract](../../../Xot/docs/rules/action-behavioral-contract.md).
->>>>>>> laraxot/dev
 
-Leggili prima di chiamare, modificare o imitare una di queste Action; le invarianti con un group Pest si verificano con
-`cd laravel && vendor/bin/pest Modules/Geo/tests --group=<ID>`, quelle con `—` sono debito dichiarato.
-
-Formato (sei sezioni, tabella invarianti con ID, `@contract` nel docblock):
-[action-behavioral-contract](../../../Xot/docs/rules/action-behavioral-contract.md).
-
-<<<<<<< HEAD
-Cosa promette la superficie pubblica di questo pacchetto: le Action che scrivono dati, chiamano servizi esterni o hanno
-effetti collaterali, e le interfacce (`app/Contracts`). Regola: `Modules/Xot/docs/rules/action-behavioral-contract.md`.
-
-## Contratto di comportamento di un'Action
-
-Un file per Action, nome in kebab-case della classe (`create-ticket-action.md`), frontmatter `type: contract` e
-`action: <FQCN>`, e queste sei sezioni nell'ordine:
-
-```markdown
-## Input
-## Output
-## Invarianti
-## Effetti collaterali
-## Errori
-## Non fa
-```
-
-Il docblock dell'Action rimanda al file con il marker `@contract docs/contracts/<file>.md`; la riga legacy
-`Contratto di comportamento: docs/contracts/<file>.md` può restare.
-Chi cambia il comportamento aggiorna il contratto nello stesso commit.
-
-## Contratti
-
-- [FetchOsmTileAction](fetch-osm-tile-action.md) — tile OSM dal nostro dominio, cache su disco di almeno 7 giorni, richieste condizionali, copia scaduta se OSM è giù.
-- [QueryNominatimAction](query-nominatim-action.md) — ricerca e geocodifica inversa via proxy: 1 richiesta/s per il sito, parametri filtrati, cache, spegnibile da config.
-- [GetAddressDataFromFullAddressAction](get-address-data-from-full-address-action.md) — dispatcher della geocodifica: provider di `geo.driver` per primo, poi fallback; mai eccezioni, errori in `getErrors()`.
-- [UpdateCoordinatesFromAddressAction](update-coordinates-from-address-action.md) — geocodifica l'indirizzo di un modello e scrive solo `latitude`/`longitude`.
-=======
 ## Indice
 
 Il docblock dell'Action rimanda al file con `@see docs/contracts/<file>.md` e `@contract docs/contracts/<file>.md`.
 Chi cambia il comportamento aggiorna il contratto nello stesso commit. Template: [_template.md](_template.md).
-
-## Indice
 
 - [FetchOsmTileAction](fetch-osm-tile-action.md) - tile OSM dal nostro dominio, cache su disco di almeno 7 giorni, richieste condizionali, copia scaduta se OSM e' giu'.
 - [QueryNominatimAction](query-nominatim-action.md) - ricerca e geocodifica inversa via proxy: 1 richiesta/s per il sito, parametri filtrati, cache, spegnibile da config.
@@ -157,4 +112,3 @@ I contratti di **module_geo_fila5** restano accanto alle Action, interfacce o su
 - [Standard Xot](https://github.com/laraxot/module_xot_fila5/blob/dev/docs/contracts/contract-authoring-standard.md) · [ownership root](https://github.com/laraxot/base_ptvx_fila5/blob/dev/docs/adr/0001-harness-minimo-e-ownership.md) · [runbook ECC/Second Brain](https://github.com/laraxot/base_ptvx_fila5/blob/dev/docs/harness/README.md).
 - **BMAD**: prima di cambiare una promessa, fissa nella story owner scope, esclusioni, evidenza e approvazioni richieste.
 - **ECC**: i marker di merge rendono invalido l'indice; citare una suite non significa averla eseguita. Distingui `pass`, `fail`, `non eseguito` e registra il debito in [rollout #15](https://github.com/laraxot/base_ptvx_fila5/issues/15).
->>>>>>> laraxot/dev

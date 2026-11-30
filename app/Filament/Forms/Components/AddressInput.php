@@ -23,13 +23,8 @@ class AddressInput extends XotBaseField
 {
     protected string $view = 'geo::filament.forms.components.address-input';
 
-<<<<<<< HEAD
-    /** Path to the SVG sprite for icons */
-    protected string $spritePath = '/themes/Sixteen/design-comuni/assets/bootstrap-italia/dist/svg/sprites.svg';
-=======
     /** Path to the SVG sprite for icons; null = resolve from active theme */
     protected ?string $spritePath = null;
->>>>>>> laraxot/dev
 
     protected function setUp(): void
     {
@@ -53,12 +48,7 @@ class AddressInput extends XotBaseField
         return $this;
     }
 
-<<<<<<< HEAD
-    public function getSpritePath(): string
-    {
-        return $this->spritePath;
-=======
-    /**
+/**
      * Sprite SVG dell'icona di geolocalizzazione: quello impostato, altrimenti quello del tema attivo (xra.pub_theme).
      *
      * `xra.pub_theme` deve essere una stringa: un valore non stringa lancia InvalidArgumentException invece di
@@ -72,6 +62,5 @@ class AddressInput extends XotBaseField
         // Il tema pubblicato e' configurabile per tenant (xra.pub_theme).
         return $this->spritePath
             ?? '/themes/'.config()->string('xra.pub_theme', 'Sixteen').'/design-comuni/assets/bootstrap-italia/dist/svg/sprites.svg';
->>>>>>> laraxot/dev
     }
 }

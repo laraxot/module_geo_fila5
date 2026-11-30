@@ -12,8 +12,6 @@ use Modules\Geo\Infrastructure\Config\GeoApiEndpoints;
 use Modules\Xot\Actions\Cast\SafeFloatCastAction;
 use Spatie\QueueableAction\QueueableAction;
 
-<<<<<<< HEAD
-=======
 /**
  * Coordinate di un indirizzo provando in cascata Google, Bing, OpenCage, Nominatim e Open-Meteo.
  *
@@ -21,7 +19,6 @@ use Spatie\QueueableAction\QueueableAction;
  *
  * @contract docs/contracts/get-coordinates-by-address-action.md
  */
->>>>>>> laraxot/dev
 class GetCoordinatesByAddressAction
 {
     use QueueableAction;

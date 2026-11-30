@@ -13,22 +13,14 @@ Fase BMAD: documentazione/qualita. Questa mappa e una **proposta**: nessun file 
 
 File lungo per costruzione (una riga per ognuno dei 622 file della radice): e una tabella di dati, non prosa.
 
-<<<<<<< HEAD
-Punto d ingresso: [index.md](./index.md). Registro decisioni: [decision-log.md](./decision-log.md).
-=======
 Punto d ingresso: [INDEX.md](./INDEX.md). Registro decisioni: [decision-log.md](./decision-log.md).
->>>>>>> laraxot/dev
 
 ## Misura di partenza
 
 - File nella radice di `docs/` (misurati prima di creare questo file): **622**, di cui **575** `.md` e **47** non documentazione (configurazione, tooling, file senza estensione).
 - Copie byte-identiche (stesso md5) di un altro file della radice: **62** (in **62** gruppi). Per ciascun gruppo e indicato un canonico; le altre copie sono proposte per `wiki/_archive/duplicates/`.
 - Destinazioni gia occupate da un file con lo stesso nome: **78** (**59** identici, **19** diversi). Per i diversi lo spostamento sovrascriverebbe contenuto: la nota della riga lo segnala e serve un confronto.
-<<<<<<< HEAD
-- Indici concorrenti nella radice: `index.md`, `00-index.md`, `00-index.md`, `index.md` (indice PTVX generico, non di Geo), `indice-documentazione.md`, `indice_documentazione.md`, `indiceocumentazione.md`, `documentation-index.md`, `rules-index.md`, `start-here.md`, `modules-optimization-index.md`, `testing-supreme-index.md`.
-=======
 - Indici concorrenti nella radice: `INDEX.md`, `00-INDEX.md`, `00-index.md`, `index.md` (indice PTVX generico, non di Geo), `indice-documentazione.md`, `indice_documentazione.md`, `indiceocumentazione.md`, `documentation-index.md`, `rules-index.md`, `start-here.md`, `modules-optimization-index.md`, `testing-supreme-index.md`.
->>>>>>> laraxot/dev
 - Link relativi (strumento `bashscripts/tools/docs/docs-organizer.py links`, escluse `raw/` e `stories/`): vedi `docs/decision-log.md`, voce del 2026-10-14, per i numeri prima e dopo.
 - Il filesystem di sviluppo distingue le maiuscole ma Windows/macOS no: molte coppie (`PRD.md`/`prd.md`, `BAD_PRACTICES.md`/`bad_practices.md`) collidono su un clone case-insensitive. Il file `case-conflicts.md` ne parla.
 
@@ -77,26 +69,11 @@ Motivo del gruppo: punti d ingresso e registri da tenere in radice. Stato: `prop
 |---|---|---|---|---|
 | `CHANGELOG.md` | `CHANGELOG.md` | Changelog | omonimo con contenuto diverso: `changelog.md`; link in ingresso: 0 | proposto |
 | `decision-log.md` | `decision-log.md` | Decision Log - Geo | link in ingresso: 2 | proposto |
-<<<<<<< HEAD
-| `index.md` | `index.md` | Geo Module Documentation Index | omonimo con contenuto diverso: `index.md`; link in ingresso: 5 | proposto |
-=======
 | `INDEX.md` | `INDEX.md` | Geo Module Documentation Index | omonimo con contenuto diverso: `index.md`; link in ingresso: 5 | proposto |
->>>>>>> laraxot/dev
 | `README.md` | `README.md` | Modulo Geo | link in ingresso: 43 | proposto |
 
 ## Gruppo A: Indici e navigazione (12)
 
-<<<<<<< HEAD
-Motivo del gruppo: indice doppio: il punto d ingresso unico e index.md. Stato di tutte le righe: `proposto`.
-
-| Vecchio | Nuovo proposto | Scopo | Nota | Stato |
-|---|---|---|---|---|
-| `00-index.md` | `wiki/_archive/indexes/00-index.md` | Geo Module - Documentation Index | omonimo con contenuto diverso: `00-index.md`; collisione di maiuscole nella destinazione; link in ingresso: 1 | proposto |
-| `00-index.md` | `wiki/_archive/indexes/00-index.md` | Indice Documentazione Modulo Geo | omonimo con contenuto diverso: `00-index.md`; collisione di maiuscole nella destinazione; link in ingresso: 5 | proposto |
-| `docs-health.md` | `wiki/_archive/indexes/docs-health.md` | Docs Health - Geo | link in ingresso: 0 | proposto |
-| `documentation-index.md` | `wiki/_archive/indexes/documentation-index.md` | Indice della Documentazione del Modulo Geo | link in ingresso: 0 | proposto |
-| `index.md` | `wiki/_archive/indexes/index.md` | PTVX - Documentazione Completa | omonimo con contenuto diverso: `index.md`; link in ingresso: 1 | proposto |
-=======
 Motivo del gruppo: indice doppio: il punto d ingresso unico e INDEX.md. Stato di tutte le righe: `proposto`.
 
 | Vecchio | Nuovo proposto | Scopo | Nota | Stato |
@@ -106,7 +83,6 @@ Motivo del gruppo: indice doppio: il punto d ingresso unico e INDEX.md. Stato di
 | `docs-health.md` | `wiki/_archive/indexes/docs-health.md` | Docs Health - Geo | link in ingresso: 0 | proposto |
 | `documentation-index.md` | `wiki/_archive/indexes/documentation-index.md` | Indice della Documentazione del Modulo Geo | link in ingresso: 0 | proposto |
 | `index.md` | `wiki/_archive/indexes/index.md` | PTVX - Documentazione Completa | omonimo con contenuto diverso: `INDEX.md`; link in ingresso: 1 | proposto |
->>>>>>> laraxot/dev
 | `indice-documentazione.md` | `wiki/_archive/indexes/indice-documentazione.md` | Indice della Documentazione del Modulo Geo | canonico delle copie byte-identiche; link in ingresso: 0 | proposto |
 | `indice_documentazione.md` | `wiki/_archive/duplicates/indice_documentazione.md` | Indice della Documentazione del Modulo Geo | copia byte-identica di `indice-documentazione.md`; link in ingresso: 0 | proposto |
 | `indiceocumentazione.md` | `wiki/_archive/indexes/indiceocumentazione.md` | indiceocumentazione | stub (<200 caratteri); nome corrotto o sospetto; link in ingresso: 0 | proposto |
@@ -836,8 +812,4 @@ Motivo del gruppo: scratch di prova (file di test vuoti o quasi) o nome malforma
 1. Una persona approva i gruppi uno alla volta e cambia lo stato in `approvato` nella riga o nel `decision-log.md`.
 2. Per ogni gruppo approvato: `git mv` file per file (nessun comando che cancelli), poi `docs-organizer.py links ... --fix`.
 3. Rimisurare: `docs-organizer.py links laravel/Modules/Geo/docs` deve restituire zero eventi `fixed`; gli `unresolved` residui puntano a file inesistenti e vanno annotati (`--annotate`) o riscritti, mai inventando bersagli.
-<<<<<<< HEAD
-4. Aggiornare `index.md` e `wiki/log.md` con la voce dello spostamento.
-=======
 4. Aggiornare `INDEX.md` e `wiki/log.md` con la voce dello spostamento.
->>>>>>> laraxot/dev

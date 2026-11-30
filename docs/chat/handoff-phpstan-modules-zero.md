@@ -6,11 +6,7 @@ discussions: []
 title: handoff PHPStan zero moduli
 type: chat
 tags: [handoff, phpstan, bootstrap, quality-gate]
-<<<<<<< HEAD
 updated: 2026-11-23
-=======
-updated: 2026-06-15
->>>>>>> laraxot/dev
 related:
   - ../wiki/memories/phpstan-modules-inventory.md
   - ../wiki/reflective.md
@@ -38,15 +34,7 @@ cd laravel && ./vendor/bin/phpstan analyse Modules
 ## Aperto (handoff precedente)
 
 - **Lang:** 8 errori chiavi duplicate (`locale_switcher_refresh`, `translation_editor`) — vedi [handoff-job-lang-merge-phpstan-confidence.md](handoff-job-lang-merge-phpstan-confidence.md)
-<<<<<<< HEAD
-<<<<<<< HEAD
-- **Merge marker sweep:** `git grep '^CONFLICT_START '`
-=======
 - **Merge marker sweep:** `git grep '^<<<<<<< '`
->>>>>>> laraxot/dev
-=======
-- **Merge marker sweep:** `git grep '^<<<<<<< '`
->>>>>>> laraxot/dev
 
 ## Regole sessione
 

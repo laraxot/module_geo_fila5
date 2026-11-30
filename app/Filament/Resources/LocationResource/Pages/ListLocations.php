@@ -7,7 +7,9 @@ namespace Modules\Geo\Filament\Resources\LocationResource\Pages;
 use Modules\Geo\Filament\Resources\LocationResource;
 use Modules\Xot\Filament\Resources\Pages\XotBaseListRecords;
 
-<<<<<<< HEAD
+/**
+ * @see Modules/Geo/docs/manuals/manuale-utente.md
+ */
 class ListLocations extends XotBaseListRecords
 {
     protected static string $resource = LocationResource::class;
@@ -25,14 +27,4 @@ class ListLocations extends XotBaseListRecords
     //    {
     //        return '4xl';
     //    }
-=======
-/**
- * Elenco località: titolo da Lang (`geo::location`), niente stringa hardcoded.
- *
- * @see Modules/Geo/docs/manuals/manuale-utente.md
- */
-class ListLocations extends XotBaseListRecords
-{
-    protected static string $resource = LocationResource::class;
->>>>>>> laraxot/dev
 }

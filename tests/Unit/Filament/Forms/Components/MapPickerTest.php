@@ -122,16 +122,10 @@ test('MapPicker searchAddress returns nominatim results on success', function ()
     $results = $field->searchAddress('Milano');
 
     Assert::assertCount(1, $results);
-<<<<<<< HEAD
-    $first = $results[0];
-    if (! is_array($first)
-        || ! isset($first['lat'], $first['lon'], $first['display_name'])
-=======
     Assert::assertIsArray($results[0]);
     /** @var array<string, mixed> $first */
     $first = $results[0];
     if (! isset($first['lat'], $first['lon'], $first['display_name'])
->>>>>>> laraxot/dev
         || ! is_string($first['lat'])
         || ! is_string($first['lon'])
         || ! is_string($first['display_name'])) {
@@ -177,10 +171,7 @@ test('MapPicker reverseGeocode returns structured address', function (): void {
 
     Assert::assertIsArray($result);
     Assert::assertSame('Via Roma, Milano, Italia', $result['display_name']);
-<<<<<<< HEAD
-=======
     Assert::assertSame(['road' => 'Via Roma'], $result['address']);
->>>>>>> laraxot/dev
 });
 
 test('MapPicker reverseGeocode returns null on failure', function (): void {

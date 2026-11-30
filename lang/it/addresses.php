@@ -37,8 +37,6 @@ return [
             'helper_text' => '',
             'description' => '',
         ],
-<<<<<<< HEAD
-=======
         'route' => [
             'label' => 'route',
         ],
@@ -57,7 +55,6 @@ return [
         'type' => [
             'label' => 'type',
         ],
->>>>>>> laraxot/dev
     ],
     'messages' => [
         'validation' => [
@@ -100,14 +97,11 @@ return [
         'delete' => [
             'label' => 'Elimina Addresses',
         ],
-<<<<<<< HEAD
-=======
         'layout' => [
             'label' => 'layout',
         ],
         'view' => [
             'label' => 'view',
         ],
->>>>>>> laraxot/dev
     ],
 ];

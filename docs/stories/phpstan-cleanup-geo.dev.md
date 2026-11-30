@@ -8,14 +8,7 @@ updated: 2026-10-06
 tags: [phpstan, geo, constants, bmad]
 related:
   - ./phpstan-cleanup-geo.story.md
-<<<<<<< HEAD
-<<<<<<< .merge_file_dgufWN
-=======
 date_originale_nome_file: 2026-10-06
->>>>>>> .merge_file_f3Ln2R
-=======
-date_originale_nome_file: 2026-10-06
->>>>>>> laraxot/dev
 ---
 
 # [DEV] PHPStan cleanup modulo Geo

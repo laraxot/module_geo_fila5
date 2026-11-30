@@ -140,7 +140,6 @@ trait SushiToJsons
             return [];
         }
 
-<<<<<<< HEAD
         $result = [];
         foreach ($data as $item) {
             if (! is_array($item)) {
@@ -158,10 +157,6 @@ trait SushiToJsons
 
             $result[] = $row;
         }
-=======
-        /** @var array<int, array<string, mixed>> $result */
-        $result = $data;
->>>>>>> laraxot/dev
 
         return $result;
     }

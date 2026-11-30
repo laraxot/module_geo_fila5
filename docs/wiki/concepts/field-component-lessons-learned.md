@@ -10,11 +10,7 @@ Raccolta di lezioni, anti-pattern e false friends scoperti durante lo sviluppo e
 
 ### Problema
 
-<<<<<<< HEAD
-Marker di merge conflict (`CONFLICT_START`, `-------`, `CONFLICT_END`) in qualsiasi file PHP — anche un solo file — causano il failure totale del bootstrap Laravel. PHPStan, Pint, e qualsiasi tool che richiede l'avvio dell'app fallisce con errore generico "syntax error, unexpected token <<".
-=======
 Marker di merge conflict (`<<<<<<<`, `=======`, `>>>>>>>`) in qualsiasi file PHP — anche un solo file — causano il failure totale del bootstrap Laravel. PHPStan, Pint, e qualsiasi tool che richiede l'avvio dell'app fallisce con errore generico "syntax error, unexpected token <<".
->>>>>>> laraxot/dev
 
 ### Sintomi
 
@@ -29,11 +25,7 @@ Error: syntax error, unexpected token "<<", expecting end of file
 **PRIMA di qualsiasi analisi (PHPStan, Pint, test):**
 
 ```bash
-<<<<<<< HEAD
-grep -rl "CONFLICT_START" laravel/Modules/ --include="*.php" --include="*.blade.php" | grep -v vendor | grep -v node_modules
-=======
 grep -rl "<<<<<<" laravel/Modules/ --include="*.php" --include="*.blade.php" | grep -v vendor | grep -v node_modules
->>>>>>> laraxot/dev
 ```
 
 Se ritorna anche un solo file — risolverlo. Un merge conflict in un solo file del Geo module blocca l'intera analisi di TUTTI i 4890 file.

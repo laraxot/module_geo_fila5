@@ -102,8 +102,6 @@ trait GeoTrait
     }
 
     /**
-<<<<<<< HEAD
-=======
      * Ordina solo per formula Haversine (senza riscrivere la select).
      * Binding, mai interpolazione: stesso contratto di {@see scopeWithDistance()}.
      *
@@ -123,7 +121,6 @@ trait GeoTrait
     }
 
     /**
->>>>>>> laraxot/dev
      * Filtra le righe il cui poligono JSON (`zone_polygon`) contiene il punto.
      *
      * L'SQL grezzo del progetto deve essere letterale (`literal-string`), quindi il nome della

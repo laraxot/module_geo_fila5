@@ -91,15 +91,7 @@ protected function setUp(): void
 
 ## 🔗 Collegamenti
 
-<<<<<<< HEAD
-<<<<<<< HEAD
 - [Testing Rules](testing-rules.md)
-=======
-- [Testing Rules](../testing-rules.md)
->>>>>>> laraxot/dev
-=======
-- [Testing Rules](../testing-rules.md)
->>>>>>> laraxot/dev
 - [Activity TestCase Fix](../../../Activity/docs/testing-testcase-database-connection-fix.md)
 - [User TestCase](../../../User/tests/TestCase.php)
 

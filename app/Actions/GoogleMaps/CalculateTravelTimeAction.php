@@ -65,11 +65,7 @@ class CalculateTravelTimeAction
     private function validateInput(LocationData $origin, LocationData $destination): void
     {
         $apiKey = config('services.google.maps_api_key');
-<<<<<<< HEAD
-        if (! \is_string($apiKey) || '' === $apiKey) {
-=======
         if (! \is_string($apiKey) || $apiKey === '') {
->>>>>>> laraxot/dev
             throw new \RuntimeException('Google Maps API key not configured');
         }
         Assert::notSame(
@@ -115,11 +111,7 @@ class CalculateTravelTimeAction
 
         /** @var string $status */
         $status = $data['status'];
-<<<<<<< HEAD
-        if ('OK' !== $status) {
-=======
         if ($status !== 'OK') {
->>>>>>> laraxot/dev
             return TravelTimeData::error($status);
         }
 
@@ -132,11 +124,7 @@ class CalculateTravelTimeAction
             return TravelTimeData::error('INVALID_RESPONSE');
         }
 
-<<<<<<< HEAD
-        if ('OK' !== $element['status']) {
-=======
         if ($element['status'] !== 'OK') {
->>>>>>> laraxot/dev
             return TravelTimeData::error($element['status']);
         }
 

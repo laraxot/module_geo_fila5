@@ -26,8 +26,6 @@ return [
         'required' => 'L\'indirizzo è obbligatorio.',
         'max' => 'L\'indirizzo non può superare :max caratteri.',
     ],
-<<<<<<< HEAD
-=======
     'navigation' => [
         'sort' => 17,
         'label' => 'address.navigation',
@@ -52,5 +50,4 @@ return [
         ],
     ],
     'label' => 'address',
->>>>>>> laraxot/dev
 ];

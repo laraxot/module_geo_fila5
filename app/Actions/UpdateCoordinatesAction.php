@@ -9,13 +9,10 @@ use Spatie\QueueableAction\QueueableAction;
 
 /**
  * Action per aggiornare le coordinate di un luogo.
-<<<<<<< HEAD
-=======
  *
  * @see docs/contracts/update-coordinates-action.md
  *
  * @contract docs/contracts/update-coordinates-action.md
->>>>>>> laraxot/dev
  */
 class UpdateCoordinatesAction
 {

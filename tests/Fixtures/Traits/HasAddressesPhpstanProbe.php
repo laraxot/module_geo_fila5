@@ -8,9 +8,6 @@ use Modules\Geo\Traits\HasAddresses;
 
 final class HasAddressesPhpstanProbe extends GeoPhpstanProbeModel
 {
-<<<<<<< HEAD
     /** @use HasAddresses<self> */
-=======
->>>>>>> laraxot/dev
     use HasAddresses;
 }

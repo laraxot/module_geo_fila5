@@ -307,15 +307,7 @@ use function Safe\json_encode;
 ## 📚 **Documentazione Correlata**
 
 - [Business Logic Factory & Seeder Audit](../business-logic-factory-seeder-audit.md)
-<<<<<<< HEAD
-<<<<<<< HEAD
 - [PHPStan Critical Rules](./phpstan-critical-rule.md)
-=======
-- [PHPStan Critical Rules](../phpstan-critical-rule.md)
->>>>>>> laraxot/dev
-=======
-- [PHPStan Critical Rules](../phpstan-critical-rule.md)
->>>>>>> laraxot/dev
 - [Factory Best Practices](../factory-best-practices.md)
 - [Testing Business Behavior Supreme Rule](../testing/testing-business-behavior-supreme-rule.md)
 

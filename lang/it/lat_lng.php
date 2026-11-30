@@ -26,12 +26,9 @@ return [
     'actions' => [
         'select_position' => 'Seleziona Posizione',
         'update_coordinates' => 'Aggiorna Coordinate',
-<<<<<<< HEAD
-=======
         'logout' => [
             'label' => 'logout',
         ],
->>>>>>> laraxot/dev
     ],
     'messages' => [
         'coordinates_updated' => 'Coordinate aggiornate con successo',

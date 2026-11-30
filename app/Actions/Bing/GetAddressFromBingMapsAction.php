@@ -45,10 +45,7 @@ class GetAddressFromBingMapsAction
     }
 
     /**
-<<<<<<< HEAD
     /**
-=======
->>>>>>> laraxot/dev
      * Get the Bing Maps API key from configuration.
      *
      *

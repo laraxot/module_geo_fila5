@@ -165,11 +165,7 @@ Server Laravel ATTIVO su http://0.0.0.0:8000
 ### Modulo User (3 files)
 
 14. ✅ **EditProfile.php**
-<<<<<<< HEAD
-    - Problema: Marker Git (`-------`, `CONFLICT_END`) non risolti
-=======
     - Problema: Marker Git (`=======`, `>>>>>>>`) non risolti
->>>>>>> laraxot/dev
     - Fix: Marker rimossi
 
 15. ✅ **PasswordResetConfirmWidget.php** ⭐ ENORME

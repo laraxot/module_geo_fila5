@@ -48,12 +48,9 @@ return [
             'helper_text' => '',
             'description' => '',
         ],
-<<<<<<< HEAD
-=======
         'enabled' => [
             'label' => 'enabled',
         ],
->>>>>>> laraxot/dev
     ],
     'providers' => [
         'google' => 'Google Maps',
@@ -77,9 +74,6 @@ return [
         'delete' => [
             'label' => 'Elimina Setting',
         ],
-<<<<<<< HEAD
-    ],
-=======
         'save' => [
             'label' => 'save',
         ],
@@ -91,5 +85,4 @@ return [
         ],
     ],
     'title' => 'setting',
->>>>>>> laraxot/dev
 ];

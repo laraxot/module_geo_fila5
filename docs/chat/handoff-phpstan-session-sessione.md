@@ -38,11 +38,7 @@ updated: 2026-11-23
 
 **Metodo**:
 ```bash
-<<<<<<< HEAD
-sed -i '/CONFLICT_START\|-------\|CONFLICT_END/d' <file>
-=======
 sed -i '/<<<<<<<\|=======\|>>>>>>>/d' <file>
->>>>>>> laraxot/dev
 ```
 
 **File toccati**:
@@ -51,11 +47,7 @@ sed -i '/<<<<<<<\|=======\|>>>>>>>/d' <file>
 - `laravel/Modules/Activity/docs/testing-guidelines.md`
 - Tutti i `.md` in Modules (batch cleanup)
 
-<<<<<<< HEAD
-**Esito**: `git grep '^CONFLICT_START ' | wc -l` → 0 marker residui
-=======
 **Esito**: `git grep '^<<<<<<< ' | wc -l` → 0 marker residui
->>>>>>> laraxot/dev
 
 ## Aperto / Prossima Sessione
 
