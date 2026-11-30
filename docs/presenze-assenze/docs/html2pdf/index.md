@@ -4,17 +4,23 @@ Questa sezione fornisce una panoramica generale della libreria Html2Pdf, le novi
 
 **Menu di Navigazione:**
 <<<<<<< HEAD
+<<<<<<< HEAD
 *   [Utilizzo Base e Layout](./usage.md)
 *   [Guida agli Stili](./styling.md)
 *   [Funzionalità Avanzate](./advanced.md)
 *   [Integrazione con Laravel e Best Practices](./laravel.md)
 *   [Configurazione della Sicurezza](./security.md)
 =======
+=======
+>>>>>>> laraxot/dev
 *   [Utilizzo Base e Layout](../../../gdpr/docs/html2pdf/usage.md)
 *   [Guida agli Stili](../../../gdpr/docs/html2pdf/styling.md)
 *   [Funzionalità Avanzate](../../../gdpr/docs/html2pdf/advanced.md)
 *   [Integrazione con Laravel e Best Practices](../../../gdpr/docs/html2pdf/laravel.md)
 *   [Configurazione della Sicurezza](../../../gdpr/docs/html2pdf/security.md)
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 
 ---
@@ -33,7 +39,11 @@ Questa sezione fornisce una panoramica generale della libreria Html2Pdf, le novi
 
 ### 🔒 **Security Service Avanzato**
 <<<<<<< HEAD
+<<<<<<< HEAD
 Html2Pdf 5.3+ include un [servizio di sicurezza](./security.md) configurabile per proteggere da accessi non autorizzati.
+=======
+Html2Pdf 5.3+ include un [servizio di sicurezza](../../../gdpr/docs/html2pdf/security.md) configurabile per proteggere da accessi non autorizzati.
+>>>>>>> laraxot/dev
 =======
 Html2Pdf 5.3+ include un [servizio di sicurezza](../../../gdpr/docs/html2pdf/security.md) configurabile per proteggere da accessi non autorizzati.
 >>>>>>> laraxot/dev

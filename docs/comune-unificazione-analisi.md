@@ -76,7 +76,11 @@ discussions: []
 - [geo-json-model.md](geo-json-model.md)
 - [geo-sushi-comparison.md](geo-sushi-comparison.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [module_geo.md](module_geo.md)
+=======
+- [module_geo.md](module-geo.md)
+>>>>>>> laraxot/dev
 =======
 - [module_geo.md](module-geo.md)
 >>>>>>> laraxot/dev

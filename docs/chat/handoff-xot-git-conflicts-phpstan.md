@@ -3,7 +3,11 @@ title: "handoff xot git conflicts phpstan"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+updated: 2026-09-26
+>>>>>>> laraxot/dev
 qmd: "handoff xot git conflicts phpstan"
 issues: []
 discussions: []
@@ -13,7 +17,11 @@ discussions: []
 
 **Data:** 2026-07-01  
 <<<<<<< HEAD
+<<<<<<< HEAD
 **Scope:** `laravel/Modules/Xot` (marker `CONFLICT_START` nel working tree, non merge attivo)
+=======
+**Scope:** `laravel/Modules/Xot` (marker `<<<<<<<` nel working tree, non merge attivo)
+>>>>>>> laraxot/dev
 =======
 **Scope:** `laravel/Modules/Xot` (marker `<<<<<<<` nel working tree, non merge attivo)
 >>>>>>> laraxot/dev
@@ -41,7 +49,11 @@ discussions: []
 
 ```bash
 <<<<<<< HEAD
+<<<<<<< HEAD
 find . \( -path ./laravel/vendor -o -path ./.git \) -prune -o -type f -exec grep -l '^CONFLICT_START ' {} + 2>/dev/null | wc -l
+=======
+find . \( -path ./laravel/vendor -o -path ./.git \) -prune -o -type f -exec grep -l '^<<<<<<< ' {} + 2>/dev/null | wc -l
+>>>>>>> laraxot/dev
 =======
 find . \( -path ./laravel/vendor -o -path ./.git \) -prune -o -type f -exec grep -l '^<<<<<<< ' {} + 2>/dev/null | wc -l
 >>>>>>> laraxot/dev

@@ -638,7 +638,11 @@ class MapLit extends LitElement {
                 : [];
         const imgEl = modalEl.querySelector('.modal-body img');
         if (imgEl) {
+<<<<<<< HEAD
             imgEl.src = images[0] || '/themes/Sixteen/design-comuni/assets/images/img-disservizio-thumbnail.png';
+=======
+            imgEl.src = images[0] || ((document.documentElement?.dataset?.geoTheme ? '/themes/'+document.documentElement.dataset.geoTheme : '/themes/Sixteen')+'/design-comuni/assets/images/img-disservizio-thumbnail.png');
+>>>>>>> laraxot/dev
         }
 
         // Apertura modal via Bootstrap API

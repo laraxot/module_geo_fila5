@@ -15,6 +15,11 @@ use Spatie\QueueableAction\QueueableAction;
 
 /**
  * Class GeoService.
+<<<<<<< HEAD
+=======
+ *
+ * @see Modules/Geo/docs/geo-sync-marker-repair.md
+>>>>>>> laraxot/dev
  */
 class GeoService
 {
@@ -34,7 +39,11 @@ class GeoService
     public static function getInstance(): self
     {
         if (! self::$_instance instanceof GeoService) {
+<<<<<<< HEAD
             self::$_instance = new self();
+=======
+            self::$_instance = new self;
+>>>>>>> laraxot/dev
         }
 
         return self::$_instance;
@@ -102,6 +111,7 @@ class GeoService
         if ($lat1 === $lat2 && $lon1 === $lon2) {
             return 0;
         }
+<<<<<<< HEAD
         if (null === $lat1) {
             return null;
         }
@@ -112,6 +122,18 @@ class GeoService
             return null;
         }
         if (null === $lon2) {
+=======
+        if ($lat1 === null) {
+            return null;
+        }
+        if ($lon1 === null) {
+            return null;
+        }
+        if ($lat2 === null) {
+            return null;
+        }
+        if ($lon2 === null) {
+>>>>>>> laraxot/dev
             return null;
         }
         $theta = $lon1 - $lon2;
@@ -121,7 +143,11 @@ class GeoService
         $dist = acos($dist);
         $dist = rad2deg($dist);
         $miles = $dist * 60 * 1.1515;
+<<<<<<< HEAD
         if (null === $unit) {
+=======
+        if ($unit === null) {
+>>>>>>> laraxot/dev
             $unit = 'K'; // default
         }
         $unit = strtoupper($unit);
@@ -161,7 +187,11 @@ class GeoService
     /**
      * Undocumented function.
      *
+<<<<<<< HEAD
      * @param array<mixed> $polygon
+=======
+     * @param  array<mixed>  $polygon
+>>>>>>> laraxot/dev
      */
     public static function is_in_polygon(float $latitude, float $longitude, array $polygon): bool
     {
@@ -203,7 +233,11 @@ class GeoService
 
     public static function pointInPolygon(float $lat, float $lng, ?string $polygon): bool
     {
+<<<<<<< HEAD
         if (null === $polygon || '' === $polygon) {
+=======
+        if ($polygon === null || $polygon === '') {
+>>>>>>> laraxot/dev
             return false;
         }
 
@@ -219,7 +253,11 @@ class GeoService
         return false;
     }
 
+<<<<<<< HEAD
     public function execute(): void
     {
     }
+=======
+    public function execute(): void {}
+>>>>>>> laraxot/dev
 }

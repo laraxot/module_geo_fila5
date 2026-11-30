@@ -37,6 +37,27 @@ return [
             'helper_text' => '',
             'description' => '',
         ],
+<<<<<<< HEAD
+=======
+        'route' => [
+            'label' => 'route',
+        ],
+        'locality' => [
+            'label' => 'locality',
+        ],
+        'administrative_area_level_3' => [
+            'label' => 'administrative_area_level_3',
+        ],
+        'administrative_area_level_2' => [
+            'label' => 'administrative_area_level_2',
+        ],
+        'postal_code' => [
+            'label' => 'postal_code',
+        ],
+        'type' => [
+            'label' => 'type',
+        ],
+>>>>>>> laraxot/dev
     ],
     'messages' => [
         'validation' => [
@@ -79,5 +100,14 @@ return [
         'delete' => [
             'label' => 'Elimina Addresses',
         ],
+<<<<<<< HEAD
+=======
+        'layout' => [
+            'label' => 'layout',
+        ],
+        'view' => [
+            'label' => 'view',
+        ],
+>>>>>>> laraxot/dev
     ],
 ];

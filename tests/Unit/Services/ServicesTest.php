@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Modules\Geo\Tests\Unit\Services;
 
+<<<<<<< HEAD
 use PHPUnit\Framework\Assert;
 
 uses(\Modules\Geo\Tests\TestCase::class);
@@ -11,6 +12,15 @@ uses(\Modules\Geo\Tests\TestCase::class);
 use Modules\Geo\Services\GeoService;
 use Modules\Geo\Services\GoogleMapsService;
 use Modules\Geo\Services\HereService;
+=======
+use Modules\Geo\Services\GeoService;
+use Modules\Geo\Services\GoogleMapsService;
+use Modules\Geo\Services\HereService;
+use Modules\Geo\Tests\TestCase;
+use PHPUnit\Framework\Assert;
+
+uses(TestCase::class);
+>>>>>>> laraxot/dev
 
 test('GeoService can be instantiated', function () {
     $service = app(GeoService::class);

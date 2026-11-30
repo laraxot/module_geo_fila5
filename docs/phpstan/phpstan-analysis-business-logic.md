@@ -308,7 +308,11 @@ use function Safe\json_encode;
 
 - [Business Logic Factory & Seeder Audit](../business-logic-factory-seeder-audit.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [PHPStan Critical Rules](./phpstan-critical-rule.md)
+=======
+- [PHPStan Critical Rules](../phpstan-critical-rule.md)
+>>>>>>> laraxot/dev
 =======
 - [PHPStan Critical Rules](../phpstan-critical-rule.md)
 >>>>>>> laraxot/dev

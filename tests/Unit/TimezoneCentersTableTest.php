@@ -2,11 +2,20 @@
 
 declare(strict_types=1);
 
+<<<<<<< HEAD
+=======
+use Modules\Geo\Tests\UnitTestCase;
+>>>>>>> laraxot/dev
 use PHPUnit\Framework\Assert;
 
 use function Safe\file_get_contents;
 use function Safe\preg_match_all;
 
+<<<<<<< HEAD
+=======
+uses(UnitTestCase::class);
+
+>>>>>>> laraxot/dev
 /*
  * DCP-146: il centro approssimativo della mappa viene da una tabella fuso orario -> coordinate GENERATA dal database tz di PHP
  * (bashscripts/tools/geo/generate-timezone-centers.php). Il test legge il file generato: se il database tz del server si

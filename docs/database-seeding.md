@@ -3,7 +3,11 @@ title: "database seeding"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+updated: 2026-09-26
+>>>>>>> laraxot/dev
 qmd: "database seeding"
 issues: []
 discussions: []
@@ -233,6 +237,7 @@ php bashscripts/database/seeding/<nome progetto>-1000-records.php
 
 ## Collegamenti e Riferimenti
 
+<<<<<<< HEAD
 <<<<<<< .merge_file_owK2Z5
 - [README BashScripts](../bashscripts/readme.md)
 - [Quick Start Seeding](database/seeding/quick-start.md)
@@ -240,6 +245,10 @@ php bashscripts/database/seeding/<nome progetto>-1000-records.php
 - [README BashScripts](../bashscripts/README.md)
 - [Quick Start Seeding](../bashscripts/database/seeding/quick_start.md)
 >>>>>>> .merge_file_cvFYDO
+=======
+- [README BashScripts](../../../bashscripts/README.md)
+- [Quick Start Seeding](./database/seeding/quick-start.md)
+>>>>>>> laraxot/dev
 - [Documentazione Modulo <nome progetto>](../laravel/Modules/<nome progetto>/docs/)
 - [Documentazione Modulo <nome modulo>](../laravel/Modules/<nome modulo>/docs/)
 - [Documentazione Modulo <nome progetto>](../laravel/Modules/<nome progetto>/docs/)

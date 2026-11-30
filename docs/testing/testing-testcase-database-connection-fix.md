@@ -92,7 +92,11 @@ protected function setUp(): void
 ## 🔗 Collegamenti
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Testing Rules](testing-rules.md)
+=======
+- [Testing Rules](../testing-rules.md)
+>>>>>>> laraxot/dev
 =======
 - [Testing Rules](../testing-rules.md)
 >>>>>>> laraxot/dev

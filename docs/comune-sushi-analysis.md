@@ -75,7 +75,11 @@ discussions: []
 - [comune-unificazione-analisi.md](comune-unificazione-analisi.md)
 - [Sushi - usesushi.dev](https://usesushi.dev/)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [module_geo.md](module_geo.md)
+=======
+- [module_geo.md](module-geo.md)
+>>>>>>> laraxot/dev
 =======
 - [module_geo.md](module-geo.md)
 >>>>>>> laraxot/dev

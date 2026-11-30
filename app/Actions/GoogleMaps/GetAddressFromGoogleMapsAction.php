@@ -18,6 +18,13 @@ use Spatie\QueueableAction\QueueableAction;
 
 /**
  * Gestisce le richieste e l'elaborazione delle risposte dell'API di geocodifica di Google Maps.
+<<<<<<< HEAD
+=======
+ *
+ * @see docs/contracts/get-address-from-google-maps-action.md
+ *
+ * @contract docs/contracts/get-address-from-google-maps-action.md
+>>>>>>> laraxot/dev
  */
 final class GetAddressFromGoogleMapsAction
 {

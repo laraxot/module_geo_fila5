@@ -3,7 +3,11 @@ title: "README"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+updated: 2026-09-26
+>>>>>>> laraxot/dev
 qmd: "README"
 issues: []
 discussions: []
@@ -18,7 +22,11 @@ Questa cartella contiene script specializzati per la risoluzione automatica dei 
 ### 🆕 resolve_conflicts_current_change.sh (V5.0) - **CONSIGLIATO**
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 Script principale ottimizzato per risolvere automaticamente tutti i conflitti Git scegliendo sempre la "current change" (il contenuto tra `-------` e `CONFLICT_END`).
+=======
+Script principale ottimizzato per risolvere automaticamente tutti i conflitti Git scegliendo sempre la "current change" (il contenuto tra `=======` e `>>>>>>>`).
+>>>>>>> laraxot/dev
 =======
 Script principale ottimizzato per risolvere automaticamente tutti i conflitti Git scegliendo sempre la "current change" (il contenuto tra `=======` e `>>>>>>>`).
 >>>>>>> laraxot/dev
@@ -109,7 +117,11 @@ Per progetti critici, considera un backup completo del repository prima dell'ese
 ```bash
 # Verifica manualmente
 <<<<<<< HEAD
+<<<<<<< HEAD
 find . -name "*.php" -o -name "*.md" | xargs grep -l "CONFLICT_START "
+=======
+find . -name "*.php" -o -name "*.md" | xargs grep -l "<<<<<<< "
+>>>>>>> laraxot/dev
 =======
 find . -name "*.php" -o -name "*.md" | xargs grep -l "<<<<<<< "
 >>>>>>> laraxot/dev

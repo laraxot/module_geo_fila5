@@ -12,6 +12,13 @@ use Spatie\QueueableAction\QueueableAction;
 
 /**
  * Action to update coordinates for multiple addresses based on their full addresses.
+<<<<<<< HEAD
+=======
+ *
+ * @see docs/contracts/update-client-coordinates-bulk-action.md
+ *
+ * @contract docs/contracts/update-client-coordinates-bulk-action.md
+>>>>>>> laraxot/dev
  */
 class UpdateClientCoordinatesBulkAction
 {

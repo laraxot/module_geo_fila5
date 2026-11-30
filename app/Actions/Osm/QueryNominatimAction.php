@@ -21,6 +21,11 @@ use function Safe\preg_match;
  * possible», servizio spegnibile senza aggiornare il software (`geo.config.osm_proxy.nominatim.enabled`). Solo i
  * parametri ammessi passano; il formato e' sempre `json`, come lo leggono le mappe.
  *
+<<<<<<< HEAD
+=======
+ * @see docs/contracts/query-nominatim-action.md
+ *
+>>>>>>> laraxot/dev
  * @contract docs/contracts/query-nominatim-action.md
  * Contratto di comportamento (sei sezioni: input, output, invarianti, effetti
  * collaterali, errori, non fa).

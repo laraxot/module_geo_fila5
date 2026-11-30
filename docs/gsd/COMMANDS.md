@@ -12,8 +12,13 @@ discussions: []
 # GSD (Get Shit Done) - Command Reference
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 **Version**: 1.0.0  
 **For**: PTVX Fila5 Mono  
+=======
+**Version**: 1.0.0
+**For**: PTVX fila5
+>>>>>>> laraxot/dev
 =======
 **Version**: 1.0.0
 **For**: PTVX fila5
@@ -415,5 +420,9 @@ git bisect start
 
 ---
 
+<<<<<<< HEAD
 *GSD Command Reference v1.0.0*  
+=======
+*GSD Command Reference v1.0.0*
+>>>>>>> laraxot/dev
 *Last Updated: 2026-03-18*

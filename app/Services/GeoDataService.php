@@ -16,7 +16,12 @@ use function Safe\json_decode;
  * Questo servizio fornisce metodi per accedere e manipolare i dati geografici
  * memorizzati nel file JSON.
  *
+<<<<<<< HEAD
  * @see \Modules\Geo\docs\json-database.md
+=======
+ * @see Modules/Geo/docs/json-database.md
+ * @see Modules/Geo/docs/geo-sync-marker-repair.md
+>>>>>>> laraxot/dev
  */
 class GeoDataService
 {
@@ -51,7 +56,11 @@ class GeoDataService
      */
     public function __construct()
     {
+<<<<<<< HEAD
         $this->validator = new GeoDataValidator();
+=======
+        $this->validator = new GeoDataValidator;
+>>>>>>> laraxot/dev
     }
 
     /**
@@ -74,8 +83,12 @@ class GeoDataService
     /**
      * Ottiene le province di una regione.
      *
+<<<<<<< HEAD
      * @param string $regionCode Codice della regione
      *
+=======
+     * @param  string  $regionCode  Codice della regione
+>>>>>>> laraxot/dev
      * @return Collection<int, array{name: string, code: string}>
      */
     public function getProvinces(string $regionCode): Collection
@@ -89,7 +102,11 @@ class GeoDataService
 
             if (! $region || ! \is_array($region) || ! isset($region['provinces']) || ! \is_array($region['provinces'])) {
                 /** @var Collection<int, array{name: string, code: string}> $empty */
+<<<<<<< HEAD
                 $empty = new Collection();
+=======
+                $empty = new Collection;
+>>>>>>> laraxot/dev
 
                 return $empty;
             }
@@ -122,8 +139,12 @@ class GeoDataService
     /**
      * Ottiene le città di una provincia come mappa codice => nome.
      *
+<<<<<<< HEAD
      * @param string $provinceCode Codice della provincia
      *
+=======
+     * @param  string  $provinceCode  Codice della provincia
+>>>>>>> laraxot/dev
      * @return Collection<string, string>
      */
     public function getCities(string $provinceCode): Collection
@@ -139,8 +160,13 @@ class GeoDataService
     /**
      * Ottiene il CAP di una città.
      *
+<<<<<<< HEAD
      * @param string $provinceCode Codice della provincia
      * @param string $cityCode     Codice della città
+=======
+     * @param  string  $provinceCode  Codice della provincia
+     * @param  string  $cityCode  Codice della città
+>>>>>>> laraxot/dev
      */
     public function getCap(string $provinceCode, string $cityCode): ?string
     {
@@ -196,7 +222,11 @@ class GeoDataService
             : [])->firstWhere('code', $provinceCode);
 
         if (! $province || ! \is_array($province) || ! isset($province['cities']) || ! \is_array($province['cities'])) {
+<<<<<<< HEAD
             return new Collection();
+=======
+            return new Collection;
+>>>>>>> laraxot/dev
         }
 
         /** @var array<int, array<string, mixed>> $cities */
@@ -211,9 +241,16 @@ class GeoDataService
     /**
      * Carica i dati dal file JSON.
      *
+<<<<<<< HEAD
      * @throws \RuntimeException Se il file non esiste o non è valido
      *
      * @return Collection<int, array<string, mixed>>
+=======
+     *
+     * @return Collection<int, array<string, mixed>>
+     *
+     * @throws \RuntimeException Se il file non esiste o non è valido
+>>>>>>> laraxot/dev
      */
     private function loadData(): Collection
     {

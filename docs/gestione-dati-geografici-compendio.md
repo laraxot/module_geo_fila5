@@ -181,7 +181,11 @@ Per facilitare la navigazione nella documentazione esistente, ecco una mappa org
 
 ### Analisi Generali
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [module_geo.md](module_geo.md) - Panoramica del modulo Geo
+=======
+- [module_geo.md](module-geo.md) - Panoramica del modulo Geo
+>>>>>>> laraxot/dev
 =======
 - [module_geo.md](module-geo.md) - Panoramica del modulo Geo
 >>>>>>> laraxot/dev

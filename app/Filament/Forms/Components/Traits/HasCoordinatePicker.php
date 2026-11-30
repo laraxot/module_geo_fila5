@@ -7,6 +7,7 @@ namespace Modules\Geo\Filament\Forms\Components\Traits;
 use Filament\Support\Components\Attributes\Exposed;
 use Illuminate\Database\Eloquent\Model;
 use Livewire\Attributes\Renderless;
+<<<<<<< HEAD
 use Modules\Geo\Filament\Forms\Components\CoordinatePickerHelpers;
 
 /**
@@ -14,6 +15,27 @@ use Modules\Geo\Filament\Forms\Components\CoordinatePickerHelpers;
  * Rule: No "Default" prefixes for configuration methods.
  * Rule: Unified state {latitude, longitude}.
  *
+=======
+use Modules\Geo\Filament\Forms\Components\Contracts\CoordinatePickerArrayShapes;
+use Modules\Geo\Filament\Forms\Components\CoordinatePickerHelpers;
+
+/**
+ * Shared Filament field behaviour for map/coordinate pickers.
+ *
+ * Business logic and typed array shapes live in {@see CoordinatePickerHelpers}
+ * (concrete class): PHPStan L10 does not reliably keep iterable value types on
+ * large trait method bodies. Consumers implement
+ * {@see CoordinatePickerArrayShapes}
+ * so class-context analysis keeps the shapes. Keep #[Exposed]/#[Renderless] wrappers here.
+ *
+ * Always `use` CoordinatePickerHelpers: an unqualified call resolves under
+ * Traits\ and becomes class.notFound (× every consumer component).
+ *
+ * Rule: no "Default" prefixes for configuration methods.
+ * Rule: unified state `{latitude, longitude}`.
+ *
+ * @see Modules/Geo/docs/geo-sync-marker-repair.md
+>>>>>>> laraxot/dev
  */
 trait HasCoordinatePicker
 {
@@ -40,11 +62,22 @@ trait HasCoordinatePicker
     /** Mostra il pannello ricerca indirizzi sul componente Lit (MapPicker / GeopointPicker / …). */
     protected bool $searchVisible = true;
 
+<<<<<<< HEAD
     protected function setUpCoordinatePicker(): void
     {
         $this->default(['latitude' => null, 'longitude' => null]);
         // Note: Removed $this->dehydrated(false) to allow location data to be saved.
         // The component now properly persists coordinates to the form state.
+=======
+    /**
+     * Hydrates the composite latitude/longitude state from the bound model.
+     *
+     * @see ../../../../../docs/coordinate-picker-purpose.md
+     */
+    protected function setUpCoordinatePicker(): void
+    {
+        $this->default(['latitude' => null, 'longitude' => null]);
+>>>>>>> laraxot/dev
 
         $this->afterStateHydrated(static function (self $component, mixed $state): void {
             if (\is_array($state) && isset($state['latitude'], $state['longitude'])) {
@@ -89,7 +122,16 @@ trait HasCoordinatePicker
     }
 
     /**
+<<<<<<< HEAD
      * @param float|array{latitude?: float|int|string, lat?: float|int|string, longitude?: float|int|string, lng?: float|int|string} $latitude
+=======
+     * Set the initial map center.
+     * Supports both center(lat, lng) and center(['lat' => ..., 'lng' => ...]).
+     *
+     * @param  float|array{latitude?: float|int|string, lat?: float|int|string, longitude?: float|int|string, lng?: float|int|string}  $latitude
+     *
+     * @see ../../../../../docs/coordinate-picker-purpose.md
+>>>>>>> laraxot/dev
      */
     public function center(float|array $latitude, ?float $longitude = null): static
     {
@@ -173,6 +215,7 @@ trait HasCoordinatePicker
     }
 
     /**
+<<<<<<< HEAD
      * @return array{lat: float, lng: float, zoom: int}
      */
     public function getMapDefaultView(): array
@@ -181,6 +224,30 @@ trait HasCoordinatePicker
         $lat = $view === null ? null : CoordinatePickerHelpers::normalizeCoordinate($view['lat']);
         $lng = $view === null ? null : CoordinatePickerHelpers::normalizeCoordinate($view['lng']);
         $zoom = $view === null ? null : CoordinatePickerHelpers::normalizeCoordinate($view['zoom']);
+=======
+     * Vista di partenza della mappa quando non c'e' un punto: territorio dell'ente (`geo.config.map.default_view`), mai il mondo.
+     * Un valore non valido (env sbagliata, config in cache vecchia) ricade sulla panoramica d'Italia: la pagina non si rompe.
+     * Il nome evita `getDefaultView()`, che in Filament e' la vista Blade del componente.
+     *
+     * @return array{lat: float, lng: float, zoom: int}
+     *
+     * @see ../../../../../docs/coordinate-picker-purpose.md
+     * @see CoordinatePickerArrayShapes::getMapDefaultView()
+     */
+    public function getMapDefaultView(): array
+    {
+        $configuredView = config('geo.config.map.default_view');
+        if (! \is_array($configuredView)) {
+            $view = null;
+        } else {
+            /** @var array<string, mixed> $configuredView */
+            $view = CoordinatePickerHelpers::mapDefaultViewInput($configuredView);
+        }
+        $lat = $view === null ? null : CoordinatePickerHelpers::normalizeCoordinate($view['lat']);
+        $lng = $view === null ? null : CoordinatePickerHelpers::normalizeCoordinate($view['lng']);
+        $rawZoom = $view === null ? null : $view['zoom'];
+        $zoom = is_numeric($rawZoom) ? (float) $rawZoom : null;
+>>>>>>> laraxot/dev
 
         if ($lat === null || $lng === null || $zoom === null
             || abs($lat) > 90 || abs($lng) > 180 || $zoom !== floor($zoom) || $zoom < 1 || $zoom > 19) {
@@ -205,6 +272,7 @@ trait HasCoordinatePicker
         return $this->geolocateWhenEmpty;
     }
 
+<<<<<<< HEAD
     public function getLatitude(): ?float
     {
         return self::normalizeStateCoordinate($this->getState(), 'latitude');
@@ -217,6 +285,47 @@ trait HasCoordinatePicker
 
     /**
      * @return list<array<string, mixed>>
+=======
+    /**
+     * Reads and normalizes the latitude from the composite picker state.
+     *
+     * @see ../../../../../docs/coordinate-picker-purpose.md
+     */
+    public function getLatitude(): ?float
+    {
+        $state = $this->getState();
+        if (! \is_array($state)) {
+            return null;
+        }
+
+        /** @var array<string, mixed> $state */
+        return CoordinatePickerHelpers::normalizeCoordinate($state['latitude'] ?? null);
+    }
+
+    /**
+     * Reads and normalizes the longitude from the composite picker state.
+     *
+     * @see ../../../../../docs/coordinate-picker-purpose.md
+     */
+    public function getLongitude(): ?float
+    {
+        $state = $this->getState();
+        if (! \is_array($state)) {
+            return null;
+        }
+
+        /** @var array<string, mixed> $state */
+        return CoordinatePickerHelpers::normalizeCoordinate($state['longitude'] ?? null);
+    }
+
+    /**
+     * Cerca indirizzi tramite Nominatim lato server (rate limit e User-Agent rispettati).
+     * Logica unica in {@see CoordinatePickerHelpers::searchAddress()}, condivisa con XotBaseCoordinateField.
+     *
+     * @return list<array<string, mixed>>
+     *
+     * @see ../../../../../docs/coordinate-picker-purpose.md
+>>>>>>> laraxot/dev
      */
     #[Exposed]
     #[Renderless]
@@ -226,7 +335,15 @@ trait HasCoordinatePicker
     }
 
     /**
+<<<<<<< HEAD
      * @return array<string, mixed>|null
+=======
+     * Geocodifica inversa delle coordinate in un indirizzo strutturato.
+     *
+     * @return array<string, mixed>|null
+     *
+     * @see ../../../../../docs/coordinate-picker-purpose.md
+>>>>>>> laraxot/dev
      */
     #[Exposed]
     #[Renderless]
@@ -236,13 +353,21 @@ trait HasCoordinatePicker
     }
 
     /**
+<<<<<<< HEAD
      * @param array<string, mixed> $data
      * @return array<string, mixed>
+=======
+     * @param  array<string, mixed>  $data
+     * @return array<string, mixed>
+     *
+     * @see ../../../../../docs/coordinate-picker-purpose.md
+>>>>>>> laraxot/dev
      */
     public static function extractCoordinates(array $data, string $field = 'coordinates', string $latColumn = 'latitude', string $lngColumn = 'longitude'): array
     {
         return CoordinatePickerHelpers::extractCoordinates($data, $field, $latColumn, $lngColumn);
     }
+<<<<<<< HEAD
 
     /**
      * @return array{lat: float|int|string, lng: float|int|string, zoom: float|int|string}|null
@@ -286,4 +411,6 @@ trait HasCoordinatePicker
     {
         return \is_int($value) || \is_float($value) || \is_string($value);
     }
+=======
+>>>>>>> laraxot/dev
 }

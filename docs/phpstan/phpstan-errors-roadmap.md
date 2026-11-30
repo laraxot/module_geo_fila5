@@ -430,8 +430,11 @@ Assert::string($config);      // now string
 - [Webmozart Assert](https://github.com/webmozart/assert)
 - [Laravel Collections Type Safety](https://laravel.com/docs/11.x/collections)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Compliance Status](./phpstan-compliance-status.md) (da aggiornare)
 =======
+=======
+>>>>>>> laraxot/dev
 - [Compliance Status](../phpstan-compliance-status.md) (da aggiornare)
 
 ---
@@ -889,6 +892,9 @@ Assert::string($config);      // now string
 - [Webmozart Assert](https://github.com/webmozart/assert)
 - [Laravel Collections Type Safety](https://laravel.com/docs/11.x/collections)
 - [Compliance Status](../phpstan-compliance-status.md) (da aggiornare)
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 
 ---

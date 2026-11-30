@@ -3,6 +3,7 @@ title: "geo json model"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
 qmd: "geo json model"
 issues: []
@@ -306,10 +307,13 @@ title: "geo json model"
 type: note
 tags: [documentation]
 created: 2026-09-26
+=======
+>>>>>>> laraxot/dev
 updated: 2026-09-26
 qmd: "geo json model"
 issues: []
 discussions: []
+<<<<<<< HEAD
 <<<<<<< HEAD
 - Vedi anche [geo_entities.md](./geo_entities.md) per motivazione e percentuali di adozione.
 
@@ -513,10 +517,15 @@ trait SushiToJsons
 
 - Vedi anche [geo_entities.md](./geo_entities.md) e [squire-integration.md](./squire-integration.md) per altri confronti e strategie.
 =======
+=======
+>>>>>>> laraxot/dev
 module: theme
 topic: geo-json-model
 canonical: ../../../Themes/docs/shared-components/geo-json-model-1.md
 ---
 
 See canonical documentation: ../../../Themes/docs/shared-components/geo-json-model-1.md
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev

@@ -20,6 +20,7 @@ use PHPUnit\Framework\Assert;
 uses(TestCase::class);
 
 it('returns AddressData when first service succeeds', function (): void {
+<<<<<<< HEAD
     Assert::assertCount(0, (new GetAddressDataFromFullAddressAction())->getErrors());
 });
 
@@ -28,6 +29,19 @@ it('initializes with empty errors collection', function (): void {
 });
 
 it('executes without throwing error for basic call', function (): void {
+=======
+    Assert::assertCount(0, (new GetAddressDataFromFullAddressAction)->getErrors());
+});
+
+it('initializes with empty errors collection', function (): void {
+    Assert::assertCount(0, (new GetAddressDataFromFullAddressAction)->getErrors());
+});
+
+it('executes without throwing error for basic call', function (): void {
+    // Hermetic: every provider must fail without reaching the network.
+    // Laravel Http-based providers (Google, Nominatim, Here, OpenCage) get a fake 503,
+    // Guzzle-based providers (Photon, Bing, Mapbox) get a Client whose handler answers 503.
+>>>>>>> laraxot/dev
     Http::preventStrayRequests();
     Http::fake(['*' => Http::response([], 503)]);
     app()->instance(Client::class, new Client([
@@ -45,7 +59,14 @@ it('executes without throwing error for basic call', function (): void {
     ]);
 
     $action = new GetAddressDataFromFullAddressAction();
+<<<<<<< HEAD
     Assert::assertNull($action->execute('Test Address'));
+=======
+
+    // The execute method handles failing providers gracefully and returns null
+    Assert::assertNull($action->execute('Test Address'));
+    // Every provider failure is collected as an error message
+>>>>>>> laraxot/dev
     Assert::assertNotEmpty($action->getErrors());
 })->group('GEO-GEOCODE-INV-2', 'GEO-GEOCODE-INV-3');
 
@@ -80,7 +101,11 @@ it('asks the provider chosen in geo.driver first and stops at its answer', funct
     app()->instance(GetAddressFromGoogleMapsAction::class, $google);
     config(['geo.driver' => 'photon']);
 
+<<<<<<< HEAD
     $result = (new GetAddressDataFromFullAddressAction())->execute('Piazza della Signoria, Firenze');
+=======
+    $result = (new GetAddressDataFromFullAddressAction)->execute('Piazza della Signoria, Firenze');
+>>>>>>> laraxot/dev
 
     Assert::assertSame('Firenze', $result?->city);
     Assert::assertSame(['Piazza della Signoria, Firenze'], $photon->calls);
@@ -94,7 +119,11 @@ it('moves to the next provider when one throws, and keeps its message', function
     app()->instance(GetAddressFromGoogleMapsAction::class, $google);
     config(['geo.driver' => 'photon']);
 
+<<<<<<< HEAD
     $action = new GetAddressDataFromFullAddressAction();
+=======
+    $action = new GetAddressDataFromFullAddressAction;
+>>>>>>> laraxot/dev
     $result = $action->execute('Via Roma 1, Milano');
 
     Assert::assertSame('Milano', $result?->city);

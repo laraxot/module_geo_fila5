@@ -8,6 +8,10 @@ use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Casts\Attribute;
 use Illuminate\Support\Carbon;
 use Modules\Geo\Database\Factories\LocationFactory;
+<<<<<<< HEAD
+=======
+use Modules\Geo\Models\Traits\HasAddress;
+>>>>>>> laraxot/dev
 use Modules\Xot\Contracts\ProfileContract;
 
 /**
@@ -68,6 +72,12 @@ use Modules\Xot\Contracts\ProfileContract;
  */
 class Location extends BaseModel
 {
+<<<<<<< HEAD
+=======
+    /** @use HasAddress<Location> */
+    use HasAddress;
+
+>>>>>>> laraxot/dev
     protected $fillable = [
         'name',
         'lat',

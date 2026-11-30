@@ -145,7 +145,11 @@ Gli attributi fillable definiscono quali campi possono essere assegnati in massa
 - [Sushi Documentation](https://github.com/calebporzio/sushi)
 - [Comune Model](comune-model.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Sushi Command](sushi-command.md) 
+=======
+- Sushi Command 
+>>>>>>> laraxot/dev
 =======
 - Sushi Command 
 >>>>>>> laraxot/dev

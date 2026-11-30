@@ -14,17 +14,23 @@ discussions: []
 ## Current roadmap
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Overview](roadmap/00-overview.md)
 - [Now](roadmap/01-now.md)
 - [Next](roadmap/02-next.md)
 - [Later](roadmap/03-later.md)
 - [Risks and dependencies](roadmap/04-risks.md)
 =======
+=======
+>>>>>>> laraxot/dev
 - Overview
 - [Now](roadmap/01-now.md)
 - Next
 - Later
 - Risks and dependencies
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 
 ## Legacy / existing roadmap docs
@@ -33,7 +39,11 @@ discussions: []
 - [phpstan-error-resolution-roadmap.md](phpstan-error-resolution-roadmap.md)
 - [phpstan-errors-resolution-roadmap.md](phpstan-errors-resolution-roadmap.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [phpstan-errors-roadmap-2026-01-12.md](phpstan-errors-roadmap-2026-01-12.md)
+=======
+- [phpstan-errors-roadmap-2026-01-12.md](phpstan-errors-roadmap.md)
+>>>>>>> laraxot/dev
 =======
 - [phpstan-errors-roadmap-2026-01-12.md](phpstan-errors-roadmap.md)
 >>>>>>> laraxot/dev
@@ -42,6 +52,7 @@ discussions: []
 - [phpstan-roadmap-geo.md](phpstan-roadmap-geo.md)
 - [phpstan-roadmap.md](phpstan-roadmap.md)
 - [roadmap/00-index.md](roadmap/00-index.md)
+<<<<<<< HEAD
 <<<<<<< HEAD
 - [roadmap/00-overview.md](roadmap/00-overview.md)
 - [roadmap/01-current-state.md](roadmap/01-current-state.md)
@@ -53,6 +64,8 @@ discussions: []
 - [roadmap/04-milestones.md](roadmap/04-milestones.md)
 - [roadmap/04-risks.md](roadmap/04-risks.md)
 =======
+=======
+>>>>>>> laraxot/dev
 - roadmap/00-overview.md
 - [roadmap/01-current-state.md](roadmap/01-current-state.md)
 - [roadmap/01-now.md](roadmap/01-now.md)
@@ -62,6 +75,9 @@ discussions: []
 - [roadmap/03-workstreams.md](roadmap/03-workstreams.md)
 - [roadmap/04-milestones.md](roadmap/04-milestones.md)
 - roadmap/04-risks.md
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev
 - [roadmap/05-risks.md](roadmap/05-risks.md)
 - [roadmap/legacy-roadmap.md](roadmap/legacy-roadmap.md)

@@ -50,7 +50,11 @@ export const mapLitTicketLayerUiMethods = {
         const imgEl = modalEl.querySelector('.modal-body img');
         if (imgEl) {
             imgEl.src =
+<<<<<<< HEAD
                 images[0] || '/themes/Sixteen/design-comuni/assets/images/img-disservizio-thumbnail.png';
+=======
+                images[0] || ((document.documentElement?.dataset?.geoTheme ? '/themes/'+document.documentElement.dataset.geoTheme : '/themes/Sixteen')+'/design-comuni/assets/images/img-disservizio-thumbnail.png');
+>>>>>>> laraxot/dev
         }
 
         this._showBootstrapModal(modalEl);

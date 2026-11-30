@@ -23,7 +23,11 @@ it('throws exception when api key is not configured', function (): void {
     } catch (GoogleMapsApiException $exception) {
         Assert::assertSame('API key di Google Maps non configurata', $exception->getMessage());
     }
+<<<<<<< HEAD
 });
+=======
+})->group('GEO-GOOGLEADDR-INV-1');
+>>>>>>> laraxot/dev
 
 it('throws exception when api key is empty', function (): void {
     $action = new GetAddressFromGoogleMapsAction;
@@ -36,7 +40,11 @@ it('throws exception when api key is empty', function (): void {
         Assert::fail('Expected GoogleMapsApiException was not thrown');
     } catch (GoogleMapsApiException) {
     }
+<<<<<<< HEAD
 });
+=======
+})->group('GEO-GOOGLEADDR-INV-1');
+>>>>>>> laraxot/dev
 
 it('throws exception when api response is not successful', function (): void {
     $action = new GetAddressFromGoogleMapsAction;
@@ -54,7 +62,11 @@ it('throws exception when api response is not successful', function (): void {
     } catch (GoogleMapsApiException $exception) {
         Assert::assertSame('Richiesta a Google Maps fallita: HTTP 500', $exception->getMessage());
     }
+<<<<<<< HEAD
 });
+=======
+})->group('GEO-GOOGLEADDR-INV-2');
+>>>>>>> laraxot/dev
 
 it('throws exception when no results found', function (): void {
     $action = new GetAddressFromGoogleMapsAction;
@@ -75,7 +87,11 @@ it('throws exception when no results found', function (): void {
     } catch (GoogleMapsApiException $exception) {
         Assert::assertSame('Nessun risultato trovato', $exception->getMessage());
     }
+<<<<<<< HEAD
 });
+=======
+})->group('GEO-GOOGLEADDR-INV-3');
+>>>>>>> laraxot/dev
 
 it('returns address data for valid address', function (): void {
     $action = new GetAddressFromGoogleMapsAction;
@@ -132,7 +148,11 @@ it('returns address data for valid address', function (): void {
     Assert::assertSame('Milano', $result->county);
 
     Assert::assertSame('Lombardia', $result->state);
+<<<<<<< HEAD
 });
+=======
+})->group('GEO-GOOGLEADDR-INV-4');
+>>>>>>> laraxot/dev
 
 it('handles missing optional address components', function (): void {
     $action = new GetAddressFromGoogleMapsAction;
@@ -167,4 +187,8 @@ it('handles missing optional address components', function (): void {
     Assert::assertSame('Italia', $result->country);
 
     Assert::assertSame('', $result->street);
+<<<<<<< HEAD
 });
+=======
+})->group('GEO-GOOGLEADDR-INV-5');
+>>>>>>> laraxot/dev

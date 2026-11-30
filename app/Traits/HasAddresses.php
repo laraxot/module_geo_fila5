@@ -9,14 +9,20 @@ use Illuminate\Database\Eloquent\Relations\MorphMany;
 use Illuminate\Database\Eloquent\Relations\MorphOne;
 use Modules\Geo\Enums\AddressTypeEnum;
 use Modules\Geo\Models\Address;
+<<<<<<< HEAD
 use Webmozart\Assert\Assert;
+=======
+>>>>>>> laraxot/dev
 
 /**
  * Trait HasAddresses.
  *
  * Questo trait fornisce funzionalità per gestire indirizzi multipli su qualsiasi modello.
+<<<<<<< HEAD
  *
  * @template TDeclaringModel of \Illuminate\Database\Eloquent\Model
+=======
+>>>>>>> laraxot/dev
  */
 trait HasAddresses
 {
@@ -89,10 +95,14 @@ trait HasAddresses
         // Crea il nuovo indirizzo
         $data['is_primary'] = $isPrimary;
 
+<<<<<<< HEAD
         $address = $this->addresses()->create($data);
         Assert::isInstanceOf($address, Address::class);
 
         return $address;
+=======
+        return $this->addresses()->create($data);
+>>>>>>> laraxot/dev
     }
 
     /** @return Collection<int, Address> */

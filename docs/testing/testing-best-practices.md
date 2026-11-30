@@ -606,7 +606,11 @@ describe('Edge Cases', function () {
 ## Collegamenti
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Architettura Testing Principale](./testing-architecture-overview.md)
+=======
+- [Architettura Testing Principale](../testing-architecture-overview.md)
+>>>>>>> laraxot/dev
 =======
 - [Architettura Testing Principale](../testing-architecture-overview.md)
 >>>>>>> laraxot/dev

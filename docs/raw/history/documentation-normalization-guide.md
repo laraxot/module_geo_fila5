@@ -161,7 +161,11 @@ Riferimento a [configuration.md](configuration.md)
 ## Testing
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 Riferimento a [testing.md](testing.md)
+=======
+Riferimento a testing.md
+>>>>>>> laraxot/dev
 =======
 Riferimento a testing.md
 >>>>>>> laraxot/dev

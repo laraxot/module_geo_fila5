@@ -548,7 +548,11 @@ git checkout -- app/Models/Comune.php
 - [Comune Model](comune-model.md)
 - [Sushi Configuration](sushi-configuration.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Sushi Command](sushi-command.md)
+=======
+- Sushi Command
+>>>>>>> laraxot/dev
 =======
 - Sushi Command
 >>>>>>> laraxot/dev

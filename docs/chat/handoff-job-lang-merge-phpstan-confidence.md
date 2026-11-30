@@ -6,7 +6,11 @@ discussions: []
 title: handoff sessione Job Lang merge PHPStan
 type: chat
 tags: [handoff, job, lang, phpstan, merge-conflicts, confidence]
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+updated: 2026-05-26
+>>>>>>> laraxot/dev
 related:
   - ../wiki/how-to/git-merge-marker-sweep.md
   - ../wiki/memories/phpstan-modules-inventory.md
@@ -28,7 +32,11 @@ related:
 | Verifica | Esito |
 |----------|--------|
 <<<<<<< HEAD
+<<<<<<< HEAD
 | `git grep '^CONFLICT_START '` su mono (ultimo sweep) | **0** marker; ultimo fix **Notify** 2026-05-26 (svg + tabelle) |
+=======
+| `git grep '^<<<<<<< '` su mono (ultimo sweep) | **0** marker; ultimo fix **Notify** 2026-05-26 (svg + tabelle) |
+>>>>>>> laraxot/dev
 =======
 | `git grep '^<<<<<<< '` su mono (ultimo sweep) | **0** marker; ultimo fix **Notify** 2026-05-26 (svg + tabelle) |
 >>>>>>> laraxot/dev
@@ -47,7 +55,11 @@ related:
 1. **Lang PHPStan:** `lang/it/locale_switcher_refresh.php`, `lang/it/translation_editor.php` — rimuovere chiavi duplicate (`label`, `plural_label`, `navigation`, `actions`).
 2. **Job ridondanza:** `JobBatchesTable` vs `JobBatchsTable`; policy boilerplate — issue discussione sul repo da `git remote -v` in `Modules/Job` (#13 se già creata).
 <<<<<<< HEAD
+<<<<<<< HEAD
 3. **Sweep residuo:** `git grep '^CONFLICT_START '` su `*.md` / altri moduli (lista in `merge-conflicts-list.md` template).
+=======
+3. **Sweep residuo:** `git grep '^<<<<<<< '` su `*.md` / altri moduli (lista in `merge-conflicts-list.md` template).
+>>>>>>> laraxot/dev
 =======
 3. **Sweep residuo:** `git grep '^<<<<<<< '` su `*.md` / altri moduli (lista in `merge-conflicts-list.md` template).
 >>>>>>> laraxot/dev
@@ -59,7 +71,11 @@ related:
 ```bash
 cd laravel
 <<<<<<< HEAD
+<<<<<<< HEAD
 git grep -n '^CONFLICT_START ' -- '*.php' '*.blade.php'
+=======
+git grep -n '^<<<<<<< ' -- '*.php' '*.blade.php'
+>>>>>>> laraxot/dev
 =======
 git grep -n '^<<<<<<< ' -- '*.php' '*.blade.php'
 >>>>>>> laraxot/dev

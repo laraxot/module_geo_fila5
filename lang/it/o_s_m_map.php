@@ -39,5 +39,11 @@ return [
         'delete' => [
             'label' => 'Elimina O S M Map',
         ],
+<<<<<<< HEAD
+=======
+        'logout' => [
+            'label' => 'logout',
+        ],
+>>>>>>> laraxot/dev
     ],
 ];

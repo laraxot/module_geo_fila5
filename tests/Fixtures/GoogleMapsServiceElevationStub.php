@@ -8,24 +8,41 @@ use Modules\Geo\Actions\GoogleMapsAction;
 
 /**
  * @internal
+<<<<<<< HEAD
+=======
+ *
+ * @see Modules/Geo/docs/geo-sync-marker-repair.md
+>>>>>>> laraxot/dev
  */
 final class GoogleMapsServiceElevationStub extends GoogleMapsAction
 {
     /**
+<<<<<<< HEAD
      * @param array<string, mixed> $elevationResponse
+=======
+     * @param  array<string, mixed>  $elevationResponse
+>>>>>>> laraxot/dev
      */
     public function __construct(
         private array $elevationResponse = [],
         private ?\Throwable $exception = null,
+<<<<<<< HEAD
     ) {
     }
+=======
+    ) {}
+>>>>>>> laraxot/dev
 
     /**
      * @return array<string, mixed>
      */
     public function getElevation(float $latitude, float $longitude): array
     {
+<<<<<<< HEAD
         if (null !== $this->exception) {
+=======
+        if ($this->exception !== null) {
+>>>>>>> laraxot/dev
             throw $this->exception;
         }
 

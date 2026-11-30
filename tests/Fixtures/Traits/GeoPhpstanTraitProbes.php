@@ -29,7 +29,10 @@ final class GeoTraitPhpstanProbe extends GeoPhpstanProbeModel
 
 final class GeographicalScopesPhpstanProbe extends GeoPhpstanProbeModel
 {
+<<<<<<< HEAD
     /** @use GeographicalScopes<self> */
+=======
+>>>>>>> laraxot/dev
     use GeographicalScopes;
 }
 
@@ -40,7 +43,10 @@ final class HasPlaceTraitPhpstanProbe extends GeoPhpstanProbeModel
 
 final class HasAddressesPhpstanProbe extends GeoPhpstanProbeModel
 {
+<<<<<<< HEAD
     /** @use HasAddresses<self> */
+=======
+>>>>>>> laraxot/dev
     use HasAddresses;
 }
 

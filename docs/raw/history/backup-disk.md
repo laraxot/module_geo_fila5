@@ -53,7 +53,11 @@ backup_disk() {
 - [Documentazione Principale](../../docs/index.md) - Indice della documentazione
 - [Best Practices](best-practices.md) - Linee guida e best practices
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Testing](testing.md) - Documentazione dei test
+=======
+- Testing - Documentazione dei test
+>>>>>>> laraxot/dev
 =======
 - Testing - Documentazione dei test
 >>>>>>> laraxot/dev

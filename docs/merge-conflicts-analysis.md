@@ -116,7 +116,11 @@ Questo documento elenca tutti i file che contengono conflitti di merge  nel modu
 ## Collegamenti
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Documentazione Modulo Geo](module_geo.md)
+=======
+- [Documentazione Modulo Geo](module-geo.md)
+>>>>>>> laraxot/dev
 =======
 - [Documentazione Modulo Geo](module-geo.md)
 >>>>>>> laraxot/dev

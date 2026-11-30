@@ -23,7 +23,11 @@ related:
 
 ## popup header
 
+<<<<<<< HEAD
 Usare `<div class="popup__header">` — mai `<header>` (conflitto `min-height: 222px` tema). Vedi [map-popup-header-whitespace-fix.md](../troubleshooting/map-popup-header-whitespace-fix.md).
+=======
+Usare `<div class="popup__header">` — mai `<header>` (conflitto `min-height: 222px` tema). Vedi [map-popup-header-whitespace-fix.md](../../../archive/docs-legacy/wiki/troubleshooting/map-popup-header-whitespace-fix.md).
+>>>>>>> laraxot/dev
 
 ## STORY
 
@@ -31,4 +35,8 @@ Usare `<div class="popup__header">` — mai `<header>` (conflitto `min-height: 2
 
 ## ricostruzione
 
+<<<<<<< HEAD
 [geo-map-lit-reconstruction-guide.md](../concepts/geo-map-lit-reconstruction-guide.md)
+=======
+[geo-map-lit-reconstruction-guide.md](../../../archive/docs-legacy/wiki/concepts/geo-map-lit-reconstruction-guide.md)
+>>>>>>> laraxot/dev

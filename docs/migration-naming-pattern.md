@@ -4,6 +4,7 @@ type: note
 tags: [documentation]
 created: 2026-09-26
 <<<<<<< HEAD
+<<<<<<< HEAD
 updated: 2026-11-23
 qmd: "migration naming pattern"
 issues: []
@@ -94,6 +95,8 @@ $this->tableUpdate(
 - [Documentazione Laravel sulle Migrazioni](https://laravel.com/project_docs/migrations)
 - [Xot Module Documentation Standards](../../../xot/project_docs/documentation-standards.md)
 =======
+=======
+>>>>>>> laraxot/dev
 updated: 2026-09-26
 qmd: "migration naming pattern"
 issues: []
@@ -104,4 +107,7 @@ canonical: ../../../Themes/docs/shared-components/migration-naming-pattern-1.md
 ---
 
 See canonical documentation: ../../../Themes/docs/shared-components/migration-naming-pattern-1.md
+<<<<<<< HEAD
+>>>>>>> laraxot/dev
+=======
 >>>>>>> laraxot/dev

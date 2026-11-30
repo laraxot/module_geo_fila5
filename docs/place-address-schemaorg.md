@@ -110,7 +110,11 @@ Schema::create('addresses', function (Blueprint $table) {
 - [schema.org/PostalAddress](https://schema.org/PostalAddress)
 - [Geo Module Architecture](./architecture.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Entità Geografiche](./geo_entities.md)
+=======
+- [Entità Geografiche](geo-entities.md)
+>>>>>>> laraxot/dev
 =======
 - [Entità Geografiche](geo-entities.md)
 >>>>>>> laraxot/dev

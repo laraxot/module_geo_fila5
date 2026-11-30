@@ -34,7 +34,11 @@ it('returns null for empty address', function (): void {
     Assert::assertNull($result);
     // Nessun provider interpellato per un indirizzo vuoto.
     Http::assertNothingSent();
+<<<<<<< HEAD
 });
+=======
+})->group('GEO-BYADDRESS-INV-1');
+>>>>>>> laraxot/dev
 
 it('returns null when google api key not configured', function (): void {
     $action = new GetCoordinatesByAddressAction;
@@ -75,4 +79,8 @@ it('returns null for non-existent address with mock', function (): void {
     $result = $action->execute('asdfghjklqwertyuizxcvbnm123456789');
 
     Assert::assertNull($result);
+<<<<<<< HEAD
 });
+=======
+})->group('GEO-BYADDRESS-INV-4');
+>>>>>>> laraxot/dev

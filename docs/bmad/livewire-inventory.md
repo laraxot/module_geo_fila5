@@ -109,7 +109,11 @@ Nessuna conversione a widget. Unica azione reale: ritiro di `Test` (story 12.1, 
 - [livewire-widget-decision-log.md](./livewire-widget-decision-log.md)
 - [livewire-widget-epics.md](./livewire-widget-epics.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [livewire-widget-prd.md](./livewire-widget-prd.md)
+=======
+- livewire-widget-prd.md
+>>>>>>> laraxot/dev
 =======
 - livewire-widget-prd.md
 >>>>>>> laraxot/dev

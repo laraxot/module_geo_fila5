@@ -30,7 +30,11 @@ Documenti che forniscono una panoramica generale del modulo Geo, della sua archi
 
 - [README.md](README.md) - Introduzione generale al modulo Geo
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [module_geo.md](module_geo.md) - Panoramica dettagliata del modulo
+=======
+- [module_geo.md](module-geo.md) - Panoramica dettagliata del modulo
+>>>>>>> laraxot/dev
 =======
 - [module_geo.md](module-geo.md) - Panoramica dettagliata del modulo
 >>>>>>> laraxot/dev
@@ -43,7 +47,11 @@ Documenti che forniscono una panoramica generale del modulo Geo, della sua archi
 Documenti relativi ai modelli dati, alle entità geografiche e alle strutture dati utilizzate nel modulo.
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [geo_entities.md](geo_entities.md) - Entità geografiche principali
+=======
+- [geo_entities.md](geo-entities.md) - Entità geografiche principali
+>>>>>>> laraxot/dev
 =======
 - [geo_entities.md](geo-entities.md) - Entità geografiche principali
 >>>>>>> laraxot/dev
@@ -104,7 +112,11 @@ Documenti che descrivono l'integrazione del modulo Geo con altri componenti del 
 - [filament.md](filament.md) - Utilizzo di Filament nel modulo Geo
 - [squire-integration.md](squire-integration.md) - Integrazione con Squire
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [address_autocomplete.md](address_autocomplete.md) - Autocompletamento indirizzi
+=======
+- [address_autocomplete.md](address-autocomplete.md) - Autocompletamento indirizzi
+>>>>>>> laraxot/dev
 =======
 - [address_autocomplete.md](address-autocomplete.md) - Autocompletamento indirizzi
 >>>>>>> laraxot/dev
@@ -125,7 +137,11 @@ Documenti relativi all'integrazione con servizi geografici esterni.
 
 - [here.md](here.md) - Integrazione con HERE
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [here_com.md](here_com.md) - Utilizzo dell'API HERE.com
+=======
+- [here_com.md](here-com.md) - Utilizzo dell'API HERE.com
+>>>>>>> laraxot/dev
 =======
 - [here_com.md](here-com.md) - Utilizzo dell'API HERE.com
 >>>>>>> laraxot/dev
@@ -136,9 +152,15 @@ Documenti relativi all'integrazione con servizi geografici esterni.
 Guide alle best practices e pattern raccomandati per lo sviluppo nel modulo Geo.
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [__eloquent.md](__eloquent.md) - Best practices per Eloquent
 - [tips_and_links.md](tips_and_links.md) - Suggerimenti e link utili
 - [laravel_packages.md](laravel_packages.md) - Pacchetti Laravel consigliati
+=======
+- [__eloquent.md](--eloquent.md) - Best practices per Eloquent
+- [tips_and_links.md](tips_and_links.md) - Suggerimenti e link utili
+- [laravel_packages.md](laravel-packages.md) - Pacchetti Laravel consigliati
+>>>>>>> laraxot/dev
 =======
 - [__eloquent.md](--eloquent.md) - Best practices per Eloquent
 - [tips_and_links.md](tips_and_links.md) - Suggerimenti e link utili

@@ -62,7 +62,11 @@ discussions: []
 **Tempo**: 4 ore | **Impatto**: Migliora manutenibilità
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 #### [Modulo Geo](optimization_recommendations.md)
+=======
+#### [Modulo Geo](optimization-recommendations.md)
+>>>>>>> laraxot/dev
 =======
 #### [Modulo Geo](optimization-recommendations.md)
 >>>>>>> laraxot/dev

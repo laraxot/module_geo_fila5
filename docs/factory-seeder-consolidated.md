@@ -327,7 +327,11 @@ Ho creato uno script intelligente (`smart_populate_models.php`) che:
 - [User Factory](../../User/docs/factory-audit-lessons-learned.md)
 - [Geo Factory](factory-creation-geo-module.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Media Factory](../../Media/docs/readme.md)
+=======
+- [Media Factory](../../Media/docs/README.md)
+>>>>>>> laraxot/dev
 =======
 - [Media Factory](../../Media/docs/README.md)
 >>>>>>> laraxot/dev

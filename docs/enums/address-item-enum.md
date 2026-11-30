@@ -3,7 +3,11 @@ title: "address item enum"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+updated: 2026-09-26
+>>>>>>> laraxot/dev
 qmd: "address item enum"
 issues: []
 discussions: []
@@ -288,9 +292,15 @@ Il metodo `columns()` è **intelligente** e si adatta al contesto:
 use Modules\Geo\Enums\AddressItemEnum;
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 // --------------------------------------------
 // BLOCCO CREATE - Nessun check necessario
 // --------------------------------------------
+=======
+// ============================================
+// BLOCCO CREATE - Nessun check necessario
+// ============================================
+>>>>>>> laraxot/dev
 =======
 // ============================================
 // BLOCCO CREATE - Nessun check necessario
@@ -308,9 +318,15 @@ $this->tableCreate(function (Blueprint $table): void {
 });
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 // --------------------------------------------
 // BLOCCO UPDATE - Con hasColumn() checks
 // --------------------------------------------
+=======
+// ============================================
+// BLOCCO UPDATE - Con hasColumn() checks
+// ============================================
+>>>>>>> laraxot/dev
 =======
 // ============================================
 // BLOCCO UPDATE - Con hasColumn() checks

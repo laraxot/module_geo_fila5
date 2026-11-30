@@ -390,7 +390,11 @@ cd /var/www/html/_bases/base_<nome progetto>/laravel
 - [JSON Database Documentation](../json-database.md)
 - [Services Architecture](../services/README.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Geographic Data Handling](../geo_entities.md)
+=======
+- [Geographic Data Handling](../geo-entities.md)
+>>>>>>> laraxot/dev
 =======
 - [Geographic Data Handling](../geo-entities.md)
 >>>>>>> laraxot/dev

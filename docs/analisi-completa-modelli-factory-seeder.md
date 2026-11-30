@@ -291,7 +291,11 @@ Tutti i modelli BaseModel, BasePivot, BaseUser, etc. sono classi astratte utiliz
 - [<nome progetto> Analysis](../laravel/modules/<nome progetto>/docs/modelli_factory_seeder_analisi.md)
 - [User Analysis](../../User/docs/modelli_factory_seeder_analisi.md)
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [Geo Analysis](modelli_factory_seeder_analisi.md)
+=======
+- [Geo Analysis](modelli-factory-seeder-analisi.md)
+>>>>>>> laraxot/dev
 =======
 - [Geo Analysis](modelli-factory-seeder-analisi.md)
 >>>>>>> laraxot/dev

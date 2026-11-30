@@ -3,7 +3,11 @@ title: "conflict resolutiones"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+updated: 2026-09-26
+>>>>>>> laraxot/dev
 qmd: "conflict resolutiones"
 issues: []
 discussions: []
@@ -46,7 +50,11 @@ use Filament\Tables\Table;
 ## Metodologia di Risoluzione
 1. **Identificazione**: Script automatico per trovare tutti i marker 
 <<<<<<< HEAD
+<<<<<<< HEAD
 2. **Selezione**: Sempre "current change" (contenuto tra `-------` e `CONFLICT_END`)
+=======
+2. **Selezione**: Sempre "current change" (contenuto tra `=======` e `>>>>>>>`)
+>>>>>>> laraxot/dev
 =======
 2. **Selezione**: Sempre "current change" (contenuto tra `=======` e `>>>>>>>`)
 >>>>>>> laraxot/dev

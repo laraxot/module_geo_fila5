@@ -16,9 +16,15 @@ class GeocodingService
     /**
      * Geocodifica un indirizzo.
      *
+<<<<<<< HEAD
      * @throws \RuntimeException Se l'indirizzo non viene trovato
      *
      * @return array{latitude: float, longitude: float, address: string}
+=======
+     * @return array{latitude: float, longitude: float, address: string}
+     *
+     * @throws \RuntimeException Se l'indirizzo non viene trovato
+>>>>>>> laraxot/dev
      */
     public function geocodeAddress(string $address): array
     {
@@ -35,7 +41,11 @@ class GeocodingService
         return [];
     }
 
+<<<<<<< HEAD
     public function execute(): void
     {
     }
+=======
+    public function execute(): void {}
+>>>>>>> laraxot/dev
 }

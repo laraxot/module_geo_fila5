@@ -389,8 +389,13 @@ return [
 
 ### Guide Amministratore
 <<<<<<< HEAD
+<<<<<<< HEAD
 - [**Deployment**](deployment.md) - Guida deployment produzione
 - [**Maintenance**](maintenance.md) - Operazioni di manutenzione
+=======
+- [**Deployment**](../../roadmap/deployment.md) - Guida deployment produzione
+- [**Maintenance**](../../roadmap/maintenance.md) - Operazioni di manutenzione
+>>>>>>> laraxot/dev
 =======
 - [**Deployment**](../../roadmap/deployment.md) - Guida deployment produzione
 - [**Maintenance**](../../roadmap/maintenance.md) - Operazioni di manutenzione

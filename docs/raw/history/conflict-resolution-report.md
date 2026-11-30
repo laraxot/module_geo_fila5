@@ -3,7 +3,11 @@ title: "conflict resolution report"
 type: note
 tags: [documentation]
 created: 2026-09-26
+<<<<<<< HEAD
 updated: 2026-11-23
+=======
+updated: 2026-09-26
+>>>>>>> laraxot/dev
 qmd: "conflict resolution report"
 issues: []
 discussions: []
@@ -30,9 +34,15 @@ An AWK-based state machine strips all conflict markers while preserving the HEAD
 BEGIN { skip = 0 }
 {
 <<<<<<< HEAD
+<<<<<<< HEAD
     if (/^CONFLICT_START/) { next }
     if (/^-------$/) { skip = 1; next }
     if (/^CONFLICT_END/) { skip = 0; next }
+=======
+    if (/^<<<<<<</) { next }
+    if (/^=======$/) { skip = 1; next }
+    if (/^>>>>>>>/) { skip = 0; next }
+>>>>>>> laraxot/dev
 =======
     if (/^<<<<<<</) { next }
     if (/^=======$/) { skip = 1; next }
@@ -65,7 +75,11 @@ BEGIN { skip = 0 }
 
 - Always resolve conflicts immediately during merge/rebase — never stash on top of unresolved conflicts
 <<<<<<< HEAD
+<<<<<<< HEAD
 - Run `grep -rn "^CONFLICT_START" . --include='*.php' --include='*.json' --include='*.md'` before committing
+=======
+- Run `grep -rn "^<<<<<<<" . --include='*.php' --include='*.json' --include='*.md'` before committing
+>>>>>>> laraxot/dev
 =======
 - Run `grep -rn "^<<<<<<<" . --include='*.php' --include='*.json' --include='*.md'` before committing
 >>>>>>> laraxot/dev
