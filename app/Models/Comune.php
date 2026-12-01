@@ -109,6 +109,9 @@ class Comune extends BaseModel
     /** @var array<string, string> */
     protected array $schema = [
         'id' => 'integer',
+        // Codice ISTAT a sei cifre ("028060"): senza questo Sushi lo deduce intero e perde lo zero
+        // iniziale in 7534 comuni su 7904, quindi ogni confronto con un istat_code fallirebbe.
+        'codice' => 'string',
         'title' => 'json',
         'slug' => 'string',
         'content' => 'string',
@@ -127,6 +130,11 @@ class Comune extends BaseModel
      *
      * `geo.comuni_json_path` permette di puntare a un altro file (es. un fixture nei test,
      * così create/update/delete non riscrivono il JSON versionato del modulo).
+     *
+     * Il file di default è `comuni-istat.json` (7904 comuni con codice ISTAT, catastale,
+     * provincia, regione, CAP). Il file legacy `comuni.json` conteneva solo 4 comuni ed è
+     * mantenuto come fallback per compatibilità con gli ambienti di test che lo usano
+     * esplicitamente via config. Rif: module_quaeris_fila5#81, REQ-10 gara Viveracqua.
      */
     public function getJsonFile(): string
     {
@@ -134,7 +142,7 @@ class Comune extends BaseModel
 
         return \is_string($path) && '' !== $path
             ? $path
-            : module_path('Geo', 'resources/json/comuni.json');
+            : module_path('Geo', 'resources/json/comuni-istat.json');
     }
 
     /**

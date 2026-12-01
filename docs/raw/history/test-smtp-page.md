@@ -11,12 +11,12 @@ discussions: []
 
 # Test smtp page
 
-![test smtp page](test-smtp-page.jpg)
+> Screenshot rimossi (base_quaeris_fila5#284): mostravano il form compilato con la
+> configurazione SMTP in uso, password compresa. Non vanno rifatti.
 
 E' possibile testare una qualsiasi configurazione smtp tramite la questa pagina di test.
 
-Il sistema rileverà in automatico la configurazione di default, ma si potrà benissimo cambiarla in modo da provarne altre.
-
-![test smtp form](test-smtp-page-form.jpg)
+Il sistema rileverà in automatico la configurazione di default — tranne la password, che
+va digitata — ma si potrà benissimo cambiarla in modo da provarne altre.
 
 Inseriti le varie impostazioni, si potrà verificare il funzionamento di una determinata configurazione email.

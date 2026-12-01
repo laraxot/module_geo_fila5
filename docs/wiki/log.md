@@ -115,3 +115,9 @@ module: "Geo"
 - `coordinate-picker-lit` include `markerCardStylesText` e accetta `marker-icon-url`, `marker-color`, `marker-label` (dettaglio ticket: tipo e stato noti).
 - Pulsanti `.ctrl-btn` protetti dal reset `button` delle pagine `data-dc` (`.map-container .ctrl-btn.ctrl-btn`).
 - Concept: `concepts/picker-marker-and-controls-on-host-pages.md`; story `stories/2026-10-14-dcp-152-...story.md`.
+
+## [2026-12-01] git | puntatori LFS sostituiti con i file veri
+
+- Nove file di `docs/` (immagini, favicon, PDF del manuale) erano testo `version https://git-lfs...`, vietato dalla regola `no git lfs`.
+  Sostituiti con i file della root (`7215cbb023`): lo sha256 di ciascuno coincide con l'`oid` scritto nel puntatore.
+- Restano puntatori in `docs/assets`, `docs/source` e `docs/manuals/assets`: nella root non ci sono i file veri.
