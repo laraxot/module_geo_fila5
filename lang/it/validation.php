@@ -153,4 +153,8 @@ return [
             'label' => 'Elimina Validation',
         ],
     ],
+    'istat_code' => [
+        'format' => 'Il codice ISTAT del comune deve essere di sei cifre.',
+        'unknown' => 'Il codice ISTAT non corrisponde a nessun comune.',
+    ],
 ];

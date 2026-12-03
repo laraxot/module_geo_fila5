@@ -32,25 +32,23 @@ describe('Comune Business Logic', function () {
     });
 
     test('comune has expected fillable fields for italian municipalities', function () {
-        $comune = new Comune();
+        // Le chiavi di `comuni-istat.json`, il catalogo che il modello legge. Prima l'elenco
+        // portava sette campi che il catalogo non ha (lat, lng, superficie, ...):
+        // module_quaeris_fila5#139.
         $expectedFillable = [
             'id',
             'codice',
             'nome',
+            'zona',
             'regione',
             'provincia',
-            'sigla_provincia',
+            'sigla',
+            'codiceCatastale',
             'cap',
-            'codice_catastale',
             'popolazione',
-            'zona_altimetrica',
-            'altitudine',
-            'superficie',
-            'lat',
-            'lng',
         ];
 
-        Assert::assertSame($expectedFillable, $comune->getFillable());
+        Assert::assertSame($expectedFillable, (new Comune())->getFillable());
     });
 
     test('comune has schema definition for structured geographic data', function () {

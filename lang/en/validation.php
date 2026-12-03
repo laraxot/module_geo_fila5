@@ -120,4 +120,8 @@ return [
     ],
     'label' => 'Missing Label',
     'plural_label' => 'Missing Plural label',
+    'istat_code' => [
+        'format' => 'The municipality ISTAT code must be six digits.',
+        'unknown' => 'The ISTAT code does not match any municipality.',
+    ],
 ];

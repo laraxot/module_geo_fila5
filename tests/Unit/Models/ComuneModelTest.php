@@ -237,8 +237,11 @@ describe('Comune model JSON filters', function (): void {
             'provincia' => ['codice' => 'MI', 'nome' => 'Milano'],
             'nome' => 'Bresso',
             'cap' => ['20091'],
-            'lat' => 45.5389,
-            'lng' => 9.1900,
+            // Campi del catalogo vero (`comuni-istat.json`). Prima qui c'erano `lat` e `lng`,
+            // che il catalogo non ha (module_quaeris_fila5#139).
+            'sigla' => 'MI',
+            'codiceCatastale' => 'B162',
+            'popolazione' => 26000,
         ]);
 
         Assert::assertNotNull($comune);
@@ -247,8 +250,8 @@ describe('Comune model JSON filters', function (): void {
         Assert::assertSame('Lombardia', $comune->regione['nome'] ?? null);
         Assert::assertSame(['20091'], $comune->cap);
         Assert::assertNotNull(Comune::findByNome('Bresso'));
-        Assert::assertSame(45.5389, $comune->lat);
-        Assert::assertSame(9.1900, $comune->lng);
+        Assert::assertSame('MI', $comune->sigla);
+        Assert::assertSame('B162', $comune->codiceCatastale);
     });
 
     test('updates an existing comune', function (): void {
