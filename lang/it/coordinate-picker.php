@@ -1,0 +1,40 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'search' => 'Cerca indirizzo',
+    'search_placeholder' => 'Cerca indirizzo',
+    'close_search' => 'Chiudi ricerca',
+    'use_my_location' => 'Usa la mia posizione',
+    'locating' => 'Localizzando...',
+    'no_position' => 'Clicca sulla mappa per indicare la posizione',
+    'location_unavailable' => 'Non riesco a leggere la tua posizione da questo dispositivo. Cerca un indirizzo o tocca la mappa.',
+    'location_approximate' => 'Posizione approssimativa (circa :meters m): sposta il segnaposto sul punto esatto.',
+    'location_off' => 'Il telefono non trova la posizione: attiva la localizzazione (Android: Impostazioni › Posizione; iPhone: Impostazioni › Privacy e sicurezza › Localizzazione) e riprova. Oppure tocca la mappa.',
+    'location_timeout' => 'La posizione non arriva (succede al chiuso): riprova vicino a una finestra, oppure tocca la mappa.',
+    'location_in_app' => 'Sei nel browser interno di un\'app (Facebook, Instagram…), che spesso non legge la posizione: apri la pagina in Safari o Chrome dal menu dell\'app, oppure tocca la mappa.',
+    'location_blocked_app' => 'La posizione è bloccata per l\'app: riattivala nelle impostazioni del telefono, alla voce di questa app, e riprova. Oppure tocca la mappa.',
+    'location_blocked' => 'Posizione non permessa. Attiva la localizzazione del telefono e consentila al sito (Android: icona a sinistra dell\'indirizzo › Autorizzazioni; iPhone: Impostazioni › Privacy e sicurezza › Localizzazione, voce dei siti web di Safari), poi riprova. Oppure tocca la mappa.',
+    'latitude' => 'Latitudine',
+    'longitude' => 'Longitudine',
+    'address' => 'Indirizzo',
+    'city' => 'Città',
+    'fullscreen' => 'Schermo intero',
+    'close_fullscreen' => 'Esci da schermo intero',
+    'switch_layer' => 'Cambia livello mappa',
+    'zoom_in' => 'Aumenta zoom',
+    'zoom_out' => 'Diminuisci zoom',
+    'address_found' => 'Indirizzo trovato',
+    'location_error' => 'Impossibile ottenere la posizione',
+    'geocode_error' => 'Indirizzo non trovato',
+    'search_no_results' => 'Nessun risultato trovato',
+    'layers' => [
+        'street' => 'Stradale (OSM)',
+        'humanitarian' => 'Umanitaria (OSM HOT)',
+        'satellite' => 'Satellitare (Esri)',
+        'topographic' => 'Topografica (Esri)',
+    ],
+    'latitude_abbr' => 'Lat',
+    'longitude_abbr' => 'Lng',
+];

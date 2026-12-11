@@ -1,0 +1,40 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'search' => 'Search address',
+    'search_placeholder' => 'Search address',
+    'close_search' => 'Close search',
+    'use_my_location' => 'Use my location',
+    'locating' => 'Locating...',
+    'no_position' => 'Click on the map to set the position',
+    'location_unavailable' => 'I can\'t read your location from this device. Search for an address or tap the map.',
+    'location_approximate' => 'Approximate location (about :meters m): move the pin to the exact spot.',
+    'location_off' => 'Your phone can\'t find its location: turn location on (Android: Settings › Location; iPhone: Settings › Privacy & Security › Location Services) and try again. Or tap the map.',
+    'location_timeout' => 'Your location isn\'t arriving (this happens indoors): try again near a window, or tap the map.',
+    'location_in_app' => 'You\'re in an app\'s built-in browser (Facebook, Instagram…), which often can\'t read your location: open the page in Safari or Chrome from the app menu, or tap the map.',
+    'location_blocked_app' => 'Location is blocked for the app: turn it back on in your phone settings for this app and try again. Or tap the map.',
+    'location_blocked' => 'Location isn\'t allowed. Turn on your phone\'s location and allow it for this site (Android: the icon left of the address › Permissions; iPhone: Settings › Privacy & Security › Location Services, Safari Websites), then try again. Or tap the map.',
+    'latitude' => 'Latitude',
+    'longitude' => 'Longitude',
+    'address' => 'Address',
+    'city' => 'City',
+    'fullscreen' => 'Fullscreen',
+    'close_fullscreen' => 'Exit fullscreen',
+    'switch_layer' => 'Switch map layer',
+    'zoom_in' => 'Zoom in',
+    'zoom_out' => 'Zoom out',
+    'address_found' => 'Address found',
+    'location_error' => 'Unable to get your location',
+    'geocode_error' => 'Address not found',
+    'search_no_results' => 'No results found',
+    'layers' => [
+        'street' => 'Street (OSM)',
+        'humanitarian' => 'Humanitarian (OSM HOT)',
+        'satellite' => 'Satellite (Esri)',
+        'topographic' => 'Topographic (Esri)',
+    ],
+    'latitude_abbr' => 'Lat',
+    'longitude_abbr' => 'Lng',
+];

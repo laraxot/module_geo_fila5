@@ -1,0 +1,38 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'sections' => [
+        'description' => [
+            'description' => 'Punkte, Zonen und Kategorien des geografischen Datensatzes, mit Clustern und Heatmap.',
+        ],
+        'title' => [
+            'title' => 'Ortskarte',
+        ],
+    ],
+    'stats' => [
+        'features' => [
+            'label' => 'Features',
+        ],
+        'points' => [
+            'label' => 'Punkte',
+        ],
+        'zones' => [
+            'label' => 'Zonen',
+        ],
+        'categories' => [
+            'label' => 'Kategorien',
+        ],
+    ],
+    'popup' => [
+        'address' => 'Adresse',
+        'open_on' => 'Dieser Ort auf',
+        'opening_hours' => 'Öffnungszeiten',
+        'more_data' => 'Weitere Daten',
+        'unknown' => 'Nicht angegeben',
+        'probably_open' => 'Wahrscheinlich gerade geöffnet',
+        'probably_closed' => 'Wahrscheinlich gerade geschlossen',
+        'place' => 'Ort',
+    ],
+];

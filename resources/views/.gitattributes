@@ -1,0 +1,3 @@
+# Canon: docs/rules/ — Git LFS VIETATO, binari = blob git normali.
+# `binary !filter` azzera eventuali filtri LFS ereditati. Mai filter=lfs.
+*.psd binary !filter
