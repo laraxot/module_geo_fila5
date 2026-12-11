@@ -65,8 +65,8 @@ Passi per l'integrazione centrale:
 
 L'Action creata in wave successiva si chiamava `ResolveComuneFromCapAction`: rinominata
 **`GetComuneByCapAction`** (`Modules/Geo/app/Actions/GetComuneByCapAction.php`) — lookup
-deterministico per chiave CAP, prototipo `GetCoordinatesByAddressAction`; `Resolve*` resta
-per risoluzioni da contesto/config/fallback. Razionale e audit degli altri `Resolve*Action`:
+deterministico per chiave CAP, prototipo `GetCoordinatesByAddressAction`; `Resolve*` e'
+vietato per ogni Action (ADR Xot 0016), non solo per i lookup. Razionale e correzione:
 `docs/adr/0008-get-by-vs-resolve-naming.md`. Rinomina pura: file untracked, nessun caller.
 Resta decision-needed su fonte (Locality vs geonames_cap) e politica di ambiguità:
 `execute()` restituisce la lista candidati, `uniqueIstatCode()` il codice solo se univoco.

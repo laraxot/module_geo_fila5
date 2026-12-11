@@ -6,7 +6,7 @@ namespace Modules\Geo\Adapters;
 
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Log;
-use Modules\Tenant\Actions\Config\ResolveTenantConfigValueAction;
+use Modules\Tenant\Actions\Config\GetTenantConfigValueAction;
 
 /**
  * Adapter per l'API HERE Routing (durata e lunghezza percorso).
@@ -20,7 +20,7 @@ class HereClient
      */
     public function getDurationAndLength(float $lat1, float $lon1, float $lat2, float $lon2): ?array
     {
-        $api_key = app(ResolveTenantConfigValueAction::class)->execute('services.here.api_key');
+        $api_key = app(GetTenantConfigValueAction::class)->execute('services.here.api_key');
 
         $data = [
             'transportMode' => 'car',

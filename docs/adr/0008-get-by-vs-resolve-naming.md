@@ -32,14 +32,13 @@ derivazioni da request/auth), mai per `WHERE campo = chiave`.
 Scelta: **`GetComuneByCapAction`** (`Modules\Geo\app\Actions\GetComuneByCapAction`), perché è un lookup per chiave scalare, prototipo `GetCoordinatesByAddressAction`.
 
 Criterio generale: lookup deterministico per chiave → `Get{Entita}By{Chiave}Action`;
-risoluzione con fallback/contesto/config → `Resolve*Action`; estrazione/parse da input →
+ogni altra lettura o derivazione (fallback, contesto, config) → `Get*Action`, mai `Resolve*` (ADR Xot 0016); estrazione/parse da input →
 `Get*From*Action` solo se il valore è derivato, non interrogato.
 
 Audit degli altri 21 `Resolve*Action` (AI, Cms, Lang, Media, Tenant, Activity, UI, Quaeris):
-nessuno è un lookup `WHERE campo = chiave` — selezioni provider, fallback locale, valori
-config con default, path, meta da request, chiavi derivate da auth. Nessun rename: il
-criterio si applica alle Action nuove e ai rinomina senza caller, non impone churn su
-classi committate con binding attivi.
+nessuno è un lookup `WHERE campo = chiave`. Questa versione dell'ADR ne concludeva «nessun
+rename» e teneva `Resolve*` per le risoluzioni da contesto: **superato**, vedi
+«Correzione 2026-12-11» in fondo.
 
 ## Conseguenze
 
@@ -51,3 +50,16 @@ classi committate con binding attivi.
 - `rg ResolveComuneFromCap` in `app/` e `tests/` → 0 occorrenze (solo menzioni storiche in questo ADR e nella story #144).
 - `php -l app/Actions/GetComuneByCapAction.php` OK; PHPStan sul file senza errori.
 - Corpo dell'Action invariato: rinomina pura (file untracked, nessun caller/test da aggiornare).
+
+## Correzione 2026-12-11 (issue #320)
+
+Il criterio sopra ammetteva `Resolve*Action` per le risoluzioni da contesto. Non e' consentito:
+l'[ADR Xot 0016](../../../Xot/docs/adr/0016-action-names-get-not-resolve.md) (2026-11-25) vieta
+`Resolve*` per **ogni** Action e `Resolves*` per trait e concern, e prevale su questo ADR in tutto il
+monorepo. La decisione qui presa (`GetComuneByCapAction`) resta valida; il criterio generale e' quello
+dell'ADR Xot 0016, piu' `Get{Entita}By{Chiave}Action` per i lookup per chiave scalare.
+
+Le classi `Resolve*Action` che qui si lasciavano in pace non erano "usate per risoluzioni da contesto":
+erano rimaste su `dev` perche' il commit `fcacb90d63` (2026-11-30) le aveva **copiate** in `Get*` invece
+di spostarle. Il 2026-12-11 le 25 classi ancora presenti (8 con il gemello `Get*` duplicato) sono state
+spostate o tolte, e il test guardia di Xot e' stato esteso a trait e concern.

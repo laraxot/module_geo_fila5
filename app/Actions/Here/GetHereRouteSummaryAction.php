@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Modules\Geo\Actions\Here;
 
 use Illuminate\Support\Facades\Http;
-use Modules\Tenant\Actions\Config\ResolveTenantConfigValueAction;
+use Modules\Tenant\Actions\Config\GetTenantConfigValueAction;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
@@ -29,7 +29,7 @@ final class GetHereRouteSummaryAction
      */
     public function execute(float $lat1, float $lon1, float $lat2, float $lon2): ?array
     {
-        $apiKey = app(ResolveTenantConfigValueAction::class)->execute('services.here.api_key');
+        $apiKey = app(GetTenantConfigValueAction::class)->execute('services.here.api_key');
 
         $data = [
             'transportMode' => 'car',
