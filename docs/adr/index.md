@@ -17,5 +17,7 @@ Indice operativo della cartella owner-local. Il formato e la governance condivis
 - [0004-no-service-geo-integrations.md](0004-no-service-geo-integrations.md)
 - [0005-route-cache-includes-proxy.md](0005-route-cache-includes-proxy.md)
 - [0006-mobile-geolocation-strategy.md](0006-mobile-geolocation-strategy.md)
+- [0007-validita-temporale-catalogo-geografico.md](0007-validita-temporale-catalogo-geografico.md)
+- [0008-get-by-vs-resolve-naming.md](0008-get-by-vs-resolve-naming.md)
 
 Stub superseded (punta al canonico): [geo-uses-proxy-for-osm.md](geo-uses-proxy-for-osm.md) → `0003-osm-proxy-tile-nominatim.md`.

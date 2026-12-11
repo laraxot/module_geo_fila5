@@ -17,7 +17,7 @@ use Sushi\Sushi;
  * @property int|null $region_id
  * @property int|null $province_id
  * @property string|null $name
- * @property int $id
+ * @property int $id codice ISTAT del comune (campo `codice` del JSON in getRows()); nessun livello ATO e' dichiarato qui (#142)
  * @property array<array-key, mixed>|null $postal_code
  * @property ProfileContract|null $creator
  * @property ProfileContract|null $updater
