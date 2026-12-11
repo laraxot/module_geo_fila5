@@ -81,15 +81,10 @@ describe('LocationData (canonica, #146)', function () {
     });
 
     test('properties are readonly', function () {
-        $data = new LocationData(latitude: 41.9028, longitude: 12.4964);
+        // L'assegnazione da fuori e' vietata a compile-time (protected set):
+        // si verifica il vincolo readonly via reflection, senza forzare un Error.
+        $property = new \ReflectionProperty(LocationData::class, 'latitude');
 
-        $threw = false;
-        try {
-            $data->latitude = 0.0;
-        } catch (\Error) {
-            $threw = true;
-        }
-
-        Assert::assertTrue($threw);
+        Assert::assertTrue($property->isReadOnly());
     });
 });
