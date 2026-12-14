@@ -22,7 +22,7 @@
             role="region"
             aria-label="{{ __('geo::coordinates.address_form.map.aria_label') }}"
             tabindex="0"
-            style="height: 300px; width: 100%; border-radius: 0.5rem;"
+            style="height: 300px; width: 100%; border-radius: 0.5rem; isolation: isolate;"
         ></div>
         <div class="mt-3 flex flex-wrap gap-2">
             <a class="fi-btn fi-btn-color-primary fi-btn-size-sm" href="{{ $googleMapsUrl }}" target="_blank" rel="noopener noreferrer">

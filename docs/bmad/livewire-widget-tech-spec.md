@@ -11,7 +11,7 @@ module: Geo
 related:
   - ./livewire-inventory.md
   - ./livewire-widget-prd.md
-  - ../stories/12.1.retire-geo-test-livewire.story.md
+  - ../stories/0006-retire-geo-test-livewire.story.md
 ---
 
 # Tech spec Geo

@@ -6,7 +6,7 @@ namespace Modules\Geo\Models;
 
 use Filament\Schemas\Components\Utilities\Get;
 use Illuminate\Database\Eloquent\Builder;
-use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Database\Eloquent\Collection as EloquentCollection;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Support\Facades\File;
 use Modules\Geo\Actions\GeoData\GetItalianMunicipalitiesPathAction;
@@ -20,7 +20,7 @@ use Sushi\Sushi;
  * @property int $id
  * @property string|null $name
  * @property ProfileContract|null $creator
- * @property Collection<int, Province> $provinces
+ * @property EloquentCollection<int, Province> $provinces
  * @property int|null $provinces_count
  * @property ProfileContract|null $updater
  *

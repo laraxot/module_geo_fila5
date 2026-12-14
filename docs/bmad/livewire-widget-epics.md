@@ -9,7 +9,7 @@ title: "Epics — Geo Livewire"
 type: epics
 module: Geo
 related:
-  - ../stories/12.1.retire-geo-test-livewire.story.md
+  - ../stories/0006-retire-geo-test-livewire.story.md
   - ./livewire-inventory.md
 ---
 

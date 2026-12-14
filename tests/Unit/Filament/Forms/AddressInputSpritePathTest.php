@@ -14,7 +14,7 @@ uses(TestCase::class);
 /*
  * AddressInput::getSpritePath() segue il tema pubblicato del tenant (xra.pub_theme).
  *
- * @see Modules/Xot/docs/stories/phpstan-modules-zero-remediation.story.md
+ * @see Modules/Xot/docs/stories/0193-phpstan-modules-zero-remediation.story.md
  */
 
 test('AddressInput sprite path follows the tenant theme from xra.pub_theme', function (): void {

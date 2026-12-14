@@ -10,7 +10,7 @@ status: accepted
 issues:
   - "https://github.com/laraxot/theme_sixteen_fila5/issues/106"
 related:
-  - ../../../Gdpr/docs/stories/dcp-454-terze-parti-prima-del-consenso-gravatar-e-openstreetmap.story.md
+  - ../../../Gdpr/docs/stories/0019-dcp-454-terze-parti-prima-del-consenso-gravatar-e-openstreetmap.story.md
   - ../../app/Actions/Osm/FetchOsmTileAction.php
   - ../../app/Actions/Osm/QueryNominatimAction.php
   - ../contracts/fetch-osm-tile-action.md

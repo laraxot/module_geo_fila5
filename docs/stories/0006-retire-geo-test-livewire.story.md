@@ -33,7 +33,7 @@ Ritiro del componente Livewire HTTP `Test`: residuo di sviluppo, vista disalline
 | [#89](https://github.com/laraxot/module_geo_fila5/discussions/89) | discussion |
 
 ```bash
-gh -R laraxot/module_geo_fila5 issue create --title "12.1 Ritiro Http/Livewire Test" --body "Canon: laravel/Modules/Geo/docs/stories/12.1.retire-geo-test-livewire.story.md"
+gh -R laraxot/module_geo_fila5 issue create --title "12.1 Ritiro Http/Livewire Test" --body "Canon: laravel/Modules/Geo/docs/stories/0006-retire-geo-test-livewire.story.md"
 ```
 
 ## Acceptance Criteria
@@ -68,7 +68,7 @@ php-backend-agent (Cursor Grok 4.6)
 - `laravel/Modules/Geo/docs/bmad/livewire-inventory.md` (updated)
 - `laravel/Modules/Geo/docs/bmad/livewire-widget-epics.md` (updated)
 - `laravel/Modules/Geo/docs/bmad/livewire-widget-tech-spec.md` (updated)
-- `laravel/Modules/Geo/docs/stories/12.1.retire-geo-test-livewire.story.md` (updated)
+- `laravel/Modules/Geo/docs/stories/0006-retire-geo-test-livewire.story.md` (updated)
 
 ### Residui
 

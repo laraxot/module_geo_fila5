@@ -78,7 +78,7 @@ trait GeoTrait
      * @param  Builder<static>  $query
      * @return Builder<static>
      */
-    public function scopeWithDistance(Builder $query, float $lat, float $lng): Builder
+    public function scopeWithDistance(Builder $query, float $lat, float $lng, bool $applyOrder = true): Builder
     {
         if (! is_finite($lat) || ! is_finite($lng) || abs($lat) > 90 || abs($lng) > 180) {
             return $query;
@@ -92,13 +92,14 @@ trait GeoTrait
         $bindings = [$lat, $lng, $lat];
         $prefix = empty($query->getQuery()->columns) ? '*, ' : '';
 
-        return $query
-            ->selectRaw($prefix.$expression, $bindings)
-            // Senza coords `distance` e' NULL: in MySQL gli NULL vengono
-            // prima in ASC → i record senza coordinate_DOMINANO la lista.
-            // `distance IS NULL` ordina 0/1: prima i calcolati, poi gli altri.
-            ->orderByRaw('distance IS NULL')
-            ->orderBy('distance');
+        $query->selectRaw($prefix.$expression, $bindings);
+
+        if ($applyOrder) {
+            // Senza coords `distance` è NULL: MySQL li mette prima in ASC.
+            $query->orderByRaw('CASE WHEN distance IS NULL THEN 1 ELSE 0 END')->orderBy('distance');
+        }
+
+        return $query;
     }
 
     /**

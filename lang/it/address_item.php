@@ -203,4 +203,10 @@ return [
             'label' => 'Elimina Address Item',
         ],
     ],
+    'sections' => [
+        'empty' => [
+            'label' => '',
+            'heading' => '',
+        ],
+    ],
 ];

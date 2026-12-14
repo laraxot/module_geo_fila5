@@ -8,7 +8,7 @@ owner: module:Geo
 scope: module:Geo
 tags: [geo, pest, ci, test, google-maps, sushi, comune, address, filament]
 related:
-  - Modules/Geo/docs/stories/12.1.retire-geo-test-livewire.story.md
+  - Modules/Geo/docs/stories/0006-retire-geo-test-livewire.story.md
 qmd: "geo pest suite verde ci failure google maps travel time comune sushi addressable mapbox livewire test retired"
 ---
 

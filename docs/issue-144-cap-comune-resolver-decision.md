@@ -3,7 +3,7 @@ title: "Issue #144 — Decisione: resolver CAP/indirizzo → Comune"
 issue: https://github.com/laraxot/module_quaeris_fila5/issues/144
 status: decision-needed
 owner: Geo
-related_story: docs/stories/issue-144-cap-comune-resolver.story.md
+related_story: docs/stories/0041-issue-144-cap-comune-resolver.story.md
 ---
 
 # Issue #144 — Decisione: resolver CAP/indirizzo → Comune

@@ -72,7 +72,7 @@ class GeoServiceProvider extends XotBaseServiceProvider
      *
      * Il nome del tema e' ripulito dai caratteri fuori da [A-Za-z0-9_-] prima di entrare nel percorso.
      *
-     * @see Modules/Xot/docs/stories/phpstan-modules-zero-remediation.story.md perche' config()->string() e Str::replaceMatches()
+     * @see Modules/Xot/docs/stories/0193-phpstan-modules-zero-remediation.story.md perche' config()->string() e Str::replaceMatches()
      */
     protected function getActiveThemeAppBundleUrl(): ?string
     {

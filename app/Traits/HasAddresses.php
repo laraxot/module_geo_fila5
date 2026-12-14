@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Modules\Geo\Traits;
 
-use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Database\Eloquent\Collection as EloquentCollection;
 use Illuminate\Database\Eloquent\Relations\MorphMany;
 use Illuminate\Database\Eloquent\Relations\MorphOne;
 use Modules\Geo\Enums\AddressTypeEnum;
@@ -95,8 +95,8 @@ trait HasAddresses
         return $address;
     }
 
-    /** @return Collection<int, Address> */
-    public function getAddressesByType(AddressTypeEnum|string $type): Collection
+    /** @return EloquentCollection<int, Address> */
+    public function getAddressesByType(AddressTypeEnum|string $type): EloquentCollection
     {
         $typeValue = $type instanceof AddressTypeEnum ? $type->value : $type;
 

@@ -7,7 +7,7 @@ created: 2026-10-06
 updated: 2026-10-06
 tags: [phpstan, geo, constants, bmad]
 related:
-  - ./phpstan-cleanup-geo.story.md
+  - ./0025-phpstan-cleanup-geo.story.md
 date_originale_nome_file: 2026-10-06
 ---
 

@@ -15,7 +15,7 @@ related:
   - ./livewire-widget-prd.md
   - ./livewire-widget-architecture.md
   - ./livewire-widget-epics.md
-  - ../stories/12.1.retire-geo-test-livewire.story.md
+  - ../stories/0006-retire-geo-test-livewire.story.md
   - ../../../Cms/docs/bmad/livewire-inventory.md
 ---
 
@@ -113,7 +113,7 @@ Nessuna conversione a widget. Unica azione reale: ritiro di `Test` (story 12.1, 
 - [livewire-widget-project-context.md](./livewire-widget-project-context.md)
 - [livewire-widget-tech-spec.md](./livewire-widget-tech-spec.md)
 - [livewire-widget-ux.md](./livewire-widget-ux.md)
-- Story: [12.1.retire-geo-test-livewire](../stories/12.1.retire-geo-test-livewire.story.md)
+- Story: [12.1.retire-geo-test-livewire](../stories/0006-retire-geo-test-livewire.story.md)
 
 ## Successo
 

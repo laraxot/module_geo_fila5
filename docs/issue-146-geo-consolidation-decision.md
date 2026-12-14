@@ -3,7 +3,7 @@ title: "Issue #146 — Decisione: consolidamento gerarchie Geo e LocationDTO uni
 issue: https://github.com/laraxot/module_quaeris_fila5/issues/146
 status: decision-needed
 owner: Geo
-related_story: docs/stories/issue-146-geo-consolidation.story.md
+related_story: docs/stories/0043-issue-146-geo-consolidation.story.md
 ---
 
 # Issue #146 — Decisione: consolidamento gerarchie Geo e LocationDTO unico
