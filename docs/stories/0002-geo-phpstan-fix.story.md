@@ -18,9 +18,9 @@ tags: [phpstan, geo, method.staticCall, filament, schemas, enum]
 # Geo — PHPStan static call fix
 
 Riferimenti correlati (story precedenti sullo stesso modulo, non cancellate, questa
-le aggiorna): `Modules/Geo/docs/stories/phpstan-Geo-fix.md`,
-`Modules/Geo/docs/stories/phpstan-batch.story.md`,
-`Modules/Geo/docs/stories/phpstan-fix-1788762467.story.md` (stub vuoti, mai
+le aggiorna): `Modules/Geo/docs/stories/0001-phpstan-geo-fix.md`,
+`Modules/Geo/docs/stories/0015-phpstan-batch.story.md`,
+`Modules/Geo/docs/stories/0016-phpstan-fix-1788762467.story.md` (stub vuoti, mai
 completati da chi li ha creati).
 
 ## Contesto
@@ -87,7 +87,7 @@ tema di lavoro parallelo di altri agenti.
 - `app/Filament/Forms/Components/AddressesField.php` (1 riga)
 - `phpunit.xml` (bootstrap path)
 - `docs/coverage.md` (aggiornato prima/dopo)
-- `docs/stories/01.Geo-phpstan-fix.story.md` (questo file)
+- `docs/stories/0002-geo-phpstan-fix.story.md` (questo file)
 - `bashscripts/ai/wiki/memories/geo-addressform-schema-reuse-static-call-bug.md` (nuova nota)
 
 Non toccati (WIP di un altro agente, non miei da validare/committare):

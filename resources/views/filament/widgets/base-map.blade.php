@@ -10,7 +10,6 @@ declare(strict_types=1);
  * @var string $map_height
  * @var array{aria_label: string, fullscreen: string, fullscreen_exit: string, locate: string, layer_satellite: string, footer: string} $map_strings
  */
-
 $mapId = 'geo-map-'.\Illuminate\Support\Str::random(8);
 ?>
 
@@ -66,6 +65,8 @@ $mapId = 'geo-map-'.\Illuminate\Support\Str::random(8);
         }
         .base-map-stage {
             position: relative;
+            /* I pane di Leaflet (z-index 400–1000) restano qui dentro: i modali di Filament (40) passano sopra. */
+            isolation: isolate;
         }
         .base-map-stage.is-fullscreen-fallback {
             position: fixed;
@@ -84,26 +85,40 @@ $mapId = 'geo-map-'.\Illuminate\Support\Str::random(8);
             border-radius: 0;
         }
         /*
-         * Controlli come L.Control dentro .leaflet-bar: Leaflet li impila
-         * verticalmente nella corner senza overlap (zoom, fullscreen, ...).
+         * Fullscreen come controllo Leaflet (.leaflet-bar) nella corner:
+         * Leaflet lo impila senza sovrapporre zoom/layers. Nessun fixed.
          */
-        .base-map-fs-btn {
+        .base-map-fs-btn,
+        .leaflet-bar a.base-map-fs-btn {
             display: flex;
             align-items: center;
             justify-content: center;
             width: 30px;
             height: 30px;
+            line-height: 30px;
             color: #374151;
+            background: #fff;
             text-decoration: none;
+            cursor: pointer;
+            position: relative;
+        }
+        .base-map-fs-btn:hover,
+        .leaflet-bar a.base-map-fs-btn:hover {
+            background: #f3f4f6;
+            color: #111827;
+        }
+        .base-map-fs-btn.is-fullscreen,
+        .leaflet-bar a.base-map-fs-btn.is-fullscreen {
+            color: #1d4ed8;
+            background: #eff6ff;
         }
         .base-map-fs-btn svg {
             width: 16px;
             height: 16px;
+            pointer-events: none;
         }
-        .base-map-fs-btn.is-fullscreen {
-            color: #1d4ed8;
-        }
-        .base-map-fs-btn:focus-visible {
+        .base-map-fs-btn:focus-visible,
+        .leaflet-bar a.base-map-fs-btn:focus-visible {
             outline: 2px solid #2563eb;
             outline-offset: -2px;
         }
@@ -132,6 +147,7 @@ $mapId = 'geo-map-'.\Illuminate\Support\Str::random(8);
             tabindex="0"
             style="height: {{ $map_height }}; width: 100%; border-radius: 0.5rem;"
         ></div>
+
     </div>
     <div class="text-xs text-gray-500 mt-2">
         {{ $map_strings['footer'] }}

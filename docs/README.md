@@ -13,7 +13,7 @@ updated: 2026-11-19
 
 ## Navigazione
 
-- [Story BMAD](./stories/index.md) - cronologia e backlog delle story del modulo; audit qualita' in [stories/audit-qualita.story.md](./stories/audit-qualita.story.md)
+- [Story BMAD](./stories/index.md) - cronologia e backlog delle story del modulo; audit qualita' in [stories/0038-audit-qualita.story.md](./stories/0038-audit-qualita.story.md)
 - [Wiki del modulo](./wiki/index.md) - concept, regole e troubleshooting ([log](./wiki/log.md))
 - [Coordinate picker](./wiki/coordinate-picker.md) - componente Lit/Leaflet, build Vite in `public/` servita da `public_html/assets/geo`
 - [Ricostruzione mappa Leaflet/Lit](./wiki/concepts/geo-map-lit-reconstruction-guide.md)

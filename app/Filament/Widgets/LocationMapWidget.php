@@ -6,7 +6,7 @@ namespace Modules\Geo\Filament\Widgets;
 
 use Illuminate\Contracts\Support\Htmlable;
 use Illuminate\Contracts\View\View;
-use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Database\Eloquent\Collection as EloquentCollection;
 use Illuminate\Support\Facades\Config;
 use Illuminate\Support\Facades\View as ViewFacade;
 use Modules\Geo\Models\Place;
@@ -37,13 +37,13 @@ class LocationMapWidget extends XotBaseWidget
     /**
      * Restituisce i luoghi da visualizzare sulla mappa.
      *
-     * @return Collection<int, Place>
+     * @return EloquentCollection<int, Place>
      */
-    /** @return Collection<int, Place> */
+    /** @return EloquentCollection<int, Place> */
     /**
-     * @return Collection<int, Place>
+     * @return EloquentCollection<int, Place>
      */
-    public function getPlaces(): Collection
+    public function getPlaces(): EloquentCollection
     {
         /* @var Collection<int, Place> */
         return Place::with(['placeType'])->get();

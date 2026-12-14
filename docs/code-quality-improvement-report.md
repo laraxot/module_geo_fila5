@@ -12,7 +12,7 @@ issues:
 discussions:
   - "https://github.com/laraxot/base_techplanner_fila5/discussions/47"
 related:
-  - "../../../../docs/stories/STORY-001-code-quality-moduli-temi.md"
+  - "../../../../docs/stories/0003-code-quality-moduli-temi.md"
 ---
 
 # Code Quality Improvement Report — Geo

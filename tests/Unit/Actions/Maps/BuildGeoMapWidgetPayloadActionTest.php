@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Database\Eloquent\Collection as EloquentCollection;
 use Modules\Geo\Actions\Maps\BuildGeoMapWidgetPayloadAction;
 use Modules\Geo\Models\Place;
 use Modules\Geo\Models\PlaceType;
@@ -24,23 +24,23 @@ test('build geo map widget payload action returns widget data contract', functio
     $place->setRelation('placeType', $placeType);
     $place->formatted_address = 'Via Roma 1, Milano';
 
-    $action = new class(new Collection([$place])) extends BuildGeoMapWidgetPayloadAction
+    $action = new class(new EloquentCollection([$place])) extends BuildGeoMapWidgetPayloadAction
     {
-        /** @var Collection<int, Place> */
-        private readonly Collection $places;
+        /** @var EloquentCollection<int, Place> */
+        private readonly EloquentCollection $places;
 
         /**
-         * @param  Collection<int, Place>  $places
+         * @param  EloquentCollection<int, Place>  $places
          */
-        public function __construct(Collection $places)
+        public function __construct(EloquentCollection $places)
         {
             $this->places = $places;
         }
 
         /**
-         * @return Collection<int, Place>
+         * @return EloquentCollection<int, Place>
          */
-        protected function getPlaces(): Collection
+        protected function getPlaces(): EloquentCollection
         {
             return $this->places;
         }

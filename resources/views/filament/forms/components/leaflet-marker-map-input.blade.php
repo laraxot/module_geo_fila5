@@ -32,6 +32,7 @@ $initLng = is_array($state) ? ($state['longitude'] ?? null) : null;
             }
         }"
         class="leaflet-marker-map-input-wrapper"
+        style="isolation: isolate;"
         @map-coords-changed.stop="handleMapCoordsChanged($event)"
     >
         <leaflet-marker-map-input-lit

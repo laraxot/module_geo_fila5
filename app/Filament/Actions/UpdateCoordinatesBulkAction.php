@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Modules\Geo\Filament\Actions;
 
 use Filament\Notifications\Notification;
-use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Database\Eloquent\Collection as EloquentCollection;
 use Illuminate\Database\Eloquent\Model;
 use Modules\Geo\Actions\UpdateCoordinatesFromAddressAction;
 use Modules\Xot\Actions\Cast\SafeStringCastAction;
@@ -44,8 +44,8 @@ class UpdateCoordinatesBulkAction extends XotBaseBulkAction
         $this->label(__('geo::actions.update_coordinates.bulk.label'))
             ->icon('heroicon-o-map-pin')
             ->deselectRecordsAfterCompletion()
-            ->action(function (Collection $records): void {
-                /** @var Collection<int, Model> $records */
+            ->action(function (EloquentCollection $records): void {
+                /** @var EloquentCollection<int, Model> $records */
                 $this->processRecords($records);
             });
     }
@@ -119,9 +119,9 @@ class UpdateCoordinatesBulkAction extends XotBaseBulkAction
     /**
      * Elabora i record selezionati aggiornando le coordinate.
      *
-     * @param  Collection<int, Model>  $records
+     * @param  EloquentCollection<int, Model>  $records
      */
-    private function processRecords(Collection $records): void
+    private function processRecords(EloquentCollection $records): void
     {
         /** @var \Illuminate\Support\Collection<int, string> $errors */
         $errors = collect();

@@ -54,7 +54,7 @@ class AddressInput extends XotBaseField
      * produrre un URL senza tema.
      *
      * @see Modules/Geo/docs/components/index.md componente AddressInput
-     * @see Modules/Xot/docs/stories/phpstan-modules-zero-remediation.story.md perche' config()->string()
+     * @see Modules/Xot/docs/stories/0193-phpstan-modules-zero-remediation.story.md perche' config()->string()
      */
     public function getSpritePath(): string
     {

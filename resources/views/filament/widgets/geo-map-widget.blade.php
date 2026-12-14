@@ -27,6 +27,7 @@ $widgetId = 'geo-map-widget-'.spl_object_id($this);
             <geo-map-widget
                 id="{{ $widgetId }}"
                 class="block"
+                style="isolation: isolate;"
                 data-config='@json($this->getMapConfig())'
                 data-dataset='@json($this->getDataset())'
             ></geo-map-widget>

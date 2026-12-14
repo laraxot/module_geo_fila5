@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Modules\Geo\Models\Traits;
 
 use Illuminate\Database\Eloquent\Builder;
-use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Database\Eloquent\Collection as EloquentCollection;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\MorphMany;
 use Illuminate\Database\Eloquent\Relations\MorphOne;
@@ -24,7 +24,7 @@ use function Safe\preg_replace;
  *
  * @template TModel of \Illuminate\Database\Eloquent\Model
  *
- * @property Collection<int, Address> $addresses
+ * @property EloquentCollection<int, Address> $addresses
  * @property string|null $route
  * @property string|null $street_number
  * @property string|null $postal_code
@@ -207,9 +207,9 @@ trait HasAddress
     /**
      * Ottiene gli indirizzi di un determinato tipo.
      *
-     * @return Collection<int, Address>
+     * @return EloquentCollection<int, Address>
      */
-    public function getAddressesByType(string $type): Collection
+    public function getAddressesByType(string $type): EloquentCollection
     {
         return $this->addresses()->where('type', $type)->get();
     }

@@ -5,7 +5,7 @@ declare(strict_types=1);
 namespace Modules\Geo\Filament\Widgets;
 
 use Illuminate\Contracts\View\View;
-use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Database\Eloquent\Collection as EloquentCollection;
 use Modules\Geo\Models\Place;
 use Modules\Xot\Filament\Widgets\XotBaseWidget;
 
@@ -30,7 +30,7 @@ class OSMMapWidget extends XotBaseWidget
      */
     public function getMarkers(): array
     {
-        /** @var Collection<int, Place> $places */
+        /** @var EloquentCollection<int, Place> $places */
         $places = Place::with(['address', 'placeType'])->get();
 
         return $places
@@ -69,7 +69,7 @@ class OSMMapWidget extends XotBaseWidget
      */
     protected function getData(): array
     {
-        /** @var Collection<int, Place> $places */
+        /** @var EloquentCollection<int, Place> $places */
         $places = Place::with(['address', 'placeType'])->get();
 
         return [
@@ -80,10 +80,10 @@ class OSMMapWidget extends XotBaseWidget
     }
 
     /**
-     * @param  Collection<int, Place>  $places
+     * @param  EloquentCollection<int, Place>  $places
      * @return array{lat: float, lng: float}
      */
-    protected function getMapCenter(Collection $places): array
+    protected function getMapCenter(EloquentCollection $places): array
     {
         if ($places->isEmpty()) {
             return ['lat' => 41.9028, 'lng' => 12.4964]; // Rome, Italy
@@ -99,9 +99,9 @@ class OSMMapWidget extends XotBaseWidget
     }
 
     /**
-     * @param  Collection<int, Place>  $places
+     * @param  EloquentCollection<int, Place>  $places
      */
-    protected function getMapZoom(Collection $places): int
+    protected function getMapZoom(EloquentCollection $places): int
     {
         if ($places->count() <= 1) {
             return 13;
