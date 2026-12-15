@@ -1,6 +1,6 @@
 ---
 title: "Geo: perimetri validi a una data di riferimento, comuni non assegnati visibili, versione del catalogo dei comuni"
-status: review
+status: decision-needed
 date: 2026-12-11
 module: Geo
 epic: gara-viveracqua-territorio
@@ -93,8 +93,8 @@ non ha un test con database).
 
 ## Acceptance Criteria
 
-- [x] `valid_from` e `valid_to` sui livelli e sul pivot comune -> livello (story 051, migrazioni non eseguite)
-- [x] Una Action che da il perimetro valido a una data di riferimento; la usa l'aggregazione territoriale (#141)
+- [ ] `valid_from` e `valid_to` sui livelli e sul pivot comune -> livello (schema da approvare in #70/#142)
+- [ ] Una Action DB che restituisce il perimetro valido a una data di riferimento; l'aggregazione (#141) la usa ma i modelli richiesti non sono presenti
 - [x] Versione del catalogo dichiarata nel file (`.meta.json`, impronta calcolata) e citata nell'export
       territoriale; NON citata negli export esistenti
 - [x] Test di non regressione sul perimetro: stessa data, stesso risultato prima e dopo aver chiuso una riga e
@@ -103,5 +103,26 @@ non ha un test con database).
 
 ## Esito
 
-Il perimetro e' riproducibile alla data; il catalogo no. Parte chiudibile solo quando esistono perimetri reali
-e una fonte (data e origine) per il catalogo: la issue resta aperta.
+La regola pura di validita' e' definita; il resolver DB e il catalogo storico non sono completati. La story resta
+in attesa dell'approvazione dello schema e della disponibilita' dei modelli territoriali.
+
+## Addendum verifica 2026-12-15
+
+Sul branch `dev` (`635550b512`) la nuova Action e il comando sono presenti, ma `ResolvePerimeterAtDateAction`
+usa `Modules\Geo\Models\TerritorialLevel` e `TerritorialLevelMember`, che non sono definiti nel tree.
+Anche `ValidityPeriod` mancava; la classe di supporto e' stata aggiunta nel worktree con date `Y-m-d` valide,
+intervalli inclusivi e `valid_to` nullo come estremo aperto.
+
+PHPStan sui tre file (Action, comando, helper) non passa ancora: restano 24 errori nell'Action, tutti nella query
+che dipende dai due modelli assenti e nei tipi a cascata. Il comando e l'helper non segnalano errori. Non e' stata
+eseguita la query contro un database.
+
+La ricerca nella storia Git ha trovato `963500444b` su `claude/quaeris-r2-on-dev`, con modelli
+`TerritorialLevel`/`TerritorialLevelComune` e migrazioni proprie. Non e' una base direttamente riutilizzabile:
+non definisce `TerritorialLevelMember`, i nomi/schema differiscono dalla Action in `dev` e lo schema non e'
+approvato. Le decisioni locali in `territorio-ato-decisione.md` e ADR 0007 restano proposte; #81/#142 rinviano
+la struttura relazionale alla decisione #70 e alla fonte ufficiale dei perimetri.
+
+Di conseguenza, l'issue #145 e' stata riaperta con evidenza del finding residuo. Nessuna tabella o migration e'
+stata aggiunta. Per completare l'Action servono prima schema e nomi canonici approvati; fino ad allora questa
+story resta `decision-needed`.
