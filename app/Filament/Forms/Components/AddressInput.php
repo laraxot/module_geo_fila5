@@ -6,32 +6,24 @@ namespace Modules\Geo\Filament\Forms\Components;
 
 use Modules\Xot\Filament\Forms\Components\XotBaseField;
 
+/*
+ * GateGuard: callers Geo forms address fields; unique AddressInput XotBaseField;
+ * reads/writes string address state; user: "migliora qualità codice , fa tutto con bmad + second brain + filament blueprint"
+ */
+
 /**
- * Address input field with geolocation button.
+ * Address input with geolocation — extends {@see XotBaseField} (mai Field diretto).
  *
- * **Filament Component** (not Blade render) — extends XotBaseField so it integrates
- * natively with Filament's form/schema system, Livewire state, and validation.
- *
- * Why in Geo**: Geolocation and reverse geocoding are geo-spatial concerns.
- * Any module (Fixcity, Municipal, UI, User, etc.) can consume this component.
- *
- * Usage**:
- * ```php
- * use Modules\Geo\Filament\Forms\Components\AddressInput;
- *
- * AddressInput::make('address')
- *     ->label('Indirizzo')
- *     ->required()
- * ```
+ * Why Geo: geocoding / reverse geocoding. Usage: `AddressInput::make('address')`
+ * senza `->label()` hardcoded (traduzioni modulo).
  *
  * @see Modules/Geo/resources/views/filament/forms/components/address-input.blade.php
  */
 class AddressInput extends XotBaseField
 {
-    protected string $view = 'geo::filament.forms.components.address-input';
 
-    /** Path to the SVG sprite for icons */
-    protected string $spritePath = '/themes/Sixteen/design-comuni/assets/bootstrap-italia/dist/svg/sprites.svg';
+    /** Path to the SVG sprite for icons; null = resolve from active theme */
+    protected ?string $spritePath = null;
 
     protected function setUp(): void
     {
@@ -55,8 +47,19 @@ class AddressInput extends XotBaseField
         return $this;
     }
 
+/**
+     * Sprite SVG dell'icona di geolocalizzazione: quello impostato, altrimenti quello del tema attivo (xra.pub_theme).
+     *
+     * `xra.pub_theme` deve essere una stringa: un valore non stringa lancia InvalidArgumentException invece di
+     * produrre un URL senza tema.
+     *
+     * @see Modules/Geo/docs/components/index.md componente AddressInput
+     * @see Modules/Xot/docs/stories/0193-phpstan-modules-zero-remediation.story.md perche' config()->string()
+     */
     public function getSpritePath(): string
     {
-        return $this->spritePath;
+        // Il tema pubblicato e' configurabile per tenant (xra.pub_theme).
+        return $this->spritePath
+            ?? '/themes/'.config()->string('xra.pub_theme', 'Sixteen').'/design-comuni/assets/bootstrap-italia/dist/svg/sprites.svg';
     }
 }

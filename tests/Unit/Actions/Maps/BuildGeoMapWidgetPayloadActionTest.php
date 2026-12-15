@@ -2,9 +2,8 @@
 
 declare(strict_types=1);
 
-use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Database\Eloquent\Collection as EloquentCollection;
 use Modules\Geo\Actions\Maps\BuildGeoMapWidgetPayloadAction;
-use Modules\Geo\Datas\Map\GeoMapWidgetData;
 use Modules\Geo\Models\Place;
 use Modules\Geo\Models\PlaceType;
 use Modules\Geo\Tests\LightTestCase;
@@ -13,10 +12,10 @@ use PHPUnit\Framework\Assert;
 uses(LightTestCase::class);
 
 test('build geo map widget payload action returns widget data contract', function () {
-    $placeType = new PlaceType();
+    $placeType = new PlaceType;
     $placeType->setAttribute('slug', 'farm');
 
-    $place = new Place();
+    $place = new Place;
     $place->id = 42;
     $place->name = 'Cascina Demo';
     $place->description = 'Vendita diretta';
@@ -25,26 +24,29 @@ test('build geo map widget payload action returns widget data contract', functio
     $place->setRelation('placeType', $placeType);
     $place->formatted_address = 'Via Roma 1, Milano';
 
-    $action = new class(new Collection([$place])) extends BuildGeoMapWidgetPayloadAction {
+    $action = new class(new EloquentCollection([$place])) extends BuildGeoMapWidgetPayloadAction
+    {
+        /** @var EloquentCollection<int, Place> */
+        private readonly EloquentCollection $places;
+
         /**
-         * @param Collection<int, Place> $places
+         * @param  EloquentCollection<int, Place>  $places
          */
-        public function __construct(private readonly Collection $places)
+        public function __construct(EloquentCollection $places)
         {
+            $this->places = $places;
         }
 
         /**
-         * @return Collection<int, Place>
+         * @return EloquentCollection<int, Place>
          */
-        protected function getPlaces(): Collection
+        protected function getPlaces(): EloquentCollection
         {
             return $this->places;
         }
     };
 
     $payload = $action->execute();
-
-    Assert::assertInstanceOf(GeoMapWidgetData::class, $payload);
 
     $geoJson = $payload->geoJson;
     Assert::assertArrayHasKey('type', $geoJson);

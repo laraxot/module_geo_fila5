@@ -1,3 +1,14 @@
+---
+title: "my mistakes and corrections"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "my mistakes and corrections"
+issues: []
+discussions: []
+---
+
 # 🙏 I Miei Errori e Correzioni - 2025-01-02
 
 **Author**: AI Assistant  
@@ -6,6 +17,14 @@
 
 ---
 
+title: "my mistakes and corrections"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "my mistakes and corrections"
+issues: []
+discussions: []
 ## ❌ ERRORE GRAVE: Schemaless Attributes
 
 ### Cosa Ho Sbagliato
@@ -181,7 +200,7 @@ $ratings = Rating::where('extra_attributes->anno', 2025)->get();
 
 ## 🔗 Documentazione Corretta
 
-- [CORRECT-SCHEMALESS-SOLUTION.md](./CORRECT-SCHEMALESS-SOLUTION.md)
+- [CORRECT-SCHEMALESS-SOLUTION.md](./correct-schemaless-solution.md)
 - [COLLATION-FIX-DATABASE-SOLUTION.md](../laravel/Modules/Rating/docs/COLLATION-FIX-DATABASE-SOLUTION.md)
 - Migration: `2025_01_02_000001_fix_ratings_collation.php`
 

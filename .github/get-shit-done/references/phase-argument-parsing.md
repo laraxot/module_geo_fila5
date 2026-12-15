@@ -1,3 +1,14 @@
+---
+title: "phase argument parsing"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "phase argument parsing"
+issues: []
+discussions: []
+---
+
 # Phase Argument Parsing
 
 Parse and normalize phase arguments for commands that operate on phases.
@@ -22,8 +33,8 @@ Returns JSON with:
 - `directory`: Full path to phase directory
 - `phase_number`: Normalized number (e.g., "06", "06.1")
 - `phase_name`: Name portion (e.g., "foundation")
-- `plans`: Array of PLAN.md files
-- `summaries`: Array of SUMMARY.md files
+- `plans`: Array of plan.md files
+- `summaries`: Array of summary.md files
 
 ## Manual Normalization (Legacy)
 

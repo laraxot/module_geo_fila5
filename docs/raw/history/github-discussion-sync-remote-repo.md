@@ -1,3 +1,14 @@
+---
+title: "github discussion sync remote repo"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "github discussion sync remote repo"
+issues: []
+discussions: []
+---
+
 # Sync Remote Repo Script - Dual Mode Implementation Complete
 
 **Date**: 2026-03-13  
@@ -7,6 +18,14 @@
 
 ---
 
+title: "github discussion sync remote repo"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "github discussion sync remote repo"
+issues: []
+discussions: []
 ## Test Results (2026-03-13)
 
 ### ✅ CLI Mode Test - PASSED
@@ -79,7 +98,7 @@ bash bashscripts/git/subtrees/sync_remote_repo.sh --dry-run
 |----------|------|
 | **Script Documentation** | `bashscripts/docs/git/SYNC_REMOTE_REPO_SCRIPT.md` |
 | **Skill** | `.agents/skills/sync-remote-repo/SKILL.md` |
-| **Agent Teams** | `docs/AGENT_TEAMS.md` |
+| **Agent Teams** | `docs/agent_teams.md` |
 
 ### 4. GitHub Integration
 
@@ -239,7 +258,7 @@ Same action items as Gemini.
 - **Workflow**: `.github/workflows/sync-remote-repo.yml`
 - **Docs**: `bashscripts/docs/git/SYNC_REMOTE_REPO_SCRIPT.md`
 - **Skill**: `.agents/skills/sync-remote-repo/SKILL.md`
-- **Teams**: `docs/AGENT_TEAMS.md`
+- **Teams**: `docs/agent_teams.md`
 
 ---
 

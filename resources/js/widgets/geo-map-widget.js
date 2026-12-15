@@ -9,9 +9,6 @@ const HOF_ICON = new URL('../../img/hof.png', import.meta.url).href;
 const MARKT_ICON = new URL('../../img/markt.png', import.meta.url).href;
 const AUTOMAT_ICON = new URL('../../img/automat.png', import.meta.url).href;
 const IMKER_ICON = new URL('../../img/imker.png', import.meta.url).href;
-const GITHUB_ICON = new URL('../../img/github.svg', import.meta.url).href;
-const OKFN_ICON = new URL('../../img/okfnde.png', import.meta.url).href;
-const CODEFOR_ICON = new URL('../../img/codeforkarlsruhe.png', import.meta.url).href;
 
 const CATEGORY_IMAGES = {
     farm: HOF_ICON,
@@ -21,22 +18,17 @@ const CATEGORY_IMAGES = {
 };
 
 class GeoMapWidgetElement extends LitElement {
-    static properties = {
-        sidebarPanel: { state: true },
-        statusText: { state: true },
-    };
-
     static styles = css`
         ${unsafeCSS(leafletCss)}
         ${unsafeCSS(markerClusterCss)}
 
-        :host {
+        geo-map-widget {
             display: block;
             color: #222;
             font-family: Verdana, Geneva, Tahoma, sans-serif;
         }
 
-        .farmshops {
+        .geo-map {
             position: relative;
             min-height: 48rem;
             border: 1px solid #d1d5db;
@@ -44,124 +36,25 @@ class GeoMapWidgetElement extends LitElement {
             background: #fff;
         }
 
-        .sidebar {
-            position: absolute;
-            top: 0;
-            bottom: 0;
-            left: 0;
-            z-index: 1000;
-            display: grid;
-            grid-template-columns: 3rem minmax(0, 23rem);
-            transform: translateX(0);
-            transition: transform 180ms ease;
-        }
 
-        .sidebar.is-collapsed {
-            transform: translateX(calc(-100% + 3rem));
-        }
 
-        .sidebar-tabs {
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-            background: rgba(255, 255, 255, 0.94);
-            border-right: 1px solid #d8dee4;
-        }
 
-        .sidebar-tab-group {
-            display: grid;
-        }
 
-        .sidebar-tab {
-            display: grid;
-            place-items: center;
-            width: 3rem;
-            height: 3rem;
-            border: 0;
-            border-bottom: 1px solid #d8dee4;
-            background: transparent;
-            cursor: pointer;
-            color: #1f2937;
-            text-decoration: none;
-            font-size: 1rem;
-        }
 
-        .sidebar-tab img {
-            width: 1.25rem;
-            height: 1.25rem;
-            object-fit: contain;
-        }
 
-        .sidebar-content {
-            overflow: auto;
-            background: rgba(255, 255, 255, 0.97);
-            box-shadow: 4px 0 16px rgba(0, 0, 0, 0.14);
-        }
 
-        .sidebar-pane {
-            padding: 0;
-        }
 
-        .sidebar-header {
-            position: sticky;
-            top: 0;
-            z-index: 2;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 1rem;
-            margin: 0;
-            padding: 0.85rem 1rem;
-            font-size: 1.05rem;
-            color: #f2f2f2;
-            background: #4ca7ce;
-        }
 
-        .sidebar-inner {
-            padding: 1rem;
-            font-size: 0.92rem;
-            line-height: 1.5;
-        }
 
-        .sidebar-inner h3 {
-            margin: 1rem 0 0.5rem;
-            font-size: 1rem;
-        }
 
-        .sidebar-inner ul {
-            padding-left: 1.2rem;
-        }
 
         .map {
             min-height: 48rem;
         }
 
-        .legend-row {
-            display: flex;
-            align-items: center;
-            gap: 0.6rem;
-            margin: 0.5rem 0;
-        }
 
-        .legend-row img {
-            width: 2.5rem;
-            max-width: 100%;
-        }
 
-        .button {
-            display: inline-block;
-            font-weight: bold;
-            padding: 0.5rem 0.75rem;
-            margin: 0.5rem 0;
-            font-size: 0.95rem;
-            color: #f2f2f2;
-            background: #4ca7ce;
-            text-decoration: none;
-        }
 
-        .button:hover {
-            box-shadow: 0 8px 8px 0 rgba(0, 0, 0, 0.24), 0 17px 50px 0 rgba(0, 0, 0, 0.19);
-        }
 
         .popup-headline {
             width: 100%;
@@ -269,32 +162,18 @@ class GeoMapWidgetElement extends LitElement {
             margin: 0 1px;
         }
 
-        .status-box {
-            margin-top: 1rem;
-            padding: 0.65rem 0.75rem;
-            font-size: 0.82rem;
-            color: #334155;
-            background: #eef6fb;
-            border-left: 4px solid #4ca7ce;
-        }
 
         @media (max-width: 900px) {
-            .farmshops,
+            .geo-map,
             .map {
                 min-height: 42rem;
-            }
-
-            .sidebar {
-                grid-template-columns: 3rem minmax(0, 18rem);
             }
         }
     `;
 
     constructor() {
         super();
-        this.sidebarPanel = 'home';
-        this.statusText = 'Letzter Datenabgleich: Demo dataset.';
-        this.dataset = { type: 'FeatureCollection', features: [] };
+        this.geoDataset = { type: 'FeatureCollection', features: [] };
         this.config = {};
         this.map = null;
         this.markers = null;
@@ -303,48 +182,29 @@ class GeoMapWidgetElement extends LitElement {
         this.resizeObserver = null;
     }
 
+    // Light DOM: Leaflet lavora sul DOM della pagina. Gli stili statici di Lit valgono solo nello
+    // shadow DOM, quindi si aggiungono una volta al <head>.
     createRenderRoot() {
+        if (!document.getElementById('geo-map-widget-styles')) {
+            const style = document.createElement('style');
+            style.id = 'geo-map-widget-styles';
+            style.textContent = GeoMapWidgetElement.styles.cssText;
+            document.head.append(style);
+        }
+
         return this;
     }
 
     connectedCallback() {
         super.connectedCallback();
-        this.dataset = this.readJsonAttribute('data-dataset');
+        this.geoDataset = this.readJsonAttribute('data-dataset');
         this.config = this.readJsonAttribute('data-config');
-        this.statusText = this.config.lastUpdate ?? this.statusText;
+        popupLabels = { ...popupLabels, ...(this.config.labels ?? {}) };
     }
 
     render() {
-        const collapsed = this.sidebarPanel === null;
-
         return html`
-            <div class="farmshops">
-                <div class=${`sidebar ${collapsed ? 'is-collapsed' : ''}`}>
-                    <div class="sidebar-tabs">
-                        <div class="sidebar-tab-group">
-                            <button class="sidebar-tab" type="button" title="Was ist das hier?" @click=${() => this.togglePanel('home')}>
-                                &#9776;
-                            </button>
-                        </div>
-
-                        <div class="sidebar-tab-group">
-                            <button class="sidebar-tab" type="button" title="Impressum" @click=${() => this.togglePanel('info')}>
-                                &#8505;
-                            </button>
-                            <a class="sidebar-tab" href="https://github.com/CodeforKarlsruhe/direktvermarkter" target="_blank" rel="noopener" title="Repository">
-                                <img src=${GITHUB_ICON} alt="Github">
-                            </a>
-                            <a class="sidebar-tab" href="https://codefor.de/" target="_blank" rel="noopener" title="Code for Germany">
-                                <img src=${OKFN_ICON} alt="OKFN">
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="sidebar-content">
-                        ${this.sidebarPanel === 'info' ? this.renderInfoPane() : this.renderHomePane()}
-                    </div>
-                </div>
-
+            <div class="geo-map">
                 <div id="map" class="map"></div>
             </div>
         `;
@@ -362,66 +222,6 @@ class GeoMapWidgetElement extends LitElement {
         super.disconnectedCallback();
     }
 
-    renderHomePane() {
-        return html`
-            <div class="sidebar-pane">
-                <h1 class="sidebar-header">
-                    farmshops.eu - Direktvermarkter-Karte
-                    <button type="button" class="sidebar-tab" @click=${() => this.togglePanel(null)}>×</button>
-                </h1>
-                <div class="sidebar-inner">
-                    <h3>Was ist das hier?</h3>
-                    <p>
-                        Diese Lit-Komponente repliziert die originale Übersichtskarte von
-                        <code>farmshops.eu</code> mit Hofläden, Märkten, Imkern und Verkaufsautomaten.
-                    </p>
-
-                    <h3>Welche Einträge werden angezeigt?</h3>
-                    <div class="legend-row"><img src=${HOF_ICON} alt=""><span><strong>shop=farm</strong> für Hofläden</span></div>
-                    <div class="legend-row"><img src=${AUTOMAT_ICON} alt=""><span><strong>amenity=vending_machine</strong> für Automaten</span></div>
-                    <div class="legend-row"><img src=${MARKT_ICON} alt=""><span><strong>amenity=marketplace</strong> für Märkte</span></div>
-                    <div class="legend-row"><img src=${IMKER_ICON} alt=""><span><strong>craft=beekeeper</strong> für Imker</span></div>
-
-                    <p>
-                        Die Karte nutzt OpenStreetMap als Standard-Layer, Satellitenbilder von Esri und dieselbe Cluster-Logik
-                        des Originals: einfache Zähler bei kleinem Zoom, Kategorie-Icons im Cluster bei höherem Zoom.
-                    </p>
-
-                    <p>
-                        <a class="button" href="https://github.com/CodeforKarlsruhe/farmshops.eu" target="_blank" rel="noopener">Original auf GitHub</a>
-                    </p>
-
-                    <div class="status-box">${this.statusText}</div>
-                </div>
-            </div>
-        `;
-    }
-
-    renderInfoPane() {
-        return html`
-            <div class="sidebar-pane">
-                <h1 class="sidebar-header">
-                    Impressum und Datenschutz
-                    <button type="button" class="sidebar-tab" @click=${() => this.togglePanel(null)}>×</button>
-                </h1>
-                <div class="sidebar-inner">
-                    <img src=${CODEFOR_ICON} alt="Code for Karlsruhe" width="200">
-                    <p><strong>Replica basata su progetto MIT</strong> di Code for Karlsruhe.</p>
-                    <p>
-                        Il comportamento della mappa, la tassonomia delle categorie e il linguaggio visuale sono stati
-                        portati in un Web Component Lit dentro il modulo <code>Geo</code>.
-                    </p>
-                    <p>
-                        Repository originale:
-                        <a href="https://github.com/CodeforKarlsruhe/farmshops.eu" target="_blank" rel="noopener">
-                            CodeforKarlsruhe/farmshops.eu
-                        </a>
-                    </p>
-                </div>
-            </div>
-        `;
-    }
-
     readJsonAttribute(name) {
         const rawValue = this.getAttribute(name);
 
@@ -436,10 +236,6 @@ class GeoMapWidgetElement extends LitElement {
         }
     }
 
-    togglePanel(panel) {
-        this.sidebarPanel = this.sidebarPanel === panel ? null : panel;
-        requestAnimationFrame(() => this.map?.invalidateSize());
-    }
 
     initializeMap() {
         const canvas = this.querySelector('#map');
@@ -594,7 +390,7 @@ class GeoMapWidgetElement extends LitElement {
         const image = CATEGORY_IMAGES[category] ?? HOF_ICON;
 
         return L.divIcon({
-            className: 'farmshop-marker',
+            className: 'geo-map-marker',
             html: `<img src="${image}" alt="${category}" style="width:40px;height:40px;">`,
             iconSize: [40, 40],
             iconAnchor: [20, 40],
@@ -640,8 +436,8 @@ class GeoMapWidgetElement extends LitElement {
     }
 
     getPointFeatures() {
-        return Array.isArray(this.dataset.features)
-            ? this.dataset.features.filter((feature) => feature.geometry?.type === 'Point')
+        return Array.isArray(this.geoDataset.features)
+            ? this.geoDataset.features.filter((feature) => feature.geometry?.type === 'Point')
             : [];
     }
 
@@ -659,7 +455,7 @@ class GeoMapWidgetElement extends LitElement {
     }
 
     observeResize() {
-        const host = this.querySelector('.farmshops');
+        const host = this.querySelector('.geo-map');
 
         if (!(host instanceof HTMLElement)) {
             return;
@@ -674,64 +470,50 @@ class GeoMapWidgetElement extends LitElement {
 }
 
 function readCategory(feature) {
-    return String(feature.properties?.p ?? feature.properties?.category ?? 'farm');
+    return String(feature.properties?.p ?? feature.properties?.category ?? '');
 }
+
+/**
+ * Testi del popup: arrivano tradotti dal server (`config.labels`, lang `geo_map_widget.popup`).
+ * I valori qui sotto sono solo il ripiego se la configurazione non li passa.
+ */
+let popupLabels = {
+    address: 'Address',
+    open_on: 'This place on',
+    opening_hours: 'Opening hours',
+    more_data: 'More data',
+    unknown: 'Unknown',
+    probably_open: 'Probably open now',
+    probably_closed: 'Probably closed now',
+    place: 'Place',
+};
 
 function renderPopupContent(feature) {
     const properties = feature.properties ?? {};
-    const title = resolveHeadline(properties);
-    const address = renderAddress(properties);
-    const openingHours = renderOpeningHours(properties);
-    const detailsTable = renderDetailsTable(properties);
     const [lng, lat] = feature.geometry.coordinates;
-    const osmId = String(properties.id ?? properties.name ?? '');
-    const editId = osmId.includes('/') ? osmId.replace('/', '=') : osmId;
+    const osmId = String(properties.id ?? '');
+    const osmLink = osmId.includes('/')
+        ? `<a target="_blank" rel="noopener" href="https://www.openstreetmap.org/${escapeHtml(osmId)}">OpenStreetMap</a>`
+        : `<a target="_blank" rel="noopener" href="https://www.openstreetmap.org/?mlat=${lat}&mlon=${lng}#map=18/${lat}/${lng}">OpenStreetMap</a>`;
 
     return `
-        <div class="popup-headline"><h1>${title}</h1></div>
+        <div class="popup-headline"><h1>${escapeHtml(properties.name || readCategory(feature) || popupLabels.place)}</h1></div>
         <div class="popup-wrapper">
-            <div class="popup-address"><strong>Adresse:</strong><br>${address}</div>
+            <div class="popup-address"><strong>${popupLabels.address}:</strong><br>${renderAddress(properties)}</div>
             <div class="popup-links">
-                <strong>Dieser Ort auf</strong><br>
-                <a target="_blank" rel="noopener" href="http://openstreetmap.org/${osmId}">OpenStreetMap</a><br>
-                <a target="_blank" rel="noopener" href="https://maps.openrouteservice.org/directions?n1=${lat}&n2=${lng}&n3=14&a=null,null,${lat},${lng}&b=0&c=0&k1=en-US&k2=km">Openrouteservice</a><br>
-                <a target="_blank" rel="noopener" href="http://maps.google.de/?q=${lat},${lng}">Google Maps</a>
+                <strong>${popupLabels.open_on}</strong><br>
+                ${osmLink}<br>
+                <a target="_blank" rel="noopener" href="https://www.google.com/maps?q=${lat},${lng}">Google Maps</a>
             </div>
-            <div class="popup-times"><strong>Öffnungszeiten:</strong><br>${openingHours}</div>
+            <div class="popup-times"><strong>${popupLabels.opening_hours}:</strong><br>${renderOpeningHours(properties)}</div>
             <div class="popup-table">
                 <table>
-                    <th colspan="2">Weitere Daten:</th>
-                    ${detailsTable}
+                    <th colspan="2">${popupLabels.more_data}:</th>
+                    ${renderDetailsTable(properties)}
                 </table>
             </div>
-            <a target="_blank" rel="noopener" href="http://openstreetmap.org/edit?editor=id&${editId}" class="popup-button">Auf OSM bearbeiten</a>
-            <br>Die Daten werden regelmäßig abgeglichen.
         </div>
     `;
-}
-
-function resolveHeadline(properties) {
-    if (properties.name) {
-        return properties.name;
-    }
-
-    if (properties.shop === 'farm' || properties.p === 'farm') {
-        return 'Hofladen';
-    }
-
-    if (properties.craft === 'beekeeper' || properties.p === 'beekeeper') {
-        return 'Imker';
-    }
-
-    if (properties.amenity === 'vending_machine' || properties.p === 'vending_machine') {
-        return 'Verkaufsautomat';
-    }
-
-    if (properties.amenity === 'marketplace' || properties.p === 'marketplace') {
-        return 'Markt';
-    }
-
-    return 'Direktvermarkter';
 }
 
 function renderAddress(properties) {
@@ -744,21 +526,19 @@ function renderAddress(properties) {
         .join(' ')
         .trim();
     const line3 = properties['addr:place'] ?? '';
-    const parts = [line1, line2, line3].filter((item) => item !== '');
+    const parts = [line1, line2, line3].filter((item) => item !== '').map(escapeHtml);
 
-    return parts.length > 0 ? parts.join('<br>') : 'Unbekannt <br> <br>';
+    return parts.length > 0 ? parts.join('<br>') : popupLabels.unknown;
 }
 
 function renderOpeningHours(properties) {
     const openingHours = properties.opening_hours ?? null;
 
     if (!openingHours) {
-        return 'Unbekannt';
+        return popupLabels.unknown;
     }
 
-    const stateText = resolveOpenState(openingHours);
-
-    return `${openingHours}${stateText}`;
+    return `${escapeHtml(openingHours)}${resolveOpenState(openingHours)}`;
 }
 
 function renderDetailsTable(properties) {
@@ -766,129 +546,47 @@ function renderDetailsTable(properties) {
         'id',
         'name',
         'p',
-        'shop',
-        'craft',
-        'amenity',
+        'category',
         'opening_hours',
         'addr:street',
         'addr:housenumber',
         'addr:postcode',
         'addr:city',
         'addr:place',
-        'addr:country',
-        'addr:suburb',
         'image',
     ]);
 
     return Object.entries(properties)
         .filter(([key, value]) => !hiddenKeys.has(key) && value !== null && value !== '')
-        .map(([key, value]) => renderPropertyRow(key, value, properties))
+        .map(([key, value]) => `<tr><td><strong>${escapeHtml(key.replaceAll(':', ' '))}:</strong></td><td>${formatValue(key, value)}</td></tr>`)
         .join('');
 }
 
-function renderPropertyRow(key, value, properties) {
-    if (key === 'fixme') {
-        return `<tr><td><strong>Unklare Daten:</strong></td><td>${String(value).replace('position estimated', 'Position geschätzt')} <a target="_blank" rel="noopener" href="http://openstreetmap.org/${properties.id ?? ''}">Daten verbessern</a></td></tr>`;
-    }
-
-    return `<tr><td><strong>${translateKey(key)}:</strong></td><td>${formatValue(key, value)}</td></tr>`;
-}
-
-function translateKey(key) {
-    return key
-        .replace('opening_hours', 'Öffnungszeiten')
-        .replace('city', 'Stadt')
-        .replace('housenumber', 'Hausnummer')
-        .replace('operator', 'Betreiber')
-        .replace('postcode', 'Postleitzahl')
-        .replace('street', 'Straße')
-        .replace('suburb', 'Bezirk')
-        .replace('website', 'Webseite')
-        .replace('phone', 'Telefon')
-        .replace('email', 'E-Mail')
-        .replace('description', 'Beschreibung')
-        .replace('produce', 'Erzeugnisse')
-        .replace('organic', 'Biologisch')
-        .replace('product', 'Produkt(e)')
-        .replace('wheelchair', 'Rollstuhlgerecht')
-        .replace('currency', 'Währung')
-        .replace('covered', 'Überdacht')
-        .replace('indoor', 'Innenraum')
-        .replace('country', 'Land')
-        .replace('source', 'Quelle')
-        .replace('start_date', 'Geöffnet seit')
-        .replace('vending', 'Verkauft')
-        .replace('amenity', 'Einrichtung')
-        .replaceAll(':', ' ');
-}
-
 function formatValue(key, value) {
-    const stringValue = String(value);
+    const stringValue = escapeHtml(String(value));
 
-    if (['website', 'contact:website', 'url'].includes(key)) {
+    if (['website', 'contact:website', 'url'].includes(key) && /^https?:\/\//.test(String(value))) {
         return `<a target="_blank" rel="noopener" href="${stringValue}">${stringValue}</a>`;
     }
 
     if (['email', 'contact:email'].includes(key)) {
-        return `<a target="_blank" rel="noopener" href="mailto:${stringValue}">${stringValue}</a>`;
+        return `<a href="mailto:${stringValue}">${stringValue}</a>`;
     }
 
     if (['phone', 'contact:phone'].includes(key)) {
-        return `<a target="_blank" rel="noopener" href="tel:${stringValue}">${stringValue}</a>`;
+        return `<a href="tel:${stringValue}">${stringValue}</a>`;
     }
 
-    return stringValue
-        .replaceAll(';', ', ')
-        .replace('only', 'nur')
-        .replace('vending_machine', 'Verkaufsautomat')
-        .replace('raw_milk', 'Rohmilch')
-        .replace('eggs', 'Eier')
-        .replace('aspice', 'Sülze')
-        .replace('meat', 'Fleisch')
-        .replace('soup', 'Suppen')
-        .replace('edible oil', 'Speiseöl')
-        .replace('rapeseed oil', 'Rapsöl')
-        .replace('linseed oil', 'Leinöl')
-        .replace('canned sausages', 'Wurstkonserven')
-        .replace('sausages', 'Wurst')
-        .replace('potatoes', 'Kartoffeln')
-        .replace('carrots', 'Möhren')
-        .replace('courgettes', 'Zucchini')
-        .replace('zucchini', 'Zucchini')
-        .replace('pumpkins', 'Kürbisse')
-        .replace('asparagus', 'Spargel')
-        .replace('tomatoes', 'Tomaten')
-        .replace('vegetables', 'Gemüse')
-        .replace('fruits', 'Früchte')
-        .replace('apples', 'Äpfel')
-        .replace('blueberries', 'Heidelbeeren')
-        .replace('raspberries', 'Himbeeren')
-        .replace('strawberries', 'Erdbeeren')
-        .replace('jam', 'Marmelade')
-        .replace('cheese', 'Käse')
-        .replace('cream cheese', 'Frischkäse')
-        .replace('butter', 'Butter')
-        .replace('yogurt', 'Joghurt')
-        .replace('curd', 'Quark')
-        .replace('dairy', 'Molkereiprodukte')
-        .replace('marketplace', 'Marktplatz')
-        .replace('noodles', 'Nudeln')
-        .replace('flour', 'Mehl')
-        .replace('bread roll', 'Brötchen')
-        .replace('bread', 'Brot')
-        .replace('cake', 'Kuchen')
-        .replace('honey', 'Honig')
-        .replace('fast_food', 'Schnellimbiss')
-        .replace('seafood', 'Meeresfrüchte')
-        .replace('sweets', 'Süßigkeiten')
-        .replace('food', 'Lebensmittel')
-        .replace('drinks', 'Getränke')
-        .replace('water', 'Wasser')
-        .replace('apple juice', 'Apfelsaft')
-        .replace('partially', 'teilweise')
-        .replace('milk', 'Milch')
-        .replace('yes', 'ja')
-        .replace('no', 'nein');
+    return stringValue.replaceAll(';', ', ');
+}
+
+function escapeHtml(value) {
+    return String(value)
+        .replaceAll('&', '&amp;')
+        .replaceAll('<', '&lt;')
+        .replaceAll('>', '&gt;')
+        .replaceAll('"', '&quot;')
+        .replaceAll("'", '&#039;');
 }
 
 function resolveOpenState(openingHours) {
@@ -902,8 +600,8 @@ function resolveOpenState(openingHours) {
         if (typeof oh.getState !== 'function') return '';
         
         return oh.getState()
-            ? '<br><strong><span style="color:green">Wahrscheinlich gerade geöffnet</span></strong>'
-            : '<br><strong><span style="color:red">Wahrscheinlich gerade geschlossen</span></strong>';
+            ? `<br><strong><span style="color:green">${popupLabels.probably_open}</span></strong>`
+            : `<br><strong><span style="color:red">${popupLabels.probably_closed}</span></strong>`;
     } catch (e) {
         // Silently fail to keep the map working
         return '';

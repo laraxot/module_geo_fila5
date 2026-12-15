@@ -5,51 +5,47 @@ declare(strict_types=1);
 namespace Modules\Geo\Models\Traits;
 
 use Illuminate\Database\Eloquent\Builder;
-use Illuminate\Database\Query\Expression;
+use Illuminate\Database\Eloquent\Model;
 
-/** @phpstan-ignore trait.unused */
+/**
+ * @template TModel of Model
+ */
 trait GeographicalScopes
 {
+    private const string DISTANCE_SQL = '6371 * acos(cos(radians(?)) * cos(radians(latitude)) * cos(radians(longitude) - radians(?)) + sin(radians(?)) * sin(radians(latitude)))';
+
+    private const string SELECT_DISTANCE_SQL = '*, 6371 * acos(cos(radians(?)) * cos(radians(latitude)) * cos(radians(longitude) - radians(?)) + sin(radians(?)) * sin(radians(latitude))) AS distance';
+
+    private const string SELECT_DISTANCE_WITH_COLUMNS_SQL = '6371 * acos(cos(radians(?)) * cos(radians(latitude)) * cos(radians(longitude) - radians(?)) + sin(radians(?)) * sin(radians(latitude))) AS distance';
+
     /**
-     * Scope per calcolare la distanza tra due punti.
+     * Scope per calcolare la distanza (km, Haversine) da un punto: espone la colonna `distance`.
      *
-     * @phpstan-ignore-next-line
+     * `*` si aggiunge solo se la query non ha gia' colonne: `*, expr` dopo altre colonne e' un syntax error
+     * su MariaDB (stessa regola di GeoTrait::scopeWithDistance).
+     *
+     * @param  Builder<TModel>  $query
+     * @return Builder<TModel>
      */
     public function scopeWithDistance(Builder $query, float $latitude, float $longitude): Builder
     {
-        return $query->select('*', $this->getDistanceExpression($latitude, $longitude, 'distance'));
+        $bindings = [$latitude, $longitude, $latitude];
+
+        if (empty($query->getQuery()->columns)) {
+            return $query->selectRaw(self::SELECT_DISTANCE_SQL, $bindings);
+        }
+
+        return $query->selectRaw(self::SELECT_DISTANCE_WITH_COLUMNS_SQL, $bindings);
     }
 
     /**
-     * Scope per ordinare i risultati per distanza.
+     * Scope per ordinare i risultati per distanza da un punto.
      *
-     * @phpstan-ignore-next-line
+     * @param  Builder<TModel>  $query
+     * @return Builder<TModel>
      */
     public function scopeOrderByDistance(Builder $query, float $latitude, float $longitude): Builder
     {
-        return $query->orderBy($this->getDistanceExpression($latitude, $longitude));
-    }
-
-    /** @phpstan-ignore-next-line */
-    public function getDistanceExpression(
-        float $latitude,
-        float $longitude,
-        ?string $alias = null,
-    ): Expression|\Illuminate\Contracts\Database\Query\Expression {
-        $sql = "
-            (6371 * acos(
-                cos(radians({$latitude})) *
-                cos(radians(latitude)) *
-                cos(radians(longitude) - radians({$longitude})) +
-                sin(radians({$latitude})) *
-                sin(radians(latitude))
-            ))
-        ";
-        if (null !== $alias) {
-            $sql .= " AS {$alias}";
-        }
-
-        // @phpstan-ignore-next-line
-        return new Expression($sql);
+        return $query->orderByRaw(self::DISTANCE_SQL, [$latitude, $longitude, $latitude]);
     }
 }

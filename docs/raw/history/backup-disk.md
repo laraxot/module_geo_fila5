@@ -1,3 +1,14 @@
+---
+title: "backup disk"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "backup disk"
+issues: []
+discussions: []
+---
+
 # Funzione backup_disk
 
 ## Descrizione
@@ -39,7 +50,7 @@ backup_disk() {
 - [custom.sh](../lib/custom.sh) - Libreria di funzioni personalizzate
 
 ## Vedi Anche
-- [Documentazione Principale](../../docs/INDEX.md) - Indice della documentazione
+- [Documentazione Principale](../../docs/index.md) - Indice della documentazione
 - [Best Practices](best-practices.md) - Linee guida e best practices
 - [Testing](testing.md) - Documentazione dei test
 - [Convenzioni di Naming](../../docs/standards/file_naming_conventions.md) - Standard per la nomenclatura dei file

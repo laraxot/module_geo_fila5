@@ -1,3 +1,14 @@
+---
+title: "health"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "health"
+issues: []
+discussions: []
+---
+
 <purpose>
 Validate `.planning/` directory integrity and report actionable issues. Checks for missing files, invalid configurations, inconsistent state, and orphaned plans. Optionally repairs auto-fixable issues.
 </purpose>
@@ -83,13 +94,21 @@ Errors: N | Warnings: N | Info: N
 ```
 ## Info
 
-- [I001] 02-implementation/02-01-PLAN.md has no SUMMARY.md
+- [I001] 02-implementation/02-01-PLAN.md has no summary.md
   Note: May be in progress
 ```
 
 **Footer (if repairable issues exist and --repair was NOT used):**
 ```
 ---
+title: "health"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "health"
+issues: []
+discussions: []
 N issues can be auto-repaired. Run: /gsd-health --repair
 ```
 </step>
@@ -126,7 +145,7 @@ Report final status.
 |------|----------|-------------|------------|
 | E001 | error | .planning/ directory not found | No |
 | E002 | error | PROJECT.md not found | No |
-| E003 | error | ROADMAP.md not found | No |
+| E003 | error | roadmap.md not found | No |
 | E004 | error | STATE.md not found | Yes |
 | E005 | error | config.json parse error | Yes |
 | W001 | warning | PROJECT.md missing required section | No |
@@ -149,7 +168,7 @@ Report final status.
 | regenerateState | Create STATE.md from ROADMAP structure | Loses session history |
 
 **Not repairable (too risky):**
-- PROJECT.md, ROADMAP.md content
+- PROJECT.md, roadmap.md content
 - Phase directory renaming
 - Orphaned plan cleanup
 

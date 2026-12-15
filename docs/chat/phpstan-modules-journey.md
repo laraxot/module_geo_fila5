@@ -1,4 +1,8 @@
 ---
+title: "phpstan modules journey"
+qmd: "phpstan modules journey"
+issues: []
+discussions: []
 name: phpstan-modules-journey
 description: PHPStan journey narrativa — campagna zero-errori per 30+ moduli Laravel, livello max, con visione spirituale e BMAD-METHOD
 type: project
@@ -180,7 +184,7 @@ Quando PHPStan analizza un modulo grande (Gdpr: 15K+ LoC), ha bisogno di respiro
 - **BMAD-METHOD Docs**: [../wiki/rules/bmad-method-integration.md](../wiki/rules/bmad-method-integration.md)
 - **GitHub Issue Template**: [../wiki/_templates/phpstan-module-github-issue.md](../wiki/_templates/phpstan-module-github-issue.md)
 - **PHPStan Prompt (Skills)**: `bashscripts/tools/prompts/phpstan_module.txt`
-- **Laravel CLAUDE.md (On-Demand Pattern)**: [../../laravel/CLAUDE.md](../../laravel/CLAUDE.md)
+- **Laravel CLAUDE.md (On-Demand Pattern)**: [../../laravel/CLAUDE.md](../../../../claude.md)
 
 ---
 

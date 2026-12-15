@@ -29,14 +29,23 @@ use Modules\Xot\Filament\Tables\Columns\XotBaseViewColumn;
  */
 class AddressColumn extends XotBaseViewColumn
 {
+    /**
+     * View Blade per il rendering della colonna.
+     */
+
     protected function setUp(): void
     {
         parent::setUp();
 
+        // Passa i componenti indirizzo alla view
+        $addressItems = AddressItemEnum::cases();
+
         /** @var array<string> $searchableArray */
         $searchableArray = AddressItemEnum::getSearchable();
 
-        $this
+        $this->view(static::getView(), [
+            'address_items' => $addressItems,
+        ])
             ->searchable($searchableArray)
             ->sortable(false)
             ->toggleable(isToggledHiddenByDefault: false);

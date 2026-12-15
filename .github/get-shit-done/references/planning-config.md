@@ -1,3 +1,14 @@
+---
+title: "planning config"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "planning config"
+issues: []
+discussions: []
+---
+
 <planning_config>
 
 Configuration options for `.planning/` directory behavior.
@@ -28,7 +39,7 @@ Configuration options for `.planning/` directory behavior.
 
 **When `commit_docs: true` (default):**
 - Planning files committed normally
-- SUMMARY.md, STATE.md, ROADMAP.md tracked in git
+- summary.md, STATE.md, roadmap.md tracked in git
 - Full history of planning decisions preserved
 
 **When `commit_docs: false`:**

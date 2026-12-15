@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Modules\Geo\Actions\Maps;
 
-use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Database\Eloquent\Collection as EloquentCollection;
 use Modules\Geo\Datas\Map\GeoMapWidgetData;
 use Modules\Geo\Models\Place;
 use Modules\Xot\Actions\Cast\SafeFloatCastAction;
@@ -58,11 +58,11 @@ class BuildGeoMapWidgetPayloadAction
     }
 
     /**
-     * @return Collection<int, Place>
+     * @return EloquentCollection<int, Place>
      */
-    protected function getPlaces(): Collection
+    protected function getPlaces(): EloquentCollection
     {
-        /** @var Collection<int, Place> $places */
+        /** @var EloquentCollection<int, Place> $places */
         $places = Place::query()
             ->with(['placeType', 'address'])
             ->whereNotNull('latitude')
@@ -138,18 +138,18 @@ class BuildGeoMapWidgetPayloadAction
     }
 
     /**
-     * @param Collection<int, Place> $places
-     *
+     * @param  EloquentCollection<int, Place>  $places
      * @return array{lat: float, lng: float}
      */
-    private function resolveCenter(Collection $places): array
+    private function resolveCenter(EloquentCollection $places): array
     {
         if ($places->isEmpty()) {
             return ['lat' => 45.4642, 'lng' => 9.1900];
         }
 
-        $latitudes = $places->pluck('latitude')->filter(static fn ($value): bool => \is_float($value) || \is_int($value));
-        $longitudes = $places->pluck('longitude')->filter(static fn ($value): bool => \is_float($value) || \is_int($value));
+        $isNumber = static fn (mixed $value): bool => \is_float($value) || \is_int($value);
+        $latitudes = $places->pluck('latitude')->filter($isNumber);
+        $longitudes = $places->pluck('longitude')->filter($isNumber);
 
         return [
             'lat' => SafeFloatCastAction::cast($latitudes->average() ?? 45.4642),
@@ -161,13 +161,13 @@ class BuildGeoMapWidgetPayloadAction
     {
         $title = $place->name;
 
-        if (\is_string($title) && '' !== trim($title)) {
+        if (\is_string($title) && trim($title) !== '') {
             return trim($title);
         }
 
         $formattedAddress = $place->getFormattedAddress();
 
-        if ('' !== $formattedAddress) {
+        if ($formattedAddress !== '') {
             return $formattedAddress;
         }
 

@@ -8,22 +8,26 @@ use GuzzleHttp\Promise\PromiseInterface;
 use Illuminate\Http\Client\Response;
 use Illuminate\Support\Facades\Http;
 use Modules\Geo\Datas\Geocoding\AddressData;
+use Modules\Geo\Infrastructure\Config\GeoApiEndpoints;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
  * Classe per ottenere i dati dell'indirizzo dal servizio Nominatim.
+ *
+ * @see docs/contracts/get-address-from-nominatim-action.md
+ *
+ * @contract docs/contracts/get-address-from-nominatim-action.md
  */
 class GetAddressFromNominatimAction
 {
     use QueueableAction;
 
-    private const BASE_URL = 'https://nominatim.openstreetmap.org';
+    private const string BASE_URL = GeoApiEndpoints::NOMINATIM_BASE;
 
     /**
      * Esegue la ricerca dell'indirizzo su Nominatim.
      *
-     * @param string $address L'indirizzo da cercare
-     *
+     * @param  string  $address  L'indirizzo da cercare
      * @return AddressData|null I dati dell'indirizzo trovato o null se non trovato
      */
     public function execute(string $address): ?AddressData

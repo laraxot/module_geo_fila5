@@ -1,6 +1,7 @@
 <?php
 
 declare(strict_types=1);
+use Illuminate\Support\Env;
 
 return [
     /*
@@ -21,24 +22,20 @@ return [
      * |
      */
     'cache' => [
-        'enabled' => Illuminate\Support\Env::get('SUSHI_CACHE_ENABLED', true),
-        'duration' => Illuminate\Support\Env::get('SUSHI_CACHE_DURATION', 60 * 24 * 7), // 7 giorni
+        'enabled' => Env::get('SUSHI_CACHE_ENABLED', true),
+        'duration' => Env::get('SUSHI_CACHE_DURATION', 60 * 24 * 7), // 7 giorni
     ],
     /*
      * |--------------------------------------------------------------------------
      * | Database Configuration
      * |--------------------------------------------------------------------------
      * |
-     * | Configurazione del database per i modelli Sushi.
-     * |
-     * | Il default eredita dalla connessione applicativa: un modulo riusabile non
-     * | puo' contenere il nome di un database di progetto, tanto meno quello di
-     * | test, altrimenti in sviluppo legge dalla replica sbagliata.
+     * | Configurazione del database SQLite per i modelli Sushi.
      * |
      */
     'database' => [
-        'connection' => Illuminate\Support\Env::get('SUSHI_DB_CONNECTION', 'mysql'),
-        'database' => Illuminate\Support\Env::get('SUSHI_DB_DATABASE', Illuminate\Support\Env::get('DB_DATABASE')),
+        'connection' => Env::get('SUSHI_DB_CONNECTION', 'mysql'),
+        'database' => Env::get('SUSHI_DB_DATABASE', 'quaeris_data_test'),
     ],
     /*
      * |--------------------------------------------------------------------------

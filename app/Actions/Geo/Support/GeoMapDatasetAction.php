@@ -56,7 +56,7 @@ final class GeoMapDatasetAction
         $categories = [];
 
         foreach ($this->getFeatures() as $feature) {
-            if ('Point' !== $feature['geometry']['type']) {
+            if ($feature['geometry']['type'] !== 'Point') {
                 continue;
             }
 

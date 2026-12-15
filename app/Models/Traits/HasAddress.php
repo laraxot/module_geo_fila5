@@ -5,16 +5,15 @@ declare(strict_types=1);
 namespace Modules\Geo\Models\Traits;
 
 use Illuminate\Database\Eloquent\Builder;
-use Illuminate\Database\Eloquent\Collection;
+use Illuminate\Database\Eloquent\Collection as EloquentCollection;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\MorphMany;
 use Illuminate\Database\Eloquent\Relations\MorphOne;
 use Modules\Geo\Enums\AddressItemEnum;
 use Modules\Geo\Models\Address;
+use Webmozart\Assert\Assert;
 
 use function Safe\preg_replace;
-
-use Webmozart\Assert\Assert;
 
 /**
  * Trait HasAddress.
@@ -23,19 +22,17 @@ use Webmozart\Assert\Assert;
  * Questo trait implementa la relazione polimorfica con il modello Address
  * e offre metodi di utilità per la gestione degli indirizzi.
  *
- * @template TModel of Model
+ * @template TModel of \Illuminate\Database\Eloquent\Model
  *
- * @property Collection<int, Address> $addresses
- * @property string|null              $route
- * @property string|null              $street_number
- * @property string|null              $postal_code
- * @property string|null              $city
- * @property string|null              $province
- * @property string|int               $id
+ * @property EloquentCollection<int, Address> $addresses
+ * @property string|null $route
+ * @property string|null $street_number
+ * @property string|null $postal_code
+ * @property string|null $city
+ * @property string|null $province
+ * @property string|int $id
  *
  * @phpstan-require-extends Model
- *
- * @phpstan-ignore trait.unused
  */
 trait HasAddress
 {
@@ -44,8 +41,9 @@ trait HasAddress
      *
      * @return MorphMany<Address, $this>
      */
-    public function addresses(): MorphMany // @phpstan-ignore missingType.generics
-    {return $this->morphMany(Address::class, 'model');
+    public function addresses(): MorphMany
+    {
+        return $this->morphMany(Address::class, 'model');
     }
 
     /**
@@ -53,8 +51,9 @@ trait HasAddress
      *
      * @return MorphOne<Address, $this>
      */
-    public function address(): MorphOne // @phpstan-ignore missingType.generics
-    {return $this->morphOne(Address::class, 'model');
+    public function address(): MorphOne
+    {
+        return $this->morphOne(Address::class, 'model');
     }
 
     /**
@@ -63,7 +62,7 @@ trait HasAddress
     public function primaryAddress(): ?Address
     {
         $res = $this->addresses()->where('is_primary', true)->first();
-        if (null === $res) {
+        if ($res === null) {
             return $res;
         }
         Assert::isInstanceOf($res, Address::class);
@@ -83,7 +82,7 @@ trait HasAddress
 
     public function getFullAddressAttribute(?string $value): string
     {
-        if (null !== $value) {
+        if ($value !== null) {
             return $value;
         }
         $address = sprintf(
@@ -104,13 +103,13 @@ trait HasAddress
             return $value;
         }
         $address = $this->address()->first();
-        if (null === $address) {
+        if ($address === null) {
             return null;
         }
         Assert::isInstanceOf($address, Address::class);
 
         $locality = $address->getLocality();
-        if (null === $locality) {
+        if ($locality === null) {
             return null;
         }
 
@@ -185,42 +184,45 @@ trait HasAddress
 
     /**
      * Imposta un indirizzo come principale e rimuove il flag da tutti gli altri.
+     *
+     * Non è un setter fluent: side-effect su più record Address. Nome storico `set*`;
+     * ritorno void (symplify.noReturnSetterMethod) e fallimento esplicito via exception.
+     *
+     * @throws \InvalidArgumentException se l'indirizzo non appartiene a questo modello
      */
-    public function setAsPrimaryAddress(Address $address): bool
+    public function setAsPrimaryAddress(Address $address): void
     {
-        // Verifica che l'indirizzo appartenga a questo modello
         if ($address->model_id !== $this->id || $address->model_type !== static::class) {
-            return false;
+            throw new \InvalidArgumentException('L\'indirizzo non appartiene a questo modello');
         }
 
-        // Rimuovi il flag is_primary da tutti gli altri indirizzi
         $this->addresses()
             ->where('id', '!=', $address->id)
             ->where('is_primary', true)
             ->update(['is_primary' => false]);
 
-        // Imposta questo indirizzo come principale
-        return $address->update(['is_primary' => true]);
+        $address->update(['is_primary' => true]);
     }
 
     /**
      * Ottiene gli indirizzi di un determinato tipo.
      *
-     * @return Collection<int, Address>
+     * @return EloquentCollection<int, Address>
      */
-    public function getAddressesByType(string $type): Collection // @phpstan-ignore missingType.generics
-    {return $this->addresses()->where('type', $type)->get();
+    public function getAddressesByType(string $type): EloquentCollection
+    {
+        return $this->addresses()->where('type', $type)->get();
     }
 
     /**
      * Aggiunge un nuovo indirizzo al modello.
      *
-     * @param array<string, mixed> $data
-     * @param bool                 $setPrimary Se impostare questo indirizzo come principale
+     * @param  array<string, mixed>  $data
+     * @param  bool  $setPrimary  Se impostare questo indirizzo come principale
      */
-    public function addAddress(array $data, bool $setPrimary = false): Address // @phpstan-ignore missingType.iterableValue
+    public function addAddress(array $data, bool $setPrimary = false): Address
     {// Se è il primo indirizzo o è richiesto esplicitamente, impostalo come principale
-        if ($setPrimary || 0 === $this->addresses()->count()) {
+        if ($setPrimary || $this->addresses()->count() === 0) {
             $data['is_primary'] = true;
 
             // Rimuovi il flag is_primary da tutti gli altri indirizzi
@@ -229,7 +231,7 @@ trait HasAddress
             }
         }
 
-        $address = $this->addresses()->create($data); // @phpstan-ignore argument.type
+        $address = $this->addresses()->create($data);
         Assert::isInstanceOf($address, Address::class);
 
         return $address;
@@ -238,15 +240,16 @@ trait HasAddress
     /**
      * Aggiorna l'indirizzo principale.
      *
-     * @param array<string, mixed> $data
+     * @param  array<string, mixed>  $data
      */
-    public function updatePrimaryAddress(array $data): ?Address // @phpstan-ignore missingType.iterableValue
-    {$primaryAddress = $this->primaryAddress();
+    public function updatePrimaryAddress(array $data): ?Address
+    {
+        $primaryAddress = $this->primaryAddress();
         if (! $primaryAddress) {
             return $this->addAddress($data, true);
         }
 
-        $primaryAddress->update($data); // @phpstan-ignore argument.type
+        $primaryAddress->update($data);
 
         return $primaryAddress;
     }
@@ -254,17 +257,15 @@ trait HasAddress
     /**
      * Scope: modelli con almeno un indirizzo nella città indicata (`locality`).
      *
-     * @param Builder<static> $query
-     *
-     * @return Builder<static>
+     * @param  Builder<TModel>  $query
+     * @return Builder<TModel>
      */
-    // @phpstan-ignore-next-line missingType.generics
     public function scopeInCity(Builder $query, string $city): Builder
     {
         return $query->whereHas(
             'addresses',
             /**
-             * @param Builder<Address> $q
+             * @param  Builder<Address>  $q
              */
             function (Builder $q) use ($city): void {
                 $q->where('locality', $city);
@@ -275,8 +276,7 @@ trait HasAddress
     /**
      * Scope: modelli con almeno un indirizzo nella provincia (`administrative_area_level_3`).
      *
-     * @param Builder<TModel> $query
-     *
+     * @param  Builder<TModel>  $query
      * @return Builder<TModel>
      */
     public function scopeInProvince(Builder $query, string $province): Builder
@@ -284,7 +284,7 @@ trait HasAddress
         return $query->whereHas(
             'addresses',
             /**
-             * @param Builder<Address> $q
+             * @param  Builder<Address>  $q
              */
             function (Builder $q) use ($province): void {
                 $q->where('administrative_area_level_3', $province);
@@ -295,8 +295,7 @@ trait HasAddress
     /**
      * Scope: modelli con almeno un indirizzo nella regione (`administrative_area_level_2`).
      *
-     * @param Builder<TModel> $query
-     *
+     * @param  Builder<TModel>  $query
      * @return Builder<TModel>
      */
     public function scopeInRegion(Builder $query, string $region): Builder
@@ -304,7 +303,7 @@ trait HasAddress
         return $query->whereHas(
             'addresses',
             /**
-             * @param Builder<Address> $q
+             * @param  Builder<Address>  $q
              */
             function (Builder $q) use ($region): void {
                 $q->where('administrative_area_level_2', $region);
@@ -315,8 +314,7 @@ trait HasAddress
     /**
      * Scope: modelli con almeno un indirizzo con il CAP indicato.
      *
-     * @param Builder<TModel> $query
-     *
+     * @param  Builder<TModel>  $query
      * @return Builder<TModel>
      */
     public function scopeInPostalCode(Builder $query, string $postalCode): Builder
@@ -324,7 +322,7 @@ trait HasAddress
         return $query->whereHas(
             'addresses',
             /**
-             * @param Builder<Address> $q
+             * @param  Builder<Address>  $q
              */
             function (Builder $q) use ($postalCode): void {
                 $q->where('postal_code', $postalCode);

@@ -1,11 +1,30 @@
+---
+title: "architecture"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "architecture"
+issues: []
+discussions: []
+---
+
 # Architecture Template
 
-Template for `.planning/codebase/ARCHITECTURE.md` - captures conceptual code organization.
+Template for `.planning/codebase/architecture.md` - captures conceptual code organization.
 
 **Purpose:** Document how the code is organized at a conceptual level. Complements STRUCTURE.md (which shows physical file locations).
 
 ---
 
+title: "architecture"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "architecture"
+issues: []
+discussions: []
 ## File Template
 
 ```markdown
@@ -173,7 +192,7 @@ Template for `.planning/codebase/ARCHITECTURE.md` - captures conceptual code org
 
 **Template:**
 - Purpose: Reusable document structures
-- Examples: PROJECT.md, PLAN.md templates
+- Examples: PROJECT.md, plan.md templates
 - Pattern: Markdown files with substitution variables
 
 ## Entry Points
@@ -222,7 +241,7 @@ Template for `.planning/codebase/ARCHITECTURE.md` - captures conceptual code org
 </good_examples>
 
 <guidelines>
-**What belongs in ARCHITECTURE.md:**
+**What belongs in architecture.md:**
 - Overall architectural pattern (monolith, microservices, layered, etc.)
 - Conceptual layers and their relationships
 - Data flow / request lifecycle

@@ -1,11 +1,30 @@
+---
+title: "testing"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "testing"
+issues: []
+discussions: []
+---
+
 # Testing Patterns Template
 
-Template for `.planning/codebase/TESTING.md` - captures test framework and patterns.
+Template for `.planning/codebase/testing.md` - captures test framework and patterns.
 
 **Purpose:** Document how tests are written and run. Guide for adding tests that match existing patterns.
 
 ---
 
+title: "testing"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "testing"
+issues: []
+discussions: []
 ## File Template
 
 ```markdown
@@ -439,7 +458,7 @@ it('mocks file system', () => {
 </good_examples>
 
 <guidelines>
-**What belongs in TESTING.md:**
+**What belongs in testing.md:**
 - Test framework and runner configuration
 - Test file location and naming patterns
 - Test structure (describe/it, beforeEach patterns)

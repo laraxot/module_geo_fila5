@@ -4,12 +4,10 @@ declare(strict_types=1);
 
 namespace Modules\Geo\Filament\Resources;
 
-use Filament\Schemas\Components\Component;
 use Modules\Geo\Filament\Resources\LocationResource\Pages\CreateLocation;
 use Modules\Geo\Filament\Resources\LocationResource\Pages\EditLocation;
 use Modules\Geo\Filament\Resources\LocationResource\Pages\ListLocations;
 use Modules\Geo\Filament\Resources\LocationResource\Pages\ViewLocation;
-use Modules\Geo\Filament\Resources\LocationResource\Schemas\LocationForm;
 use Modules\Geo\Models\Location;
 use Modules\Xot\Filament\Resources\XotBaseResource;
 
@@ -28,18 +26,6 @@ class LocationResource extends XotBaseResource
     protected static ?string $model = Location::class;
 
     // ✅ CORRETTO - NIENTE navigationGroup - La gestione è centralizzata in XotBaseResource
-
-    /**
-     * Schema legacy del form: la sorgente di verità è LocationForm::getFormSchema().
-     *
-     * @return array<string, Component>
-     */
-    public static function getFormSchemaOld(): array
-    {
-        return LocationForm::getFormSchema();
-    }
-
-    // ✅ CORRETTO - NIENTE metodo table() - La gestione è centralizzata in XotBaseResource
 
     /**
      * Definisce le relazioni disponibili per questo resource.
@@ -72,20 +58,4 @@ class LocationResource extends XotBaseResource
             'edit' => EditLocation::route('/{record}/edit'),
         ];
     }
-
-    /*
-     * Converte le coordinate in formato float.
-     *
-     * @param array{lat?: string|float|null, lng?: string|float|null} $coordinates Le coordinate da convertire
-     *
-     * @return array{lat: float, lng: float} Le coordinate convertite in float
-
-    private static function formatCoordinates(array $coordinates): array
-    {
-        return [
-            'lat' => (float) ($coordinates['lat'] ?? 0),
-            'lng' => (float) ($coordinates['lng'] ?? 0),
-        ];
-    }
-        */
 }

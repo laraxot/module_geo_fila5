@@ -1,3 +1,14 @@
+---
+title: "context"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "context"
+issues: []
+discussions: []
+---
+
 # Phase Context Template
 
 Template for `.planning/phases/XX-name/{phase_num}-CONTEXT.md` - captures implementation decisions for a phase.
@@ -12,6 +23,14 @@ Template for `.planning/phases/XX-name/{phase_num}-CONTEXT.md` - captures implem
 
 ---
 
+title: "context"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "context"
+issues: []
+discussions: []
 ## File Template
 
 ```markdown
@@ -23,7 +42,7 @@ Template for `.planning/phases/XX-name/{phase_num}-CONTEXT.md` - captures implem
 <domain>
 ## Phase Boundary
 
-[Clear statement of what this phase delivers — the scope anchor. This comes from ROADMAP.md and is fixed. Discussion clarifies implementation within this boundary.]
+[Clear statement of what this phase delivers — the scope anchor. This comes from roadmap.md and is fixed. Discussion clarifies implementation within this boundary.]
 
 </domain>
 

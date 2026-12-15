@@ -1,3 +1,14 @@
+---
+title: "pause work"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "pause work"
+issues: []
+discussions: []
+---
+
 <purpose>
 Create `.continue-here.md` handoff file to preserve complete work state across sessions. Enables seamless resumption with full context restoration.
 </purpose>
@@ -13,7 +24,7 @@ Find current phase directory from most recently modified files:
 
 ```bash
 # Find most recent phase directory with work
-ls -lt .planning/phases/*/PLAN.md 2>/dev/null | head -1 | grep -oP 'phases/\K[^/]+'
+ls -lt .planning/phases/*/plan.md 2>/dev/null | head -1 | grep -oP 'phases/\K[^/]+'
 ```
 
 If no active phase detected, ask user which phase they're pausing work on.
@@ -38,6 +49,14 @@ Ask user for clarifications if needed via conversational questions.
 
 ```markdown
 ---
+title: "pause work"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "pause work"
+issues: []
+discussions: []
 phase: XX-name
 task: 3
 total_tasks: 7

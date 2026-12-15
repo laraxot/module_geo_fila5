@@ -1,3 +1,14 @@
+---
+title: "log"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "log"
+issues: []
+discussions: []
+---
+
 ## [2026-06-30] ponytail-audit | Phase 3 Finding 2 — BaseGeoService inlined into GoogleMapsService
 
 - **BaseGeoService eliminated** ✅
@@ -16,6 +27,13 @@
 - GitHub: [#272](https://github.com/laraxot/base_fixcity_fila5/issues/272) / [D#273](https://github.com/laraxot/base_fixcity_fila5/discussions/273)
 
 ---
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "log"
+issues: []
+discussions: []
 title: "Geo Wiki Activity Log"
 module: "Geo"
 ---
@@ -88,6 +106,18 @@ module: "Geo"
 ## [2026-05-11] Wiki Structure Created
 
 - Created wiki structure: rules/, skills/, commands/, memories/, concepts/
-- Created INDEX.md for each section
+- Created index.md for each section
 - Created module index.md
 - Ready for on-demand loading via QMD
+
+## [2026-10-14] DCP-152 marker e pulsanti del picker
+
+- `coordinate-picker-lit` include `markerCardStylesText` e accetta `marker-icon-url`, `marker-color`, `marker-label` (dettaglio ticket: tipo e stato noti).
+- Pulsanti `.ctrl-btn` protetti dal reset `button` delle pagine `data-dc` (`.map-container .ctrl-btn.ctrl-btn`).
+- Concept: `concepts/picker-marker-and-controls-on-host-pages.md`; story `stories/2026-10-14-dcp-152-...story.md`.
+
+## [2026-12-01] git | puntatori LFS sostituiti con i file veri
+
+- Nove file di `docs/` (immagini, favicon, PDF del manuale) erano testo `version https://git-lfs...`, vietato dalla regola `no git lfs`.
+  Sostituiti con i file della root (`7215cbb023`): lo sha256 di ciascuno coincide con l'`oid` scritto nel puntatore.
+- Restano puntatori in `docs/assets`, `docs/source` e `docs/manuals/assets`: nella root non ci sono i file veri.

@@ -1,3 +1,16 @@
+---
+title: "index"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "index"
+issues: []
+discussions: []
+---
+
 # Stories Geo
 
-- [GeoMapWidget Filament v5 con pattern farmshops e LOD client-side](./geo-map-widget-farmshops-lod.md)
+- [GeoMapWidget Filament v5 con pattern farmshops e LOD client-side](./0012-geo-map-widget-farmshops-lod.md)
+
+- [Audit qualita' (issue #64)](./0038-audit-qualita.story.md)

@@ -32,4 +32,11 @@ return [
         'required' => 'The address is required.',
         'max' => 'The address may not be greater than :max characters.',
     ],
+    'navigation' => [
+        'label' => 'Addresses',
+        'group' => 'Geo',
+        'icon' => 'heroicon-o-map',
+    ],
+    'label' => 'Address',
+    'plural_label' => 'Addresses',
 ];

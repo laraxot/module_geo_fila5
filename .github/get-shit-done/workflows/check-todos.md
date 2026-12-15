@@ -1,3 +1,14 @@
+---
+title: "check todos"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "check todos"
+issues: []
+discussions: []
+---
+
 <purpose>
 List all pending todos, allow selection, load full context for the selected todo, and route to appropriate action.
 </purpose>
@@ -25,6 +36,14 @@ Todos are captured during work sessions with /gsd-add-todo.
 
 ---
 
+title: "check todos"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "check todos"
+issues: []
+discussions: []
 Would you like to:
 
 1. Continue with current phase (/gsd-progress)
@@ -92,7 +111,7 @@ If `files` field has entries, read and briefly summarize each.
 <step name="check_roadmap">
 Check for roadmap (can use init progress or directly check file existence):
 
-If `.planning/ROADMAP.md` exists:
+If `.planning/roadmap.md` exists:
 1. Check if todo's area matches an upcoming phase
 2. Check if todo's files overlap with a phase's scope
 3. Note any match for action options

@@ -140,7 +140,7 @@ return [
         ],
         'label' => 'Validation',
         'sort' => 1,
-        'icon' => 'heroicon-o-rectangle-stack',
+        'icon' => 'heroicon-o-collection',
     ],
     'actions' => [
         'create' => [
@@ -152,5 +152,9 @@ return [
         'delete' => [
             'label' => 'Elimina Validation',
         ],
+    ],
+    'istat_code' => [
+        'format' => 'Il codice ISTAT del comune deve essere di sei cifre.',
+        'unknown' => 'Il codice ISTAT non corrisponde a nessun comune.',
     ],
 ];

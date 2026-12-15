@@ -1,8 +1,14 @@
-# 🏥 Business Logic Consolidata - Progetto <nome progetto>
+---
+title: "business logic consolidated"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-11-23
+qmd: "business logic consolidated"
+issues: []
+discussions: []
+---
 
-## 📋 Panoramica del Sistema
-
-<nome progetto> è un sistema completo di gestione sanitaria modulare basato su Laravel 12, progettato per gestire studi medici, pazienti, appuntamenti e servizi sanitari. Il sistema utilizza un'architettura modulare con classi base condivise per garantire coerenza e riutilizzabilità.
 # 🏥 Business Logic Consolidata - Progetto <nome progetto>
 
 ## 📋 Panoramica del Sistema
@@ -19,11 +25,6 @@
 - **Funzionalità**: Autenticazione, autorizzazione, migrazioni, componenti Filament base
 - **Posizione**: `Modules/Xot/`
 
-#### 2. **<nome progetto>** - Modulo Core Sanitario
-- **Scopo**: Gestione completa del sistema sanitario
-- **Modelli Principali**: User, Doctor, Patient, Admin, Studio, Appointment, Service
-- **Funzionalità**: Gestione utenti sanitari, appuntamenti, servizi medici
-- **Posizione**: `Modules/<nome progetto>/`
 #### 2. **<nome progetto>** - Modulo Core Sanitario
 - **Scopo**: Gestione completa del sistema sanitario
 - **Modelli Principali**: User, Doctor, Patient, Admin, Studio, Appointment, Service
@@ -238,13 +239,12 @@ User (base)
 ## 🔗 Collegamenti Documentazione
 
 ### Documentazione Moduli
-- [<nome progetto>](../modules/<nome progetto>/docs/readme.md)
-- [<nome progetto>](../modules/<nome progetto>/docs/readme.md)
-- [User](../modules/user/docs/readme.md)
-- [Geo](../modules/geo/docs/readme.md)
-- [Media](../modules/media/docs/readme.md)
-- [UI](../modules/ui/docs/readme.md)
-- [Xot](../modules/xot/docs/readme.md)
+- [<nome progetto>](../modules/<nome progetto>/docs/README.md)
+- [User](../../User/docs/README.md)
+- [Geo](README.md)
+- [Media](../../Media/README.md)
+- [UI](../../UI/docs/README.md)
+- [Xot](../../Xot/docs/README.md)
 
 ### Documentazione Tecnica
 - [Architettura](../laraxot-architecture-principles.md)

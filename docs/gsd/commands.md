@@ -1,3 +1,14 @@
+---
+title: "Commands"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-11-23
+qmd: "Commands"
+issues: []
+discussions: []
+---
+
 # GSD (Get Shit Done) - Command Reference
 
 **Version**: 1.0.0  
@@ -6,6 +17,14 @@
 
 ---
 
+title: "COMMANDS"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "COMMANDS"
+issues: []
+discussions: []
 ## 🚀 Essential Commands
 
 ### Project Initialization
@@ -177,7 +196,7 @@
 ```bash
 # 1. Initialize
 /gsd:new-project
-# → Answer questions, get PROJECT.md, REQUIREMENTS.md, ROADMAP.md
+# → Answer questions, get PROJECT.md, REQUIREMENTS.md, roadmap.md
 
 # 2. Discuss Phase 1
 /gsd:discuss-phase 1
@@ -185,7 +204,7 @@
 
 # 3. Plan Phase 1
 /gsd:plan-phase 1
-# → Research + create PLAN.md with atomic tasks
+# → Research + create plan.md with atomic tasks
 
 # 4. Execute Phase 1
 /gsd:execute-phase 1
@@ -286,7 +305,7 @@ project/
 │   ├── config.json
 │   ├── PROJECT.md
 │   ├── REQUIREMENTS.md
-│   ├── ROADMAP.md
+│   ├── roadmap.md
 │   ├── STATE.md
 │   └── research/
 │       └── 01-RESEARCH.md

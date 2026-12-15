@@ -1,9 +1,28 @@
+---
+title: "planner subagent prompt"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "planner subagent prompt"
+issues: []
+discussions: []
+---
+
 # Planner Subagent Prompt Template
 
 Template for spawning gsd-planner agent. The agent contains all planning expertise - this template provides planning context only.
 
 ---
 
+title: "planner subagent prompt"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "planner subagent prompt"
+issues: []
+discussions: []
 ## Template
 
 ```markdown
@@ -16,7 +35,7 @@ Template for spawning gsd-planner agent. The agent contains all planning experti
 @.planning/STATE.md
 
 **Roadmap:**
-@.planning/ROADMAP.md
+@.planning/roadmap.md
 
 **Requirements (if exists):**
 @.planning/REQUIREMENTS.md
@@ -44,7 +63,7 @@ Plans must be executable prompts with:
 
 <quality_gate>
 Before returning PLANNING COMPLETE:
-- [ ] PLAN.md files created in phase directory
+- [ ] plan.md files created in phase directory
 - [ ] Each plan has valid frontmatter
 - [ ] Tasks are specific and actionable
 - [ ] Dependencies correctly identified

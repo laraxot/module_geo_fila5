@@ -1,3 +1,14 @@
+---
+title: "workspace discussion"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "workspace discussion"
+issues: []
+discussions: []
+---
+
 # Workspace File Naming Convention - Coordination
 
 ## Overview
@@ -37,7 +48,7 @@ The following documentation has been updated:
 | Module Rule Doc | `laravel/Modules/Xot/docs/workspace-file-rule.md` | ✅ Created |
 | Agent Memory | `AGENT_MEMORY.md` | ✅ Updated |
 | Critical Rules | `.agents/docs/agents-guide/04-architecture/critical-rules-summary.md` | ✅ Updated |
-| GEMINI.md | `GEMINI.md` | ✅ Updated |
+| gemini.md | `gemini.md` | ✅ Updated |
 
 ## Cleanup Progress
 
@@ -64,4 +75,12 @@ The following documentation has been updated:
 
 ---
 
+title: "workspace discussion"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "workspace discussion"
+issues: []
+discussions: []
 **Labels:** `documentation` `convention` `cleanup` `coordination`

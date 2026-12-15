@@ -1,3 +1,14 @@
+---
+title: "syntax array correction"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "syntax array correction"
+issues: []
+discussions: []
+---
+
 # Correzione Sintassi Obsoleta Array() - Modulo Geo
 
 **Priorità**: ALTA
@@ -113,8 +124,8 @@ php -l laravel/Modules/Geo/lang/it/address.php
 ## 📚 Collegamenti
 
 - [Address Translation Fixes](address-translation-fixes.md) - Correzioni traduzioni address
-- [README Modulo Geo](readme.md) - Documentazione principale
-- [Translation Standards](../../lang/docs/translation-helper-text-standards.md) - Standard traduzioni
+- [README Modulo Geo](README.md) - Documentazione principale
+- [Translation Standards](../../Lang/docs/translation-helper-text-standards.md) - Standard traduzioni
 
 ## 🎯 Lezioni Apprese
 
@@ -131,5 +142,13 @@ php -l laravel/Modules/Geo/lang/it/address.php
 
 ---
 
+title: "syntax array correction"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "syntax array correction"
+issues: []
+discussions: []
 **Autore**: AI Assistant
 **Stato**: ✅ COMPLETATO

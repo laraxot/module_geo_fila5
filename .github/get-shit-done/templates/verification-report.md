@@ -1,9 +1,28 @@
+---
+title: "verification report"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "verification report"
+issues: []
+discussions: []
+---
+
 # Verification Report Template
 
 Template for `.planning/phases/XX-name/{phase_num}-VERIFICATION.md` — phase goal verification results.
 
 ---
 
+title: "verification report"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "verification report"
+issues: []
+discussions: []
 ## File Template
 
 ```markdown
@@ -16,7 +35,7 @@ score: N/M must-haves verified
 
 # Phase {X}: {Name} Verification Report
 
-**Phase Goal:** {goal from ROADMAP.md}
+**Phase Goal:** {goal from roadmap.md}
 **Verified:** {timestamp}
 **Status:** {passed | gaps_found | human_needed}
 
@@ -147,7 +166,7 @@ None — all verifiable items checked programmatically.
 ## Verification Metadata
 
 **Verification approach:** Goal-backward (derived from phase goal)
-**Must-haves source:** {PLAN.md frontmatter | derived from ROADMAP.md goal}
+**Must-haves source:** {plan.md frontmatter | derived from roadmap.md goal}
 **Automated checks:** {N} passed, {M} failed
 **Human checks required:** {N}
 **Total verification time:** {duration}

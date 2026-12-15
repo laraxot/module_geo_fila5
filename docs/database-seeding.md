@@ -1,3 +1,14 @@
+---
+title: "database seeding"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-11-23
+qmd: "database seeding"
+issues: []
+discussions: []
+---
+
 # Database Seeding - Moduli <nome modulo> e <nome progetto>
 
 ## Panoramica
@@ -222,8 +233,8 @@ php bashscripts/database/seeding/<nome progetto>-1000-records.php
 
 ## Collegamenti e Riferimenti
 
-- [README BashScripts](../bashscripts/readme.md)
-- [Quick Start Seeding](../bashscripts/database/seeding/quick_start.md)
+- [README BashScripts](../../../../bashscripts/README.md)
+- [Quick Start Seeding](./database/seeding/quick-start.md)
 - [Documentazione Modulo <nome progetto>](../laravel/Modules/<nome progetto>/docs/)
 - [Documentazione Modulo <nome modulo>](../laravel/Modules/<nome modulo>/docs/)
 - [Documentazione Modulo <nome progetto>](../laravel/Modules/<nome progetto>/docs/)
@@ -231,6 +242,14 @@ php bashscripts/database/seeding/<nome progetto>-1000-records.php
 
 ---
 
+title: "database seeding"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "database seeding"
+issues: []
+discussions: []
 **Versione**: 2.0
 **Compatibilità**: Laravel 10+, Moduli <nome progetto>/<nome modulo>
 **Compatibilità**: Laravel 10+, Moduli <nome progetto>/<nome progetto>

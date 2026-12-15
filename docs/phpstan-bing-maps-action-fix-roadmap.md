@@ -1,3 +1,14 @@
+---
+title: "phpstan bing maps action fix roadmap"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "phpstan bing maps action fix roadmap"
+issues: []
+discussions: []
+---
+
 # PHPStan Fix Roadmap - GetAddressFromBingMapsAction - Gennaio 2026
 
 **File**: `Modules/Geo/app/Actions/Bing/GetAddressFromBingMapsAction.php`  
@@ -176,5 +187,5 @@ L'errore PHPStan è stato risolto con successo! Ecco le modifiche implementate:
 
 - [GetAddressFromBingMapsAction.php](../app/Actions/Bing/GetAddressFromBingMapsAction.php)
 - [PHPStan Code Quality Guide](../../../xot/docs/phpstan-code-quality-guide.md)
-- [Geo Module PHPStan Fixes](./phpstan-fixes-gennaio-2025.md)
+- [Geo Module PHPStan Fixes](./phpstan-fixes-gennaio.md)
 - [Pattern Type Safety](../../../xot/docs/phpstan-patterns.md)

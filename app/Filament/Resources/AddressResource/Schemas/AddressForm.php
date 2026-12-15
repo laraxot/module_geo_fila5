@@ -15,24 +15,16 @@ use Modules\Geo\Models\Province;
 use Modules\Geo\Models\Region;
 use Modules\Xot\Filament\Resources\Schemas\XotBaseResourceForm;
 
-/**
- * Schema del form Indirizzo.
- *
- * I tre livelli geografici sono a cascata: regione → provincia → località → CAP.
- * Ogni livello azzera i successivi in `afterStateUpdated` e resta disabilitato
- * finché il livello padre non è valorizzato, così le option non vengono mai
- * calcolate su un contesto incoerente.
- */
 class AddressForm extends XotBaseResourceForm
 {
     /**
      * @return array<string, Component>
      */
-    public static function getFormSchema(): array
+    public function getFormSchema(): array
     {
         return [
             'name' => TextInput::make('name')->maxLength(255),
-            'country' => TextInput::make('country')
+            'country' => TextInput::make('country') // Nazione
                 ->maxLength(255)
                 ->default('Italia')
                 ->visible(false)

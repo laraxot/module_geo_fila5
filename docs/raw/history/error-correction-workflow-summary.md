@@ -1,3 +1,14 @@
+---
+title: "error correction workflow summary"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "error correction workflow summary"
+issues: []
+discussions: []
+---
+
 # 📋 Error Correction Workflow - Summary
 
 ## ✅ Cosa è Stato Fatto
@@ -11,7 +22,7 @@ Creato documento completo con **12 passi sacri** da seguire quando ricevi un err
 3. **STUDIARE GIT HISTORY** 📜 - Forward-only
 4. **CAPIRE LO SCOPO** 🎯 - Business value
 5. **RAGIONARE** 🤔 - Pensa prima di agire
-6. **AGGIORNARE REGOLE** 📖 - QWEN.md, memories
+6. **AGGIORNARE REGOLE** 📖 - qwen.md, memories
 7. **AGGIORNARE MEMORIES** 🧠 - Memoria a lungo termine
 8. **AGGIORNARE SKILLS** 🛠️ - Pattern e conoscenze
 9. **AGGIORNARE GUIDELINES** 📏 - Linee guida
@@ -21,6 +32,14 @@ Creato documento completo con **12 passi sacri** da seguire quando ricevi un err
 
 ---
 
+title: "error correction workflow summary"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "error correction workflow summary"
+issues: []
+discussions: []
 ### 2. **Regole Critiche Aggiornate** 🔴
 
 #### 🚫 MAI FARE

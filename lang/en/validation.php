@@ -111,8 +111,6 @@ return [
             'rule-name' => 'custom-message',
         ],
     ],
-    'attributes' => [
-    ],
     'navigation' => [
         'label' => 'Missing Navigation Label',
         'plural_label' => 'Missing Navigation Plural Label',
@@ -122,8 +120,8 @@ return [
     ],
     'label' => 'Missing Label',
     'plural_label' => 'Missing Plural label',
-    'fields' => [
-    ],
-    'actions' => [
+    'istat_code' => [
+        'format' => 'The municipality ISTAT code must be six digits.',
+        'unknown' => 'The ISTAT code does not match any municipality.',
     ],
 ];

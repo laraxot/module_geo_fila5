@@ -1,3 +1,14 @@
+---
+title: "documentation normalization guide"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "documentation normalization guide"
+issues: []
+discussions: []
+---
+
 # Guida alla Normalizzazione della Documentazione Laraxot PTVX
 
 ## Obiettivo
@@ -36,8 +47,8 @@ filament-resources.md        # Descrittivo e chiaro
 
 ### ❌ Errato
 ```
-ARCHITECTURE.md              # Maiuscole
-Architecture.md              # CamelCase
+architecture.md              # Maiuscole
+architecture.md              # CamelCase
 business_logic.md            # Underscore (preferire trattini)
 filament-resources.md   # Date nel nome
 phpstan-fixes.md  # Date specifiche
@@ -220,7 +231,7 @@ Riferimento a [testing.md](testing.md)
 - `phpstan-fixes.md`
 - `phpstan-fixes-archive-1.md`
 - `phpstan-fixes.md`
-- `PHPSTAN_FIXES.md`
+- `phpstan_fixes.md`
 
 **Dopo:**
 - `phpstan-compliance.md` (consolidato, focus su regole e pattern)
@@ -245,5 +256,13 @@ Riferimento a [testing.md](testing.md)
 
 ---
 
+title: "documentation normalization guide"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "documentation normalization guide"
+issues: []
+discussions: []
 *Documento creato: 2025-01-29*
 *Ultima revisione: 2025-01-29*

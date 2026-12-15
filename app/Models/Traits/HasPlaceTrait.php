@@ -13,20 +13,22 @@ use Modules\Geo\Models\Place;
  * Modules\Geo\Models\Traits\HasPlaceTrait.
  *
  * @phpstan-require-extends Model
- *
- * @phpstan-ignore trait.unused
  */
 trait HasPlaceTrait
 {
     // ----- relationship -----
 
-    /** @phpstan-ignore-next-line */
+    /**
+     * @return MorphOne<Place, $this>
+     */
     public function place(): MorphOne
     {
         return $this->morphOne(Place::class, 'model');
     }
 
-    /** @phpstan-ignore-next-line */
+    /**
+     * @return MorphMany<Place, $this>
+     */
     public function places(): MorphMany
     {
         return $this->morphMany(Place::class, 'model');

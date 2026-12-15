@@ -1,6 +1,17 @@
+---
+title: "SUMMARY"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "SUMMARY"
+issues: []
+discussions: []
+---
+
 # Research Summary Template
 
-Template for `.planning/research/SUMMARY.md` — executive summary of project research with roadmap implications.
+Template for `.planning/research/summary.md` — executive summary of project research with roadmap implications.
 
 <template>
 
@@ -48,7 +59,7 @@ Template for `.planning/research/SUMMARY.md` — executive summary of project re
 
 ### Architecture Approach
 
-[Summary from ARCHITECTURE.md — 1 paragraph]
+[Summary from architecture.md — 1 paragraph]
 
 **Major components:**
 1. [Component] — [responsibility]
@@ -131,6 +142,14 @@ Phases with standard patterns (skip research-phase):
 - [Source] — [finding, needs validation]
 
 ---
+title: "SUMMARY"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "SUMMARY"
+issues: []
+discussions: []
 *Research completed: [date]*
 *Ready for roadmap: yes*
 ```

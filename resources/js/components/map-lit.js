@@ -25,9 +25,11 @@ if (mcg && !L.markerClusterGroup) {
 }
 
 import { renderControls, toggleFullscreen, switchLayer, zoomIn, zoomOut, requestGeolocation } from './map/controls.js';
+import { locateUser, mayLocateAutomatically } from './map/geolocation-strategy.js';
 import { renderSearch, searchUiHandlers } from './map/controls/search.js';
 import { buildMapLayers } from './map/layers.js';
 import { mapStylesText } from './map/styles.js';
+import { getMapLabels } from './map/labels.js';
 import { createGeoMapLeafletIcon, markerCardStylesText } from './map/config.js';
 import { buildClusterTypeTileHtml } from './map/icon-glyph.js';
 import { resolveFeatureTicketType } from './map/feature-type.js';
@@ -109,17 +111,7 @@ class MapLit extends LitElement {
         this._previousBodyOverflow = '';
         this._previousHtmlOverflow = '';
         this._geolocRequested = false;
-        this.labels = {
-            fullscreen: 'Schermo intero',
-            close_fullscreen: 'Esci da schermo intero',
-            use_location: 'Usa la mia posizione',
-            switch_layer: 'Cambia layer',
-            zoom_in: 'Aumenta zoom',
-            zoom_out: 'Diminuisci zoom',
-            search: 'Cerca',
-            search_placeholder: 'Cerca indirizzo...',
-            legend_title: 'Stati segnalazione',
-        };
+        this.labels = getMapLabels();
         this.height = DEFAULT_MAP_HEIGHT;
         this.dataUrl = DEFAULT_TICKETS_JSON_URL;
         this.lat = null;
@@ -647,7 +639,7 @@ class MapLit extends LitElement {
                 : [];
         const imgEl = modalEl.querySelector('.modal-body img');
         if (imgEl) {
-            imgEl.src = images[0] || '/themes/Sixteen/design-comuni/assets/images/img-disservizio-thumbnail.png';
+            imgEl.src = images[0] || ((document.documentElement?.dataset?.geoTheme ? '/themes/'+document.documentElement.dataset.geoTheme : '/themes/Sixteen')+'/design-comuni/assets/images/img-disservizio-thumbnail.png');
         }
 
         // Apertura modal via Bootstrap API
@@ -712,6 +704,7 @@ class MapLit extends LitElement {
                 maxWidth: 420,
                 minWidth: 300,
                 autoPanPaddingTopLeft: L.point(72, 16),
+                autoPanPaddingBottomRight: L.point(24, 96),
             });
             layer.bindPopup(popup);
         }
@@ -759,6 +752,7 @@ class MapLit extends LitElement {
             maxWidth: 380,
             minWidth: 300,
             autoPanPaddingTopLeft: L.point(72, 16),
+            autoPanPaddingBottomRight: L.point(24, 96),
         });
 
         layer.on('click', (event) => {
@@ -851,10 +845,13 @@ class MapLit extends LitElement {
     }
 
     /**
-     * Tenta centraggio su GPS; fallback ai bounds dei marker se negato o timeout.
+     * Centra sulla posizione dell'utente solo se ha gia' concesso il permesso (mai un prompt all'apertura della
+     * mappa pubblica: si nega d'istinto e Chrome smette di chiederlo); altrimenti, o se non arriva in 5 s, adatta ai
+     * marker. Posizione veloce della strategia comune, senza attendere il GPS: per centrare basta.
+     * @see ../../../docs/adr/0006-mobile-geolocation-strategy.md
      */
-    _tryCenterOnGpsThenMarkers(features) {
-        if (!navigator.geolocation) {
+    async _tryCenterOnGpsThenMarkers(features) {
+        if (!(await mayLocateAutomatically({ whenPrompt: false }))) {
             this._fitBoundsToMarkers(features);
             return;
         }
@@ -867,37 +864,30 @@ class MapLit extends LitElement {
             settled = true;
             fn();
         };
-
-        const timeoutId = setTimeout(() => {
-            finish(() => this._fitBoundsToMarkers(features));
-        }, 5000);
-
-        navigator.geolocation.getCurrentPosition(
-            (pos) => {
-                clearTimeout(timeoutId);
-                const lat = pos.coords.latitude;
-                const lng = pos.coords.longitude;
+        const located = locateUser({
+            refineMs: 0,
+            onUpdate: (pos) => {
+                const userLatLng = L.latLng(pos.coords.latitude, pos.coords.longitude);
                 this._isUserCentered = true;
                 this._geolocRequested = true;
-
-                const userLatLng = L.latLng(lat, lng);
-
                 finish(() => {
-                    // Centra sulla posizione GPS (requisito /it); marker restano nel layer (removeOutsideVisibleBounds: false)
                     this._map.setView(userLatLng, 14, { animate: false });
-                    // Se utente e segnalazioni sono vicine, adatta zoom per mostrare entrambi
                     const markerBounds = this._markersLayer?.getBounds?.();
                     if (markerBounds?.isValid?.() && markerBounds.contains(userLatLng)) {
                         this._fitBoundsToMarkers(features, userLatLng);
                     }
                 });
             },
-            () => {
-                clearTimeout(timeoutId);
-                finish(() => this._fitBoundsToMarkers(features));
-            },
-            { enableHighAccuracy: false, timeout: 5000, maximumAge: 60000 },
-        );
+        });
+        const timeoutId = setTimeout(() => {
+            located.cancel();
+            finish(() => this._fitBoundsToMarkers(features));
+        }, 5000);
+        const result = await located.promise;
+        clearTimeout(timeoutId);
+        if (result.position === null) {
+            finish(() => this._fitBoundsToMarkers(features));
+        }
     }
 
     /**

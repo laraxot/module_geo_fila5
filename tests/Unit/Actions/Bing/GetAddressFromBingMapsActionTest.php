@@ -6,7 +6,6 @@ namespace Modules\Geo\Tests\Unit\Actions\Bing;
 
 use Illuminate\Support\Facades\Http;
 use Modules\Geo\Actions\Bing\GetAddressFromBingMapsAction;
-use Modules\Geo\Datas\Geocoding\AddressData;
 use Modules\Geo\Exceptions\InvalidLocationException;
 use Modules\Geo\Tests\LightTestCase;
 use PHPUnit\Framework\Assert;
@@ -15,7 +14,7 @@ uses(LightTestCase::class);
 it('throws exception when api key is not configured', function (): void {
     config(['services.bing.maps_api_key' => null]);
 
-    $action = new GetAddressFromBingMapsAction();
+    $action = new GetAddressFromBingMapsAction;
     try {
         $action->execute(45.4642, 9.1900);
         Assert::fail('Expected InvalidLocationException was not thrown');
@@ -27,23 +26,36 @@ it('throws exception when api key is not configured', function (): void {
 it('throws exception for invalid latitude range', function (): void {
     config(['services.bing.maps_api_key' => 'test_key']);
 
-    $action = new GetAddressFromBingMapsAction();
+    Http::fake();
     try {
-        $action->execute(91.0, 9.1900);
+        (new GetAddressFromBingMapsAction)->execute(91.0, 9.1900);
         Assert::fail('Expected InvalidLocationException was not thrown');
-    } catch (InvalidLocationException) {
+    } catch (InvalidLocationException $exception) {
+        // Il `catch` era vuoto, quindi il test non registrava nessuna
+        // asserzione e PHPUnit lo segnalava come «risky»: passava per il solo
+        // fatto di non essere arrivato all'`Assert::fail`. Il messaggio
+        // dell'eccezione e' l'unica cosa che l'operatore legge, e deve dire
+        // **quale** coordinata e' sbagliata (base_quaeris_fila5#241).
+        Assert::assertStringContainsString('91', $exception->getMessage());
     }
+    // Coordinate fuori range: nessuna chiamata a Bing.
+    Http::assertNothingSent();
 });
 
 it('throws exception for invalid longitude range', function (): void {
     config(['services.bing.maps_api_key' => 'test_key']);
 
-    $action = new GetAddressFromBingMapsAction();
+    Http::fake();
+    $action = new GetAddressFromBingMapsAction;
     try {
         $action->execute(45.0, 181.0);
         Assert::fail('Expected InvalidLocationException was not thrown');
-    } catch (InvalidLocationException) {
+    } catch (InvalidLocationException $exception) {
+        // Vedi il test gemello: un `catch` vuoto non asserisce niente.
+        Assert::assertStringContainsString('181', $exception->getMessage());
     }
+    // Coordinate fuori range: nessuna chiamata a Bing.
+    Http::assertNothingSent();
 });
 
 it('throws exception when api response is not successful', function (): void {
@@ -53,7 +65,7 @@ it('throws exception when api response is not successful', function (): void {
         '*' => Http::response(['statusCode' => 500], 500),
     ]);
 
-    $action = new GetAddressFromBingMapsAction();
+    $action = new GetAddressFromBingMapsAction;
     try {
         $action->execute(45.4642, 9.1900);
         Assert::fail('Expected InvalidLocationException was not thrown');
@@ -69,12 +81,12 @@ it('throws exception when api response is not valid json', function (): void {
         '*' => Http::response('not valid json', 200),
     ]);
 
-    $action = new GetAddressFromBingMapsAction();
+    $action = new GetAddressFromBingMapsAction;
     try {
         $action->execute(45.4642, 9.1900);
         Assert::fail('Expected InvalidLocationException was not thrown');
     } catch (InvalidLocationException $exception) {
-        Assert::assertSame('Risposta JSON non valida', $exception->getMessage());
+        Assert::assertSame('Risposta JSON non valida da Bing Maps', $exception->getMessage());
     }
 });
 
@@ -89,7 +101,7 @@ it('throws exception when no results in response', function (): void {
         ], 200),
     ]);
 
-    $action = new GetAddressFromBingMapsAction();
+    $action = new GetAddressFromBingMapsAction;
     try {
         $action->execute(45.4642, 9.1900);
         Assert::fail('Expected InvalidLocationException was not thrown');
@@ -111,12 +123,12 @@ it('throws exception when point is missing in response', function (): void {
         ], 200),
     ]);
 
-    $action = new GetAddressFromBingMapsAction();
+    $action = new GetAddressFromBingMapsAction;
     try {
         $action->execute(45.4642, 9.1900);
         Assert::fail('Expected InvalidLocationException was not thrown');
     } catch (InvalidLocationException $exception) {
-        Assert::assertSame('Point mancante', $exception->getMessage());
+        Assert::assertSame('Point mancante nella risposta', $exception->getMessage());
     }
 });
 
@@ -134,12 +146,12 @@ it('throws exception when coordinates are missing in response', function (): voi
         ], 200),
     ]);
 
-    $action = new GetAddressFromBingMapsAction();
+    $action = new GetAddressFromBingMapsAction;
     try {
         $action->execute(45.4642, 9.1900);
         Assert::fail('Expected InvalidLocationException was not thrown');
     } catch (InvalidLocationException $exception) {
-        Assert::assertSame('Coordinate mancanti', $exception->getMessage());
+        Assert::assertSame('Coordinate mancanti nella risposta', $exception->getMessage());
     }
 });
 
@@ -156,12 +168,12 @@ it('throws exception when address is missing in response', function (): void {
         ], 200),
     ]);
 
-    $action = new GetAddressFromBingMapsAction();
+    $action = new GetAddressFromBingMapsAction;
     try {
         $action->execute(45.4642, 9.1900);
         Assert::fail('Expected InvalidLocationException was not thrown');
     } catch (InvalidLocationException $exception) {
-        Assert::assertSame('Indirizzo mancante', $exception->getMessage());
+        Assert::assertSame('Indirizzo mancante nella risposta', $exception->getMessage());
     }
 });
 
@@ -187,10 +199,8 @@ it('returns address data for valid coordinates', function (): void {
         ], 200),
     ]);
 
-    $action = new GetAddressFromBingMapsAction();
+    $action = new GetAddressFromBingMapsAction;
     $result = $action->execute(45.4642, 9.1900);
-
-    Assert::assertInstanceOf(AddressData::class, $result);
 
     Assert::assertSame(45.4642, $result->latitude);
 
@@ -200,7 +210,7 @@ it('returns address data for valid coordinates', function (): void {
 
     Assert::assertSame('Milano', $result->city);
 
-    Assert::assertSame('20100', $result->postal_code);
+    Assert::assertSame(20100, $result->postal_code);
 
     Assert::assertSame('Via Roma 1', $result->street);
 

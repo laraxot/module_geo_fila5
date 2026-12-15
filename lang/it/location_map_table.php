@@ -6,6 +6,7 @@ return [
     'navigation' => [
         'label' => 'Navigation Label',
         'group' => 'Geo',
+        'icon' => 'heroicon-o-document-text',
     ],
     'label' => 'Location Map Table',
     'plural_label' => 'Location Map Table (Plurale)',

@@ -16,20 +16,18 @@ use PHPUnit\Framework\Assert;
 uses(TestCase::class);
 test('AddressField can be instantiated', function () {
     $field = AddressField::make('address');
+
+    Assert::assertSame(AddressField::class, (new \ReflectionClass($field))->getName());
 });
 
 test('MapPicker can be instantiated', function () {
     $field = MapPicker::make('map_picker')
         ->latitudeColumn('latitude')
         ->longitudeColumn('longitude');
-    Assert::assertInstanceOf(MapPicker::class, $field);
-    Assert::assertInstanceOf(MapPicker::class, $field);
-    Assert::assertInstanceOf(MapPicker::class, $field);
-    Assert::assertInstanceOf(MapPicker::class, $field);
-    Assert::assertInstanceOf(MapPicker::class, $field);
-    Assert::assertInstanceOf(MapPicker::class, $field);
-    Assert::assertInstanceOf(MapPicker::class, $field);
-    Assert::assertInstanceOf(MapPicker::class, $field);
+
+    Assert::assertSame('map_picker', $field->getName());
+    Assert::assertSame('latitude', $field->getLatitudeColumn());
+    Assert::assertSame('longitude', $field->getLongitudeColumn());
 });
 
 test('LocationWidget can be instantiated', function () {
@@ -46,4 +44,6 @@ test('GeoMapWidget can be instantiated', function () {
 
 test('UpdateCoordinatesBulkAction can be instantiated', function () {
     $action = UpdateCoordinatesBulkAction::make('update_coordinates');
+
+    Assert::assertSame('update_coordinates', $action->getName());
 });

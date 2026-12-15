@@ -1,16 +1,35 @@
+---
+title: "UAT"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "UAT"
+issues: []
+discussions: []
+---
+
 # UAT Template
 
 Template for `.planning/phases/XX-name/{phase_num}-UAT.md` — persistent UAT session tracking.
 
 ---
 
+title: "UAT"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "UAT"
+issues: []
+discussions: []
 ## File Template
 
 ```markdown
 ---
 status: testing | complete | diagnosed
 phase: XX-name
-source: [list of SUMMARY.md files tested]
+source: [list of summary.md files tested]
 started: [ISO timestamp]
 updated: [ISO timestamp]
 ---
@@ -137,7 +156,7 @@ skipped: [N]
 <lifecycle>
 
 **Creation:** When /gsd-verify-work starts new session
-- Extract tests from SUMMARY.md files
+- Extract tests from summary.md files
 - Set status to "testing"
 - Current Test points to test 1
 - All tests have result: [pending]

@@ -1,9 +1,28 @@
+---
+title: "start here"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "start here"
+issues: []
+discussions: []
+---
+
 # 🎯 START HERE - PTVX Project Documentation
 
 **Welcome!** This is your entry point to comprehensive PTVX documentation.
 
 ---
 
+title: "start here"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "start here"
+issues: []
+discussions: []
 ## 🚀 Quick Navigation (Choose Your Path)
 
 ### 👨‍💻 I'm a New Developer
@@ -34,7 +53,7 @@
 **Your Guide**:
 1. **[📋 Refactoring Action Plan](../laravel/Modules/IndennitaResponsabilita/docs/refactoring-action-plan.md)** (30 min) - Detailed tasks
 2. **[✅ Best Practices](../laravel/Modules/IndennitaResponsabilita/docs/best-practices.md)** (20 min) - How to implement
-3. **[🚀 Quick Start](../laravel/Modules/IndennitaResponsabilita/docs/QUICK-START.md)** (10 min) - Get started fast
+3. **[🚀 Quick Start](../laravel/Modules/IndennitaResponsabilita/docs/quick-start.md)** (10 min) - Get started fast
 
 **Time**: 60 minutes → Ready to refactor!
 
@@ -78,8 +97,8 @@
 | Module | Entry Point | Analysis | Plan |
 |--------|-------------|----------|------|
 | IndennitaResponsabilita | [README](../laravel/Modules/IndennitaResponsabilita/docs/README.md) | [Summary](../laravel/Modules/IndennitaResponsabilita/docs/analysis-summary.md) | [Refactoring](../laravel/Modules/IndennitaResponsabilita/docs/refactoring-action-plan.md) |
-| Rating | [README](../laravel/Modules/Rating/docs/README.md) | [Scope Fix](../laravel/Modules/Rating/docs/schemaless-scope-fix.md) | [Consolidation](../laravel/Modules/Rating/docs/trait-consolidation-plan.md) |
-| Xot | [README](../laravel/Modules/Xot/docs/README.md) | N/A | N/A |
+| Rating | [README](../../Rating/docs/README.md) | [Scope Fix](../laravel/Modules/Rating/docs/schemaless-scope-fix.md) | [Consolidation](../laravel/Modules/Rating/docs/trait-consolidation-plan.md) |
+| Xot | [README](../../Xot/docs/README.md) | N/A | N/A |
 
 ### Tier 3: Reference
 
@@ -88,7 +107,7 @@
 | Code Quality | [Quality Analysis](../laravel/Modules/IndennitaResponsabilita/docs/code-quality-analysis.md) | Deep dive needed |
 | Testing | [Testing Guide](./testing/README.md) | Writing tests |
 | Performance | [Performance](./performance-optimization.md) | Optimization needed |
-| Security | [Security](./security.md) | Security review |
+| Security | [Security](./SECURITY.md) | Security review |
 
 ---
 

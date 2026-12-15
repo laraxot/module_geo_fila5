@@ -1,3 +1,14 @@
+---
+title: "continuation format"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "continuation format"
+issues: []
+discussions: []
+---
+
 # Continuation Format
 
 Standard format for presenting next steps after completing a command or workflow.
@@ -7,6 +18,14 @@ Standard format for presenting next steps after completing a command or workflow
 ```
 ---
 
+title: "continuation format"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "continuation format"
+issues: []
+discussions: []
 ## ▶ Next Up
 
 **{identifier}: {name}** — {one-line description}
@@ -27,7 +46,7 @@ Standard format for presenting next steps after completing a command or workflow
 ## Format Rules
 
 1. **Always show what it is** — name + description, never just a command path
-2. **Pull context from source** — ROADMAP.md for phases, PLAN.md `<objective>` for plans
+2. **Pull context from source** — roadmap.md for phases, plan.md `<objective>` for plans
 3. **Command in inline code** — backticks, easy to copy-paste, renders as clickable link
 4. **`/clear` explanation** — always include, keeps it concise but explains why
 5. **"Also available" not "Other options"** — sounds more app-like
@@ -178,7 +197,7 @@ All 4 phases shipped
 
 ## Pulling Context
 
-### For phases (from ROADMAP.md):
+### For phases (from roadmap.md):
 
 ```markdown
 ### Phase 2: Authentication
@@ -187,14 +206,14 @@ All 4 phases shipped
 
 Extract: `**Phase 2: Authentication** — JWT login flow with refresh tokens`
 
-### For plans (from ROADMAP.md):
+### For plans (from roadmap.md):
 
 ```markdown
 Plans:
 - [ ] 02-03: Add refresh token rotation
 ```
 
-Or from PLAN.md `<objective>`:
+Or from plan.md `<objective>`:
 
 ```xml
 <objective>

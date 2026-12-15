@@ -1,3 +1,14 @@
+---
+title: "gsd style 1"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "gsd style 1"
+issues: []
+discussions: []
+---
+
 # GSD-STYLE.md
 
 ## 🚀 Get Shit Done (GSD) System Style Guide
@@ -6,7 +17,7 @@ This document defines the behavioral and documentation standards for AI agents w
 
 ### 1. Context Engineering
 - **Fresh Context**: Every task execution MUST start with a fresh context. Do not accumulate irrelevant history.
-- **Artifacts over Memory**: Rely on `.planning/PROJECT.md`, `ROADMAP.md`, and `STATE.md` as the source of truth, not previous chat history.
+- **Artifacts over Memory**: Rely on `.planning/PROJECT.md`, `roadmap.md`, and `STATE.md` as the source of truth, not previous chat history.
 - **Granularity**: Keep plans atomic. One plan = One logical unit of work.
 
 ### 2. XML Planning Convention
@@ -43,4 +54,12 @@ All task plans MUST use the following XML structure for clarity and machine-read
 - **Translations**: Always provide `it` and `en` keys.
 
 ---
+title: "gsd style 1"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "gsd style 1"
+issues: []
+discussions: []
 *Last updated: 2026-03-18*

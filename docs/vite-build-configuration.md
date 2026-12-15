@@ -1,9 +1,48 @@
+---
+title: "vite build configuration"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-12-08
+qmd: "vite build configuration npm ci npm run build manifest geo-map-widget coordinate-picker asset modulo"
+issues: [114]
+discussions: []
+---
+
 # Geo Module Vite Build Configuration
+
+## Come si costruiscono oggi gli asset di Geo (valido dal 2026-12-08)
+
+1. `cd laravel/Modules/Geo && npm ci && npm run build` (dipendenze del modulo, non della root).
+2. L'output va in `Modules/Geo/public/` (`assets/*.js|css|png` + `manifest.json`) ed e' **versionato**:
+   il server di produzione non compila.
+3. `public_html/assets/geo` e' un symlink a quella cartella (`php artisan xot:module-link`).
+4. Il pannello Geo (`Providers/Filament/AdminPanelProvider`) registra con `FilamentAsset` ogni
+   componente letto dal manifest (`Vite::asset(..., 'assets/geo')`): `coordinate-picker-lit.js` e
+   `widgets/geo-map-widget.js` (mappa della dashboard).
+
+Ogni componente JS usato da una vista va **sia** in `input` di `vite.config.js` **sia** registrato nel
+pannello: la mappa della dashboard mancava da entrambi e la pagina mostrava un riquadro vuoto (#114).
+`GeoMapWidgetTest` controlla manifest, file compilato e registrazione.
+
+> **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
+> arrivano nella document root con un symlink, non con una copia. Per il
+> procedimento valido vedi
+> [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
+> Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
 
 > Configurazione Vite 7.x + Tailwind 4.x per moduli Laraxot
 
 ---
 
+title: "vite build configuration"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "vite build configuration"
+issues: []
+discussions: []
 ## Stato Attuale
 
 ✅ **Build funzionante** - 2026-04-27
@@ -175,7 +214,7 @@ npm run build
 ### 4. Copy to Public (opzionale)
 
 ```bash
-npm run copy
+# niente npm run copy: public_html/themes/<Tema> è un symlink a ../../laravel/Themes/<Tema>/public
 # Copia in public_html/assets/geo/
 ```
 

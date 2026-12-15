@@ -93,4 +93,5 @@ return [
     ],
     'label' => 'Missing Label',
     'plural_label' => 'Missing Plural label',
+    'title' => 'All locations',
 ];

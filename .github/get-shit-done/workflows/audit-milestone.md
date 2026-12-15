@@ -1,3 +1,14 @@
+---
+title: "audit milestone"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "audit milestone"
+issues: []
+discussions: []
+---
+
 <purpose>
 Verify milestone achieved its definition of done by aggregating phase verifications, checking cross-phase integration, and assessing requirements coverage. Reads existing VERIFICATION.md files (phases already verified during execute-phase), aggregates tech debt and deferred gaps, then spawns integration checker for cross-phase wiring.
 </purpose>
@@ -28,9 +39,9 @@ CHECKER_MODEL=$(node .github/get-shit-done/bin/gsd-tools.cjs resolve-model gsd-i
 node .github/get-shit-done/bin/gsd-tools.cjs phases list
 ```
 
-- Parse version from arguments or detect current from ROADMAP.md
+- Parse version from arguments or detect current from roadmap.md
 - Identify all phase directories in scope
-- Extract milestone definition of done from ROADMAP.md
+- Extract milestone definition of done from roadmap.md
 - Extract requirements mapped to this milestone from REQUIREMENTS.md
 
 ## 2. Read All Phase Verifications
@@ -41,7 +52,7 @@ For each phase directory, read the VERIFICATION.md:
 # For each phase, use find-phase to resolve the directory (handles archived phases)
 PHASE_INFO=$(node .github/get-shit-done/bin/gsd-tools.cjs find-phase 01 --raw)
 # Extract directory from JSON, then read VERIFICATION.md from that directory
-# Repeat for each phase number from ROADMAP.md
+# Repeat for each phase number from roadmap.md
 ```
 
 From each VERIFICATION.md, extract:
@@ -99,9 +110,9 @@ For each phase's VERIFICATION.md, extract the expanded requirements table:
 - Requirement | Source Plan | Description | Status | Evidence
 - Map each entry back to its REQ-ID
 
-### 5c. Extract SUMMARY.md Frontmatter Cross-Check
+### 5c. Extract summary.md Frontmatter Cross-Check
 
-For each phase's SUMMARY.md, extract `requirements-completed` from YAML frontmatter:
+For each phase's summary.md, extract `requirements-completed` from YAML frontmatter:
 ```bash
 for summary in .planning/phases/*-*/*-SUMMARY.md; do
   node .github/get-shit-done/bin/gsd-tools.cjs summary-extract "$summary" --fields requirements_completed | jq -r '.requirements_completed'
@@ -133,6 +144,14 @@ Create `.planning/v{version}-v{version}-MILESTONE-AUDIT.md` with:
 
 ```yaml
 ---
+title: "audit milestone"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "audit milestone"
+issues: []
+discussions: []
 milestone: {version}
 audited: {timestamp}
 status: passed | gaps_found | tech_debt
@@ -285,7 +304,7 @@ All requirements met. No critical blockers. Accumulated tech debt needs review.
 <success_criteria>
 - [ ] Milestone scope identified
 - [ ] All phase VERIFICATION.md files read
-- [ ] SUMMARY.md `requirements-completed` frontmatter extracted for each phase
+- [ ] summary.md `requirements-completed` frontmatter extracted for each phase
 - [ ] REQUIREMENTS.md traceability table parsed for all milestone REQ-IDs
 - [ ] 3-source cross-reference completed (VERIFICATION + SUMMARY + traceability)
 - [ ] Orphaned requirements detected (in traceability but absent from all VERIFICATIONs)

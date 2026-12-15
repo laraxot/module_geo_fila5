@@ -190,7 +190,7 @@ return [
         ],
         'label' => 'Address Item',
         'sort' => 1,
-        'icon' => 'heroicon-o-rectangle-stack',
+        'icon' => 'heroicon-o-collection',
     ],
     'actions' => [
         'create' => [
@@ -201,6 +201,12 @@ return [
         ],
         'delete' => [
             'label' => 'Elimina Address Item',
+        ],
+    ],
+    'sections' => [
+        'empty' => [
+            'label' => '',
+            'heading' => '',
         ],
     ],
 ];

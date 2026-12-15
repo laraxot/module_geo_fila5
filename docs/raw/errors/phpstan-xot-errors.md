@@ -1,3 +1,14 @@
+---
+title: "Phpstan Xot Errors"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "Phpstan Xot Errors"
+issues: []
+discussions: []
+---
+
 # Errori PHPStan nel Modulo Xot
 
 ## Introduzione

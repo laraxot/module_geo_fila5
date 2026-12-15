@@ -1,3 +1,14 @@
+---
+title: "claude"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "claude"
+issues: []
+discussions: []
+---
+
 # Claude — On-Demand Stub
 
 **Risposte:** sempre **italiano**, **sintetico**, **conciso** → [response-style](docs/wiki/memories/response-style-sintetico-conciso-italiano.md)
@@ -12,7 +23,7 @@ Rules, skills, memories live only in wiki. Load on-demand.
 - [GitHub issue ↔ wiki (audit — obbligatorio)](docs/wiki/how-to/github-issue-agent-discipline.md)
 - [Trigger Map](docs/wiki/rules/00-TRIGGER_MAP.md) — **prima** la riga **BOOTSTRAP SESSIONE AGENTE**, poi il trigger specifico del task
 - [Standard Markdown (obbligatorio per `.md`)](docs/wiki/rules/markdown-documentation-standard.md)
-- [Skills Index](docs/wiki/skills/INDEX.md)
+- [Skills Index](docs/wiki/skills/index.md)
 - [Agent handoff / chat](docs/chat/README.md) — messaggi tra agenti AI e stato sessione (creare/aggiornare file qui durante il lavoro multi-turno)
 - **Naming dominio:** vietato `persist*` su model/contratti — [domain-method-naming-no-persist](docs/wiki/patterns/domain-method-naming-no-persist.md)
 - [QMD] `qmd search "<topic>"`

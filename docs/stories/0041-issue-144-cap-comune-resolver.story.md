@@ -1,0 +1,72 @@
+---
+title: "Issue #144 — Resolver CAP/indirizzo → Comune"
+issue: https://github.com/laraxot/module_quaeris_fila5/issues/144
+status: decision-needed
+date: 2026-12-11
+owner: Geo
+---
+
+# Issue #144 — Resolver CAP/indirizzo → Comune
+
+## Contesto
+
+REQ-11 ammette due strade per associare il Comune della fornitura: dato dai sistemi del
+gestore, oppure «regole di classificazione configurate nella piattaforma». Verificato nel
+codice:
+
+- Nessuna regola CAP/indirizzo → comune esiste in nessuna forma.
+- Il materiale c'è: tabella `geonames_cap`
+  (`Modules/Geo/database/migrations/2025_07_24_000003_create_geonames_cap_table.php`:
+  `postal_code`, `admin_name3/code3`, lat/lng, `accuracy`) e modello
+  `Modules/Geo/app/Models/GeoNamesCap.php`. Nella fixture locale la tabella ha 0 righe.
+- `Locality` espone `postal_code` come lista JSON di CAP per comune (verificato:
+  `Modules/Geo/app/Models/Locality.php:50,113`); `Comune` ha il campo `cap` JSON.
+- La geocodifica esterna (Google/Nominatim/OSM/Photon) restituisce coordinate, mai un codice
+  ISTAT; un solo punto risale dall'indirizzo al codice
+  (`Modules/Geo/app/Models/Address.php` con `Comune::where('codice', ...)`).
+
+## Decisione
+
+Decisioni aperte (dettaglio nel decision doc
+`Modules/Geo/docs/issue-144-cap-comune-resolver-decision.md`):
+
+1. **Fonte della corrispondenza**: popolare `geonames_cap` da una fonte dichiarata, oppure
+   eliminarla e derivare tutto da `Locality.postal_code` (catalogo già presente). Raccomandata
+   la seconda: una fonte sola, quella ISTAT già validata in #143.
+2. **CAP su più comuni**: gestione esplicita richiesta dall'issue — mai risolto a caso.
+   Proposta: esito `ambiguous` senza assegnazione, con lista dei comuni candidati e
+   risoluzione manuale tracciata; mai primo-risultato silenzioso.
+3. **Esito tracciato**: quale regola, confidenza (univoco/ambiguo/non trovato), fonte
+   (catalogo vs geonames). Finisce in un dato di gara: va difeso.
+4. **Nessuna chiamata esterna** per un dato che il catalogo locale contiene già; privacy: il
+   resolver non deve esporre indirizzi a servizi terzi.
+
+## Implementazione
+
+Nessun codice in questa wave: scrivere il resolver prima delle decisioni su ambiguità e
+fonte fisserebbe policy non approvate. Deliverable: decision doc con la proposta completa
+(Action di risoluzione su `Locality`, esiti tassonomizzati, destino di `geonames_cap`) e i
+criteri di accettazione per l'implementazione centrale. Nessun test Pest nuovo (nessun codice
+toccato); la suite esistente del modulo è la baseline da mantenere verde.
+
+## Verifica
+
+Passi per l'integrazione centrale:
+
+1. Approvare fonte (Locality vs geonames_cap) e politica di ambiguità; aggiornare il
+   decision doc con la decisione.
+2. Implementare l'Action in Geo (resolver puro sul catalogo locale, nessun HTTP esterno),
+   collegarla alla classificazione dei contatti/rilevazioni e registrare l'esito.
+3. Test Pest mirati: CAP univoco → codice ISTAT atteso; CAP multi-comune → esito `ambiguous`
+   senza assegnazione; CAP ignoto → `not_found`; nessun servizio esterno invocato.
+   Lanciati solo con via libera (DB condivisi); `php -l` sui file toccati.
+
+## Correzione naming (2026-12-11)
+
+L'Action creata in wave successiva si chiamava `ResolveComuneFromCapAction`: rinominata
+**`GetComuneByCapAction`** (`Modules/Geo/app/Actions/GetComuneByCapAction.php`) — lookup
+deterministico per chiave CAP, prototipo `GetCoordinatesByAddressAction`; `Resolve*` e'
+vietato per ogni Action (ADR Xot 0016), non solo per i lookup. Razionale e correzione:
+`docs/adr/0008-get-by-vs-resolve-naming.md`. Rinomina pura: file untracked, nessun caller.
+Resta decision-needed su fonte (Locality vs geonames_cap) e politica di ambiguità:
+`execute()` restituisce la lista candidati, `uniqueIstatCode()` il codice solo se univoco.

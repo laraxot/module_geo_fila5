@@ -6,6 +6,18 @@ namespace Modules\Geo\Models\Traits;
 
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\File;
+
+use function Safe\json_decode;
+use function Safe\json_encode;
+
+use Sushi\Sushi;
+
+trait SushiToJsons
+{
+    use Sushi;
+
+    /**
+     * Carica i dati dal file JSON.
      *
      * @return array<int, array<string, mixed>>
      */
@@ -128,8 +140,23 @@ use Illuminate\Support\Facades\File;
             return [];
         }
 
-        /** @var array<int, array<string, mixed>> $result */
-        $result = $data;
+        $result = [];
+        foreach ($data as $item) {
+            if (! is_array($item)) {
+                return [];
+            }
+
+            $row = [];
+            foreach ($item as $key => $value) {
+                if (! is_string($key)) {
+                    return [];
+                }
+
+                $row[$key] = $value;
+            }
+
+            $result[] = $row;
+        }
 
         return $result;
     }

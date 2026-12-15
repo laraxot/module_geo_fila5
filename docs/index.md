@@ -1,16 +1,12 @@
 ---
-title: "Geo — indice della documentazione"
-description: "Documentazione del modulo Geo: dati geografici e mappe."
-module: Geo
-tags: [geo, documentazione, modulo, laraxot]
-status: active
-repository: https://github.com/laraxot/module_geo_fila5
-related:
-  - ./00-index.md
-  - ./index.md
-  - ../../../../docs/wiki/audits/docs-redundancy-audit.md
-issues: https://github.com/laraxot/module_geo_fila5/issues
-discussions: https://github.com/laraxot/module_geo_fila5/discussions
+title: "index"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-11-23
+qmd: "index"
+issues: []
+discussions: []
 ---
 
 # PTVX - Documentazione Completa
@@ -32,17 +28,17 @@ discussions: https://github.com/laraxot/module_geo_fila5/discussions
 - **[Dependency Management](./dependencies.md)** - Gestione dipendenze
 
 ### Moduli Core
-- **[Xot Module](../laravel/Modules/Xot/docs/README.md)** - Framework base
-- **[User Module](../laravel/Modules/User/docs/README.md)** - Autenticazione e autorizzazione
-- **[UI Module](../laravel/Modules/UI/docs/README.md)** - Componenti interfaccia
-- **[Tenant Module](../laravel/Modules/Tenant/docs/README.md)** - Multi-tenancy
-- **[Lang Module](../laravel/Modules/Lang/docs/README.md)** - Gestione traduzioni
+- **[Xot Module](../../Xot/docs/README.md)** - Framework base
+- **[User Module](../../User/docs/README.md)** - Autenticazione e autorizzazione
+- **[UI Module](../../UI/docs/README.md)** - Componenti interfaccia
+- **[Tenant Module](../../Tenant/docs/README.md)** - Multi-tenancy
+- **[Lang Module](../../Lang/docs/README.md)** - Gestione traduzioni
 
 ### Design Patterns
 - **[Service Providers](./service-provider-best-practices.md)** - Pattern service providers
 - **[Data Transfer Objects](./best-practices/dto-pattern.md)** - DTO con Spatie Laravel Data
 - **[Actions Pattern](./actions.md)** - Spatie QueueableActions
-- **[Event Sourcing](../laravel/Modules/Activity/docs/event-sourcing.md)** - Event sourcing pattern
+- **[Event Sourcing](../../Activity/docs/event-sourcing.md)** - Event sourcing pattern
 
 ## 💻 Sviluppo
 
@@ -84,13 +80,13 @@ discussions: https://github.com/laraxot/module_geo_fila5/discussions
 ### Autenticazione e Autorizzazione
 - **[Authentication](./core/authentication.md)** - Sistema autenticazione
 - **[Authorization](./authorization.md)** - Autorizzazione e permessi
-- **[Roles & Permissions](../laravel/Modules/User/docs/roles-permissions.md)** - Gestione ruoli
+- **[Roles & Permissions](../../User/docs/roles-permissions.md)** - Gestione ruoli
 - **[Teams](./teams.md)** - Gestione team
 
 ### Sicurezza Dati
-- **[Security Best Practices](./security.md)** - Sicurezza applicazione
+- **[Security Best Practices](./SECURITY.md)** - Sicurezza applicazione
 - **[GDPR Compliance](./gdpr-compliance.md)** - Conformità GDPR
-- **[Audit Log](../laravel/Modules/Activity/docs/README.md)** - Logging attività
+- **[Audit Log](../../Activity/docs/README.md)** - Logging attività
 
 ## 🧪 Testing
 
@@ -106,6 +102,23 @@ discussions: https://github.com/laraxot/module_geo_fila5/discussions
 - **[Testing Guidelines](./testing/guidelines.md)** - Linee guida testing
 
 ## 📊 Performance
+## 🗺️ Geo Filament Components
+
+### Filosofia e Regole
+- [**Filament Geo Pickers Philosophy**](filament-geo-pickers-philosophy.md) - Filosofia, visione e regole per i componenti Geo picker
+- [**Map Picker Prompt**](/prompts/map-picker.txt) - Prompt per implementazione MapPicker
+
+### Pickers Components
+- CoordinatePicker - Il maestro Zen
+- MapPicker / LocationPicker - Alias backward-compatible
+- LatitudeLongitudeInput - Le viscere grezze
+- PlacePicker - La guida al specifico
+- MapPositioner - Il righello di prospettiva
+- MapLocationInput - Input nascosto sincronizzato
+- LeafletMarkerMapInput - L'amarker con memoria
+- GeopointPicker - Il punto geografico puro
+
+## 📋 Convenzioni e Standard
 
 ### Ottimizzazione
 - **[Performance Optimization](./performance-optimization.md)** - Ottimizzazione generale
@@ -120,7 +133,7 @@ discussions: https://github.com/laraxot/module_geo_fila5/discussions
 ## 🌐 Internazionalizzazione
 
 ### Traduzioni
-- **[Lang Service](../laravel/Modules/Lang/docs/README.md)** - Sistema traduzioni
+- **[Lang Service](../../Lang/docs/README.md)** - Sistema traduzioni
 - **[Translation Guidelines](./conventions/translations.md)** - Linee guida traduzioni
 - **[Multi-language Support](./core/i18n.md)** - Supporto multilingua
 
@@ -197,6 +210,33 @@ discussions: https://github.com/laraxot/module_geo_fila5/discussions
 - **Wiki**: [Link wiki]
 
 ---
+
+title: "index"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "index"
+issues: []
+discussions: []
+## 🔍 Cerca nella Documentazione
+
+Usa Ctrl/Cmd + F per cercare in questa pagina, oppure:
+- [Cerca nei moduli](../..)
+- [Cerca nelle regole AI](../.cursor/rules/)
+- [Cerca negli script](../../../../bashscripts)
+
+## 📧 Supporto
+
+- **Email**: marco.sottana@gmail.com
+- **Issues**: [GitHub Issues](link-issues)
+- **Discussions**: [GitHub Discussions](link-discussions)
+
+---
+
+**Ultima Revisione**: 2025-01-29  
+**Versione Documentazione**: 1.0.0  
+**Responsabile Documentazione**: AI Assistant
 
 **Versione**: 3.0
 **Autore**: AI Assistant

@@ -1,3 +1,14 @@
+---
+title: "critical mai fare migrate refresh 1"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "critical mai fare migrate refresh 1"
+issues: []
+discussions: []
+---
+
 # ⚠️ CRITICAL: MAI FARE migrate:refresh/fresh/rollback O --force 🔴🔴
 
 ## I Dati Sono SACRI
@@ -59,9 +70,17 @@ Se esegui `migrate --force` in produzione:
 ## Regole Correlate
 
 - [Forward-Only Philosophy](docs/claude/project-rules-summary.md)
-- [QWEN.md](QWEN.md) - Sezione 7: Database SACRO
-- [AGENTS.md](AGENTS.md) - Regola Critica
+- [qwen.md](qwen.md) - Sezione 7: Database SACRO
+- [AGENTS.md](agents.md) - Regola Critica
 
 ---
 
+title: "critical mai fare migrate refresh 1"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "critical mai fare migrate refresh 1"
+issues: []
+discussions: []
 **URLATO PER ESSERE LETTO PRIMA DI OGNI MIGRATION** 🔴🔴🔴

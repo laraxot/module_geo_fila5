@@ -1,3 +1,14 @@
+---
+title: "Laraxot Rules"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "Laraxot Rules"
+issues: []
+discussions: []
+---
+
 # LARAXOT FRAMEWORK RULES
 
 ## CLASS EXTENSION

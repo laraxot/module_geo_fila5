@@ -1,3 +1,14 @@
+---
+title: "research phase"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "research phase"
+issues: []
+discussions: []
+---
+
 <purpose>
 Research how to implement a phase. Spawns gsd-phase-researcher with phase context.
 
@@ -26,7 +37,7 @@ If `found` is false: Error and exit.
 ## Step 2: Check Existing Research
 
 ```bash
-ls .planning/phases/${PHASE}-*/RESEARCH.md 2>/dev/null
+ls .planning/phases/${PHASE}-*/research.md 2>/dev/null
 ```
 
 If exists: Offer update/view/skip options.

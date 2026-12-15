@@ -1,3 +1,14 @@
+---
+title: "qwen directory structure"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "qwen directory structure"
+issues: []
+discussions: []
+---
+
 # .qwen Directory Structure & Junction Rules
 
 > **Regola di Organizzazione per directory `.qwen`**
@@ -8,6 +19,14 @@
 
 ---
 
+title: "qwen directory structure"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "qwen directory structure"
+issues: []
+discussions: []
 ## Regola Generale
 
 La directory `.qwen` contiene la configurazione centrale per tutti gli agenti AI. Per garantire coerenza e evitare duplicazioni, tutte le sottodirectory devono puntare alla configurazione centrale tramite symlink.
@@ -114,7 +133,7 @@ ls /var/www/_bases/base_ptvx_fila5/bashscripts/ai/.qwen/skills/
 ```
 .qwen/skills/
 ├── README.md              # Skills overview
-├── INDEX.md               # Navigation index
+├── index.md               # Navigation index
 ├── laravel-expert.md      # Laravel development
 ├── documentation-master.md # Documentation standards
 ├── ai-agent-coordination.md # AI coordination

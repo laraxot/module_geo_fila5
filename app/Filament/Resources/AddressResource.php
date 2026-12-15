@@ -5,10 +5,8 @@ declare(strict_types=1);
 namespace Modules\Geo\Filament\Resources;
 
 use Filament\Forms\Components\Select;
-use Filament\Schemas\Components\Component;
 use Filament\Schemas\Components\Utilities\Get;
 use Filament\Schemas\Components\Utilities\Set;
-use Modules\Geo\Filament\Resources\AddressResource\Schemas\AddressForm;
 use Modules\Geo\Models\Address;
 use Modules\Geo\Models\Locality;
 use Modules\Geo\Models\Province;
@@ -31,16 +29,6 @@ class AddressResource extends XotBaseResource
     protected static ?string $model = Address::class;
 
     // ✅ CORRETTO - NIENTE navigationGroup - La gestione è centralizzata in XotBaseResource
-
-    /**
-     * Schema legacy del form: la sorgente di verità è AddressForm::getFormSchema().
-     *
-     * @return array<string, Component>
-     */
-    public static function getFormSchemaOld(): array
-    {
-        return AddressForm::getFormSchema();
-    }
 
     /**
      * @return array<string, mixed>

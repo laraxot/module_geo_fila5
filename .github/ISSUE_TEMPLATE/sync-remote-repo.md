@@ -1,4 +1,11 @@
 ---
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "sync remote repo"
+issues: []
+discussions: []
 name: "Sync Remote Repo Implementation"
 about: "Implement or fix sync remote repo script"
 title: "Sync Remote Repo: {Brief Description}"
@@ -65,7 +72,7 @@ bash bashscripts/git/subtrees/sync_remote_repo.sh --org=laraxot --dry-run
 
 - [ ] `bashscripts/docs/git/SYNC_REMOTE_REPO_SCRIPT.md`
 - [ ] `.agents/skills/sync-remote-repo/SKILL.md`
-- [ ] `docs/AGENT_TEAMS.md`
+- [ ] `docs/agent_teams.md`
 
 ### Notes
 

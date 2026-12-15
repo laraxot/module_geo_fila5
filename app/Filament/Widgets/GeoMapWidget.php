@@ -22,11 +22,23 @@ use Modules\Xot\Filament\Widgets\XotBaseWidget;
  *     baseLayers: array{street: string, satellite: string},
  *     layers: array{clusters: bool, points: bool, heatmap: bool, zones: bool},
  *     categories: list<string>,
- *     stats: array{total: int, points: int, zones: int, categories: int}
+ *     stats: array{total: int, points: int, zones: int, categories: int},
+ *     labels: array<string, string>
  * }
  */
 final class GeoMapWidget extends XotBaseWidget
 {
+    /** Chiavi di `geo::geo_map_widget.popup` usate dal popup di `<geo-map-widget>`. */
+    private const array POPUP_LABELS = ['address', 'open_on', 'opening_hours', 'more_data', 'unknown', 'probably_open', 'probably_closed', 'place'];
+
+    /**
+     * Vista esplicita: la risoluzione per classe di XotBaseWidget non trova `geo-map-widget`
+     * e ripiegherebbe su `xot::filament.widgets.base`, senza la mappa.
+     *
+     * @var view-string
+     */
+    protected string $view = 'geo::filament.widgets.geo-map-widget';
+
     protected int|string|array $columnSpan = 'full';
 
     protected string $datasetRelativePath =
@@ -75,6 +87,11 @@ final class GeoMapWidget extends XotBaseWidget
             ],
             'categories' => $this->getCategories(),
             'stats' => $this->getDatasetStats(),
+            // Testi del popup della mappa, tradotti qui: il componente JS non ha testi propri.
+            'labels' => array_map(
+                static fn (string $key): string => trans_string('geo::geo_map_widget.popup.'.$key),
+                array_combine(self::POPUP_LABELS, self::POPUP_LABELS),
+            ),
         ];
     }
 
@@ -115,7 +132,7 @@ final class GeoMapWidget extends XotBaseWidget
     }
 
     /**
-     * @param array<string, mixed> $payload
+     * @param  array<string, mixed>  $payload
      */
     private function encodeJson(array $payload, string $message): string
     {

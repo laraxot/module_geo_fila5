@@ -1,3 +1,14 @@
+---
+title: "conflict resolution fixes"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-11-23
+qmd: "conflict resolution fixes"
+issues: []
+discussions: []
+---
+
 # Risoluzione Conflitti Git - Modulo Geo
 
 ## Panoramica
@@ -34,7 +45,7 @@ use Filament\Tables\Table;
 
 ## Metodologia di Risoluzione
 1. **Identificazione**: Script automatico per trovare tutti i marker 
-2. **Selezione**: Sempre "current change" (contenuto tra `=======` e `>>>>>>>`)
+2. **Selezione**: Sempre "current change" (contenuto tra `-------` e `CONFLICT_END`)
 3. **Backup**: Backup automatico prima delle modifiche
 4. **Verifica**: Controllo che non rimangano marker di conflitto
 

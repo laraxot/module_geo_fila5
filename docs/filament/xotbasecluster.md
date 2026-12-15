@@ -1,3 +1,14 @@
+---
+title: "Xotbasecluster"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "Xotbasecluster"
+issues: []
+discussions: []
+---
+
 # XotBaseCluster
 
 ## Descrizione

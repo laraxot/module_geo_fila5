@@ -86,7 +86,69 @@ export const mapStyles = css`
         gap: 0.75rem;
         opacity: 1 !important;
         visibility: visible !important;
+        /* Contenitore trasparente: se catturasse i tocchi (larghezza = la riga di stato, 15rem) su un telefono lascerebbe
+           il 13% della mappa utilizzabile e il trascinamento farebbe scorrere la pagina. Solo i controlli sono interattivi. */
+        pointer-events: none !important;
+    }
+
+    .layer-controls-overlay .ctrl-btn,
+    .layer-controls-overlay .search-box,
+    .layer-controls-overlay button,
+    .layer-controls-overlay input,
+    .layer-controls-overlay a,
+    .layer-controls-overlay [role="listbox"] {
         pointer-events: auto !important;
+    }
+
+    /* In basso, largo quanto la mappa e scorrevole: le istruzioni (fino a ~40 parole) restano leggibili anche a 320 px. */
+    .map-control-status {
+        position: absolute;
+        left: .5rem;
+        right: .5rem;
+        bottom: .5rem;
+        z-index: 3001;
+        max-width: 34rem;
+        max-height: min(62%, 20rem);
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        pointer-events: auto;
+        margin: 0;
+        padding: .6rem .75rem;
+        border-radius: .5rem;
+        background: #fff;
+        color: #17324d;
+        /* Il font della pagina (Titillium Web, criterio Comuni C.SE.1.3 / C.SI.1.1), non quello di sistema. */
+        font-family: inherit;
+        font-size: .875rem;
+        font-weight: 400;
+        line-height: 1.4;
+        box-shadow: 0 4px 14px rgba(23, 50, 77, .2);
+        display: flex;
+        align-items: flex-start;
+        gap: .5rem;
+    }
+
+    .map-control-status__close {
+        flex: none;
+        width: 2.75rem;
+        height: 2.75rem;
+        margin: -.5rem -.6rem -.5rem 0;
+        border: 0;
+        border-radius: .5rem;
+        background: transparent;
+        color: #17324d;
+        font-size: 1.5rem;
+        line-height: 1;
+        cursor: pointer;
+    }
+
+    .map-control-status__close:focus-visible {
+        outline: 3px solid #ffbf47;
+    }
+
+    /* Area aria-live sempre nel DOM (gli screen reader annunciano solo il testo che cambia in un'area gia' presente): vuota non si vede. */
+    .map-control-status:empty {
+        display: none;
     }
 
     .ctrl-btn {
@@ -107,6 +169,15 @@ export const mapStyles = css`
         visibility: visible !important;
         position: relative;
         z-index: 3002;
+    }
+
+    /* Pagine ospiti con un reset su button (es. body:has(.page-content[data-dc]) button, specificita' 0,2,2: sfondo trasparente,
+       bordo 0, raggio 0) lasciavano i pulsanti senza sfondo sopra la mappa. Il picker e' in light DOM e le regole del tema li' sono
+       spente dal plugin PostCSS: lo sfondo lo garantisce il componente, con specificita' 0,3,0 e senza !important. */
+    .map-container .ctrl-btn.ctrl-btn {
+        background: #ffffff;
+        border: 1px solid #94a3b8;
+        border-radius: 0.5rem;
     }
 
     .ctrl-btn:hover {

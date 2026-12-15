@@ -1,3 +1,14 @@
+---
+title: "model profiles"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "model profiles"
+issues: []
+discussions: []
+---
+
 # Model Profiles
 
 Model profiles control which Claude model each GSD agent uses. This allows balancing quality vs token spend.
@@ -80,7 +91,7 @@ Per-project default: Set in `.planning/config.json`:
 Planning involves architecture decisions, goal decomposition, and task design. This is where model quality has the highest impact.
 
 **Why Sonnet for gsd-executor?**
-Executors follow explicit PLAN.md instructions. The plan already contains the reasoning; execution is implementation.
+Executors follow explicit plan.md instructions. The plan already contains the reasoning; execution is implementation.
 
 **Why Sonnet (not Haiku) for verifiers in balanced?**
 Verification requires goal-backward reasoning - checking if code *delivers* what the phase promised, not just pattern matching. Sonnet handles this well; Haiku may miss subtle gaps.
