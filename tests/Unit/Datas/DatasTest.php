@@ -14,7 +14,6 @@ use Modules\Geo\Datas\GeoData;
 use Modules\Geo\Datas\Location\CoordinatesData;
 use Modules\Geo\Datas\Location\IPLocationData;
 use Modules\Geo\Datas\LocationData;
-use Modules\Geo\Datas\LocationDTO;
 use Modules\Geo\Datas\MapPlatforms\BingMapData;
 use Modules\Geo\Datas\MapPlatforms\MapboxMapData;
 use Modules\Geo\Datas\Routing\RouteData;
@@ -109,18 +108,6 @@ test('ElevationResultDTO can be instantiated', function () {
     );
 
     Assert::assertSame(100.0, $elevationResult->elevation);
-});
-
-test('LocationDTO can be instantiated', function () {
-    Assert::assertTrue(class_exists(LocationDTO::class));
-
-    $locationDTO = new LocationDTO(
-        latitude: 41.9028,
-        longitude: 12.4964,
-        address: 'Test Address'
-    );
-
-    Assert::assertSame('Test Address', $locationDTO->address);
 });
 
 test('BingMapData can be instantiated', function () {

@@ -12,9 +12,9 @@ use function Safe\glob;
 use function Safe\preg_match;
 
 /*
- * module_quaeris_fila5#146 (REQ-12): le due copie legacy di `LocationDTO` non hanno chiamanti di produzione, solo test.
- * Questa guardia impedisce che ne nascano: il codice che serve una posizione importa `Datas\LocationData`.
- * Solo sorgenti, nessuna applicazione e nessun database. Il test si autoesclude: non e' sotto `app/`.
+ * module_quaeris_fila5#146 (REQ-12): le due copie di `LocationDTO` (`Datas` e `DataTransferObjects`) sono state tolte
+ * perche' nessun codice di produzione le importava, solo i loro test. Questa guardia ne impedisce il ritorno: il codice
+ * che serve una posizione importa `Datas\LocationData`. Solo sorgenti, nessuna applicazione e nessun database.
  */
 
 /**
@@ -50,6 +50,13 @@ function filesImportingLegacyLocationDto(): array
     return $offenders;
 }
 
-test('nessun file di produzione importa una copia legacy di LocationDTO', function (): void {
+test('nessun file di produzione importa una copia di LocationDTO', function (): void {
     Assert::assertSame([], filesImportingLegacyLocationDto());
+});
+
+test('le due copie di LocationDTO non esistono piu', function (): void {
+    $root = dirname(__DIR__, 5).'/Modules/Geo/app';
+
+    Assert::assertFileDoesNotExist($root.'/Datas/LocationDTO.php');
+    Assert::assertFileDoesNotExist($root.'/DataTransferObjects/LocationDTO.php');
 });
