@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "geo vite build contract"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # Geo Vite build contract
 
 ## Scopo

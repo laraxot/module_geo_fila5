@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "ui ai tooling on demand"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # Tooling UI/AI on demand per il modulo Geo
 
 ## Scopo

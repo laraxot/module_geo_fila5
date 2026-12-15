@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "map flicker fix wizard"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # Map Flicker Fix in Wizard Steps
 
 ## Problem Description

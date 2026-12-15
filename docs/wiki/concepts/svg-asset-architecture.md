@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "svg asset architecture"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # SVG Asset Architecture — Geo Module
 
 ## REGOLA PERMANENTE (2026-04-20)

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "lit web components resolution"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # Lit Web Components Resolution — Build & Runtime Fix
 
 **Data:** 2026-04-15  
@@ -17,6 +20,10 @@ status: draft
 **Argomento:** Risoluzione errore build + integrazione runtime MyMap component
 
 ---
+<<<<<<< HEAD
+=======
+
+>>>>>>> laraxot/dev
 ## Problema Iniziale
 
 Importare il componente `my-map-lit.js` (definito in Geo module) da Sixteen theme causava due errori:

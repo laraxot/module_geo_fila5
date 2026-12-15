@@ -1,4 +1,5 @@
 ---
+<<<<<<< HEAD
 title: "xotbasefield view rule"
 tags: [documentation]
 created: 2026-09-26
@@ -10,6 +11,11 @@ name: XotBaseField view rule
 description: Components extending XotBaseField must not define a protected string $view; view is resolved dynamically via Spatie Queryable actions (getViewBy...).
 type: concept
 status: draft
+=======
+name: XotBaseField view rule
+description: Components extending XotBaseField must not define a protected string $view; view is resolved dynamically via Spatie Queryable actions (getViewBy...).
+type: concept
+>>>>>>> laraxot/dev
 ---
 
 # XotBaseField View Calculation Rule

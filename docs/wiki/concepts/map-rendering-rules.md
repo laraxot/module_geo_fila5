@@ -1,4 +1,5 @@
 ---
+<<<<<<< HEAD
 title: "map rendering rules"
 tags: [documentation]
 created: 2026-09-26
@@ -10,6 +11,11 @@ name: map-rendering-rules
 description: Best practices, bad practices and false friends for rendering maps in Filament wizard components.
 type: concept
 status: draft
+=======
+name: map-rendering-rules
+description: Best practices, bad practices and false friends for rendering maps in Filament wizard components.
+type: concept
+>>>>>>> laraxot/dev
 ---
 
 # Map Rendering Rules for Filament Wizard

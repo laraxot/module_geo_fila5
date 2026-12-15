@@ -1,4 +1,5 @@
 ---
+<<<<<<< HEAD
 title: "geopoint picker map invisible wizard fix"
 tags: [documentation]
 created: 2026-09-26
@@ -10,6 +11,11 @@ name: geopoint-picker-map-invisible-wizard-fix
 description: "GeopointPicker map not visible in wizard: JS component not imported in theme, missing MutationObserver, missing Leaflet CSS import"
 type: bugfix
 status: draft
+=======
+name: geopoint-picker-map-invisible-wizard-fix
+description: "GeopointPicker map not visible in wizard: JS component not imported in theme, missing MutationObserver, missing Leaflet CSS import"
+type: bugfix
+>>>>>>> laraxot/dev
 ---
 
 # GeopointPicker — Map Invisible in Wizard Fix

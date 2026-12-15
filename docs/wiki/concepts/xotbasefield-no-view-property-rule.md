@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "xotbasefield no view property rule"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # XotBaseField No $view Property Rule (Geo)
 
 ## Regola

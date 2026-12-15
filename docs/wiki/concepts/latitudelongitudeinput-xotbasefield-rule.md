@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "latitudelongitudeinput xotbasefield rule"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # LatitudeLongitudeInput XotBaseField Rule
 
 ## Regola

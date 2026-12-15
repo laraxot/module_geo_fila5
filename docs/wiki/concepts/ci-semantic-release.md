@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "ci semantic release"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # ci — semantic release modulo geo
 
 ## scopo
@@ -25,6 +28,7 @@ Il modulo Geo partecipa al release monorepo con tag dedicati `geo-v*`.
 
 ## workflow (eseguito dalla root)
 
+<<<<<<< HEAD
 [`semantic-release-monorepo.yml`](../../../../../../.github/workflows/semantic-release-monorepo.yml) → `working-directory: laravel/Modules/Geo`
 
 ## contributor report
@@ -35,6 +39,18 @@ Scope `geo` in [`contributor-analytics.yml`](../../../../../../.github/workflows
 
 - [semantic-release-monorepo.md](../../../../../../docs/wiki/ci/semantic-release-monorepo.md)
 - [STORY-130](../../../../../../docs/stories/STORY-130-semantic-release-contributor-analytics-ci.md)
+=======
+[`semantic-release-monorepo.yml`](../../../../../.github/workflows/semantic-release-monorepo.yml) → `working-directory: laravel/Modules/Geo`
+
+## contributor report
+
+Scope `geo` in [`contributor-analytics.yml`](../../../../../.github/workflows/contributor-analytics.yml) → `docs/outputs/contributor-analytics/geo-by-extension.md`
+
+## collegamenti
+
+- [semantic-release-monorepo.md](../../../../../docs/wiki/ci/semantic-release-monorepo.md)
+- [STORY-130](../../../../../docs/stories/STORY-130-semantic-release-contributor-analytics-ci.md)
+>>>>>>> laraxot/dev
 
 ## github (module_geo_fila5)
 

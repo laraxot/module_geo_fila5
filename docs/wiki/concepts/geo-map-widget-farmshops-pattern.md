@@ -1,4 +1,5 @@
 ---
+<<<<<<< HEAD
 title: "geo map widget farmshops pattern"
 tags: [documentation]
 created: 2026-09-26
@@ -10,6 +11,13 @@ module: Geo
 sources:
   - ../../stories/geo-map-widget-farmshops-lod.md
   - ../../farmshops-integration-analysis.md
+=======
+type: concept
+module: Geo
+sources:
+  - ../../../stories/geo-map-widget-farmshops-lod.md
+  - ../../../farmshops-integration-analysis.md
+>>>>>>> laraxot/dev
   - ../../../LIT-MAP-IMPLEMENTATION.md
   - https://github.com/CodeforKarlsruhe/farmshops.eu/blob/master/js/direktvermarkter.js
   - https://github.com/CodeforKarlsruhe/farmshops.eu/blob/master/js/popupcontent.js
@@ -18,7 +26,10 @@ confidence: high
 updated: 2026-06-03
 related:
   - ./farmshops-eu-applicability-fixcity.md
+<<<<<<< HEAD
 status: draft
+=======
+>>>>>>> laraxot/dev
 ---
 
 # GeoMapWidget Farmshops Pattern

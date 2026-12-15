@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "INDEX"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # Geo Module - commands Index
 
 ## Purpose
@@ -22,7 +25,11 @@ qmd search "Geo commands" --limit 5
 ```
 
 ## See Also
+<<<<<<< HEAD
 - [Root Trigger Map](../../../../../../docs/wiki/rules/00-TRIGGER_MAP.md)
+=======
+- [Root Trigger Map](../../../../../docs/wiki/rules/00-TRIGGER_MAP.md)
+>>>>>>> laraxot/dev
 - [Root Wiki](../../../docs/wiki/)
 
 ---

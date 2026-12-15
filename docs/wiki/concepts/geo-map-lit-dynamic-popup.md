@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "geo map lit dynamic popup"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # GeoMapLit Dynamic Popup Pattern
 
 ## Overview

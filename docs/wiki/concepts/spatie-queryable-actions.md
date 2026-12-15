@@ -1,4 +1,5 @@
 ---
+<<<<<<< HEAD
 title: "spatie queryable actions"
 tags: [documentation]
 created: 2026-09-26
@@ -10,6 +11,11 @@ name: Spatie Queryable actions for view calculation
 description: Use Spatie Queryable actions to resolve view paths and other runtime data for XotBaseField subclasses.
 type: concept
 status: draft
+=======
+name: Spatie Queryable actions for view calculation
+description: Use Spatie Queryable actions to resolve view paths and other runtime data for XotBaseField subclasses.
+type: concept
+>>>>>>> laraxot/dev
 ---
 
 # Spatie Queryable Actions Pattern

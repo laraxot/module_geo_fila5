@@ -1,9 +1,12 @@
 ---
+<<<<<<< HEAD
 tags: [documentation]
 created: 2026-09-26
 qmd: "bem modifier dom contract"
 issues: []
 discussions: []
+=======
+>>>>>>> laraxot/dev
 title: bem modifier e dom contract
 type: rule
 module: Geo
@@ -11,7 +14,10 @@ confidence: high
 updated: 2026-06-03
 related:
   - ../concepts/geo-map-popup-bem.md
+<<<<<<< HEAD
 status: draft
+=======
+>>>>>>> laraxot/dev
 ---
 
 # BEM — modifier e DOM (religione Geo map UI)

@@ -7,7 +7,10 @@ updated: 2026-09-26
 qmd: "cleanup geo docs"
 issues: []
 discussions: []
+<<<<<<< HEAD
 status: draft
+=======
+>>>>>>> laraxot/dev
 ---
 
 # Task: Geo Docs Consolidation & Cleanup

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "agents consolidation cleanup"
 type: note
@@ -15,6 +16,10 @@ status: draft
 qmd: "agents consolidation cleanup"
 issues: []
 discussions: []
+=======
+
+---
+>>>>>>> laraxot/dev
 title: "Agents Directory Consolidation & Cleanup"
 type: cleanup
 created: 2026-04-30
@@ -155,9 +160,15 @@ find . -type f | wc -l  # Should show ~4,531 files
 
 ## References
 
+<<<<<<< HEAD
 - [Root CLAUDE.md](../../../../../CLAUDE.md) — Canonical rules location
 - [Context Compression Discipline](../../../../bashscripts/ai/.claude/rules/context-compression-discipline.md)
 - [Geo Module LLM Wiki](../index.md)
+=======
+- [Root CLAUDE.md](../../../../CLAUDE.md) — Canonical rules location
+- [Context Compression Discipline](../../../../bashscripts/ai/.claude/rules/context-compression-discipline.md)
+- [Geo Module LLM Wiki](../wiki/index.md)
+>>>>>>> laraxot/dev
 - [Map Controls Shared Implementation](./geo-map-controls-shared-implementation.md)
 
 ## Related Stories

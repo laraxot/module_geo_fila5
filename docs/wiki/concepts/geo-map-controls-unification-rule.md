@@ -1,8 +1,11 @@
 ---
+<<<<<<< HEAD
 updated: 2026-09-26
 qmd: "geo map controls unification rule"
 issues: []
 discussions: []
+=======
+>>>>>>> laraxot/dev
 title: "Geo Map Controls Unification Rule"
 type: concept
 module: Geo
@@ -17,7 +20,10 @@ related:
   - map-js-module-naming-rule.md
 sources:
   - story 8-79
+<<<<<<< HEAD
 status: draft
+=======
+>>>>>>> laraxot/dev
 ---
 
 # Regola: Unificazione Controlli Mappa

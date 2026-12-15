@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "map picker location json contract"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # Map Picker Location JSON Contract
 
 ## Purpose

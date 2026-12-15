@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "has coordinate picker dry boundary rule"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # HasCoordinatePicker DRY Boundary Rule
 
 ## Regola

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "leaflet wizard invalidate size"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # Leaflet Map in Wizard - InvalidateSize Rule
 
 ## Problem

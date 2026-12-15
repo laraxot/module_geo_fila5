@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "map lit canonical name"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # `<map-lit>` — Canonical Custom Element Name
 
 **Decision date**: 2026-05-08
@@ -63,7 +66,11 @@ NON aggiungere `<script type="module" src="{{ Vite::asset('...,'assets/geo') }}"
 ## Anti-pattern condannati
 
 - File alias proliferati: `geo-map-lit-final.js`, `geo-map-lit-new.js`, `geo-map-lit.bak.js`, `my-map-lit.js`
+<<<<<<< HEAD
 - **Fork nel tema Sixteen:** `Themes/Sixteen/resources/js/components/geo-map-lit-local.js` (vietato — regola progetto [no-theme-map-lit-fork](../../../../../../docs/wiki/rules/no-theme-map-lit-fork.md))
+=======
+- **Fork nel tema Sixteen:** `Themes/Sixteen/resources/js/components/geo-map-lit-local.js` (vietato — regola progetto [no-theme-map-lit-fork](../../../../../docs/wiki/rules/no-theme-map-lit-fork.md))
+>>>>>>> laraxot/dev
 - Custom element duplicati: `<geo-map-lit>`, `<my-map-lit>`, `<ticket-map-lit>`
 - Cross-module Vite asset deploy: `<script src="{{ Vite::asset('...,'assets/geo') }}">`
 - "Compat layer" che mantiene entrambi i nomi attivi → causa "Custom element already defined"

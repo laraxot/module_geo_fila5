@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "litelement in js only rule"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # litelement in js only rule
 
 ## Regola

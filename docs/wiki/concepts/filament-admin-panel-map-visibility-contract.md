@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "filament admin panel map visibility contract"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # Filament admin panel map visibility contract
 
 ## Scopo
@@ -60,4 +63,8 @@ Conclusione: la mappa dipende ancora da catena fallback non pienamente allineata
 
 - [leaflet wizard step invalidate size](./leaflet-wizard-step-invalidate-size.md)
 - [coordinate picker lit wizard fullscreen rule](./coordinate-picker-lit-wizard-fullscreen-rule.md)
+<<<<<<< HEAD
 - [fixcity admin ticket create map visual contract](../../../../Fixcity/docs/wiki/concepts/admin-ticket-create-map-visual-contract.md)
+=======
+- [fixcity admin ticket create map visual contract](../../../Fixcity/docs/wiki/concepts/admin-ticket-create-map-visual-contract.md)
+>>>>>>> laraxot/dev

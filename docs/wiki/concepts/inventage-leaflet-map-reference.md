@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "inventage leaflet map reference"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # Riferimento: inventage/leaflet-map (Lit + Leaflet)
 
 **Tipo:** concept / ricerca esterna  
@@ -17,6 +20,10 @@ status: draft
 **Sorgente:** [github.com/inventage/leaflet-map](https://github.com/inventage/leaflet-map), pacchetto npm [`@inventage/leaflet-map`](https://www.npmjs.com/package/@inventage/leaflet-map)
 
 ---
+<<<<<<< HEAD
+=======
+
+>>>>>>> laraxot/dev
 ## Scopo business
 
 Capire come un progetto **open source maturo** incapsula Leaflet in un Web Component Lit, quali **eventi**, **lifecycle** e **resize** usa, e cosa è riusabile o diverso rispetto al nostro `MapPicker` / `map-picker-lit` (Filament, wizard, Livewire).

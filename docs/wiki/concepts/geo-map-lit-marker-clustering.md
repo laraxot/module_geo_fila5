@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "geo map lit marker clustering"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # GeoMapLit Marker Clustering — Corrected Implementation
 
 ## Overview

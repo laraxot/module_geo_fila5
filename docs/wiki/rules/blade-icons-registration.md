@@ -1,4 +1,5 @@
 ---
+<<<<<<< HEAD
 title: "blade icons registration"
 type: note
 tags: [documentation]
@@ -10,6 +11,10 @@ discussions: []
 name: Blade Icons Registration Rule
 description: Ensure that Blade UI Icons are only registered in XotBaseServiceProvider to avoid duplicate registrations.
 status: draft
+=======
+name: Blade Icons Registration Rule
+description: Ensure that Blade UI Icons are only registered in XotBaseServiceProvider to avoid duplicate registrations.
+>>>>>>> laraxot/dev
 ---
 
 # Blade Icons Registration Rule

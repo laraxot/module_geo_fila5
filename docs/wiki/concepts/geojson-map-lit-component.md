@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "geojson map lit component"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # geojson-map-lit — Componente Mappa GeoJSON Riutilizzabile
 
 ## Ownership

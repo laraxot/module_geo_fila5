@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "full geocoding payload"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # Full Geocoding Payload — `CoordinatePicker` Contract
 
 ## Scopo
@@ -141,4 +144,8 @@ submit del wizard / save Filament.
   guida tecnica al componente.
 
 ---
+<<<<<<< HEAD
+=======
+
+>>>>>>> laraxot/dev
 *Creato: 2026-05-13 — Claude Opus 4.7 / sessione "full geocoding payload".*

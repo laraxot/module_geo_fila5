@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "map component purpose architecture"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # Map Component Purpose — Architecture & Business Outcome
 
 ## Business Purpose and Outcome

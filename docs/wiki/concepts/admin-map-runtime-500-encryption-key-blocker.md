@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "admin map runtime 500 encryption key blocker"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # Admin map runtime 500 encryption key blocker
 
 ## Problema

@@ -1,4 +1,5 @@
 ---
+<<<<<<< HEAD
 title: "index"
 tags: [documentation]
 created: 2026-09-26
@@ -10,6 +11,11 @@ name: concepts
 description: Central hub for geo module architectural rules and patterns.
 type: directory
 status: draft
+=======
+name: concepts
+description: Central hub for geo module architectural rules and patterns.
+type: directory
+>>>>>>> laraxot/dev
 ---
 
 # Geolocation Component Rules

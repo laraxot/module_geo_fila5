@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "geo map lit search is default"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # GeoMapLit Search — Collapsed by Default (Toggle Pattern)
 
 ## Decisione

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "geo map lit farmshops parity"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # GeoMapLit — Farmshops.eu Parity Implementation
 
 **Last updated**: 2026-06-03  
@@ -192,6 +195,10 @@ Popup on click → AJAX fetch /api/ticket-details/{id}
 4. Document any remaining issues in Known Issues section
 
 ---
+<<<<<<< HEAD
+=======
+
+>>>>>>> laraxot/dev
 ## Aggiornamento 2026-06 — implementazione corrente
 
 > **Nota:** la sezione `L.geoJson` con `pointToLayer` sopra è il pattern farmshops originale.
@@ -201,7 +208,11 @@ Popup on click → AJAX fetch /api/ticket-details/{id}
 Implementazione attuale in `map-lit.js`:
 
 - `features.forEach` → `L.marker` → `this._markersLayer.addLayer(marker)`
+<<<<<<< HEAD
 - Cluster config: vedi [map-lit-it-incidents-2026-06.md](../troubleshooting/map-lit-it-incidents-2026-06.md)
+=======
+- Cluster config: vedi [map-lit-it-incidents-2026-06.md](../troubleshooting/map-lit-it-incidents.md)
+>>>>>>> laraxot/dev
 - Elemento DOM canonico: `<map-lit>` (non `<geo-map-lit>`)
 
 Test Playwright:
@@ -245,9 +256,17 @@ Build tema: `laravel/Themes/Sixteen` → `npm run build` → `map-lit-*.js` in `
 
 ### Story
 
+<<<<<<< HEAD
 - [STORY-293](../../../../../../docs/stories/STORY-293-map-farmshops-popup-parity.md) — A1–A5 ancora da chiudere; marker/popup base sopra.
+=======
+- [STORY-293](../../../../docs/stories/STORY-293-map-farmshops-popup-parity.md) — A1–A5 ancora da chiudere; marker/popup base sopra.
+>>>>>>> laraxot/dev
 
 ### Collegamenti
 
 - [farmshops-cluster-type-icons-study.md](./farmshops-cluster-type-icons-study.md)
+<<<<<<< HEAD
 - [architecture-map-farmshops-parity](../../../../../../docs/wiki/architecture/map-farmshops-parity.md)
+=======
+- [architecture-map-farmshops-parity](../../../../docs/wiki/architecture/map-farmshops-parity.md)
+>>>>>>> laraxot/dev

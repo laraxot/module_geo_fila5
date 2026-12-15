@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "custom marker governance"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # Custom Marker Implementation for Geo Module
 
 ## Regola: No default Leaflet markers

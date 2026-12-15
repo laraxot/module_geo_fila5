@@ -1,4 +1,5 @@
 ---
+<<<<<<< HEAD
 title: "map visibility fix"
 tags: [documentation]
 created: 2026-09-26
@@ -10,6 +11,11 @@ name: Map Visibility Fix
 description: Fixes for map not appearing in wizard steps (FixCreateTicketWizard)
 type: concept
 status: draft
+=======
+name: Map Visibility Fix
+description: Fixes for map not appearing in wizard steps (FixCreateTicketWizard)
+type: concept
+>>>>>>> laraxot/dev
 ---
 
 # Map Visibility Fix Guide

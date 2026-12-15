@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "geo components stories"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # Geo Components: The Stories
 
 Each geographic component in the Geo module tells a different story. While they share the same technical foundation (Trait `HasCoordinatePicker`), their implementation details are distinct to support unique UX journeys. They are sibling components: no picker should extend another picker just to reuse behavior.

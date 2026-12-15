@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "coordinate picker purpose"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # CoordinatePicker Purpose in Admin Ticket Creation
 
 ## Overview

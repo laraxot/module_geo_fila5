@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "filament custom field state binding modifiers rule"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # Filament Custom Field State Binding Modifiers Rule
 
 > **⚠️ SUPERSEDED**: Questo documento è stato sostituito dalla versione completa con prove dal codice vendor Filament:

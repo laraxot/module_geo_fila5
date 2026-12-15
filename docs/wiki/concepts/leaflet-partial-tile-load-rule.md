@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "leaflet partial tile load rule"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # Leaflet Partial Tile Load Rule
 
 ## Sintomi

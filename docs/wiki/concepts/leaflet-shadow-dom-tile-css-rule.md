@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "leaflet shadow dom tile css rule"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # Leaflet Shadow DOM Tile CSS Rule
 
 ## Regola

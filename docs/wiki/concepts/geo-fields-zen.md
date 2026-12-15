@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "geo fields zen"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # Geo Fields Zen: Philosophy, Religion, and Methodology
 
 ## The Zen of Geographic Selection

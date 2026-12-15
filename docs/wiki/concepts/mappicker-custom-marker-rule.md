@@ -1,7 +1,10 @@
 ---
+<<<<<<< HEAD
 qmd: "mappicker custom marker rule"
 issues: []
 discussions: []
+=======
+>>>>>>> laraxot/dev
 title: "MapPicker Custom Marker Rule"
 type: decision
 confidence: high
@@ -13,8 +16,12 @@ sources:
   - laravel/Modules/Geo/resources/js/components/map-picker-marker-config.js
 related:
   - ./map-picker-runtime-asset-governance.md
+<<<<<<< HEAD
   - ../../../../../../docs/rules/xotbasefield-mandatory.md
 status: draft
+=======
+  - ../../../docs/rules/xotbasefield-mandatory.md
+>>>>>>> laraxot/dev
 ---
 
 # MapPicker Custom Marker Rule

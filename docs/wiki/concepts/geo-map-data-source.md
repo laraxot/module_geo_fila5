@@ -1,4 +1,5 @@
 ---
+<<<<<<< HEAD
 title: "geo map data source"
 tags: [documentation]
 created: 2026-09-26
@@ -10,6 +11,11 @@ name: geo-map-data-source
 description: Data source configuration for Geo map components
 type: concept
 status: draft
+=======
+name: geo-map-data-source
+description: Data source configuration for Geo map components
+type: concept
+>>>>>>> laraxot/dev
 ---
 
 # Geo Map Data Source

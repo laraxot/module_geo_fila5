@@ -1,9 +1,12 @@
 ---
+<<<<<<< HEAD
 tags: [documentation]
 created: 2026-09-26
 qmd: "ticket type vs status map semantics"
 issues: []
 discussions: []
+=======
+>>>>>>> laraxot/dev
 title: Ticket type vs status — mappa e filtri
 type: decision
 module: Geo
@@ -17,7 +20,10 @@ updated: 2026-06-03
 related:
   - ../../../../../../docs/stories/STORY-125-map-legend-status-semantics-collapsible.md
   - ../../../../../../docs/stories/STORY-127-map-gps-filtri-legenda-farmshops.md
+<<<<<<< HEAD
 status: draft
+=======
+>>>>>>> laraxot/dev
 ---
 
 # Semantica type vs status (mappa `/it`)
@@ -42,7 +48,11 @@ Il colore in `ticket_type_enum` (es. `#fbc02d`) serve ad altri contesti (admin F
 }
 ```
 
+<<<<<<< HEAD
 - `type`: **solo** `iconUrl` — file `Modules/Fixcity/resources/svg/{value-kebab}.svg`, riferimento `fixcity::svg/{value-kebab}.svg` ([regola icona](../../../../Fixcity/docs/wiki/concepts/ticket-type-icon-fixcity-svg.md)).
+=======
+- `type`: **solo** `iconUrl` — file `Modules/Fixcity/resources/svg/{value-kebab}.svg`, riferimento `fixcity::svg/{value-kebab}.svg` ([regola icona](../../../Fixcity/docs/wiki/concepts/ticket-type-icon-fixcity-svg.md)).
+>>>>>>> laraxot/dev
 - `status.color`: **sempre hex** (`ResolveTicketStatusMarkerPropertiesAction::resolveMapHexColor`).
 - Vietato: `type.icon` heroicon + `iconUrl` UI in parallelo.
 

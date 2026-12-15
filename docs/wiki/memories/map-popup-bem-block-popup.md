@@ -1,9 +1,12 @@
 ---
+<<<<<<< HEAD
 tags: [documentation]
 created: 2026-09-26
 qmd: "map popup bem block popup"
 issues: []
 discussions: []
+=======
+>>>>>>> laraxot/dev
 title: map popup bem block popup
 type: memory
 module: Geo
@@ -11,7 +14,10 @@ updated: 2026-06-03
 related:
   - ../rules/bem-modifier-dom-contract.md
   - ../concepts/geo-map-popup-bem.md
+<<<<<<< HEAD
 status: draft
+=======
+>>>>>>> laraxot/dev
 ---
 
 # Memoria — popup mappa: block `popup`
@@ -33,7 +39,11 @@ Usare `<div class="popup__header">` — mai `<header>` (conflitto `min-height: 2
 
 ## STORY
 
+<<<<<<< HEAD
 [STORY-129](../../../../../../docs/stories/STORY-129-map-marker-icon-first-popup-ux.md) · issue [#43](https://github.com/laraxot/module_geo_fila5/issues/43)
+=======
+[STORY-129](../../../../../docs/stories/STORY-129-map-marker-icon-first-popup-ux.md) · issue [#43](https://github.com/laraxot/module_geo_fila5/issues/43)
+>>>>>>> laraxot/dev
 
 ## ricostruzione
 

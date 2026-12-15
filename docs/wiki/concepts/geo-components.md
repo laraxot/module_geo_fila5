@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "geo components"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # Geo Components Specification
 
 This document details the technical implementation and features of geographic components in the Geo module, adhering to the "Super Mucca" architecture.

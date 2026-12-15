@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "geo map fixes registry"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # geo-map-lit — registro correzioni e ricostruzione
 
 ## scopo
@@ -19,6 +22,10 @@ Indice **cronologico e funzionale** di ogni correzione significativa su mappa `/
 **Quando usarlo:** post-mortem, onboarding, o rebuild dopo perdita repository parziale.
 
 ---
+<<<<<<< HEAD
+=======
+
+>>>>>>> laraxot/dev
 ## legenda colonne
 
 | Campo | Significato |
@@ -88,13 +95,21 @@ flowchart TD
 | Layer | Hub |
 |-------|-----|
 | Modulo Geo (SSoT) | [geo-map-lit-reconstruction-guide.md](./geo-map-lit-reconstruction-guide.md) |
+<<<<<<< HEAD
 | Incidenti operativi | [map-lit-it-incidents-2026-06.md](../troubleshooting/map-lit-it-incidents-2026-06.md) |
+=======
+| Incidenti operativi | [map-lit-it-incidents-2026-06.md](../troubleshooting/map-lit-it-incidents.md) |
+>>>>>>> laraxot/dev
 | Popup spacing | [map-popup-header-whitespace-fix.md](../troubleshooting/map-popup-header-whitespace-fix.md) |
 | Marker stato/tipo | [geo-map-marker-status-background.md](./geo-map-marker-status-background.md) |
 | Tema — leak header | [global-header-css-leak-leaflet-popup.md](../../../../../Themes/Sixteen/docs/wiki/troubleshooting/global-header-css-leak-leaflet-popup.md) |
 | Tema — confine marker | [geo-map-marker-civic-pin-theme-boundary.md](../../../../../Themes/Sixteen/docs/wiki/concepts/geo-map-marker-civic-pin-theme-boundary.md) |
 | Tema — integrazione pagina | [ticket-list-map-integration.md](../../../../../Themes/Sixteen/docs/wiki/concepts/ticket-list-map-integration.md) |
+<<<<<<< HEAD
 | Root progetto | [map-lit-reconstruction-hub.md](../../../../../../docs/wiki/memories/map-lit-reconstruction-hub.md) |
+=======
+| Root progetto | [map-lit-reconstruction-hub.md](../../../../../docs/wiki/memories/map-lit-reconstruction-hub.md) |
+>>>>>>> laraxot/dev
 | JSON + filtri | [map-lit-tickets-json-ssot.md](../../../../../Themes/docs/shared-components/map-lit-tickets-json-ssot.md) |
 
 ---

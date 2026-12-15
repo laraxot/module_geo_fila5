@@ -1,4 +1,5 @@
 ---
+<<<<<<< HEAD
 type: note
 created: 2026-09-26
 updated: 2026-09-26
@@ -9,11 +10,20 @@ title: Playwright — Visual Testing MapPicker
 description: Guida definitiva al testing visivo per componenti mappa (Geo Module) nel 2026
 tags: [playwright, puppeteer, visual-testing, map-picker, leaflet, laravel, pest]
 status: draft
+=======
+title: Playwright — Visual Testing MapPicker
+description: Guida definitiva al testing visivo per componenti mappa (Geo Module) nel 2026
+tags: [playwright, puppeteer, visual-testing, map-picker, leaflet, laravel, pest]
+>>>>>>> laraxot/dev
 ---
 
 # Playwright — Visual Testing MapPicker
 
+<<<<<<< HEAD
 Per verificare visualmente i componenti del modulo Geo (Leaflet + Lit Web Components), seguire gli standard di [Visual Control Mastery](../../../../../../docs/wiki/concepts/visual-control-mastery.md).
+=======
+Per verificare visualmente i componenti del modulo Geo (Leaflet + Lit Web Components), seguire gli standard di [Visual Control Mastery](../../../../../docs/wiki/concepts/visual-control-mastery.md).
+>>>>>>> laraxot/dev
 
 ## 1. Setup per Geo Module
 
@@ -67,5 +77,9 @@ test('map renders with markers', async ({ page }) => {
 
 ---
 *Vedi anche:*
+<<<<<<< HEAD
 - [Visual Control Mastery](../../../../../../docs/wiki/concepts/visual-control-mastery.md)
+=======
+- [Visual Control Mastery](../../../../../docs/wiki/concepts/visual-control-mastery.md)
+>>>>>>> laraxot/dev
 - [Coordinate Picker Rule](./coordinate-picker-lit-wizard-fullscreen-rule.md)

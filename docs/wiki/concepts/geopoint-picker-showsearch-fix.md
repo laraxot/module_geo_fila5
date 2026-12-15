@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "geopoint picker showsearch fix"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # GeopointPicker showSearch Fix
 
 ## Issue Summary

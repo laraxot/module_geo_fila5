@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "map picker family architecture"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # Map Picker Family Architecture
 
 ## Obiettivo

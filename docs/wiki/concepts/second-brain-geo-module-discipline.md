@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "second brain geo module discipline"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # Second Brain Discipline For Geo Module
 
 ## Source

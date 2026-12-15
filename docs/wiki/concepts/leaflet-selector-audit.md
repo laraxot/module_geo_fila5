@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "leaflet selector audit"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # Leaflet Selector Audit
 
 ## Scope audit

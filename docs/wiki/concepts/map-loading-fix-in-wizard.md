@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "map loading fix in wizard"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # Map Loading Fix for Wizard Interface
 
 ## Problem Description

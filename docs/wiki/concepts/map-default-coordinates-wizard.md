@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "map default coordinates wizard"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # Map Default Coordinates in Wizard Steps
 
 ## Problem

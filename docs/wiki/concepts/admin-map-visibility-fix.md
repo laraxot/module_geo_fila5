@@ -1,4 +1,5 @@
 ---
+<<<<<<< HEAD
 title: "admin map visibility fix"
 type: note
 tags: [documentation]
@@ -7,11 +8,16 @@ updated: 2026-09-26
 qmd: "admin map visibility fix"
 issues: []
 discussions: []
+=======
+>>>>>>> laraxot/dev
 name: admin-map-visibility-fix
 description: >
   Fix for missing map in Filament 5 admin ticket creation wizard step.
   Ensures map loads and controls remain visible when step toggles via x-show/hidden.
+<<<<<<< HEAD
 status: draft
+=======
+>>>>>>> laraxot/dev
 ---
 
 # Fix for Missing Map on Admin Ticket Creation Page

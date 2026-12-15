@@ -1,4 +1,5 @@
 ---
+<<<<<<< HEAD
 title: "leaflet wizard step invalidate size"
 tags: [documentation]
 created: 2026-09-26
@@ -10,6 +11,11 @@ name: leaflet-wizard-step-invalidate-size
 description: Leaflet map in Filament wizard must call invalidateSize() when step container becomes visible
 type: concept
 status: draft
+=======
+name: leaflet-wizard-step-invalidate-size
+description: Leaflet map in Filament wizard must call invalidateSize() when step container becomes visible
+type: concept
+>>>>>>> laraxot/dev
 ---
 
 # Leaflet Map in Filament Wizard — invalidateSize() Rule

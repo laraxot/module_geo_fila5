@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "mappicker xotbasefield rule"
 type: note
@@ -10,6 +11,8 @@ discussions: []
 status: draft
 ---
 
+=======
+>>>>>>> laraxot/dev
 # MapPicker Must Extend XotBaseField
 
 **Status:** regola permanente  
@@ -50,5 +53,9 @@ Quindi il codice e gia allineato. La correzione qui e documentale e di memoria p
 ## Backlink
 
 - [map-picker-filament-field](./map-picker-filament-field.md)
+<<<<<<< HEAD
 - [laraxot-filament-xotbasefield-governance](../../../../../../docs/wiki/concepts/laraxot-filament-xotbasefield-governance.md)
+=======
+- [laraxot-filament-xotbasefield-governance](../../../../docs/wiki/concepts/laraxot-filament-xotbasefield-governance.md)
+>>>>>>> laraxot/dev
 - [geo wiki log](../log.md)

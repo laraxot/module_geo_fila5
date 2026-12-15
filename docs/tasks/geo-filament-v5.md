@@ -7,7 +7,10 @@ updated: 2026-09-26
 qmd: "geo filament v5"
 issues: []
 discussions: []
+<<<<<<< HEAD
 status: draft
+=======
+>>>>>>> laraxot/dev
 ---
 
 # Task: Geo Filament v5 Alignment (Clusters)
