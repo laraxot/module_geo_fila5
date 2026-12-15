@@ -10,7 +10,13 @@ namespace Modules\Geo\Infrastructure\Config;
  */
 final class GeoDataConfig
 {
-    /** Percorso (relativo a base_path) del file JSON con regioni/province/comuni. */
+    /**
+     * Percorso (relativo a base_path) del file JSON con regioni/province/comuni.
+     *
+     * Legacy (module_quaeris_fila5#146): e' il vecchio campione `comuni.json`, una lista piatta di 4 comuni senza la
+     * chiave `regions` che `LoadGeoDataAction` e `LoadGeoHierarchyAction` pretendono, e nessun file del repo ha
+     * quella chiave. Il catalogo vero lo decide `GetItalianMunicipalitiesPathAction`.
+     */
     public const string JSON_PATH = 'Modules/Geo/resources/json/comuni.json';
 
     /** Durata cache in secondi (24 ore). */

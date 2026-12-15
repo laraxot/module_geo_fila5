@@ -7,7 +7,13 @@ namespace Modules\Geo\DataTransferObjects;
 use Modules\Geo\Datas\LocationData;
 
 /**
- * Data Transfer Object per le posizioni geografiche.
+ * LEGACY, non usare: la posizione in Geo e' `Modules\Geo\Datas\LocationData` (module_quaeris_fila5#146).
+ *
+ * Converte da e verso `LocationData` e non ha altri chiamanti che il proprio test. La cartella
+ * `DataTransferObjects` e' vietata da `DatasFolderConventionTest` (Xot): la classe va rimossa, ma la rimozione
+ * aspetta la conferma che nessun consumatore esterno del pacchetto Geo la importi (story Geo 0061). Non porta
+ * `@deprecated` perche' il suo test la istanzia e `phpstan-deprecation-rules` lo segnalerebbe. La guardia
+ * `LegacyLocationDtoNotImportedTest` fa fallire chi la importa.
  */
 readonly class LocationDTO
 {

@@ -7,12 +7,13 @@ namespace Modules\Geo\Actions\GeoData;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
- * File dei comuni italiani da cui Region, Province e Locality (select dell'indirizzo) leggono le opzioni.
+ * L'unico punto che dice qual e' il file del catalogo dei comuni (module_quaeris_fila5#146).
  *
- * `comuni-istat.json` e' l'elenco completo (7.904 comuni, fonte ISTAT, formato di matteocontrini/comuni-json:
- * `regione` e `provincia` come {codice, nome}, `cap` come lista). `comuni.json` resta il piccolo campione
- * usato da Comune e dai test: con quello le select proponevano 3 regioni e un cantiere in Emilia-Romagna
- * non si poteva registrare.
+ * Lo leggono Comune, Region, Province, Locality e FormatAddressAction. `comuni-istat.json` e' l'elenco completo
+ * (7.904 comuni, formato di matteocontrini/comuni-json: `regione` e `provincia` come {codice, nome}, `cap` come
+ * lista). Il file puo' essere cambiato con `geo.comuni_json_path` (i test). Se il file non c'e' non si ricade sul
+ * piccolo `comuni.json` (4 righe, `regione` come testo): con quello un catalogo mancante sembrava presente e
+ * proponeva 3 regioni. Il chiamante vede un catalogo vuoto.
  */
 class GetItalianMunicipalitiesPathAction
 {
@@ -20,8 +21,10 @@ class GetItalianMunicipalitiesPathAction
 
     public function execute(): string
     {
-        $full = module_path('Geo', 'resources/json/comuni-istat.json');
+        $override = config('geo.comuni_json_path');
 
-        return is_file($full) ? $full : module_path('Geo', 'resources/json/comuni.json');
+        return \is_string($override) && $override !== ''
+            ? $override
+            : module_path('Geo', 'resources/json/comuni-istat.json');
     }
 }
