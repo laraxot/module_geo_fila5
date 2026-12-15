@@ -1,5 +1,4 @@
 ---
-<<<<<<< HEAD
 title: "map picker admin visibility"
 type: note
 tags: [documentation]
@@ -11,10 +10,6 @@ discussions: []
 name: map-picker-admin-visibility
 description: Specific troubleshooting steps for missing map on the admin ticket‑creation page
 status: draft
-=======
-name: map-picker-admin-visibility
-description: Specific troubleshooting steps for missing map on the admin ticket‑creation page
->>>>>>> laraxot/dev
 ---
 
 # Admin Ticket Creation – Map Not Visible

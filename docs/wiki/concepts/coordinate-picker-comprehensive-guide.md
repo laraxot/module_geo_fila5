@@ -1,5 +1,4 @@
 ---
-<<<<<<< HEAD
 title: "coordinate picker comprehensive guide"
 tags: [documentation]
 created: 2026-09-26
@@ -11,11 +10,6 @@ name: Coordinate Picker Comprehensive Guide
 description: Complete guide for Geo module coordinate pickers with best practices, bad practices, and false friends.
 type: concept
 status: draft
-=======
-name: Coordinate Picker Comprehensive Guide
-description: Complete guide for Geo module coordinate pickers with best practices, bad practices, and false friends.
-type: concept
->>>>>>> laraxot/dev
 ---
 
 # Coordinate Picker Comprehensive Guide

@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "map rendering in wizards"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Troubleshooting: Map Rendering in Wizards & Tabs
 
 ## Problem: Blank Maps
@@ -23,10 +20,6 @@ When a geographic component (e.g., `MapPicker`, `GeopointPicker`) is placed insi
 2. **Framework DOM Diffing**: Standard Shadow DOM components can be "cleared" or disconnected by Alpine.js or Livewire's diffing engine during parent state updates, causing the Leaflet instance to be lost.
 
 ---
-<<<<<<< HEAD
-=======
-
->>>>>>> laraxot/dev
 ## Solution 1: Resize Recovery
 All standardized components now use a `ResizeObserver` to detect when they gain physical dimensions.
 

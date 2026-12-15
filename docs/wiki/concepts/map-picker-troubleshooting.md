@@ -1,5 +1,4 @@
 ---
-<<<<<<< HEAD
 title: "map picker troubleshooting"
 type: note
 tags: [documentation]
@@ -11,10 +10,6 @@ discussions: []
 name: map-picker-troubleshooting
 description: Guide for diagnosing and fixing MapPicker issues in the Geo module
 status: draft
-=======
-name: map-picker-troubleshooting
-description: Guide for diagnosing and fixing MapPicker issues in the Geo module
->>>>>>> laraxot/dev
 ---
 
 # MapPicker Troubleshooting Guide

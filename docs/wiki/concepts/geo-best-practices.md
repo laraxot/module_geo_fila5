@@ -1,10 +1,7 @@
 ---
-<<<<<<< HEAD
 qmd: "geo best practices"
 issues: []
 discussions: []
-=======
->>>>>>> laraxot/dev
 title: "Geo Module Best Practices"
 type: concept
 sources: ["../../Modules/Geo/app/Filament/Forms/Components/"]
@@ -16,10 +13,7 @@ related:
   - concepts/coordinate-picker-best-practices.md
   - concepts/svg-asset-architecture.md
   - concepts/leaflet-class-selector-governance.md
-<<<<<<< HEAD
 status: draft
-=======
->>>>>>> laraxot/dev
 ---
 
 # Geo Module Best Practices

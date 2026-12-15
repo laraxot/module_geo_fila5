@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "map wizard blank tiles fix"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Fix: Map Blank Tiles in Wizard Steps
 
 ## Issue

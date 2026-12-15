@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "no docs archive rule"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # no docs archive rule
 
 ## Regola modulo Geo

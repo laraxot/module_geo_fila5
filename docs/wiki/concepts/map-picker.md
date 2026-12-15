@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "map picker"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 MapPicker: custom Filament field
 
 Overview

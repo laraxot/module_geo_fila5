@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "map geolocation fallback rule"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Map Geolocation Fallback Rule (Golden Rule)
 
 **Status**: active | **Applies to**: all map picker components in Geo module

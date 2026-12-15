@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "map picker filament field"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # MapPicker Filament Field (Lit + Leaflet + Livewire) - Refactored v2
 
 **Data aggiornamento:** 2026-04-20  
@@ -20,10 +17,6 @@ status: draft
 **Argomento:** Campo Filament `MapPicker` con stato unico `{ latitude, longitude }` e Alpine adapter minimale.
 
 ---
-<<<<<<< HEAD
-=======
-
->>>>>>> laraxot/dev
 ## Obiettivo Architetturale
 
 Eliminare la fragilità della sincronizzazione bidirezionale e il coupling tra Blade e schema database, consolidando il `MapPicker` come un componente "Unified State" robusto e testabile.

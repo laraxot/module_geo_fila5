@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "geo map popup bem"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # geo-map-popup — bem e template
 
 ## scopo

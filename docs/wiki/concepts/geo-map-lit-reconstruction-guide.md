@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "geo map lit reconstruction guide"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # geo-map-lit — guida ricostruzione da documentazione
 
 ## scopo
@@ -21,16 +18,9 @@ Se il codice JS/CSS della mappa su `/it` andasse perso, questa pagina è il **co
 
 **Perché esiste:** la mappa è cross-modulo (Geo + Fixcity JSON + tema Sixteen Vite). La bussiness logic è «cittadino vede segnalazioni, filtra per tipo/stato, clicca per dettaglio» — non «un plugin Leaflet generico».
 
-<<<<<<< HEAD
 **Registro correzioni (tabella):** [geo-map-fixes-registry.md](./geo-map-fixes-registry.md) · **Hub root:** [map-lit-reconstruction-hub.md](../../../../../../docs/wiki/memories/map-lit-reconstruction-hub.md)
 
 ---
-=======
-**Registro correzioni (tabella):** [geo-map-fixes-registry.md](./geo-map-fixes-registry.md) · **Hub root:** [map-lit-reconstruction-hub.md](../../../../../docs/wiki/memories/map-lit-reconstruction-hub.md)
-
----
-
->>>>>>> laraxot/dev
 ## contratto runtime (non negoziabile)
 
 | Pezzo | Valore |
@@ -151,11 +141,7 @@ Dettaglio: [geo-map-popup-bem.md](./geo-map-popup-bem.md)
 
 | # | Sintomo | Doc |
 |---|---------|-----|
-<<<<<<< HEAD
 | 1 | Mappa vuota / 404 bundle | [map-lit-it-incidents-2026-06.md](../troubleshooting/map-lit-it-incidents-2026-06.md) §1 |
-=======
-| 1 | Mappa vuota / 404 bundle | [map-lit-it-incidents-2026-06.md](../troubleshooting/map-lit-it-incidents.md) §1 |
->>>>>>> laraxot/dev
 | 2 | Marker spariscono dopo GPS | idem §2 |
 | 3 | Cluster scappano hover | [marker-cluster-hover-stability.md](../../../../../Themes/Sixteen/docs/wiki/concepts/marker-cluster-hover-stability.md) |
 | 4 | Icona trash gigante in cluster | [map-lit-cluster-type-icons.md](./map-lit-cluster-type-icons.md) |
@@ -197,11 +183,7 @@ Marker aggiunti **uno a uno** al cluster (no `L.geoJson` wrapper che perde rifer
 
 | Story | Argomento |
 |-------|-----------|
-<<<<<<< HEAD
 | [STORY-129](../../../../../../docs/stories/STORY-129-map-marker-icon-first-popup-ux.md) | Marker + popup UX |
-=======
-| [STORY-129](../../../../../docs/stories/STORY-129-map-marker-icon-first-popup-ux.md) | Marker + popup UX |
->>>>>>> laraxot/dev
 | STORY-121–124 | Visibilità, GPS, cluster hover |
 | STORY-128 | Filtri stato sidebar |
 | STORY-130 | Sfondo stato marker (se file story esiste) |

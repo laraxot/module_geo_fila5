@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "map lit component"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Componente: map-lit
 
 ## Panoramica

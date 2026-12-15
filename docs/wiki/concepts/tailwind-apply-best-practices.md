@@ -1,5 +1,4 @@
 ---
-<<<<<<< HEAD
 title: "tailwind apply best practices"
 type: note
 tags: [documentation]
@@ -8,16 +7,11 @@ updated: 2026-09-26
 qmd: "tailwind apply best practices"
 issues: []
 discussions: []
-=======
->>>>>>> laraxot/dev
 name: Tailwind @apply Best Practices for Geo Module
 description: Guida all'uso di @apply per mantenere compatibilità Bootstrap Italia nel modulo Geo
 metadata:
   type: decision
-<<<<<<< HEAD
 status: draft
-=======
->>>>>>> laraxot/dev
 ---
 
 # Tailwind @apply Best Practices - Geo Module

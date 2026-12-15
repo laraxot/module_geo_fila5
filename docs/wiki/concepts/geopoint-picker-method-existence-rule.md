@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "geopoint picker method existence rule"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 ## Rule: GeopointPicker Method Existence Check
 
 ### Why This Rule

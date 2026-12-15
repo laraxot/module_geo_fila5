@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "blade icons registration rule"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Blade Icons Registration Rule (XotBaseServiceProvider Handles It)
 
 ## REGOLA PERMANENTE: Vietato registrare Blade Icons nei ServiceProvider dei moduli

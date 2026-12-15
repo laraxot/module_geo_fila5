@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "map picker latitude marker configuration"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Map Picker Latitude/Longitude Configuration
 
 ## REGOLA: Gestire coordinate null

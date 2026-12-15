@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "lit web components"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Lit Web Components in Geo Module
 
 **Data creazione:** 2026-04-15  
@@ -20,10 +17,6 @@ status: draft
 **Argomento:** Architettura componenti Lit, integrazione con Vite, bundle strategy
 
 ---
-<<<<<<< HEAD
-=======
-
->>>>>>> laraxot/dev
 ## Cosa è Lit?
 
 **Lit** (https://lit.dev) è una libreria leggera per creare Web Components riusabili basati su standard web. Specificatamente:

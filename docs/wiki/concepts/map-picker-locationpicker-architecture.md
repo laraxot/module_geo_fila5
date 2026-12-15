@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "map picker locationpicker architecture"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # MapPicker/LocationPicker Architecture (Unified State)
 
 **Data aggiornamento:** 2026-04-20  
@@ -21,10 +18,6 @@ status: draft
 **Story:** [1-7-mappicker-locationpicker-consolidation](../../../.planning/stories/1-7-mappicker-locationpicker-consolidation.story.md)
 
 ---
-<<<<<<< HEAD
-=======
-
->>>>>>> laraxot/dev
 ## Obiettivo Architetturale
 
 Eliminare la fragilità della sincronizzazione bidirezionale e il coupling tra Blade view e schema database, consolidando MapPicker/LocationPicker come componente **"Unified State"** robusto, testabile e documentato.

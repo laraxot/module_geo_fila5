@@ -1,5 +1,4 @@
 ---
-<<<<<<< HEAD
 title: "testing location"
 tags: [documentation]
 created: 2026-09-26
@@ -11,11 +10,6 @@ name: Testing Location Policy
 description: Where to place Playwright and other tests — modules and themes
 type: concept
 status: draft
-=======
-name: Testing Location Policy
-description: Where to place Playwright and other tests — modules and themes
-type: concept
->>>>>>> laraxot/dev
 ---
 
 # Testing Location Policy

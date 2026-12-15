@@ -1,5 +1,4 @@
 ---
-<<<<<<< HEAD
 type: note
 tags: [documentation]
 created: 2026-09-26
@@ -9,9 +8,6 @@ issues: []
 discussions: []
 title: Wizard Map Visibility Fixed
 status: draft
-=======
-title: Wizard Map Visibility Fixed
->>>>>>> laraxot/dev
 ---
 
 ## Problem

@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "map livewire integration"
 type: note
@@ -11,17 +10,11 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Map-Livewire Integration Guide
 
 > How to properly integrate Leaflet maps with Filament v5 + Livewire v3
 
 ---
-<<<<<<< HEAD
-=======
-
->>>>>>> laraxot/dev
 ## The Golden Rule
 
 ```

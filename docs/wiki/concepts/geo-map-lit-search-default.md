@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "geo map lit search default"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # GeoMapLit Search Visibility Default
 
 ## Overview

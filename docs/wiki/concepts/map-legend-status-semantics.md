@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "map legend status semantics"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Legenda mappa — semantica stato vs tipologia (STORY-125)
 
 ## Scopo
@@ -55,8 +52,4 @@ Vedi story: `docs/stories/STORY-125-map-legend-status-semantics-collapsible.md`
 ## Collegamenti
 
 - [map-lit-legend-types.md](./map-lit-legend-types.md) — documentazione STORY-094 (obsoleta per tipologie)
-<<<<<<< HEAD
 - [map-lit-it-incidents-2026-06.md](../troubleshooting/map-lit-it-incidents-2026-06.md)
-=======
-- [map-lit-it-incidents-2026-06.md](../troubleshooting/map-lit-it-incidents.md)
->>>>>>> laraxot/dev

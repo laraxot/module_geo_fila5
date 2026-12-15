@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "admin map magnifier and controls visibility"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Admin map magnifier and controls visibility
 
 ## Problema

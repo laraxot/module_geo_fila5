@@ -1,5 +1,4 @@
 ---
-<<<<<<< HEAD
 title: "leaflet wizard debounced refresh rule"
 type: note
 tags: [documentation]
@@ -11,10 +10,6 @@ discussions: []
 name: leaflet-wizard-debounced-refresh-rule
 description: Debounced Leaflet size invalidation for Filament wizard steps to prevent flicker and redraw storms
 status: draft
-=======
-name: leaflet-wizard-debounced-refresh-rule
-description: Debounced Leaflet size invalidation for Filament wizard steps to prevent flicker and redraw storms
->>>>>>> laraxot/dev
 ---
 
 # Leaflet Wizard Debounced Refresh Rule

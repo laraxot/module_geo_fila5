@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "geo map lit marker clusters"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Marker Clusters in geo-map-lit
 
 ## REGOLA PERMANENTE: Marker clusters ispirati a farmshops.eu (direktvermarkter.js)

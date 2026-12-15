@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "INDEX"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Geo Module - rules Index
 
 ## Purpose
@@ -34,11 +31,7 @@ qmd search "Geo rules" --limit 5
 | [blade-icons-registration.md](./blade-icons-registration.md) | Blade icons |
 
 ## See Also
-<<<<<<< HEAD
 - [Root Trigger Map](../../../../../../docs/wiki/rules/00-TRIGGER_MAP.md)
-=======
-- [Root Trigger Map](../../../../../docs/wiki/rules/00-TRIGGER_MAP.md)
->>>>>>> laraxot/dev
 - [Root Wiki](../../../docs/wiki/)
 - [geo-map-popup-bem.md](../concepts/geo-map-popup-bem.md)
 

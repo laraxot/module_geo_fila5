@@ -1,13 +1,10 @@
 ---
-<<<<<<< HEAD
 title: "static geo map widget pattern"
 tags: [documentation]
 created: 2026-09-26
 qmd: "static geo map widget pattern"
 issues: []
 discussions: []
-=======
->>>>>>> laraxot/dev
 type: concept
 module: Geo
 sources:
@@ -15,10 +12,7 @@ sources:
   - ../../../../../../docs/quality-tools-setup.md
 confidence: high
 updated: 2026-04-16
-<<<<<<< HEAD
 status: draft
-=======
->>>>>>> laraxot/dev
 ---
 
 # Static Geo Map Widget Pattern

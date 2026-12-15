@@ -1,5 +1,4 @@
 ---
-<<<<<<< HEAD
 title: "location json wizard save rule"
 type: note
 tags: [documentation]
@@ -11,10 +10,6 @@ discussions: []
 name: location-json-wizard-save-rule
 description: Ensure location JSON is correctly passed to wizard save; mutateFormData should not drop location if DB expects JSON.
 status: draft
-=======
-name: location-json-wizard-save-rule
-description: Ensure location JSON is correctly passed to wizard save; mutateFormData should not drop location if DB expects JSON.
->>>>>>> laraxot/dev
 ---
 
 # Location JSON in Wizard Save — Rule

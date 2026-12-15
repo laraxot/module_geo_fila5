@@ -1,5 +1,4 @@
 ---
-<<<<<<< HEAD
 type: note
 tags: [documentation]
 created: 2026-09-26
@@ -9,9 +8,6 @@ issues: []
 discussions: []
 title: ShowSearch Redundancy in GeopointPicker
 status: draft
-=======
-title: ShowSearch Redundancy in GeopointPicker
->>>>>>> laraxot/dev
 ---
 
 ## Problem

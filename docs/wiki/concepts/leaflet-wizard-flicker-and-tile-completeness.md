@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "leaflet wizard flicker and tile completeness"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Leaflet Wizard Flicker & Tile Completeness Rule
 
 ## Problem

@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "coordinate picker state binding"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Binding dello Stato per CoordinatePicker
 
 > **⚠️ SUPERSEDED**: Versione completa con prova dal codice vendor Filament 5:

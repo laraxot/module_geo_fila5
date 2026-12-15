@@ -7,10 +7,7 @@ updated: 2026-09-26
 qmd: "001 geocoding and maps"
 issues: []
 discussions: []
-<<<<<<< HEAD
 status: draft
-=======
->>>>>>> laraxot/dev
 ---
 
 # Task 001: Implement Geocoding and Maps Integration
@@ -191,17 +188,5 @@ The Geo module needs robust geocoding capabilities, map integration, and locatio
 - Consider offline geocoding for privacy
 
 ---
-<<<<<<< HEAD
-=======
-
-title: "001 geocoding and maps"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "001 geocoding and maps"
-issues: []
-discussions: []
->>>>>>> laraxot/dev
 **Status**: Pending
 **Assignee**: TBD

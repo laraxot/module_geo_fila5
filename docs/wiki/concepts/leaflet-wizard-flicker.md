@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "leaflet wizard flicker"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Leaflet Wizard Flicker Rule
 
 ## descrizione

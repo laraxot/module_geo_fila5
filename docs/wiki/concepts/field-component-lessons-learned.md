@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "field component lessons learned"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Field Component Lessons Learned
 
 ## Data: 2026-04-23
@@ -20,10 +17,6 @@ status: draft
 Raccolta di lezioni, anti-pattern e false friends scoperti durante lo sviluppo e il fix dei componenti Geo e Filament.
 
 ---
-<<<<<<< HEAD
-=======
-
->>>>>>> laraxot/dev
 ## 1. Merge Conflict = Bootstrap Failure
 
 ### Problema

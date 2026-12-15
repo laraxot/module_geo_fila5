@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "coordinate picker lit wizard fullscreen rule"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Coordinate Picker Lit: Wizard, Boolean Attributes, Fullscreen
 
 ## Regola

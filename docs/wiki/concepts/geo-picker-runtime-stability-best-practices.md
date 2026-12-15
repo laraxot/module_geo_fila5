@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "geo picker runtime stability best practices"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Geo Picker Runtime Stability Best Practices
 
 ## Context

@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "reusable search ui component rule"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Reusable search ui component rule
 
 ## Regola

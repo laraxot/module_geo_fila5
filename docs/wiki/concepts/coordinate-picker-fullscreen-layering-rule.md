@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "coordinate picker fullscreen layering rule"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Coordinate Picker Fullscreen Layering Rule
 
 ## Sintomi

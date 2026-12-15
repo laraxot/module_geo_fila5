@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "geo picker sibling components governance"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Geo Picker Sibling Components Governance
 
 ## Regola

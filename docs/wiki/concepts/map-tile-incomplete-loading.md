@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "map tile incomplete loading"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Map Tile Incomplete Loading Fix
 
 ## Problem

@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "enum standards"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Enum Standards - Geo Module
 
 ## Overview

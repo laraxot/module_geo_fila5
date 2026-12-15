@@ -1,5 +1,4 @@
 ---
-<<<<<<< HEAD
 type: note
 tags: [documentation]
 created: 2026-09-26
@@ -9,9 +8,6 @@ issues: []
 discussions: []
 title: GeopointPicker Constructor Error Fix
 status: draft
-=======
-title: GeopointPicker Constructor Error Fix
->>>>>>> laraxot/dev
 ---
 
 ## Problem

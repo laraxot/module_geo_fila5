@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "claude code geo rules path scoping"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Claude Code Geo Rules Path Scoping
 
 ## Decisione
@@ -43,7 +40,6 @@ Per nuove regole Claude Code che riguardano Geo:
 
 ```md
 ---
-<<<<<<< HEAD
 title: "claude code geo rules path scoping"
 type: note
 tags: [documentation]
@@ -52,8 +48,6 @@ updated: 2026-09-26
 qmd: "claude code geo rules path scoping"
 issues: []
 discussions: []
-=======
->>>>>>> laraxot/dev
 paths:
   - "laravel/Modules/Geo/resources/js/**/*.js"
   - "laravel/Modules/Geo/resources/svg/**/*.svg"

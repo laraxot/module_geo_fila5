@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "geo map marker status background"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # geo-map-marker — sfondo stato (farmshops parity)
 
 ## scopo
@@ -65,11 +62,7 @@ Vedi [geo-map-lit-reconstruction-guide.md](./geo-map-lit-reconstruction-guide.md
 
 ## story
 
-<<<<<<< HEAD
 - [STORY-130](../../../../../../docs/stories/STORY-130-map-marker-status-colored-fill.md)
-=======
-- [STORY-130](../../../../../docs/stories/STORY-130-map-marker-status-colored-fill.md)
->>>>>>> laraxot/dev
 
 ## collegamenti
 

@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "protected string view rule"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Protected String $view Rule
 
 ## WARNING: Never define protected string $view in Filament components extending XotBaseField

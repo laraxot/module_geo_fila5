@@ -1,10 +1,7 @@
 ---
-<<<<<<< HEAD
 qmd: "map lit cluster hover escape fix"
 issues: []
 discussions: []
-=======
->>>>>>> laraxot/dev
 title: "Map-Lit Cluster — i marker 'scappano' al hover (fix)"
 type: troubleshooting
 confidence: high
@@ -17,10 +14,7 @@ related:
   - concepts/map-lit-canonical-name.md
   - ../../farmshops-integration.md
   - ../../research-farmshops-architecture.md
-<<<<<<< HEAD
 status: draft
-=======
->>>>>>> laraxot/dev
 ---
 
 # Map-Lit Cluster — i marker "scappano" al hover

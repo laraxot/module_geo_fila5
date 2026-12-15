@@ -7,10 +7,7 @@ updated: 2026-09-26
 qmd: "geocoding advanced"
 issues: []
 discussions: []
-<<<<<<< HEAD
 status: draft
-=======
->>>>>>> laraxot/dev
 ---
 
 # Task: Geocoding and Mapping Advanced - Geo

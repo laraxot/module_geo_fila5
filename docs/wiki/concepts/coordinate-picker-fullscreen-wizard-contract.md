@@ -1,5 +1,4 @@
 ---
-<<<<<<< HEAD
 title: "coordinate picker fullscreen wizard contract"
 tags: [documentation]
 created: 2026-09-26
@@ -11,11 +10,6 @@ name: coordinate-picker-fullscreen-wizard-contract
 description: Geo CoordinatePicker fullscreen contract inside wizard layouts
 type: concept
 status: draft
-=======
-name: coordinate-picker-fullscreen-wizard-contract
-description: Geo CoordinatePicker fullscreen contract inside wizard layouts
-type: concept
->>>>>>> laraxot/dev
 ---
 
 # Coordinate Picker Fullscreen Wizard Contract

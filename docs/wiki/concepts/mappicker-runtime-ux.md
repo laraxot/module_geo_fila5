@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "mappicker runtime ux"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # mappicker runtime ux
 
 ## regola

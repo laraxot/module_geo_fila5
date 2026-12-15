@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "testing"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Testing in Geo
 
 Questo componente segue lo standard globale di progetto per il testing.
@@ -32,7 +29,6 @@ Prima di ogni commit, i test devono passare i seguenti controlli:
 1. Pest: `cd laravel && ./vendor/bin/pest laravel/Modules/Geo/tests`
 2. PHPStan: `cd laravel && ./vendor/bin/phpstan analyse laravel/Modules/Geo/tests --level=5`
 3. PHPMD: `phpmd laravel/Modules/Geo/tests text phpmd.xml`
-<<<<<<< HEAD
 
 ### PHPStan e Pest higher-order
 
@@ -41,5 +37,3 @@ Nei `*BusinessLogicTest.php` (solo API pubblica del modello, senza DB) usare
 `Internal error` di `pest-plugin-phpstan`. Mai escludere i test da PHPStan.
 Dettaglio: [testing.md](../../testing.md), campagna
 [Notify](../../../../Notify/docs/wiki/memories/phpstan-pest-patterns-modulo-notify.md).
-=======
->>>>>>> laraxot/dev

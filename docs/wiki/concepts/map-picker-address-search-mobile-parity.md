@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "map picker address search mobile parity"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Map Picker Address Search And Mobile Parity
 
 ## Scope

@@ -1,26 +1,16 @@
 ---
-<<<<<<< HEAD
 qmd: "coordinate picker design comuni runtime rule"
 issues: []
 discussions: []
-=======
->>>>>>> laraxot/dev
 title: CoordinatePicker Design Comuni Runtime Rule
 type: concept
 tags: [geo, coordinate-picker, leaflet, livewire, filament, design-comuni]
 created: 2026-04-22
-<<<<<<< HEAD
 updated: 2026-10-14
 sources:
   - ../../../../../Themes/Sixteen/docs/wiki/concepts/coordinate-picker-design-comuni-parity-rule.md
   - ../../../../../../docs/wiki/concepts/filament5-schema-section-namespace-rule.md
 status: draft
-=======
-updated: 2026-04-22
-sources:
-  - ../../../../Themes/Sixteen/docs/wiki/concepts/coordinate-picker-design-comuni-parity-rule.md
-  - ../../../../../../docs/wiki/concepts/filament5-schema-section-namespace-rule.md
->>>>>>> laraxot/dev
 ---
 
 # CoordinatePicker Design Comuni Runtime Rule
@@ -36,7 +26,6 @@ Quando `CoordinatePicker` e' renderizzato dentro un wizard Filament/Livewire:
 
 ## Contratto Implementativo
 
-<<<<<<< HEAD
 Il componente Lit `coordinate-picker-lit` espone `setCoordinates(lat, lng, source = 'programmatic')` per aggiornamenti programmatici. La ricerca indirizzo NON passa da questo metodo: `search.js` chiama `_handleSearchSelection()` (`coordinate-picker-lit.js`) e poi emette `address-selected`; `setCoordinates()` non ha chiamanti nel modulo Geo (verificato con `rg`, 2026-10-14).
 
 `setCoordinates()`:
@@ -54,19 +43,6 @@ Questo evita duplicazione tra Alpine, Livewire e Lit.
 
 Verificato il 2026-10-14 su `resources/js/components/coordinate-picker-lit.js` e `resources/js/components/map/**`. Esistono nel picker i controlli fullscreen, geolocalizzazione, layer, zoom in e zoom out (import da `./map/controls.js`). Che la mappa risulti "opaca e leggibile" in ogni pagina ospite e comportamento CSS del tema: (non verificato) qui.
 
-=======
-Il componente Lit `coordinate-picker-lit` espone `setCoordinates(lat, lng, source)` per aggiornamenti programmatici provenienti dalla ricerca indirizzo.
-
-`setCoordinates()` deve:
-
-1. normalizzare le coordinate;
-2. aggiornare lo stato/marker con lo stesso percorso di click e drag;
-3. emettere `coords-changed`;
-4. centrare la mappa con zoom utile per indirizzo puntuale.
-
-Questo evita duplicazione tra Alpine, Livewire e Lit.
-
->>>>>>> laraxot/dev
 ## Boundary DRY
 
 - Geo: stato, marker, geocoding/reverse geocoding, metodo pubblico del web component.

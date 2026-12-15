@@ -1,5 +1,4 @@
 ---
-<<<<<<< HEAD
 title: "final constructor rule"
 tags: [documentation]
 created: 2026-09-26
@@ -11,11 +10,6 @@ name: final-constructor-rule
 description: Prevent overriding final __construct() from Filament Field base class.
 type: concept
 status: draft
-=======
-name: final-constructor-rule
-description: Prevent overriding final __construct() from Filament Field base class.
-type: concept
->>>>>>> laraxot/dev
 ---
 
 # Final Constructor Rule

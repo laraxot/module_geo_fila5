@@ -1,5 +1,4 @@
 ---
-<<<<<<< HEAD
 title: "README"
 type: note
 tags: [documentation]
@@ -13,11 +12,6 @@ topic: README
 canonical: ../../../../../Themes/docs/shared-components/README-Modules.md
 status: superseded
 superseded_by: ../overviews/README.md
-=======
-module: theme
-topic: README
-canonical: ../../../../../Themes/docs/shared-components/README-Modules.md
->>>>>>> laraxot/dev
 ---
 
 See canonical documentation: ../../../../../Themes/docs/shared-components/README-Modules.md

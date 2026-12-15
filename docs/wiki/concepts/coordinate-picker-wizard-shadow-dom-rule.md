@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "coordinate picker wizard shadow dom rule"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Coordinate Picker Wizard Shadow DOM Rule
 
 ## Regola

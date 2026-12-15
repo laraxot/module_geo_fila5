@@ -2,8 +2,3 @@
 -e 
 # PHPStan documentation
 docs/phpstan/
-<<<<<<< HEAD
-=======
-_docs/
-agentdb.rvf
->>>>>>> laraxot/dev

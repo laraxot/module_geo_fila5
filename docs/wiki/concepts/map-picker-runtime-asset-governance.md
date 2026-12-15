@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "map picker runtime asset governance"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # MapPicker Runtime Asset Governance
 
 ## Perche questa pagina

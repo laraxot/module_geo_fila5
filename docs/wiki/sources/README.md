@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "README"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Geo Wiki Sources
 
 Bucket canonico per sintesi di fonti nel modulo Geo.

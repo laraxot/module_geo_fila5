@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "leaflet class selector governance"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Leaflet Class Selector Governance
 
 ## Regola

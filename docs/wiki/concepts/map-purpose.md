@@ -1,5 +1,4 @@
 ---
-<<<<<<< HEAD
 title: "map purpose"
 type: note
 tags: [documentation]
@@ -11,10 +10,6 @@ discussions: []
 name: map-purpose
 description: Purpose and functionality of the map component in the FixCity admin ticket creation wizard.
 status: draft
-=======
-name: map-purpose
-description: Purpose and functionality of the map component in the FixCity admin ticket creation wizard.
->>>>>>> laraxot/dev
 ---
 
 # Map Component Purpose in FixCity Admin Ticket Wizard

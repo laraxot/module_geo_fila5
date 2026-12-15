@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "latitudelongitudeinput runtime ux"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # LatitudeLongitudeInput Runtime UX
 
 ## Regola

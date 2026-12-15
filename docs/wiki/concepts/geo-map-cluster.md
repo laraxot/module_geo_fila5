@@ -1,5 +1,4 @@
 ---
-<<<<<<< HEAD
 title: "geo map cluster"
 type: note
 tags: [documentation]
@@ -24,8 +23,6 @@ updated: 2026-09-26
 qmd: "geo map cluster"
 issues: []
 discussions: []
-=======
->>>>>>> laraxot/dev
 Farmshops-Eu-Style-Clustering
 
 1. Dynamic cluster sizing: 80px radius when zoom < 12, 45px otherwise

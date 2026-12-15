@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ---
 title: "lit light dom map controls and sync"
 type: note
@@ -11,8 +10,6 @@ discussions: []
 status: draft
 ---
 
-=======
->>>>>>> laraxot/dev
 # Lit light dom map controls and sync
 
 ## Scopo

@@ -1,11 +1,8 @@
 ---
-<<<<<<< HEAD
 updated: 2026-09-26
 qmd: "bmad method"
 issues: []
 discussions: []
-=======
->>>>>>> laraxot/dev
 title: "BMad Method in Geo Module"
 type: concept
 sources:
@@ -14,10 +11,7 @@ sources:
 confidence: high
 created: 2026-04-22
 tags: [bmad, geo, workflow, antigravity]
-<<<<<<< HEAD
 status: draft
-=======
->>>>>>> laraxot/dev
 ---
 
 # BMad Method in Geo Module
