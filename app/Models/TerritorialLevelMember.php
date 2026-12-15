@@ -1,0 +1,58 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Modules\Geo\Models;
+
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Support\Carbon;
+use Modules\Geo\Support\ValidityPeriod;
+
+/**
+ * L'appartenenza di un comune a un livello territoriale, con la sua validita' (REQ-11,
+ * laraxot/module_quaeris_fila5#142, #145).
+ *
+ * La chiave del comune e' `Comune.codice` (stringa di sei cifre, `"028060"`), NON `Locality.id`: i modelli
+ * Sushi `Locality`, `Province` e `Region` dichiarano `id` intero e farebbero perdere lo zero iniziale a
+ * 7.534 comuni su 7.904. Un comune puo' stare in piu' livelli di tipo diverso (un ATO e un distretto);
+ * dentro lo stesso tipo i livelli sono una partizione, cioe' due appartenenze non si sovrappongono
+ * (`ImportTerritorialLevelsAction` lo controlla).
+ *
+ * @property int $id
+ * @property int $territorial_level_id
+ * @property string $comune_code `Comune.codice`, sei cifre
+ * @property string $valid_from `Y-m-d`
+ * @property string|null $valid_to `Y-m-d`, ultimo giorno di validita'; null = ancora valida
+ * @property Carbon|null $created_at
+ * @property Carbon|null $updated_at
+ * @property-read TerritorialLevel|null $level
+ *
+ * @mixin \Eloquent
+ */
+class TerritorialLevelMember extends BaseModel
+{
+    /** @var list<string> */
+    protected $fillable = [
+        'territorial_level_id',
+        'comune_code',
+        'valid_from',
+        'valid_to',
+    ];
+
+    /** L'intervallo in cui la riga vale (estremi compresi). */
+    public function validity(): ValidityPeriod
+    {
+        $from = $this->valid_from;
+        $to = $this->valid_to;
+
+        return new ValidityPeriod($from, $to === '' ? null : $to);
+    }
+
+    /**
+     * @return BelongsTo<TerritorialLevel, $this>
+     */
+    public function level(): BelongsTo
+    {
+        return $this->belongsTo(TerritorialLevel::class, 'territorial_level_id');
+    }
+}
