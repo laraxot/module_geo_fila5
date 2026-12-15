@@ -1,9 +1,4 @@
 ---
-tags: [documentation]
-created: 2026-09-26
-qmd: "farmshops eu applicability fixcity"
-issues: []
-discussions: []
 title: "farmshops.eu — cosa riusare in Fixcity (studio 2026)"
 type: concept
 module: Geo
@@ -13,13 +8,12 @@ sources:
   - https://github.com/CodeforKarlsruhe/farmshops.eu/blob/master/js/popupcontent.js
   - https://github.com/CodeforKarlsruhe/farmshops.eu/blob/master/update_data.js
   - ./geo-map-widget-farmshops-pattern.md
-  - ../../farmshops-integration-analysis.md
+  - ../../../farmshops-integration-analysis.md
 confidence: high
 updated: 2026-06-10
 related:
   - ../../../../Fixcity/docs/wiki/concepts/ticket-list-map-architecture.md
-  - ../../../../../../docs/stories/STORY-064-farmshops-eu-study-second-brain.md
-status: draft
+  - ../../../../../docs/stories/STORY-064-farmshops-eu-study-second-brain.md
 ---
 
 # farmshops.eu — applicabilità Fixcity
@@ -107,7 +101,7 @@ Verificato su `/it` dopo allineamento a [direktvermarkter.js](https://github.com
 | Hover senza `transform` su marker-icon | `07-map-clusters-and-leaflet.css` | **Tema**, non solo Lit |
 | `removeOutsideVisibleBounds` | `false` su Fixcity | GPS lontano da ticket — STORY-124 |
 
-Incidenti: [map-lit-it-incidents-2026-06.md](../troubleshooting/map-lit-it-incidents-2026-06.md)
+Incidenti: [map-lit-it-incidents-2026-06.md](../troubleshooting/map-lit-it-incidents.md)
 
 ---
 

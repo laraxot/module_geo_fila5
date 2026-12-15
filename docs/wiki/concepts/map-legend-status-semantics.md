@@ -1,15 +1,3 @@
----
-title: "map legend status semantics"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "map legend status semantics"
-issues: []
-discussions: []
-status: draft
----
-
 # Legenda mappa — semantica stato vs tipologia (STORY-125)
 
 ## Scopo
@@ -52,4 +40,4 @@ Vedi story: `docs/stories/STORY-125-map-legend-status-semantics-collapsible.md`
 ## Collegamenti
 
 - [map-lit-legend-types.md](./map-lit-legend-types.md) — documentazione STORY-094 (obsoleta per tipologie)
-- [map-lit-it-incidents-2026-06.md](../troubleshooting/map-lit-it-incidents-2026-06.md)
+- [map-lit-it-incidents-2026-06.md](../troubleshooting/map-lit-it-incidents.md)

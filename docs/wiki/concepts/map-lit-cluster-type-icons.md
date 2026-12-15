@@ -1,15 +1,3 @@
----
-title: "map lit cluster type icons"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "map lit cluster type icons"
-issues: []
-discussions: []
-status: draft
----
-
 # map-lit — icone tipo nel cluster (14px, no SVG oversize)
 
 ## Scopo
@@ -64,5 +52,5 @@ Tutti i dot in cluster: 10–16px rendered.
 ## Collegamenti
 
 - [marker-cluster-hover-stability.md](../../../../../Themes/Sixteen/docs/wiki/concepts/marker-cluster-hover-stability.md)
-- [map-lit-it-incidents-2026-06.md](../troubleshooting/map-lit-it-incidents-2026-06.md) — incidente 4
+- [map-lit-it-incidents-2026-06.md](../troubleshooting/map-lit-it-incidents.md) — incidente 4
 - Memoria root: [map-lit-marker-cluster-farmshops-pattern.md](../../../../../../docs/wiki/memories/map-lit-marker-cluster-farmshops-pattern.md)
