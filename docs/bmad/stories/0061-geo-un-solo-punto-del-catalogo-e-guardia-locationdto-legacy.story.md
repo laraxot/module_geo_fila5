@@ -86,3 +86,10 @@ condizione che quel documento poneva (censire i chiamanti reali) e' soddisfatta 
 PARZIALE. Punto unico del catalogo e DTO unico fatti; restano i quattro riferimenti legacy e le due gerarchie
 territoriali. La gerarchia a tabelle (`states`, `counties`, `places`...) non si rimuove: ha migrazioni e dati, e la
 gerarchia dei livelli configurabili e' in ADR 0009. Pest non eseguito.
+
+## Seguito 2026-12-15 sera: il test del catalogo non trovava `app/`
+
+Alla prima esecuzione i due casi di `CatalogPathSingleDecisionTest` sono caduti con `UnexpectedValueException` prima
+di controllare qualcosa. Cercavano i sorgenti in `dirname(__DIR__, 3).'/app'`, cioe' in `tests/app`, che non esiste.
+Il file sta in `tests/Unit/Actions/GeoData/`, quindi per arrivare alla radice del modulo servono 4 livelli.
+Correzione: `dirname(__DIR__, 4)`. Quello che il test controlla resta invariato.
