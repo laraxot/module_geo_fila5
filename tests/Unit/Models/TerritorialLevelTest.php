@@ -4,7 +4,9 @@ declare(strict_types=1);
 
 namespace Modules\Geo\Tests\Unit\Models;
 
+use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\Schema;
+use Modules\Geo\Actions\Territory\ImportTerritorialLevelsAction;
 use Modules\Geo\Actions\Territory\ResolvePerimeterAtDateAction;
 use Modules\Geo\Models\TerritorialLevel;
 use Modules\Geo\Models\TerritorialLevelMember;
@@ -65,7 +67,7 @@ test('livello e appartenenza si creano e le relazioni si risolvono', function ()
     ]);
 
     expect($level->members)->toHaveCount(1)
-        ->and($member->territorialLevel->is($level))->toBeTrue();
+        ->and($member->level?->is($level))->toBeTrue();
 });
 
 test('ResolvePerimeterAtDateAction::execute legge il perimetro dal database alla data', function (): void {
@@ -105,4 +107,30 @@ test('ResolvePerimeterAtDateAction::execute legge il perimetro dal database alla
         ->and($nel2022['ato|A1']['comuni'])->toBe(['001001'])
         ->and($nel2024['ato|A1']['name'])->toBe('Ambito Uno v2')
         ->and($nel2024['ato|A1']['comuni'])->toBe(['001001']);
+});
+
+/*
+ * #142, quarto criterio: «dichiarare la fonte». La colonna `source` c'era, ma nessuna strada la scriveva.
+ */
+test('il caricamento dei livelli scrive la fonte dichiarata, e una correzione senza fonte non la cancella', function (): void {
+    $import = app(ImportTerritorialLevelsAction::class);
+    $csv = "tipo;codice;nome;valid_from;valid_to\nato;A1;Ambito Uno;2020-01-01;\n";
+
+    $import->execute('levels', $csv, true, 'Consiglio di bacino di prova, delibera 1/2020');
+    $import->execute('levels', str_replace('Ambito Uno', 'Ambito Uno corretto', $csv), true);
+
+    $level = TerritorialLevel::query()->where('type', 'ato')->where('code', 'A1')->sole();
+
+    expect($level->name)->toBe('Ambito Uno corretto')
+        ->and($level->source)->toBe('Consiglio di bacino di prova, delibera 1/2020');
+});
+
+test('il comando non scrive livelli senza --source', function (): void {
+    $file = dirname(__DIR__, 2).'/Fixtures/Territory/livelli-ato-di-test.csv';
+
+    expect(Artisan::call('geo:territory:import', ['kind' => 'levels', 'file' => $file, '--apply' => true]))->toBe(1)
+        ->and(TerritorialLevel::query()->count())->toBe(0);
+
+    expect(Artisan::call('geo:territory:import', ['kind' => 'levels', 'file' => $file, '--apply' => true, '--source' => 'Fonte di prova, 2020']))->toBe(0)
+        ->and(TerritorialLevel::query()->sole()->source)->toBe('Fonte di prova, 2020');
 });

@@ -24,6 +24,10 @@ use Webmozart\Assert\Assert;
  * `valid_to` e si apre una versione nuova. Se una sola riga e' scartata non si scrive NIENTE, con o senza
  * `$apply`: l'esito elenca ogni scarto con la riga del file.
  *
+ * La fonte (`$source`: ente, atto, data) si dichiara per file e finisce in `territorial_levels.source` di ogni
+ * livello creato o corretto: e' il quarto criterio di #142, «dichiarare la fonte». Fino al 16/12 la colonna
+ * esisteva ma nessuna strada la scriveva.
+ *
  * Senza `$apply` e' una prova (dry-run): stesso controllo, nessuna scrittura. Questa Action non porta nessun
  * perimetro: la tabella resta vuota finche' qualcuno con una fonte dichiarata non carica un file.
  *
@@ -36,8 +40,11 @@ final class ImportTerritorialLevelsAction
     /**
      * @return Report
      */
-    public function execute(string $kind, string $csvContent, bool $apply = false): array
+    public function execute(string $kind, string $csvContent, bool $apply = false, ?string $source = null): array
     {
+        $source = $source === null || trim($source) === '' ? null : trim($source);
+        Assert::nullOrMaxLength($source, 255, 'La fonte del perimetro sta in 255 caratteri: ente, atto, data.');
+
         Assert::inArray($kind, ['levels', 'members'], 'Il formato dei perimetri e\' `levels` o `members`.');
 
         if ($kind === 'levels') {
@@ -49,9 +56,9 @@ final class ImportTerritorialLevelsAction
                 $apply,
                 [...$parsed['rejected'], ...$result['rejected']],
                 array_map(static fn (array $row): string => $row['action'], $result['rows']),
-                function () use ($result): void {
+                function () use ($result, $source): void {
                     foreach ($result['rows'] as $row) {
-                        $this->writeLevel($row['action'], $row['level']);
+                        $this->writeLevel($row['action'], $row['level'], $source);
                     }
                 },
             );
@@ -109,10 +116,10 @@ final class ImportTerritorialLevelsAction
      * @param  'create'|'update'|'unchanged'  $action
      * @param  array{type: string, code: string, name: string, valid_from: string, valid_to: string|null}  $level
      */
-    private function writeLevel(string $action, array $level): void
+    private function writeLevel(string $action, array $level, ?string $source): void
     {
         if ($action === 'create') {
-            TerritorialLevel::query()->create($level);
+            TerritorialLevel::query()->create([...$level, 'source' => $source]);
         }
 
         if ($action === 'update') {
@@ -120,7 +127,8 @@ final class ImportTerritorialLevelsAction
                 ->where('type', $level['type'])
                 ->where('code', $level['code'])
                 ->where('valid_from', $level['valid_from'])
-                ->update(['name' => $level['name'], 'valid_to' => $level['valid_to']]);
+                // Senza fonte nuova la correzione non cancella quella gia' scritta.
+                ->update(['name' => $level['name'], 'valid_to' => $level['valid_to'], ...($source === null ? [] : ['source' => $source])]);
         }
     }
 

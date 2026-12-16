@@ -23,6 +23,7 @@ use Modules\Geo\Support\ValidityPeriod;
  * @property string $type tipo del livello (`ato`, `distretto`...), minuscolo
  * @property string $code codice del livello, scelto dalla fonte del perimetro
  * @property string $name
+ * @property string|null $source fonte del perimetro (ente, atto, data), dichiarata da chi carica il file
  * @property string $valid_from `Y-m-d`
  * @property string|null $valid_to `Y-m-d`, ultimo giorno di validita'; null = ancora valida
  * @property Carbon|null $created_at
@@ -37,6 +38,7 @@ class TerritorialLevel extends BaseModel
         'type',
         'code',
         'name',
+        'source',
         'valid_from',
         'valid_to',
     ];

@@ -46,24 +46,12 @@ return [
      * | Comuni JSON
      * |--------------------------------------------------------------------------
      * |
-<<<<<<< .merge_file_mORG0y
-<<<<<<< .merge_file_FQniRK
-=======
-<<<<<<< .merge_file_WLUIrB
->>>>>>> .merge_file_ElH0HV
      * | Percorso del file del catalogo dei comuni, letto da Comune, Region, Province,
      * | Locality (e ComuneJson via GeoJsonModel) solo attraverso
-     * | GetItalianMunicipalitiesPathAction, l'unico resolver (#146). Null = il file
-     * | versionato del modulo (resources/json/comuni-istat.json).
-=======
-     * | Percorso del file del catalogo dei comuni, letto da Comune, Region, Province e
-     * | Locality tramite GetItalianMunicipalitiesPathAction. Null = il file versionato
-     * | del modulo (resources/json/comuni-istat.json).
-<<<<<<< .merge_file_mORG0y
->>>>>>> .merge_file_m2p1BZ
-=======
->>>>>>> .merge_file_349pCr
->>>>>>> .merge_file_ElH0HV
+     * | GetItalianMunicipalitiesPathAction, l'unico resolver (#146).
+     * | Chiave registrata da GeoServiceProvider (registerConfig di XotBaseServiceProvider):
+     * | `geo.config.comuni_json_path`. Null = il file versionato del modulo
+     * | (resources/json/comuni-istat.json).
      * |
      */
     'comuni_json_path' => null,
