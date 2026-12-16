@@ -13,8 +13,6 @@ use Modules\Geo\Contracts\HasGeolocation;
 use Modules\Geo\Database\Factories\PlaceFactory;
 use Modules\Xot\Contracts\ProfileContract;
 
-use function Safe\json_encode;
-
 /**
  * @property Address|null $address
  * @property ProfileContract|null $creator
@@ -283,25 +281,8 @@ class Place extends BaseModel implements HasGeolocation
     #[\Override]
     public function getMapIcon(): ?string
     {
-        $slug = $this->placeType->slug ?? null;
-        $type = is_string($slug) ? $slug : 'default';
-        $markerConfig = config("geo.markers.types.{$type}");
-
-        if (! is_array($markerConfig)) {
-            $markerConfig = config('geo.markers.types.default');
-        }
-
-        if (! is_array($markerConfig)) {
-            return null;
-        }
-
-        $icon = $markerConfig['icon'] ?? null;
-
-        if (is_array($icon)) {
-            return json_encode($icon);
-        }
-
-        return is_string($icon) ? $icon : null;
+        // Il file di config non dichiara un catalogo di marker.
+        return null;
     }
 
     #[\Override]

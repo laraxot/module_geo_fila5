@@ -19,6 +19,21 @@ return [
     ],
     /*
      * |--------------------------------------------------------------------------
+     * | Google Maps: lingua e regione
+     * |--------------------------------------------------------------------------
+     * |
+     * | Solo lingua e regione delle richieste di GetGeocodingDataAction.
+     * | La chiave API non si duplica: resta in api_keys.google_maps
+     * | (geo.config.api_keys.google_maps, env GOOGLE_MAPS_API_KEY).
+     * | Default espliciti italiano / IT. Chiave completa: geo.config.google_maps.
+     * |
+     */
+    'google_maps' => [
+        'language' => 'it',
+        'region' => 'IT',
+    ],
+    /*
+     * |--------------------------------------------------------------------------
      * | Geocoding Driver
      * |--------------------------------------------------------------------------
      * |
@@ -29,7 +44,7 @@ return [
      * | preesistente). Il default "google_maps" non altera il comportamento
      * | a runtime; cambiare GEO_DRIVER nell'env permette di preferire un
      * | altro provider (es. "nominatim", l'unico senza bisogno di API key)
-     * | senza toccare il codice.
+     * | senza toccare il codice. Chiave completa: `geo.config.driver`.
      * |
      * | La mappa chiave→classe resta letterale dentro
      * | GetAddressDataFromFullAddressAction (non qui) perché Larastan

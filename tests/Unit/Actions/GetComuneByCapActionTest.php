@@ -52,14 +52,14 @@ uses(TestCase::class);
 beforeEach(function (): void {
     File::ensureDirectoryExists(\dirname(comuneByCapActionFixturePath()));
     File::put(comuneByCapActionFixturePath(), json_encode(comuneByCapActionFixtures(), JSON_PRETTY_PRINT));
-    config(['geo.comuni_json_path' => comuneByCapActionFixturePath()]);
+    config(['geo.config.comuni_json_path' => comuneByCapActionFixturePath()]);
     // Sushi crea la tabella in memoria al boot del modello: forza un nuovo boot sul fixture.
     Model::clearBootedModels();
 });
 
 afterEach(function (): void {
     File::delete(comuneByCapActionFixturePath());
-    config(['geo.comuni_json_path' => null]);
+    config(['geo.config.comuni_json_path' => null]);
     Model::clearBootedModels();
 });
 
@@ -127,4 +127,35 @@ it('keeps uniqueIstatCode behaviour: code only for a unique CAP', function (): v
     Assert::assertSame('015032', $action->uniqueIstatCode('20091'));
     Assert::assertNull($action->uniqueIstatCode('20100'));
     Assert::assertNull($action->uniqueIstatCode('99999'));
+});
+
+/*
+ * Stesso contratto sul catalogo versionato: comuni_json_path null →
+ * GetItalianMunicipalitiesPathAction punta a resources/json/comuni-istat.json.
+ * CAP noti presi dal file (non inventati); ambiguo senza codice assegnato.
+ */
+describe('bundled comuni-istat catalog', function (): void {
+    beforeEach(function (): void {
+        config(['geo.config.comuni_json_path' => null]);
+        Model::clearBootedModels();
+    });
+
+    it('maps a known CAP to its bundled comune, invents nothing for unknown, and leaves ambiguous without a code', function (): void {
+        $action = new GetComuneByCapAction;
+
+        $unique = $action->classify('20091');
+        Assert::assertTrue($unique->isUnique());
+        Assert::assertSame('015032', $unique->istatCode);
+        Assert::assertSame('Bresso', $unique->candidates[0]['nome'] ?? null);
+
+        $unknown = $action->classify('99999');
+        Assert::assertTrue($unknown->isNotFound());
+        Assert::assertNull($unknown->istatCode);
+        Assert::assertSame([], $unknown->candidates);
+
+        $ambiguous = $action->classify('26834');
+        Assert::assertTrue($ambiguous->isAmbiguous());
+        Assert::assertNull($ambiguous->istatCode);
+        Assert::assertSame(['098001', '098024'], array_column($ambiguous->candidates, 'codice'));
+    });
 });

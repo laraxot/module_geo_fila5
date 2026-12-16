@@ -56,8 +56,8 @@ class GetGeocodingDataAction
      */
     private function validateInput(string $address): void
     {
-        // $apiKey = config('services.google_maps.api_key');
-        $apiKey = config('services.google.maps_api_key');
+        // La stessa chiave che parte nella richiesta: controllarne un'altra lasciava passare una chiave vuota.
+        $apiKey = config('geo.config.api_keys.google_maps');
         if (empty($apiKey)) {
             throw new \RuntimeException('Chiave API Google Maps non configurata!');
         }
@@ -77,9 +77,9 @@ class GetGeocodingDataAction
         $response = $this->client->get(self::API_URL, [
             'query' => [
                 'address' => $address,
-                'key' => config('geo.google_maps.api_key'),
-                'language' => config('geo.google_maps.language', 'it'),
-                'region' => config('geo.google_maps.region', 'IT'),
+                'key' => config('geo.config.api_keys.google_maps'),
+                'language' => config('geo.config.google_maps.language', 'it'),
+                'region' => config('geo.config.google_maps.region', 'IT'),
             ],
         ]);
 

@@ -39,7 +39,7 @@ it('executes without throwing error for basic call', function (): void {
         ),
     ]));
     config([
-        'geo.driver' => null,
+        'geo.config.driver' => null,
         'services.google.maps_api_key' => 'test-key',
         'services.bing.maps_api_key' => 'test-key',
         'services.here.key' => 'test-key',
@@ -79,12 +79,12 @@ function geocodeProviderStub(?AddressData $result, ?string $failure = null): obj
     };
 }
 
-it('asks the provider chosen in geo.driver first and stops at its answer', function (): void {
+it('asks the provider chosen in geo.config.driver first and stops at its answer', function (): void {
     $photon = geocodeProviderStub(new AddressData(latitude: 43.77, longitude: 11.25, city: 'Firenze'));
     $google = geocodeProviderStub(null, 'google must not be asked');
     app()->instance(GetAddressFromPhotonAction::class, $photon);
     app()->instance(GetAddressFromGoogleMapsAction::class, $google);
-    config(['geo.driver' => 'photon']);
+    config(['geo.config.driver' => 'photon']);
 
     $result = (new GetAddressDataFromFullAddressAction)->execute('Piazza della Signoria, Firenze');
 
@@ -98,7 +98,7 @@ it('moves to the next provider when one throws, and keeps its message', function
     $google = geocodeProviderStub(new AddressData(latitude: 45.46, longitude: 9.19, city: 'Milano'));
     app()->instance(GetAddressFromPhotonAction::class, $photon);
     app()->instance(GetAddressFromGoogleMapsAction::class, $google);
-    config(['geo.driver' => 'photon']);
+    config(['geo.config.driver' => 'photon']);
 
     $action = new GetAddressDataFromFullAddressAction;
     $result = $action->execute('Via Roma 1, Milano');

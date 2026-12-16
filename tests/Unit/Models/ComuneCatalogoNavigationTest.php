@@ -16,7 +16,7 @@ use Modules\Geo\Tests\TestCase;
 uses(TestCase::class);
 
 beforeEach(function (): void {
-    config(['geo.comuni_json_path' => null]);
+    config(['geo.config.comuni_json_path' => null]);
 });
 
 test('le regioni sono oggetti con codice e nome, e il Veneto e\' fra queste', function (): void {

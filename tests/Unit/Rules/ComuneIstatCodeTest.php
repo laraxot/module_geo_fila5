@@ -14,7 +14,7 @@ use Modules\Geo\Tests\TestCase;
 uses(TestCase::class);
 
 beforeEach(function (): void {
-    config(['geo.comuni_json_path' => null]);
+    config(['geo.config.comuni_json_path' => null]);
 });
 
 test('un codice del catalogo e\' valido, anche con lo zero iniziale', function (string $code): void {

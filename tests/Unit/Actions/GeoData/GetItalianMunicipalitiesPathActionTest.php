@@ -14,11 +14,11 @@ uses(LightTestCase::class);
 /*
  * Unico resolver del catalogo dei comuni (module_quaeris_fila5#146):
  * `Comune::getJsonFile()` e il resolver devono dare lo stesso percorso,
- * con e senza override `geo.comuni_json_path`.
+ * con e senza override `geo.config.comuni_json_path`.
  */
 describe('GetItalianMunicipalitiesPathAction (#146)', function (): void {
     beforeEach(function (): void {
-        config(['geo.comuni_json_path' => null]);
+        config(['geo.config.comuni_json_path' => null]);
     });
 
     test('senza override risolve il catalogo ISTAT del modulo', function (): void {
@@ -36,7 +36,7 @@ describe('GetItalianMunicipalitiesPathAction (#146)', function (): void {
     });
 
     test('l override di configurazione vince, per resolver e Comune', function (): void {
-        config(['geo.comuni_json_path' => '/tmp/fixture-comuni.json']);
+        config(['geo.config.comuni_json_path' => '/tmp/fixture-comuni.json']);
 
         Assert::assertSame('/tmp/fixture-comuni.json', app(GetItalianMunicipalitiesPathAction::class)->execute());
         Assert::assertSame('/tmp/fixture-comuni.json', (new Comune)->getJsonFile());

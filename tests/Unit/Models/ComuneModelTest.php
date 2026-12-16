@@ -13,7 +13,7 @@ use PHPUnit\Framework\Assert;
 use function Safe\json_encode;
 
 /*
- * Comune e' un modello Sushi letto da `geo.comuni_json_path` (default: resources/json/comuni-istat.json del modulo, via GetItalianMunicipalitiesPathAction).
+ * Comune e' un modello Sushi letto da `geo.config.comuni_json_path` (default: resources/json/comuni-istat.json del modulo, via GetItalianMunicipalitiesPathAction).
  * Ogni test punta il modello a un fixture temporaneo, cosi' create/update/delete non riscrivono il JSON versionato.
  * regione/provincia/cap sono cast `array` (formato {codice, nome}, lo stesso usato da Address::getRegione()).
  */
@@ -61,14 +61,14 @@ uses(TestCase::class);
 beforeEach(function (): void {
     File::ensureDirectoryExists(\dirname(comuneModelFixturePath()));
     File::put(comuneModelFixturePath(), json_encode(comuneModelFixtures(), JSON_PRETTY_PRINT));
-    config(['geo.comuni_json_path' => comuneModelFixturePath()]);
+    config(['geo.config.comuni_json_path' => comuneModelFixturePath()]);
     // Sushi crea la tabella in-memory al boot del modello: forza un nuovo boot sul fixture.
     Model::clearBootedModels();
 });
 
 afterEach(function (): void {
     File::delete(comuneModelFixturePath());
-    config(['geo.comuni_json_path' => null]);
+    config(['geo.config.comuni_json_path' => null]);
     Model::clearBootedModels();
 });
 

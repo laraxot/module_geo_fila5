@@ -10,6 +10,7 @@ updated: 2026-11-26
 related:
   - ../../app/Actions/GetAddressDataFromFullAddressAction.php
   - ../../config/config.php
+  - ../chiavi-di-configurazione.md
   - ../contracts/get-address-data-from-full-address-action.md
   - ../../tests/Unit/Actions/GetAddressDataFromFullAddressActionTest.php
 ---
@@ -46,9 +47,9 @@ Domanda: come scegliere il provider per installazione, senza deploy, mantenendo 
 
 ## Decisione
 
-- Chiave `geo.driver` (`GEO_DRIVER`, default `google_maps`) in `config/config.php`.
+- Chiave registrata `geo.config.driver` (`GEO_DRIVER`, default `google_maps`) in `config/config.php`. Vedi [chiavi di configurazione](../chiavi-di-configurazione.md).
 - `GetAddressDataFromFullAddressAction::execute()` tiene la mappa `chiave => Action::class` **letterale nel metodo**, mette
-  in testa il provider di `geo.driver` se è una chiave nota, e prova gli altri nell'ordine storico
+  in testa il provider di `geo.config.driver` se è una chiave nota, e prova gli altri nell'ordine storico
   (`google_maps, photon, nominatim, bing_maps, here, mapbox, opencage`). Il primo `AddressData` vince; le eccezioni dei
   provider finiscono in `getErrors()`.
 - Le Action dei singoli provider restano separate: nessuna classe "driver generica".
@@ -66,7 +67,7 @@ Domanda: come scegliere il provider per installazione, senza deploy, mantenendo 
 ## Conferma
 
 - `cd laravel && vendor/bin/pest Modules/Geo/tests/Unit/Actions/GetAddressDataFromFullAddressActionTest.php` (o
-  `--group=GEO-GEOCODE-INV-<N>`): `GEO-GEOCODE-INV-1` prova che con `geo.driver = photon` risponde Photon e Google non viene
+  `--group=GEO-GEOCODE-INV-<N>`): `GEO-GEOCODE-INV-1` prova che con `geo.config.driver = photon` risponde Photon e Google non viene
   interrogato; `GEO-GEOCODE-INV-2` che un provider che lancia non ferma la catena; `GEO-GEOCODE-INV-3` che, se falliscono tutti,
   il risultato e' `null`. Contratto: [GetAddressDataFromFullAddressAction](../contracts/get-address-data-from-full-address-action.md).
 - `cd laravel && ./vendor/bin/phpstan analyse Modules/Geo` fallisce se la mappa viene spostata fuori dal metodo senza ritipizzarla.
@@ -75,7 +76,7 @@ Domanda: come scegliere il provider per installazione, senza deploy, mantenendo 
 
 ## Stato attuale
 
-Misurato il 2026-11-26. La scelta del provider da `geo.driver` vale solo per `GetAddressDataFromFullAddressAction`. Esiste un secondo
+Misurato il 2026-11-26. La scelta del provider da `geo.config.driver` vale solo per `GetAddressDataFromFullAddressAction`. Esiste un secondo
 dispatcher che la ignora: `GetCoordinatesByAddressAction` prova Google, Bing, OpenCage, Nominatim e Open-Meteo in ordine fisso
 (`app/Actions/GetCoordinatesByAddressAction.php:34-38`) e legge la chiave OpenCage da `services.opencage.api_key` (riga 228), mentre
 `app/Actions/OpenCage/GetAddressFromOpenCageAction.php:32` legge `services.opencage.key`. Non ha chiamanti di produzione

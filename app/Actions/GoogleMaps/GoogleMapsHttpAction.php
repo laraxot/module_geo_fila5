@@ -96,7 +96,7 @@ class GoogleMapsHttpAction
     private function getApiKey(): string
     {
         /** @var string|null $apiKey */
-        $apiKey = config('geo.api_keys.google_maps');
+        $apiKey = config('geo.config.api_keys.google_maps');
 
         if (empty($apiKey)) {
             throw new \RuntimeException('API key non configurata per google_maps');
@@ -113,7 +113,7 @@ class GoogleMapsHttpAction
     {
         $cacheKey = $this->getCacheKey($method, $url, $params);
 
-        if ($useCache && config('geo.cache.enabled')) {
+        if ($useCache && config('geo.config.cache.enabled')) {
             /** @var array<string, mixed>|null $cached */
             $cached = Cache::get($cacheKey);
             if ($cached !== null) {
@@ -122,7 +122,7 @@ class GoogleMapsHttpAction
         }
 
         /** @var int $maxAttempts */
-        $maxAttempts = config('geo.rate_limits.google_maps.requests_per_second', 50);
+        $maxAttempts = config('geo.config.rate_limits.google_maps.requests_per_second', 50);
         RateLimiter::attempt('google_maps', $maxAttempts, fn (): bool => true);
 
         $client = $this->buildHttpClient();
@@ -143,9 +143,10 @@ class GoogleMapsHttpAction
         /** @var array<string, mixed> $validatedData */
         $validatedData = $data;
 
-        if ($useCache && config('geo.cache.enabled')) {
+        // Google risponde 200 anche agli errori (OVER_QUERY_LIMIT, REQUEST_DENIED): non si conservano.
+        if ($useCache && config('geo.config.cache.enabled') && ($validatedData['status'] ?? 'OK') === 'OK') {
             /** @var int $ttl */
-            $ttl = config('geo.cache.ttl', 86400);
+            $ttl = config('geo.config.cache.ttl', 86400);
             Cache::put($cacheKey, $validatedData, $ttl);
         }
 
@@ -155,13 +156,13 @@ class GoogleMapsHttpAction
     private function buildHttpClient(): PendingRequest
     {
         /** @var float $timeout */
-        $timeout = config('geo.http_client.timeout', 5.0);
+        $timeout = config('geo.config.http_client.timeout', 5.0);
         /** @var int $retryTimes */
-        $retryTimes = config('geo.http_client.retry.times', 3);
+        $retryTimes = config('geo.config.http_client.retry.times', 3);
         /** @var int $retrySleep */
-        $retrySleep = config('geo.http_client.retry.sleep', 100);
+        $retrySleep = config('geo.config.http_client.retry.sleep', 100);
         /** @var array<string> $whenTypes */
-        $whenTypes = config('geo.http_client.retry.when', []);
+        $whenTypes = config('geo.config.http_client.retry.when', []);
 
         return Http::timeout($timeout)->retry($retryTimes, $retrySleep, function (\Throwable $exception) use ($whenTypes): bool {
             foreach ($whenTypes as $type) {
@@ -180,7 +181,7 @@ class GoogleMapsHttpAction
     private function getCacheKey(string $method, string $url, array $params): string
     {
         /** @var string $prefix */
-        $prefix = config('geo.cache.prefix', 'geo_');
+        $prefix = config('geo.config.cache.prefix', 'geo_');
         $hash = md5($method.$url.serialize($params));
 
         return "{$prefix}google_maps_{$hash}";

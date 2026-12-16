@@ -35,7 +35,7 @@ class GoogleMapsService
     private function getApiKey(): string
     {
         /** @var string|null $apiKey */
-        $apiKey = config("geo.api_keys.{$this->getServiceName()}");
+        $apiKey = config("geo.config.api_keys.{$this->getServiceName()}");
 
         if (empty($apiKey)) {
             throw new \RuntimeException("API key non configurata per {$this->getServiceName()}");
@@ -47,30 +47,29 @@ class GoogleMapsService
     /**
      * Esegue una richiesta HTTP con rate limiting, cache e retry.
      *
-     * @param string               $method   Metodo HTTP (GET, POST, etc.)
-     * @param string               $url      URL della richiesta
-     * @param array<string, mixed> $params   Parametri della richiesta
-     * @param bool                 $useCache Se utilizzare la cache
+     * @param  string  $method  Metodo HTTP (GET, POST, etc.)
+     * @param  string  $url  URL della richiesta
+     * @param  array<string, mixed>  $params  Parametri della richiesta
+     * @param  bool  $useCache  Se utilizzare la cache
+     * @return array<string, mixed>
      *
      * @throws \RuntimeException Se la richiesta fallisce
-     *
-     * @return array<string, mixed>
      */
     private function makeRequest(string $method, string $url, array $params = [], bool $useCache = true): array
     {
         $cacheKey = $this->getCacheKey($method, $url, $params);
 
-        if ($useCache && config('geo.cache.enabled')) {
+        if ($useCache && config('geo.config.cache.enabled')) {
             /** @var array<string, mixed>|null $cached */
             $cached = Cache::get($cacheKey);
-            if (null !== $cached) {
+            if ($cached !== null) {
                 return $cached;
             }
         }
 
         // Rate limiting
         /** @var int $maxAttempts */
-        $maxAttempts = config("geo.rate_limits.{$this->getServiceName()}.requests_per_second", 50);
+        $maxAttempts = config("geo.config.rate_limits.{$this->getServiceName()}.requests_per_second", 50);
         RateLimiter::attempt($this->getServiceName(), $maxAttempts, fn () => true);
 
         try {
@@ -95,9 +94,10 @@ class GoogleMapsService
             /** @var array<string, mixed> $validatedData */
             $validatedData = $data;
 
-            if ($useCache && config('geo.cache.enabled')) {
+            // Google risponde 200 anche agli errori (OVER_QUERY_LIMIT, REQUEST_DENIED): non si conservano.
+            if ($useCache && config('geo.config.cache.enabled') && ($validatedData['status'] ?? 'OK') === 'OK') {
                 /** @var int $ttl */
-                $ttl = config('geo.cache.ttl', 86400);
+                $ttl = config('geo.config.cache.ttl', 86400);
                 Cache::put($cacheKey, $validatedData, $ttl);
             }
 
@@ -113,13 +113,13 @@ class GoogleMapsService
     private function buildHttpClient(): PendingRequest
     {
         /** @var float $timeout */
-        $timeout = config('geo.http_client.timeout', 5.0);
+        $timeout = config('geo.config.http_client.timeout', 5.0);
         /** @var int $retryTimes */
-        $retryTimes = config('geo.http_client.retry.times', 3);
+        $retryTimes = config('geo.config.http_client.retry.times', 3);
         /** @var int $retrySleep */
-        $retrySleep = config('geo.http_client.retry.sleep', 100);
+        $retrySleep = config('geo.config.http_client.retry.sleep', 100);
         /** @var array<string> $whenTypes */
-        $whenTypes = config('geo.http_client.retry.when', []);
+        $whenTypes = config('geo.config.http_client.retry.when', []);
 
         return Http::timeout($timeout)->retry($retryTimes, $retrySleep, function (\Throwable $exception) use ($whenTypes): bool {
             foreach ($whenTypes as $type) {
@@ -135,14 +135,14 @@ class GoogleMapsService
     /**
      * Genera una chiave di cache per la richiesta.
      *
-     * @param string               $method Metodo HTTP
-     * @param string               $url    URL della richiesta
-     * @param array<string, mixed> $params Parametri della richiesta
+     * @param  string  $method  Metodo HTTP
+     * @param  string  $url  URL della richiesta
+     * @param  array<string, mixed>  $params  Parametri della richiesta
      */
     private function getCacheKey(string $method, string $url, array $params): string
     {
         /** @var string $prefix */
-        $prefix = config('geo.cache.prefix', 'geo_');
+        $prefix = config('geo.config.cache.prefix', 'geo_');
         $hash = md5($method.$url.serialize($params));
 
         return "{$prefix}{$this->getServiceName()}_{$hash}";
@@ -151,9 +151,10 @@ class GoogleMapsService
     /**
      * Esegue una richiesta di geocodifica inversa.
      *
-     * @throws GoogleMapsApiException Se la richiesta fallisce
      *
      * @return array<string, mixed>
+     *
+     * @throws GoogleMapsApiException Se la richiesta fallisce
      */
     public function reverseGeocode(float $latitude, float $longitude): array
     {
@@ -171,12 +172,11 @@ class GoogleMapsService
     /**
      * Calcola la matrice delle distanze.
      *
-     * @param array<string> $origins      Punti di origine (formato: "lat,lng|lat,lng|...")
-     * @param array<string> $destinations Punti di destinazione (formato: "lat,lng|lat,lng|...")
+     * @param  array<string>  $origins  Punti di origine (formato: "lat,lng|lat,lng|...")
+     * @param  array<string>  $destinations  Punti di destinazione (formato: "lat,lng|lat,lng|...")
+     * @return array<string, mixed>
      *
      * @throws GoogleMapsApiException Se la richiesta fallisce
-     *
-     * @return array<string, mixed>
      */
     public function getDistanceMatrix(array $origins, array $destinations): array
     {
@@ -196,9 +196,10 @@ class GoogleMapsService
     /**
      * Ottiene l'elevazione per un punto.
      *
-     * @throws GoogleMapsApiException Se la richiesta fallisce
      *
      * @return array<string, mixed>
+     *
+     * @throws GoogleMapsApiException Se la richiesta fallisce
      */
     public function getElevation(float $latitude, float $longitude): array
     {
@@ -217,7 +218,5 @@ class GoogleMapsService
         return 'google_maps';
     }
 
-    public function execute(): void
-    {
-    }
+    public function execute(): void {}
 }

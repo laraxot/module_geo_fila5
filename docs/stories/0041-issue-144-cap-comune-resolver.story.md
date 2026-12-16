@@ -78,3 +78,10 @@ Decisione registrata in `docs/issue-144-cap-comune-resolver-decision.md` (fonte:
 `ComuneByCapResult` (`unique`/`ambiguous`/`not_found`, candidati, regola, fonte), test in
 `tests/Unit/Actions/GetComuneByCapActionTest.php`. Residuo: wiring nell'import contatti e
 risoluzione manuale degli `ambiguous` (flusso operatore, fuori da questa wave).
+
+## Stato (verifica regola)
+
+Regola CAP → comune gia' in `GetComuneByCapAction` (catalogo via
+`GetItalianMunicipalitiesPathAction`; `comuni_json_path` null = bundled). Pest copre
+fixture e bundled: CAP noto → ISTAT, ignoto → `not_found` senza invenzione, ambiguo →
+nessun codice a caso. Issue #144 resta aperta per wiring import e tracciamento esito.

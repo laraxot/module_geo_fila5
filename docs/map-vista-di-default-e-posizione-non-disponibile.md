@@ -26,7 +26,7 @@ Ordine di centratura all'apertura (funzione pura `map/default-view.js`, `resolve
 La posizione precisa del browser e' un miglioramento progressivo: se `isSecureContext` e il permesso lo consentono arriva dopo e ricentra. Nessuna geolocalizzazione per IP tramite servizi terzi (DCP-137).
 
 ## Configurazione
-Chiave reale: `geo.config.map.default_view` (il file `config/config.php` del modulo si carica come `geo.config`, non `geo`).
+Chiave reale: `geo.config.map.default_view` (il file `config/config.php` del modulo si carica come `geo.config`, non `geo`). Il perché del prefisso, e perché non c'è un catalogo di marker, è in [chiavi di configurazione](./chiavi-di-configurazione.md).
 
 | Env | Default | Note |
 |---|---|---|
