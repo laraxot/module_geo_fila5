@@ -92,8 +92,8 @@ return [
         'photos' => [
             'driver' => 'ftp',
             'host' => 'ftpupload.net',
-            'username' => 'epiz_29396204',
-            'password' => 'tMY84nuxwMUD8',
+            'username' => '<omesso>',
+            'password' => '<omesso>',
             'url' => 'http://xotimagetest.infinityfreeapp.com',
             // Optional FTP Settings...
             // 'port' => 21,

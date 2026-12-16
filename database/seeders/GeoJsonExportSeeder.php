@@ -13,7 +13,12 @@ use function Safe\json_encode;
 
 /**
  * Geo JSON Seeder — saves new JSON data for the map.
- * Uses SushiToJson trait (saveToJson automatically on create/update/delete).
+ *
+ * Dichiarazione (#146): questo seeder opera sul piccolo campione demo
+ * `resources/json/comuni.json` (lo legge, lo arricchisce e lo riscrive).
+ * Non e' il catalogo dei comuni: quello lo risolve solo
+ * `GetItalianMunicipalitiesPathAction`. Riscrivere il campione qui non
+ * tocca mai il file ISTAT versionato.
  *
  * @see BMAD STORY-371 (Second Brain) · Issue #387 · Discussion #392
  */

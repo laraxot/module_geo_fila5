@@ -10,8 +10,8 @@ use PHPUnit\Framework\Assert;
 /*
  * Contratto della DTO canonica di posizione (module_quaeris_fila5#146).
  * `Datas/LocationData` e' l'unica classe in produzione che rappresenta una posizione:
- * le due copie legacy (`Datas/LocationDTO`, `DataTransferObjects/LocationDTO`) sono
- * referenziate solo dai rispettivi test e vanno rimosse portando i chiamanti su questa.
+ * le due copie legacy (`Datas/LocationDTO`, `DataTransferObjects/LocationDTO`) erano
+ * referenziate solo dai rispettivi test e sono state rimosse (story Geo 0061).
  */
 
 describe('LocationData (canonica, #146)', function () {

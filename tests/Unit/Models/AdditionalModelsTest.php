@@ -5,7 +5,6 @@ declare(strict_types=1);
 namespace Modules\Geo\Tests\Unit\Models;
 
 use Modules\Geo\Models\County;
-use Modules\Geo\Models\GeoNamesCap;
 use Modules\Geo\Models\Locality;
 use Modules\Geo\Models\Place;
 use Modules\Geo\Models\PlaceType;
@@ -42,10 +41,4 @@ test('PlaceType model can be instantiated', function () {
     $placeType = new PlaceType;
 
     Assert::assertFalse($placeType->exists);
-});
-
-test('GeoNamesCap model can be instantiated', function () {
-    $geoNamesCap = new GeoNamesCap;
-
-    Assert::assertSame('geonames_cap', $geoNamesCap->getTable());
 });

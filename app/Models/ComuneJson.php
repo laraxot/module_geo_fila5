@@ -13,7 +13,9 @@ use Illuminate\Support\Facades\Cache;
  *
  * Implementa il pattern Facade per fornire un'interfaccia unificata a tutti i dati geografici:
  * regioni, province, città, CAP, codici ISTAT, ecc.
- * Tutti i dati sono estratti da un'unica fonte (comuni.json) e gestiti tramite metodi statici.
+ * Tutti i dati sono estratti dal catalogo dei comuni risolto da
+ * `GetItalianMunicipalitiesPathAction` (l'unico resolver, #146) e gestiti
+ * tramite metodi statici.
  * Include un sistema di caching multilivello per ottimizzare le performance.
  *
  * @see GeoJsonModel Classe base per l'accesso ai dati JSON

@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Modules\Geo\Models;
 
 use Illuminate\Support\Collection;
+use Modules\Geo\Actions\GeoData\GetItalianMunicipalitiesPathAction;
 
 use function Safe\file_get_contents;
 use function Safe\json_decode;
@@ -16,9 +17,12 @@ use function Safe\json_decode;
 abstract class GeoJsonModel
 {
     /**
-     * Percorso relativo al file json (da ridefinire nelle sottoclassi se necessario).
+     * Percorso relativo al file json. Vuoto (default) = catalogo nazionale
+     * risolto da `GetItalianMunicipalitiesPathAction`, l'unico punto che
+     * decide quale sia il catalogo dei comuni (#146). Una sottoclasse puo'
+     * impostarlo per leggere un file diverso dal catalogo.
      */
-    protected static string $jsonFile = 'resources/json/comuni.json';
+    protected static string $jsonFile = '';
 
     /**
      * Restituisce tutti i dati come collection.
@@ -52,7 +56,9 @@ abstract class GeoJsonModel
      */
     protected static function loadData(): Collection
     {
-        $path = module_path('Geo', static::$jsonFile);
+        $path = static::$jsonFile !== ''
+            ? module_path('Geo', static::$jsonFile)
+            : app(GetItalianMunicipalitiesPathAction::class)->execute();
         $cacheKey = 'geo_comuni_json_'.md5($path);
 
         /** @var array<int, array<string, mixed>>|mixed $data */

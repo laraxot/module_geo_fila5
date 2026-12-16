@@ -1,0 +1,130 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Modules\Geo\Tests\Unit\Actions;
+
+use Illuminate\Database\Eloquent\Model;
+use Illuminate\Support\Facades\File;
+use Illuminate\Support\Facades\Http;
+use Modules\Geo\Actions\GetComuneByCapAction;
+use Modules\Geo\Datas\ComuneByCapResult;
+use Modules\Geo\Tests\TestCase;
+use PHPUnit\Framework\Assert;
+
+use function Safe\json_encode;
+
+/*
+ * Fixture temporanea come ComuneModelTest: il catalogo Sushi va su un JSON
+ * dedicato, mai su quello versionato. Milano e Sesto San Giovanni condividono
+ * il CAP 20100: e' il caso ambiguo che la classificazione deve dichiarare,
+ * mai risolvere col primo risultato (module_quaeris_fila5#144).
+ */
+
+/**
+ * @return list<array<string, mixed>>
+ */
+function comuneByCapActionFixtures(): array
+{
+    $now = now()->toIso8601String();
+
+    $base = [
+        'regione' => ['codice' => '03', 'nome' => 'Lombardia'],
+        'provincia' => ['codice' => '015', 'nome' => 'Milano'],
+        'created_at' => $now,
+        'updated_at' => $now,
+    ];
+
+    return [
+        $base + ['id' => 1, 'codice' => '015146', 'nome' => 'Milano', 'cap' => ['20100']],
+        $base + ['id' => 2, 'codice' => '015185', 'nome' => 'Sesto San Giovanni', 'cap' => ['20100']],
+        $base + ['id' => 3, 'codice' => '015032', 'nome' => 'Bresso', 'cap' => ['20091']],
+    ];
+}
+
+function comuneByCapActionFixturePath(): string
+{
+    return storage_path('framework/testing/geo/comuni-cap-action-test.json');
+}
+
+uses(TestCase::class);
+
+beforeEach(function (): void {
+    File::ensureDirectoryExists(\dirname(comuneByCapActionFixturePath()));
+    File::put(comuneByCapActionFixturePath(), json_encode(comuneByCapActionFixtures(), JSON_PRETTY_PRINT));
+    config(['geo.comuni_json_path' => comuneByCapActionFixturePath()]);
+    // Sushi crea la tabella in memoria al boot del modello: forza un nuovo boot sul fixture.
+    Model::clearBootedModels();
+});
+
+afterEach(function (): void {
+    File::delete(comuneByCapActionFixturePath());
+    config(['geo.comuni_json_path' => null]);
+    Model::clearBootedModels();
+});
+
+it('classifies a unique CAP to its ISTAT code', function (): void {
+    $result = (new GetComuneByCapAction)->classify('20091');
+
+    Assert::assertTrue($result->isUnique());
+    Assert::assertSame(ComuneByCapResult::OUTCOME_UNIQUE, $result->outcome);
+    Assert::assertSame('20091', $result->cap);
+    Assert::assertSame('015032', $result->istatCode);
+    Assert::assertSame([['codice' => '015032', 'nome' => 'Bresso']], $result->candidates);
+    Assert::assertSame(ComuneByCapResult::RULE_CAP, $result->rule);
+    Assert::assertSame(ComuneByCapResult::SOURCE_COMUNE_CATALOG, $result->source);
+});
+
+it('marks a CAP shared by several comuni as ambiguous, without assigning a code', function (): void {
+    $result = (new GetComuneByCapAction)->classify('20100');
+
+    Assert::assertTrue($result->isAmbiguous());
+    Assert::assertSame(ComuneByCapResult::OUTCOME_AMBIGUOUS, $result->outcome);
+    Assert::assertNull($result->istatCode);
+    // Entrambi i candidati, ordinati per nome: la risoluzione manuale parte da qui.
+    Assert::assertSame(['015146', '015185'], array_column($result->candidates, 'codice'));
+});
+
+it('marks an unknown CAP as not_found', function (): void {
+    $result = (new GetComuneByCapAction)->classify('99999');
+
+    Assert::assertTrue($result->isNotFound());
+    Assert::assertNull($result->istatCode);
+    Assert::assertSame([], $result->candidates);
+});
+
+it('marks an invalid CAP as not_found with an empty normalized cap', function (): void {
+    $action = new GetComuneByCapAction;
+
+    foreach (['', 'abc', '201'] as $cap) {
+        $result = $action->classify($cap);
+
+        Assert::assertTrue($result->isNotFound());
+        Assert::assertSame('', $result->cap);
+        Assert::assertNull($result->istatCode);
+    }
+});
+
+it('normalizes noisy CAP input before classifying', function (): void {
+    $result = (new GetComuneByCapAction)->classify(' IT-20091 ');
+
+    Assert::assertTrue($result->isUnique());
+    Assert::assertSame('20091', $result->cap);
+    Assert::assertSame('015032', $result->istatCode);
+});
+
+it('does not call any external service', function (): void {
+    Http::preventStrayRequests();
+
+    (new GetComuneByCapAction)->classify('20091');
+
+    Http::assertNothingSent();
+});
+
+it('keeps uniqueIstatCode behaviour: code only for a unique CAP', function (): void {
+    $action = new GetComuneByCapAction;
+
+    Assert::assertSame('015032', $action->uniqueIstatCode('20091'));
+    Assert::assertNull($action->uniqueIstatCode('20100'));
+    Assert::assertNull($action->uniqueIstatCode('99999'));
+});

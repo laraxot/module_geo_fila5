@@ -6,8 +6,8 @@ namespace Modules\Geo\Tests\Unit\Actions\GeoData;
 
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\File;
+use Modules\Geo\Actions\GeoData\GetItalianMunicipalitiesPathAction;
 use Modules\Geo\Actions\GeoData\LoadGeoDataAction;
-use Modules\Geo\Infrastructure\Config\GeoDataConfig;
 use Modules\Geo\Tests\LightTestCase;
 use PHPUnit\Framework\Assert;
 use Safe\Exceptions\JsonException;
@@ -39,11 +39,12 @@ function geoRegionFixture(string $name, string $code): array
 }
 
 /**
- * Fa leggere all'action il contenuto dato al posto di Modules/Geo/resources/json/comuni.json.
+ * Fa leggere all'action il contenuto dato al posto del file risolto da
+ * `GetItalianMunicipalitiesPathAction` (l'unico resolver del catalogo, #146).
  */
 function geoJsonFileContains(string $contents): void
 {
-    $path = base_path(GeoDataConfig::JSON_PATH);
+    $path = app(GetItalianMunicipalitiesPathAction::class)->execute();
 
     File::shouldReceive('exists')->once()->with($path)->andReturnTrue();
     File::shouldReceive('get')->once()->with($path)->andReturn($contents);
@@ -76,7 +77,7 @@ test('LoadGeoDataAction keeps the region to province to city hierarchy intact', 
 });
 
 test('LoadGeoDataAction throws when the JSON file is missing and never reads it', function (): void {
-    File::shouldReceive('exists')->once()->with(base_path(GeoDataConfig::JSON_PATH))->andReturnFalse();
+    File::shouldReceive('exists')->once()->with(app(GetItalianMunicipalitiesPathAction::class)->execute())->andReturnFalse();
     File::shouldReceive('get')->never();
 
     expect(fn (): Collection => app(LoadGeoDataAction::class)->execute())

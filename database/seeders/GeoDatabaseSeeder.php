@@ -22,7 +22,6 @@ class GeoDatabaseSeeder extends Seeder
             ComuneSeeder::class,
             ComuneJsonSeeder::class,
             CountySeeder::class,
-            GeoNamesCapSeeder::class,
             LocalitySeeder::class,
             LocationSeeder::class,
             PlaceSeeder::class,

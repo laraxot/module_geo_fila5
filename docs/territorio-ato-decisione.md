@@ -61,3 +61,16 @@ territoriali per REQ-11.
 Approvati schema + fonte (anche vuota ma dichiarata: "nessun perimetro disponibile alla
 data X") → migrazione, modelli in Geo, test di associazione/non-assegnazione (#145
 aggiunge la validità temporale piena). Fino ad allora: `decision-needed` #142, tech-spec #145.
+
+## Addendum 2026-12-15 — schema atterrato (nomi diversi dalla proposta)
+
+Atterrano su `dev` i nomi `territorial_levels` / `territorial_level_members` (non
+`territory_levels` / `locality_levels` qui proposti): il pivot è
+`comune_code` (codice ISTAT a sei cifre, non chiave esterna verso `Locality` Sushi)
+→ `territorial_level_id`, con validità temporale su entrambe le tabelle. La colonna
+`source` (fonte ufficiale per riga) e gli unique
+`(type, code, valid_from)` / `(territorial_level_id, comune_code, valid_from)` sono
+aggiunti dalle migrazioni additive `2026_12_15_000003` e `_000004`. I comuni non
+assegnati a un tipo alla data si leggono con `ListUnassignedComuniAction`. Resta
+esterno e aperto solo il caricamento dei perimetri ATO reali con fonte dichiarata
+(discussione #70): le tabelle nascono vuote.

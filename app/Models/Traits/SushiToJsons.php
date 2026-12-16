@@ -6,12 +6,20 @@ namespace Modules\Geo\Models\Traits;
 
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\File;
+use Sushi\Sushi;
 
 use function Safe\json_decode;
 use function Safe\json_encode;
 
-use Sushi\Sushi;
-
+/**
+ * Trait write-back su file JSON di contenuto tenant.
+ *
+ * Dichiarazione (#146): `getJsonFile()` punta a
+ * `database/content/comuni.json`, il file di contenuto generato per il
+ * tenant (pipeline SushiCommand/SushiSeeder), NON al catalogo nazionale
+ * dei comuni. Il catalogo lo risolve solo `GetItalianMunicipalitiesPathAction`;
+ * questo trait non deve mai puntarvi, perche' `saveToJson()` riscrive il file.
+ */
 trait SushiToJsons
 {
     use Sushi;
@@ -37,7 +45,7 @@ trait SushiToJsons
     /**
      * Salva i dati nel file JSON.
      *
-     * @param array<int, array<string, mixed>> $data
+     * @param  array<int, array<string, mixed>>  $data
      */
     public function saveToJson(array $data): bool
     {
@@ -58,7 +66,7 @@ trait SushiToJsons
     /**
      * Crea un nuovo record.
      *
-     * @param array<string, mixed> $attributes
+     * @param  array<string, mixed>  $attributes
      */
     public function create(array $attributes = []): static
     {
@@ -79,14 +87,14 @@ trait SushiToJsons
     /**
      * Aggiorna un record esistente.
      *
-     * @param array<string, mixed> $attributes
+     * @param  array<string, mixed>  $attributes
      */
     public function update(array $attributes = [], array $options = []): bool
     {
         $data = $this->loadFromJson();
         $index = $this->findIndex($this->getKey());
 
-        if (null === $index) {
+        if ($index === null) {
             return false;
         }
 
@@ -109,7 +117,7 @@ trait SushiToJsons
         $data = $this->loadFromJson();
         $index = $this->findIndex($this->getKey());
 
-        if (null === $index) {
+        if ($index === null) {
             return false;
         }
 

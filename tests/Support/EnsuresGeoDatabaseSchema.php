@@ -114,14 +114,35 @@ trait EnsuresGeoDatabaseSchema
             });
         }
 
-        if (! $schema->hasTable('geonames_caps')) {
-            $schema->create('geonames_caps', function (Blueprint $table): void {
+        if (! $schema->hasTable('territorial_levels')) {
+            $schema->create('territorial_levels', function (Blueprint $table): void {
                 $table->id();
-                $table->string('cap');
-                $table->string('comune')->nullable();
-                $table->string('provincia')->nullable();
-                $table->string('regione')->nullable();
+                $table->string('type', 32);
+                $table->string('code');
+                $table->string('name');
+                $table->string('source')->nullable();
+                $table->date('valid_from');
+                $table->date('valid_to')->nullable();
+                $table->unique(['type', 'code', 'valid_from'], 'territorial_levels_type_code_from_unique');
                 $table->timestamps();
+            });
+        }
+
+        if (! $schema->hasTable('territorial_level_members')) {
+            $schema->create('territorial_level_members', function (Blueprint $table): void {
+                $table->id();
+                $table->foreignId('territorial_level_id')->constrained('territorial_levels');
+                $table->string('comune_code', 6);
+                $table->date('valid_from');
+                $table->date('valid_to')->nullable();
+                $table->unique(['territorial_level_id', 'comune_code', 'valid_from'], 'territorial_level_members_level_comune_from_unique');
+                $table->timestamps();
+            });
+        }
+
+        if ($schema->hasTable('territorial_levels') && ! $schema->hasColumn('territorial_levels', 'source')) {
+            $schema->table('territorial_levels', function (Blueprint $table): void {
+                $table->string('source')->nullable();
             });
         }
 

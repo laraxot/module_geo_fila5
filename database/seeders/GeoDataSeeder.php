@@ -28,7 +28,6 @@ class GeoDataSeeder extends Seeder
             LocationSeeder::class,
             LocalitySeeder::class,
             AddressSeeder::class,
-            GeoNamesCapSeeder::class,
         ]);
 
         // Also export JSON for map reading

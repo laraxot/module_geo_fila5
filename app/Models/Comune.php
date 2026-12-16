@@ -6,6 +6,7 @@ namespace Modules\Geo\Models;
 
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Support\Collection;
+use Modules\Geo\Actions\GeoData\GetItalianMunicipalitiesPathAction;
 use Modules\Geo\Database\Factories\ComuneFactory;
 use Modules\Tenant\Models\Traits\SushiToJson;
 use Modules\Xot\Contracts\ProfileContract;
@@ -104,11 +105,9 @@ class Comune extends BaseModel
 
     public function getJsonFile(): string
     {
-        $path = config('geo.comuni_json_path');
-
-        return \is_string($path) && $path !== ''
-            ? $path
-            : module_path('Geo', 'resources/json/comuni-istat.json');
+        // Unico resolver del catalogo (#146): override `geo.comuni_json_path`
+        // e default ISTAT vivono in GetItalianMunicipalitiesPathAction.
+        return app(GetItalianMunicipalitiesPathAction::class)->execute();
     }
 
     /**

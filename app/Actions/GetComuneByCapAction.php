@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Modules\Geo\Actions;
 
 use Illuminate\Support\Collection;
+use Modules\Geo\Datas\ComuneByCapResult;
 use Modules\Geo\Models\Comune;
 use Spatie\QueueableAction\QueueableAction;
 
@@ -25,12 +26,10 @@ final class GetComuneByCapAction
      */
     public function execute(string $cap): Collection
     {
-        $normalized = preg_replace('/\D+/', '', $cap) ?? '';
-        if (strlen($normalized) < 5) {
+        $normalized = self::normalizeCap($cap);
+        if ($normalized === '') {
             return collect();
         }
-
-        $normalized = substr($normalized, 0, 5);
 
         return Comune::all()
             ->filter(static function (Comune $comune) use ($normalized): bool {
@@ -72,5 +71,62 @@ final class GetComuneByCapAction
         }
 
         return str_pad($codice, 6, '0', STR_PAD_LEFT);
+    }
+
+    /**
+     * Classifica un CAP con esito tassonomizzato e tracciabile (module_quaeris_fila5#144):
+     * `unique` (un solo comune: codice assegnato), `ambiguous` (piu' comuni: nessun codice,
+     * candidati per la risoluzione manuale, mai il primo a caso), `not_found` (nessun comune
+     * o CAP non valido). Regola e fonte stanno nell'esito: e' un dato di gara, va difeso.
+     * Nessuna chiamata esterna: la corrispondenza viene dal catalogo locale.
+     */
+    public function classify(string $cap): ComuneByCapResult
+    {
+        $normalized = self::normalizeCap($cap);
+        $matches = $normalized === '' ? collect() : $this->execute($cap);
+
+        $candidates = [];
+        foreach ($matches as $comune) {
+            $candidates[] = [
+                'codice' => (string) ($comune->codice ?? ''),
+                'nome' => (string) ($comune->nome ?? ''),
+            ];
+        }
+
+        $outcome = match (true) {
+            $matches->count() === 1 => ComuneByCapResult::OUTCOME_UNIQUE,
+            $matches->count() > 1 => ComuneByCapResult::OUTCOME_AMBIGUOUS,
+            default => ComuneByCapResult::OUTCOME_NOT_FOUND,
+        };
+
+        $istatCode = null;
+        if ($outcome === ComuneByCapResult::OUTCOME_UNIQUE) {
+            $codice = (string) ($matches->first()->codice ?? '');
+            if ($codice !== '') {
+                $istatCode = str_pad($codice, 6, '0', STR_PAD_LEFT);
+            }
+        }
+
+        return new ComuneByCapResult(
+            cap: $normalized,
+            outcome: $outcome,
+            istatCode: $istatCode,
+            candidates: $candidates,
+            rule: ComuneByCapResult::RULE_CAP,
+            source: ComuneByCapResult::SOURCE_COMUNE_CATALOG,
+        );
+    }
+
+    /**
+     * Prime 5 cifre dell'input; stringa vuota se le cifre sono meno di 5.
+     */
+    private static function normalizeCap(string $cap): string
+    {
+        $digits = preg_replace('/\D+/', '', $cap) ?? '';
+        if (strlen($digits) < 5) {
+            return '';
+        }
+
+        return substr($digits, 0, 5);
     }
 }

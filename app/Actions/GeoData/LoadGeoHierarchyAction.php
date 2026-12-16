@@ -155,12 +155,14 @@ final class LoadGeoHierarchyAction
      */
     private function loadData(): Collection
     {
-        if (! File::exists(base_path(GeoDataConfig::JSON_PATH))) {
+        $path = app(GetItalianMunicipalitiesPathAction::class)->execute();
+
+        if (! File::exists($path)) {
             throw new \RuntimeException('Il file JSON dei comuni non esiste');
         }
 
         /** @var array<string, mixed> $data */
-        $data = json_decode(File::get(base_path(GeoDataConfig::JSON_PATH)), true);
+        $data = json_decode(File::get($path), true);
 
         if (! is_array($data)) {
             throw new \RuntimeException('Il file JSON dei comuni non è valido');

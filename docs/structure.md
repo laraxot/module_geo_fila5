@@ -319,7 +319,6 @@ app/Bus
 app/Console
 app/Console/Commands
 app/Contracts
-app/DataTransferObjects
 app/Datas
 app/Datas/GoogleMaps
 app/Datas/HereMap

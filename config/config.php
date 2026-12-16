@@ -46,8 +46,10 @@ return [
      * | Comuni JSON
      * |--------------------------------------------------------------------------
      * |
-     * | Percorso del file JSON letto dal modello Sushi Comune. Null = il file
-     * | versionato del modulo (resources/json/comuni.json).
+     * | Percorso del file del catalogo dei comuni, letto da Comune, Region, Province,
+     * | Locality (e ComuneJson via GeoJsonModel) solo attraverso
+     * | GetItalianMunicipalitiesPathAction, l'unico resolver (#146). Null = il file
+     * | versionato del modulo (resources/json/comuni-istat.json).
      * |
      */
     'comuni_json_path' => null,

@@ -13,7 +13,7 @@ use PHPUnit\Framework\Assert;
 use function Safe\json_encode;
 
 /*
- * Comune e' un modello Sushi letto da `geo.comuni_json_path` (default: resources/json/comuni.json del modulo).
+ * Comune e' un modello Sushi letto da `geo.comuni_json_path` (default: resources/json/comuni-istat.json del modulo, via GetItalianMunicipalitiesPathAction).
  * Ogni test punta il modello a un fixture temporaneo, cosi' create/update/delete non riscrivono il JSON versionato.
  * regione/provincia/cap sono cast `array` (formato {codice, nome}, lo stesso usato da Address::getRegione()).
  */

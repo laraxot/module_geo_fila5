@@ -39,3 +39,16 @@ nel docblock del modello.
 Integrazione centrale: approvare schema+fonte → migrazione e modelli in Geo, test di
 associazione comune→livello e di elenco non assegnati (Pest, da eseguire solo con via
 libera in CI monorepo). `php -l` sul modello eseguito in questo batch: OK.
+
+## Addendum 2026-12-15 — schema atterrato su dev
+
+Lo schema è atterrato con il commit dei livelli territoriali (#81): tabelle
+`territorial_levels` (`type` come dato, `code`, `name`, `valid_from`, `valid_to`) e
+`territorial_level_members` (`territorial_level_id`, `comune_code` ISTAT, validità
+propria; più livelli per comune ammessi), modelli e factory in Geo,
+`ListUnassignedComuniAction` per i comuni senza livello del tipo richiesto, blocco
+`territorio` in `Quaeris/config/config.php`. Migrazioni additive
+`2026_12_15_000003`/`000004`: colonna `source` (fonte ufficiale dichiarata per riga) e
+unique `(type, code, valid_from)` / `(territorial_level_id, comune_code, valid_from)`.
+Resta aperto solo il quarto criterio: i perimetri ATO reali e la loro fonte
+(discussione #70) — le tabelle nascono vuote, nessun dato inventato.

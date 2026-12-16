@@ -1,7 +1,7 @@
 ---
 title: "Issue #144 — Resolver CAP/indirizzo → Comune"
 issue: https://github.com/laraxot/module_quaeris_fila5/issues/144
-status: decision-needed
+status: implemented
 date: 2026-12-11
 owner: Geo
 ---
@@ -70,3 +70,11 @@ vietato per ogni Action (ADR Xot 0016), non solo per i lookup. Razionale e corre
 `docs/adr/0008-get-by-vs-resolve-naming.md`. Rinomina pura: file untracked, nessun caller.
 Resta decision-needed su fonte (Locality vs geonames_cap) e politica di ambiguità:
 `execute()` restituisce la lista candidati, `uniqueIstatCode()` il codice solo se univoco.
+
+## Implementazione effettiva (2026-12-15)
+
+Decisione registrata in `docs/issue-144-cap-comune-resolver-decision.md` (fonte: catalogo
+`Comune`; `geonames_cap` eliminata perche' inutilizzata). `classify()` restituisce
+`ComuneByCapResult` (`unique`/`ambiguous`/`not_found`, candidati, regola, fonte), test in
+`tests/Unit/Actions/GetComuneByCapActionTest.php`. Residuo: wiring nell'import contatti e
+risoluzione manuale degli `ambiguous` (flusso operatore, fuori da questa wave).
