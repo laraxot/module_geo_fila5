@@ -22,8 +22,8 @@ use function Safe\preg_match;
  * totale e un comune verrebbe contato due volte.
  *
  * @phpstan-type LevelRecord array{type: string, code: string, name: string, valid_from: string, valid_to: string|null}
- * @phpstan-type LevelRow array{id: int, type: string, code: string, name: string, valid_from: string, valid_to: string|null}
- * @phpstan-type MemberRow array{level_id: int, type: string, code: string, comune_code: string, valid_from: string, valid_to: string|null}
+ * @phpstan-type LevelRow array{id: int, type: string, code: string, name: string, source?: string|null, valid_from: string, valid_to: string|null}
+ * @phpstan-type MemberRow array{level_id: int, type: string, code: string, comune_code: string, source?: string|null, valid_from: string, valid_to: string|null}
  * @phpstan-type Rejected array{line: int, reason: string}
  */
 final class TerritorialRowsValidator
@@ -40,7 +40,7 @@ final class TerritorialRowsValidator
      * @param  list<LevelRow>  $existing  le versioni di livello gia' in tabella
      * @return array{rows: list<array{line: int, action: 'create'|'update'|'unchanged', level: LevelRecord}>, rejected: list<Rejected>}
      */
-    public static function levels(array $rows, array $existing): array
+    public static function levels(array $rows, array $existing, ?string $source = null): array
     {
         /** @var array<string, array<string, ValidityPeriod>> $periods type|code => chiave versione => periodo */
         $periods = [];
@@ -80,9 +80,12 @@ final class TerritorialRowsValidator
             $periods[$record['type'].'|'.$record['code']][$key] = $period;
 
             $current = $existingByKey[$key] ?? null;
+            // Una fonte nuova su una riga altrimenti identica e' un update, non `unchanged`:
+            // altrimenti dichiarare la fonte su righe gia' caricate non la scriverebbe mai (#142).
             $action = match (true) {
                 $current === null => 'create',
-                $current['name'] === $record['name'] && $current['valid_to'] === $record['valid_to'] => 'unchanged',
+                $current['name'] === $record['name'] && $current['valid_to'] === $record['valid_to']
+                    && ($source === null || ($current['source'] ?? null) === $source) => 'unchanged',
                 default => 'update',
             };
             $accepted[] = ['line' => $row['line'], 'action' => $action, 'level' => $record];
@@ -98,7 +101,7 @@ final class TerritorialRowsValidator
      * @param  array<string, mixed>  $catalogCodes  i codici ISTAT del catalogo, come chiavi
      * @return array{rows: list<array{line: int, action: 'create'|'update'|'unchanged', level_id: int, comune_code: string, valid_from: string, valid_to: string|null}>, rejected: list<Rejected>}
      */
-    public static function members(array $rows, array $levels, array $existing, array $catalogCodes): array
+    public static function members(array $rows, array $levels, array $existing, array $catalogCodes, ?string $source = null): array
     {
         /** @var array<string, list<array{id: int, period: ValidityPeriod}>> $versions type|code => versioni */
         $versions = [];
@@ -149,7 +152,8 @@ final class TerritorialRowsValidator
                 'line' => $row['line'],
                 'action' => match (true) {
                     $current === null => 'create',
-                    $current['valid_to'] === $result['valid_to'] => 'unchanged',
+                    $current['valid_to'] === $result['valid_to']
+                        && ($source === null || ($current['source'] ?? null) === $source) => 'unchanged',
                     default => 'update',
                 },
                 'level_id' => $result['level_id'],

@@ -24,6 +24,10 @@ class GeoServiceProvider extends XotBaseServiceProvider
 
     protected string $namespace = 'geo';
 
+    // Senza questa riga la base usa __DIR__ di Xot: registra i comandi e le migrazioni di Xot
+    // invece di quelli di Geo, e `geo:territory:import` non esiste (#142). Ogni altro modulo la dichiara.
+    protected string $module_dir = __DIR__;
+
     public function register(): void
     {
         parent::register();

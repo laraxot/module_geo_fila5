@@ -25,6 +25,15 @@ class ComuneByCapResult extends Data
     /** Regola di classificazione: uguaglianza del CAP normalizzato con le liste del catalogo. */
     public const string RULE_CAP = 'cap';
 
+    /** CAP ambiguo ristretto dal nome del comune dichiarato dal gestore (#144). */
+    public const string RULE_CAP_COMUNE = 'cap_comune';
+
+    /** CAP (ed eventuale nome candidato) letti da un indirizzo testuale, in locale (#144). */
+    public const string RULE_CAP_INDIRIZZO = 'cap_indirizzo';
+
+    /** Nome del comune dichiarato, corrispondenza esatta e univoca nel catalogo (#144). */
+    public const string RULE_COMUNE_NOME = 'comune_nome';
+
     /** Fonte della corrispondenza: catalogo locale dei comuni (comuni-istat.json, nessun servizio esterno). */
     public const string SOURCE_COMUNE_CATALOG = 'comune_catalog';
 

@@ -1,4 +1,5 @@
 ---
+updated: 2026-12-16
 title: "STORY — Il test dei livelli territoriali usava una relazione che non c'e': ora legge level() e prova il comando con Artisan::call"
 type: story
 status: review

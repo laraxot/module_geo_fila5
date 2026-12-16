@@ -5,7 +5,8 @@ import 'leaflet/dist/leaflet.css';
 import './leaflet.markercluster.local.js';
 import 'leaflet.markercluster/dist/MarkerCluster.css';
 import 'leaflet.markercluster/dist/MarkerCluster.Default.css';
-import 'leaflet.heat';
+// leaflet.heat 1.x e' ESM: esporta solo la classe HeatLayer, niente L.heatLayer ne' globali (PR #409).
+import { HeatLayer } from 'leaflet.heat';
 import { renderControls, switchLayer, toggleFullscreen, zoomIn, zoomOut, requestGeolocation } from './map-picker-controls.js';
 import { renderSearch } from './map-picker-search.js';
 import { buildMapLayers } from './map-picker-layers.js';
@@ -346,10 +347,10 @@ class GeoMapLit extends LitElement {
                     .map(f => [f.geometry.coordinates[1], f.geometry.coordinates[0], 0.5]);
                 
                 try {
-                    if (typeof L_local.heatLayer === 'function') {
-                        if (this._heatLayer) this._map.removeLayer(this._heatLayer);
-                        this._heatLayer = L_local.heatLayer(heatPoints, { radius: 25, blur: 15, maxZoom: 17, max: 0.8 });
-                    }
+                    if (this._heatLayer) this._map.removeLayer(this._heatLayer);
+                    // Intensita' fissa 0.5: le nuove semantiche null/0 di leaflet.heat 1.x non toccano questi dati.
+                    // addTo: prima il layer veniva creato e mai aggiunto alla mappa (heatmap invisibile).
+                    this._heatLayer = new HeatLayer(heatPoints, { radius: 25, blur: 15, maxZoom: 17, max: 0.8 }).addTo(this._map);
                 } catch (err) {
                     console.warn('[geo-map-lit] HeatLayer init failed:', err.message);
                 }

@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 use Illuminate\Support\Arr;
+use PHPUnit\Framework\Assert;
 
 use function Safe\file_get_contents;
 use function Safe\preg_match_all;
@@ -99,7 +100,7 @@ test('nessuna chiave API Geo si legge da services.google o services.bing', funct
             }
             $contents = file_get_contents($file->getPathname());
             if (preg_match_all("/config\(\s*['\"]services\.(google|bing)\.maps/", $contents, $m, PREG_OFFSET_CAPTURE) > 0) {
-                foreach ($m[0] as [$hit, $pos]) {
+                foreach ($m[0] as [, $pos]) {
                     $offenders[] = $dir.'/'.substr($file->getPathname(), strlen($module.'/'.$dir) + 1)
                         .':'.(substr_count(substr($contents, 0, $pos), "\n") + 1);
                 }
@@ -119,12 +120,14 @@ test('nessuna chiave API Geo si legge da services.google o services.bing', funct
 test('retry.when nomina classi di eccezione esistenti', function (): void {
     $module = dirname(__DIR__, 2);
     $config = require $module.'/config/config.php';
-    $when = is_array($config) ? ($config['http_client']['retry']['when'] ?? null) : null;
+    $when = data_get($config, 'http_client.retry.when');
 
-    expect($when)->toBeArray()->not->toBeEmpty();
+    Assert::assertIsArray($when);
+    Assert::assertNotEmpty($when);
     foreach ($when as $type) {
-        expect($type)->toBeString()
-            ->and(class_exists(ltrim($type, '\\')))->toBeTrue()
-            ->and(is_a(ltrim($type, '\\'), Throwable::class, true))->toBeTrue();
+        Assert::assertIsString($type);
+        $class = ltrim($type, '\\');
+        Assert::assertTrue(class_exists($class), $class);
+        Assert::assertTrue(is_a($class, Throwable::class, true), $class);
     }
 });

@@ -1,6 +1,7 @@
 import L from 'leaflet';
 import 'leaflet.markercluster';
-import 'leaflet.heat';
+// leaflet.heat 1.x e' ESM: esporta solo la classe HeatLayer, niente L.heatLayer ne' globali (PR #409).
+import { HeatLayer } from 'leaflet.heat';
 
 export class GeoMapLeafletRenderer {
     constructor(container, popupRenderer) {
@@ -110,7 +111,14 @@ export class GeoMapLeafletRenderer {
     }
 
     createHeatLayer(points) {
-        return L.heatLayer(points, {
+        // leaflet.heat 1.x: intensita' null conta 1 (in 0.2 contava 0) e i punti a intensita' 0
+        // non sono disegnati. I punti Geo hanno intensita' fissa (0.35, GeoMapGeoJsonAdapter),
+        // ma normalizziamo null -> 0 per non cambiare semantica a eventuali chiamanti futuri.
+        const normalized = points.map((point) => (
+            Array.isArray(point) && point[2] === null ? [point[0], point[1], 0] : point
+        ));
+
+        return new HeatLayer(normalized, {
             radius: 25,
             blur: 20,
             minOpacity: 0.25,

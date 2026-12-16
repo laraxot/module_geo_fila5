@@ -20,7 +20,8 @@ return new class extends XotBaseMigration
         // -- CREATE --
         $this->tableCreate(function (Blueprint $table): void {
             $table->id();
-            $table->foreignId('territorial_level_id')->constrained('territorial_levels')->comment('Livello territoriale di appartenenza');
+            // Livello territoriale di appartenenza.
+            $table->foreignId('territorial_level_id')->constrained('territorial_levels');
             $table->string('comune_code', 6)->index()->comment('Codice ISTAT del comune (Comune.codice)');
             $table->date('valid_from')->comment('Inizio validita (Y-m-d, inclusa)');
             $table->date('valid_to')->nullable()->comment('Fine validita (Y-m-d, inclusa); null = aperta');

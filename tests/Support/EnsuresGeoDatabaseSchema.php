@@ -133,6 +133,7 @@ trait EnsuresGeoDatabaseSchema
                 $table->id();
                 $table->foreignId('territorial_level_id')->constrained('territorial_levels');
                 $table->string('comune_code', 6);
+                $table->string('source')->nullable();
                 $table->date('valid_from');
                 $table->date('valid_to')->nullable();
                 $table->unique(['territorial_level_id', 'comune_code', 'valid_from'], 'territorial_level_members_level_comune_from_unique');
@@ -142,6 +143,12 @@ trait EnsuresGeoDatabaseSchema
 
         if ($schema->hasTable('territorial_levels') && ! $schema->hasColumn('territorial_levels', 'source')) {
             $schema->table('territorial_levels', function (Blueprint $table): void {
+                $table->string('source')->nullable();
+            });
+        }
+
+        if ($schema->hasTable('territorial_level_members') && ! $schema->hasColumn('territorial_level_members', 'source')) {
+            $schema->table('territorial_level_members', function (Blueprint $table): void {
                 $table->string('source')->nullable();
             });
         }

@@ -1,4 +1,6 @@
 ---
+document_type: note
+updated: 2026-12-16
 title: "Issue #146 — Decisione: consolidamento gerarchie Geo e LocationDTO unico"
 issue: https://github.com/laraxot/module_quaeris_fila5/issues/146
 status: dto+resolver+guardia-gerarchia-done-rimozione-tabelle-open (#70)

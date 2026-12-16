@@ -1,4 +1,6 @@
 ---
+status: active
+updated: 2026-12-16
 type: decision-log
 title: "Decision Log — Geo"
 links: {github_issue: #XXX, discussion: #XXX}
@@ -6,6 +8,13 @@ links: {github_issue: #XXX, discussion: #XXX}
 # Decision Log — Geo
 
 ## Decisions
+
+### 2026-12-16: leaflet.heat 1.0.1 (PR Dependabot #409), migrazione ESM HeatLayer
+- **Choose**: Bump `leaflet.heat` `^0.2.0` -> `^1.0.1` in `package.json` Geo con migrazione del codice: `import { HeatLayer } from 'leaflet.heat'` + `new HeatLayer(points, opts)` in `geo-map-leaflet-renderer.js`, `geo-map-lit-new.js`, `geo-map-lit-final.js`; rimossi gli import morti in `geo-map-lit.js` (side-effect) e `map-lit.js` (dinamico in `_ensureLeafletPlugins`, mai usato).
+- **Over**: Merge del solo bump Dependabot; build globale `dist/leaflet-heat-global.js` per conservare `L.heatLayer`.
+- **Because**: leaflet.heat 1.x e' ESM, l'entry esporta solo la classe `HeatLayer` (niente globali ne' factory `L.heatLayer`, exports solo `.`): col solo bump il renderer lanciava `TypeError` a runtime e le heatmap con guardia `typeof` sparivano in silenzio, mentre la build Vite restava verde perche' gli entry non importano i componenti heat. Peer `leaflet ^1.9.0` compatibile con `^1.9.4` Geo; l'alias Vite `leaflet` garantisce la stessa istanza Leaflet importata dal plugin.
+- **Semantica**: in 1.x intensita' `null` conta 1 (prima 0) e i punti a intensita' 0 non sono disegnati. I punti Geo hanno intensita' fissa (0.35 adapter, 0.5 componenti lit), quindi nessuna regressione dai dati; `createHeatLayer` normalizza comunque `null -> 0` per i chiamanti futuri. In `geo-map-lit-new/final` il layer veniva creato e mai aggiunto alla mappa: aggiunto `addTo(this._map)`.
+- **Verifica**: build Vite Geo verde con 1.0.1 installato; entry di prova (fuori repo) che importa renderer e componenti lit heat: `HeatLayer` presente nel bundle, nessuna occorrenza residua `L.heatLayer`/`L_local.heatLayer`/import side-effect o dinamico di `leaflet.heat` in `resources/js`. Verifica visiva heatmap in browser non eseguita (componenti heat fuori dagli entry Vite correnti).
 
 ### 2026-10-08: Riallineamento dell'intero modulo all'ultimo commit buono `cd999d97e`
 - **Choose**: Confronto a tre vie dell'intero modulo (app, config, routes, resources, lang, database, tests) con `cd999d97e` (07/10 06:37), l'ultimo commit prima del merge `10076511` che ha preso la copia di lavoro del 28/09 (`bfd4966a`).
@@ -38,7 +47,7 @@ links: {github_issue: #XXX, discussion: #XXX}
 - **Over**: spostare o cancellare subito i file della radice; fondere i tre indici cancellando due.
 - **Because**: il progetto vieta spostamenti senza mappa e senza decisione. La radice ha 622 file (575 `.md`, 47 di configurazione o senza estensione), 62 copie byte-identiche e 1933 link relativi non risolvibili: spostare prima di decidere moltiplicherebbe i link rotti. Le destinazioni proposte sono cartelle gia esistenti di `docs/` (nessuna cartella nuova di primo livello).
 - **Verifica** (strumento `bashscripts/tools/docs/docs-organizer.py links`, escluse `raw/` e `stories/`): prima 2275 eventi (1933 irrisolti + 342 correggibili); dopo 1933 eventi (0 correggibili): 340 link riparati dallo strumento, tutti con bersaglio esistente (verificato uno per uno), piu 9 riparati a mano con bersaglio unico (`leaflet-marker-map-input.md`, `../config/config.php`, `map-lit-it-incidents-2026.md` in due file, `../coordinate-picker.md`, 4 profondita `../` sbagliate: 3 in `wiki/index.md` e 1 nel campo `sources` del concept `coordinate-picker-design-comuni-runtime-rule.md`). Gli irrisolti puntano a file inesistenti: non riparati, nessun bersaglio inventato. Il confronto non e al pelo: la prima misura saltava i file toccati da meno di 10 minuti.
-- **Aperto**: approvazione gruppo per gruppo della mappa (poi `git mv` e `links --fix`); `docs/wiki/.gitignore` ignora `concepts/`, quindi i concept nuovi (es. `picker-marker-and-controls-on-host-pages.md`) vanno aggiunti con `git add -f`; `wiki/index.md` ha ancora un link rotto senza bersaglio (`ai-harness-module-discipline.md`); `geo-map-lit.js` importa ancora `leaflet.heat` senza usarlo (cambio di codice, fuori da questa revisione).
+- **Aperto**: approvazione gruppo per gruppo della mappa (poi `git mv` e `links --fix`); `docs/wiki/.gitignore` ignora `concepts/`, quindi i concept nuovi (es. `picker-marker-and-controls-on-host-pages.md`) vanno aggiunti con `git add -f`; `wiki/index.md` ha ancora un link rotto senza bersaglio (`ai-harness-module-discipline.md`).
 
 ## Open Questions
 

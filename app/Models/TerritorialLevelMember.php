@@ -21,6 +21,7 @@ use Modules\Geo\Support\ValidityPeriod;
  * @property int $id
  * @property int $territorial_level_id
  * @property string $comune_code `Comune.codice`, sei cifre
+ * @property string|null $source fonte dell'appartenenza (ente, atto, data), dichiarata da chi carica il file
  * @property string $valid_from `Y-m-d`
  * @property string|null $valid_to `Y-m-d`, ultimo giorno di validita'; null = ancora valida
  * @property Carbon|null $created_at
@@ -35,6 +36,7 @@ class TerritorialLevelMember extends BaseModel
     protected $fillable = [
         'territorial_level_id',
         'comune_code',
+        'source',
         'valid_from',
         'valid_to',
     ];

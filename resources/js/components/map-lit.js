@@ -286,8 +286,6 @@ class MapLit extends LitElement {
         // Wait for markercluster registration (Vite CommonJS wrapper)
         await this._waitForMarkerCluster();
 
-        await import('leaflet.heat')
-            .catch((error) => console.warn('[map-lit] Heat plugin unavailable:', error.message));
     }
 
     async _waitForMarkerCluster() {

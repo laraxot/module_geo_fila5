@@ -19,7 +19,7 @@ final class ImportTerritorialLevelsCommand extends Command
                             {kind : levels (tipo;codice;nome;valid_from;valid_to) oppure members (tipo;codice;comune;valid_from;valid_to)}
                             {file : Percorso del CSV}
                             {--apply : Scrive davvero; senza, e\' solo una prova}
-                            {--source= : Fonte del perimetro (ente, atto, data): obbligatoria per scrivere i livelli}';
+                            {--source= : Fonte del perimetro (ente, atto, data): obbligatoria per scrivere, livelli e appartenenze}';
 
     protected $description = 'Carica i perimetri territoriali da CSV, in prova di default e tutto-o-niente';
 
@@ -37,8 +37,9 @@ final class ImportTerritorialLevelsCommand extends Command
         $source = $this->option('source');
         $source = is_string($source) ? trim($source) : '';
         // Un perimetro senza fonte non si scrive (#142): chi lo legge non saprebbe di chi fidarsi.
-        if ($kind === 'levels' && $apply && $source === '') {
-            $this->error('Per scrivere i livelli serve --source="ente, atto, data": la fonte del perimetro va dichiarata.');
+        // Vale anche per `members`: l'appartenenza comune -> ATO e' il perimetro vero, non un dettaglio.
+        if ($apply && $source === '') {
+            $this->error('Per scrivere serve --source="ente, atto, data": la fonte del perimetro va dichiarata.');
 
             return self::FAILURE;
         }

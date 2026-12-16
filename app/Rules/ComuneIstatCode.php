@@ -42,6 +42,16 @@ class ComuneIstatCode implements ValidationRule
     }
 
     /**
+     * Il codice e' un comune del catalogo? Per chi deve decidere se un codice
+     * gia' presente e' classificato o da correggere (copertura #138,
+     * risoluzione manuale #144), senza rileggere il catalogo a ogni riga.
+     */
+    public static function knows(string $code): bool
+    {
+        return isset(self::codes()[$code]);
+    }
+
+    /**
      * @return array<string, true>
      */
     private static function codes(): array

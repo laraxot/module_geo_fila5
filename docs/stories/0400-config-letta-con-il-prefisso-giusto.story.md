@@ -1,4 +1,5 @@
 ---
+updated: 2026-12-16
 title: "La configurazione di Geo letta con il prefisso con cui e' registrata"
 type: story
 status: review
@@ -82,3 +83,15 @@ Residui chiusi il 2026-12-16 (stessa issue, dopo la verifica sul codice gia' cor
   richiesta viene ritentata e che `geo.config.http_client.retry.when` risolve nell'app avviata.
   I due file con `TestCase` completo (transazioni su connessione `geo` MySQL) non sono stati
   eseguiti: nel worktree mancano le credenziali del DB di test.
+
+- 2026-12-16, secondo giro: suite Geo completa con DB di test provisionato
+  (connessione `geo` MySQL su replica `_test`, file SQLite condiviso creato
+  nel worktree, invocazione `--test-directory=Modules/Geo/tests`):
+  809 passati, 3 falliti fuori scope (asset widget non buildato, schema
+  Sushi `Comune.sigla`, migration `territorial_levels` duplicate),
+  4 risky, 9 todo, 9 skipped. Chiavi `maps_key` hardcoded nelle config
+  tenant versionate dichiarate nella story root
+  `docs/stories/issue-180-geo-config-suite-db.story.md` (39 occorrenze,
+  26 file, 2 valori distinti, valori mai ripetuti): rotazione da fare nelle
+  console provider, qui solo dichiarazione. Nuova guardia
+  `GeoApiKeysEnvOnlyTest`: nel modulo le api_keys vengono solo da env.

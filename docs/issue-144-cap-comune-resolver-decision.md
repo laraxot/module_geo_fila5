@@ -1,4 +1,6 @@
 ---
+document_type: note
+updated: 2026-12-16
 title: "Issue #144 — Decisione: resolver CAP/indirizzo → Comune"
 issue: https://github.com/laraxot/module_quaeris_fila5/issues/144
 status: accepted
@@ -59,3 +61,14 @@ Wiring e tracciamento implementati come sopra nella story 0041: campo
 `cap` su tutti gli ingressi, colonne `istat_code_source`/
 `istat_code_outcome`, ambiguo/ignoto senza assegnazione ma con esito.
 Resta fuori la risoluzione manuale degli ambigui.
+
+
+## Aggiornamento 2026-12-16, secondo giro (swarm-144b)
+
+Decisione (b) del commento del 16/12 attuata: CAP ambiguo ristretto dal
+nome del comune dichiarato o dal nome candidato nell'indirizzo testuale,
+sempre in locale; indirizzo senza CAP non risolto (niente geocodifica
+esterna su PII). Risoluzione manuale operatore con provenienza `manuale`,
+mai in sovrascrittura. Preesistenti: backfill da attributo-indirizzo con
+dry-run; provenienza di codici gia' presenti non inventata. Resta la
+migrazione da applicare in deploy: fino ad allora issue aperta.

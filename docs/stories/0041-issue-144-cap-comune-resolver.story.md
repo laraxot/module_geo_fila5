@@ -1,4 +1,6 @@
 ---
+document_type: story
+updated: 2026-12-16
 title: "Issue #144 — Resolver CAP/indirizzo → Comune"
 issue: https://github.com/laraxot/module_quaeris_fila5/issues/144
 status: implemented
@@ -112,3 +114,47 @@ Residuo onesto: risoluzione manuale degli `ambiguous` (flusso operatore,
 candidati non conservati sul contatto), indirizzo testuale (nessuna
 geocodifica esterna per scelta), righe preesistenti senza provenienza
 (non si inventa a posteriori), migrazione da applicare in deploy.
+
+
+## Secondo giro: manuale, indirizzo testuale, preesistenti (2026-12-16, swarm-144b)
+
+I tre residui implementabili del primo giro sono chiusi nel codice:
+
+- **Indirizzo testuale, in locale**: `GetComuneByCapAction::classifyAddress()`
+  legge il CAP come token isolato di cinque cifre e applica la stessa regola
+  del CAP; se il CAP e' condiviso e nell'indirizzo compare il nome di un
+  solo candidato, assegna con regola `cap_indirizzo`. Nessun CAP nel testo:
+  `not_found`, nessuna geocodifica esterna (il nome di una via puo' essere
+  il nome di un comune). Piu' CAP distinti nel testo: `ambiguous`.
+- **Nome del comune dichiarato**: restringe un CAP ambiguo se e' fra i
+  candidati (regola `cap_comune`); da solo assegna solo se esatto e univoco
+  nel catalogo (regola `comune_nome`), omonimo/ignoto senza assegnazione.
+- **Ingressi**: `indirizzo` e `comune_nome` facoltativi su API bulk
+  (contratto `docs/api/openapi.yaml`), canale file CSV, import Filament
+  (colonne transitorie dopo `cap`, senza declassare un esito gia' tracciato)
+  e creazione singola. Grezzi mai conservati sul contatto ne' nel payload
+  persistito, come il CAP. Provenienze nuove: `cap_comune`, `indirizzo`,
+  `comune_nome`, `manuale`.
+- **Risoluzione manuale degli ambigui**: azione in tabella contatti
+  «Assegna comune», visibile solo senza codice, autorizzata come
+  `ContactPolicy::update`, codice validato sul catalogo;
+  `AssignContactIstatCodeManuallyAction` scrive provenienza `manuale`/esito
+  `manual` con query scoped e condizione sul vuoto, mai sovrascrivendo un
+  codice presente. Colonne codice/provenienza/esito e filtro «Senza comune»
+  in tabella per trovare i non classificati. I candidati non sono conservati
+  (CAP grezzo mai conservato): la scelta e' dell'operatore e la provenienza
+  la dichiara.
+- **Righe preesistenti**: `quaeris:backfill-istat-code --from=address
+  --attribute=attribute_N` (dry-run di default, `--apply` per scrivere)
+  ricava il comune dall'attributo-indirizzo dei contatti senza codice di una
+  rilevazione: assegna solo l'univoco con provenienza `indirizzo`, traccia
+  `ambiguous`/`not_found`, risultato di soli conteggi. Righe con codice ma
+  senza provenienza: non toccate, l'origine non si inventa a posteriori.
+
+Residuo onesto, non chiudibile da qui: migrazione provenienza/esito da
+applicare in deploy e sul DB di test condiviso (feature bulk/CSV falliscono
+`Unknown column` finche' non e' applicata; DB condiviso non mutato);
+indirizzo senza CAP non risolto per scelta (niente servizi esterni su PII);
+preesistenti senza attributo-indirizzo e senza codice restano alla
+risoluzione manuale. Completamento stimato 97%: issue da non chiudere
+finche' la migrazione non e' applicata e verificata in deploy.

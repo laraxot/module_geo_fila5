@@ -1,4 +1,6 @@
 ---
+document_type: story
+updated: 2026-12-16
 title: "ATO territoriale: schema proposto, fonte ufficiale da procurare (niente migrazione)"
 issue: https://github.com/laraxot/module_quaeris_fila5/issues/142
 status: decision-needed
@@ -52,3 +54,13 @@ propria; più livelli per comune ammessi), modelli e factory in Geo,
 unique `(type, code, valid_from)` / `(territorial_level_id, comune_code, valid_from)`.
 Resta aperto solo il quarto criterio: i perimetri ATO reali e la loro fonte
 (discussione #70) — le tabelle nascono vuote, nessun dato inventato.
+
+## Addendum 2026-12-16 — fonte su tutto il perimetro, comando registrato
+
+La fonte si dichiara anche sulle appartenenze (`territorial_level_members.source`, migrazione
+additiva `2026_12_16_000001`), `--apply` la richiede per `levels` e `members`, e rilanciare un
+file identico con una fonte nuova la scrive sulle righe esistenti (prima: `unchanged`, limite
+noto). `GeoServiceProvider` dichiara `$module_dir`: senza, `geo:territory:import` non era
+registrato e le migrazioni Geo non venivano caricate. Dettaglio e misure:
+`issue-142-fonte-perimetro-appartenenze.story.md`. Resta il quarto criterio: perimetri reali e
+atto (#70), tabelle vuote, nessun dato inventato.

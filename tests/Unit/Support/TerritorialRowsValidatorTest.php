@@ -147,6 +147,29 @@ test('membri: un comune sta in un ato e in un distretto insieme (tipi diversi)',
         ->and($out['rows'])->toHaveCount(2);
 });
 
+test('livelli: una fonte nuova su una riga identica e un update, la stessa fonte e unchanged', function (): void {
+    $existing = [['id' => 1, 'type' => 'ato', 'code' => 'A1', 'name' => 'Ambito Sintetico Uno', 'source' => null, 'valid_from' => '2020-01-01', 'valid_to' => null]];
+    $rows = righeLivelli('ato;A1;Ambito Sintetico Uno;2020-01-01;');
+
+    expect(array_column(TerritorialRowsValidator::levels($rows, $existing, 'Ente di prova, atto 1/2020')['rows'], 'action'))->toBe(['update'])
+        ->and(array_column(TerritorialRowsValidator::levels($rows, $existing)['rows'], 'action'))->toBe(['unchanged']);
+
+    $existing[0]['source'] = 'Ente di prova, atto 1/2020';
+    expect(array_column(TerritorialRowsValidator::levels($rows, $existing, 'Ente di prova, atto 1/2020')['rows'], 'action'))->toBe(['unchanged'])
+        ->and(array_column(TerritorialRowsValidator::levels($rows, $existing, 'Ente di prova, atto 2/2021')['rows'], 'action'))->toBe(['update']);
+});
+
+test('membri: una fonte nuova su una riga identica e un update, la stessa fonte e unchanged', function (): void {
+    $existing = [['level_id' => 2, 'type' => 'ato', 'code' => 'A1', 'comune_code' => '001001', 'source' => null, 'valid_from' => '2024-01-01', 'valid_to' => null]];
+    $rows = righeMembri('ato;A1;001001;2024-01-01;');
+
+    expect(array_column(TerritorialRowsValidator::members($rows, livelliSintetici(), $existing, comuniSintetici(), 'Ente di prova, atto 1/2020')['rows'], 'action'))->toBe(['update'])
+        ->and(array_column(TerritorialRowsValidator::members($rows, livelliSintetici(), $existing, comuniSintetici())['rows'], 'action'))->toBe(['unchanged']);
+
+    $existing[0]['source'] = 'Ente di prova, atto 1/2020';
+    expect(array_column(TerritorialRowsValidator::members($rows, livelliSintetici(), $existing, comuniSintetici(), 'Ente di prova, atto 1/2020')['rows'], 'action'))->toBe(['unchanged']);
+});
+
 test('membri: rilanciare il file e idempotente, chiudere con valid_to e un update', function (): void {
     $existing = [['level_id' => 2, 'type' => 'ato', 'code' => 'A1', 'comune_code' => '001001', 'valid_from' => '2024-01-01', 'valid_to' => null]];
 

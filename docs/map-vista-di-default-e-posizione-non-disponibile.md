@@ -1,4 +1,5 @@
 ---
+status: active
 id: geo-map-default-view
 title: "Mappa del picker: vista di default dell'ente e posizione non disponibile"
 type: how-to

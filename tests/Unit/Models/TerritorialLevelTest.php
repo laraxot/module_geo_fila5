@@ -13,6 +13,10 @@ use Modules\Geo\Models\TerritorialLevelMember;
 use Modules\Geo\Tests\Support\EnsuresGeoDatabaseSchema;
 use Modules\Geo\Tests\TestCase;
 
+use function Safe\file_put_contents;
+use function Safe\tempnam;
+use function Safe\unlink;
+
 uses(TestCase::class);
 
 /*
@@ -40,6 +44,13 @@ $territorialSchema = new class
 
 beforeEach(function () use ($territorialSchema): void {
     $territorialSchema->ensureTerritorialSchema();
+
+    // Lo schema di test si crea con DDL: su MySQL e' un commit implicito e rompe il rollback di
+    // DatabaseTransactions, quindi le righe di un test restano per il successivo e il secondo giro
+    // della suite muore su `territorial_levels_type_code_from_unique`. Le due tabelle qui contengono
+    // solo fixture sintetiche: si svuotano prima di ogni test.
+    TerritorialLevelMember::query()->delete();
+    TerritorialLevel::query()->delete();
 });
 
 test('le tabelle territoriali esistono con le colonne che ResolvePerimeterAtDateAction legge', function (): void {
@@ -48,7 +59,7 @@ test('le tabelle territoriali esistono con le colonne che ResolvePerimeterAtDate
     expect($schema->hasTable('territorial_levels'))->toBeTrue()
         ->and($schema->hasTable('territorial_level_members'))->toBeTrue()
         ->and($schema->hasColumns('territorial_levels', ['id', 'type', 'code', 'name', 'source', 'valid_from', 'valid_to']))->toBeTrue()
-        ->and($schema->hasColumns('territorial_level_members', ['id', 'territorial_level_id', 'comune_code', 'valid_from', 'valid_to']))->toBeTrue();
+        ->and($schema->hasColumns('territorial_level_members', ['id', 'territorial_level_id', 'comune_code', 'source', 'valid_from', 'valid_to']))->toBeTrue();
 });
 
 test('livello e appartenenza si creano e le relazioni si risolvono', function (): void {
@@ -123,6 +134,45 @@ test('il caricamento dei livelli scrive la fonte dichiarata, e una correzione se
 
     expect($level->name)->toBe('Ambito Uno corretto')
         ->and($level->source)->toBe('Consiglio di bacino di prova, delibera 1/2020');
+});
+
+test('rilanciare lo stesso file con una fonte nuova la scrive sulle righe esistenti', function (): void {
+    $import = app(ImportTerritorialLevelsAction::class);
+    $csv = "tipo;codice;nome;valid_from;valid_to\nato;A1;Ambito Uno;2020-01-01;\n";
+
+    // Caricato prima che la fonte si potesse dichiarare: riga senza fonte.
+    $import->execute('levels', $csv, true);
+    expect(TerritorialLevel::query()->sole()->source)->toBeNull();
+
+    // Stesso file, fonte dichiarata: non e' `unchanged`, e' l'update che scrive la fonte.
+    $report = $import->execute('levels', $csv, true, 'Consiglio di bacino di prova, delibera 1/2020');
+    expect($report['updated'])->toBe(1)
+        ->and($report['applied'])->toBeTrue()
+        ->and(TerritorialLevel::query()->sole()->source)->toBe('Consiglio di bacino di prova, delibera 1/2020');
+
+    // Terzo giro identico, stessa fonte: davvero unchanged, niente da scrivere.
+    $report = $import->execute('levels', $csv, true, 'Consiglio di bacino di prova, delibera 1/2020');
+    expect($report['unchanged'])->toBe(1)
+        ->and($report['applied'])->toBeFalse();
+});
+
+test('le appartenenze scrivono la fonte e il comando non le scrive senza --source', function (): void {
+    $import = app(ImportTerritorialLevelsAction::class);
+    $import->execute('levels', "tipo;codice;nome;valid_from;valid_to\nato;A1;Ambito Uno;2020-01-01;\n", true, 'Ente di prova, atto 1/2020');
+
+    $members = "tipo;codice;comune;valid_from;valid_to\nato;A1;001001;2020-01-01;\n";
+    $file = tempnam(sys_get_temp_dir(), 'members-').'.csv';
+    file_put_contents($file, $members);
+
+    try {
+        expect(Artisan::call('geo:territory:import', ['kind' => 'members', 'file' => $file, '--apply' => true]))->toBe(1)
+            ->and(TerritorialLevelMember::query()->count())->toBe(0);
+
+        expect(Artisan::call('geo:territory:import', ['kind' => 'members', 'file' => $file, '--apply' => true, '--source' => 'Ente di prova, atto 1/2020']))->toBe(0)
+            ->and(TerritorialLevelMember::query()->sole()->source)->toBe('Ente di prova, atto 1/2020');
+    } finally {
+        unlink($file);
+    }
 });
 
 test('il comando non scrive livelli senza --source', function (): void {

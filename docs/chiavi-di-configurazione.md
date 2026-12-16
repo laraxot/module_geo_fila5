@@ -1,4 +1,6 @@
 ---
+status: active
+updated: 2026-12-16
 title: "Chiavi di configurazione del modulo Geo"
 type: decision
 module: Geo

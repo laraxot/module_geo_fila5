@@ -42,6 +42,8 @@ function comuneByCapActionFixtures(): array
         // CAP concatenati in un solo valore: la sequenza a cavallo (09120)
         // non deve risultare una corrispondenza (#144, confronto esatto).
         $base + ['id' => 4, 'codice' => '015999', 'nome' => 'Concatenato', 'cap' => ['2009120100']],
+        // Omonimo di Bresso con altro CAP: il solo nome e' ambiguo (#144).
+        $base + ['id' => 5, 'codice' => '015998', 'nome' => 'Bresso', 'cap' => ['20092']],
     ];
 }
 
@@ -168,4 +170,69 @@ describe('bundled comuni-istat catalog', function (): void {
         Assert::assertNull($ambiguous->istatCode);
         Assert::assertSame(['098001', '098024'], array_column($ambiguous->candidates, 'codice'));
     });
+});
+
+it('restringe un CAP ambiguo col nome del comune dichiarato', function (): void {
+    $result = (new GetComuneByCapAction)->classify('20100', 'sesto san giovanni');
+
+    Assert::assertTrue($result->isUnique());
+    Assert::assertSame('015185', $result->istatCode);
+    Assert::assertSame(ComuneByCapResult::RULE_CAP_COMUNE, $result->rule);
+    // I candidati restano nell'esito: la scelta e' tracciata, non nascosta.
+    Assert::assertSame(['015146', '015185'], array_column($result->candidates, 'codice'));
+});
+
+it('un nome che non e fra i candidati non restringe un CAP ambiguo', function (): void {
+    $result = (new GetComuneByCapAction)->classify('20100', 'Bresso');
+
+    Assert::assertTrue($result->isAmbiguous());
+    Assert::assertNull($result->istatCode);
+});
+
+it('ricava il comune da un indirizzo testuale con CAP e nome candidato', function (): void {
+    $result = (new GetComuneByCapAction)->classifyAddress('Via Roma 1, 20100 Sesto San Giovanni (MI)');
+
+    Assert::assertTrue($result->isUnique());
+    Assert::assertSame('015185', $result->istatCode);
+    Assert::assertSame('20100', $result->cap);
+    Assert::assertSame(ComuneByCapResult::RULE_CAP_INDIRIZZO, $result->rule);
+});
+
+it('un indirizzo col solo CAP ambiguo resta ambiguo, senza nome candidato', function (): void {
+    $result = (new GetComuneByCapAction)->classifyAddress('Via Roma 1, 20100');
+
+    Assert::assertTrue($result->isAmbiguous());
+    Assert::assertNull($result->istatCode);
+});
+
+it('un indirizzo senza CAP non viene geocodificato ne indovinato dal nome di una via', function (): void {
+    $result = (new GetComuneByCapAction)->classifyAddress('Via Milano 1, Sesto San Giovanni');
+
+    Assert::assertTrue($result->isNotFound());
+    Assert::assertNull($result->istatCode);
+    Assert::assertSame([], $result->candidates);
+});
+
+it('un indirizzo con due CAP distinti e ambiguo e non assegna niente', function (): void {
+    $result = (new GetComuneByCapAction)->classifyAddress('Sede 20091 Bresso, magazzino 20100 Milano');
+
+    Assert::assertTrue($result->isAmbiguous());
+    Assert::assertNull($result->istatCode);
+});
+
+it('il nome dichiarato assegna solo se esatto e univoco nel catalogo', function (): void {
+    $action = new GetComuneByCapAction;
+
+    $unique = $action->classifyByComuneName('  MILANO ');
+    Assert::assertTrue($unique->isUnique());
+    Assert::assertSame('015146', $unique->istatCode);
+    Assert::assertSame(ComuneByCapResult::RULE_COMUNE_NOME, $unique->rule);
+
+    $ambiguous = $action->classifyByComuneName('Bresso');
+    Assert::assertTrue($ambiguous->isAmbiguous());
+    Assert::assertNull($ambiguous->istatCode);
+
+    $unknown = $action->classifyByComuneName('Comune Che Non Esiste');
+    Assert::assertTrue($unknown->isNotFound());
+    Assert::assertNull($unknown->istatCode);
 });

@@ -24,9 +24,11 @@ use Webmozart\Assert\Assert;
  * `valid_to` e si apre una versione nuova. Se una sola riga e' scartata non si scrive NIENTE, con o senza
  * `$apply`: l'esito elenca ogni scarto con la riga del file.
  *
- * La fonte (`$source`: ente, atto, data) si dichiara per file e finisce in `territorial_levels.source` di ogni
- * livello creato o corretto: e' il quarto criterio di #142, «dichiarare la fonte». Fino al 16/12 la colonna
- * esisteva ma nessuna strada la scriveva.
+ * La fonte (`$source`: ente, atto, data) si dichiara per file e finisce in `source` di ogni livello e di ogni
+ * appartenenza creati o corretti: e' il quarto criterio di #142, «dichiarare la fonte». Fino al 16/12 la colonna
+ * sui livelli esisteva ma nessuna strada la scriveva, e le appartenenze (il perimetro vero: comune -> ATO)
+ * non avevano nemmeno la colonna. Rilanciare un file identico con una fonte nuova e' un update della sola
+ * fonte, non `unchanged`: senza, la fonte su righe gia' caricate non si poteva piu' dichiarare.
  *
  * Senza `$apply` e' una prova (dry-run): stesso controllo, nessuna scrittura. Questa Action non porta nessun
  * perimetro: la tabella resta vuota finche' qualcuno con una fonte dichiarata non carica un file.
@@ -49,7 +51,7 @@ final class ImportTerritorialLevelsAction
 
         if ($kind === 'levels') {
             $parsed = TerritorialCsv::parse($csvContent, TerritorialRowsValidator::LEVEL_COLUMNS);
-            $result = TerritorialRowsValidator::levels($parsed['rows'], $this->existingLevels());
+            $result = TerritorialRowsValidator::levels($parsed['rows'], $this->existingLevels(), $source);
 
             return $this->report(
                 $kind,
@@ -66,16 +68,16 @@ final class ImportTerritorialLevelsAction
 
         $parsed = TerritorialCsv::parse($csvContent, TerritorialRowsValidator::MEMBER_COLUMNS);
         $levels = $this->existingLevels();
-        $result = TerritorialRowsValidator::members($parsed['rows'], $levels, $this->existingMembers($levels), $this->catalogCodes());
+        $result = TerritorialRowsValidator::members($parsed['rows'], $levels, $this->existingMembers($levels), $this->catalogCodes(), $source);
 
         return $this->report(
             $kind,
             $apply,
             [...$parsed['rejected'], ...$result['rejected']],
             array_map(static fn (array $row): string => $row['action'], $result['rows']),
-            function () use ($result): void {
+            function () use ($result, $source): void {
                 foreach ($result['rows'] as $row) {
-                    $this->writeMember($row['action'], $row['level_id'], $row['comune_code'], $row['valid_from'], $row['valid_to']);
+                    $this->writeMember($row['action'], $row['level_id'], $row['comune_code'], $row['valid_from'], $row['valid_to'], $source);
                 }
             },
         );
@@ -135,12 +137,13 @@ final class ImportTerritorialLevelsAction
     /**
      * @param  'create'|'update'|'unchanged'  $action
      */
-    private function writeMember(string $action, int $levelId, string $comuneCode, string $validFrom, ?string $validTo): void
+    private function writeMember(string $action, int $levelId, string $comuneCode, string $validFrom, ?string $validTo, ?string $source): void
     {
         if ($action === 'create') {
             TerritorialLevelMember::query()->create([
                 'territorial_level_id' => $levelId,
                 'comune_code' => $comuneCode,
+                'source' => $source,
                 'valid_from' => $validFrom,
                 'valid_to' => $validTo,
             ]);
@@ -151,7 +154,8 @@ final class ImportTerritorialLevelsAction
                 ->where('territorial_level_id', $levelId)
                 ->where('comune_code', $comuneCode)
                 ->where('valid_from', $validFrom)
-                ->update(['valid_to' => $validTo]);
+                // Senza fonte nuova la correzione non cancella quella gia' scritta.
+                ->update(['valid_to' => $validTo, ...($source === null ? [] : ['source' => $source])]);
         }
     }
 
@@ -171,17 +175,19 @@ final class ImportTerritorialLevelsAction
     }
 
     /**
-     * @return list<array{id: int, type: string, code: string, name: string, valid_from: string, valid_to: string|null}>
+     * @return list<array{id: int, type: string, code: string, name: string, source: string|null, valid_from: string, valid_to: string|null}>
      */
     private function existingLevels(): array
     {
         $levels = [];
         foreach (TerritorialLevel::query()->get() as $level) {
             $levels[] = [
-                'id' => $level->id,
+                // Su MySQL l'id arriva stringa: il validator lo vuole int e memberKey() lo esige.
+                'id' => (int) $level->id,
                 'type' => $level->type,
                 'code' => $level->code,
                 'name' => $level->name,
+                'source' => $level->source,
                 'valid_from' => $level->valid_from,
                 'valid_to' => $level->valid_to,
             ];
@@ -191,8 +197,8 @@ final class ImportTerritorialLevelsAction
     }
 
     /**
-     * @param  list<array{id: int, type: string, code: string, name: string, valid_from: string, valid_to: string|null}>  $levels
-     * @return list<array{level_id: int, type: string, code: string, comune_code: string, valid_from: string, valid_to: string|null}>
+     * @param  list<array{id: int, type: string, code: string, name: string, source: string|null, valid_from: string, valid_to: string|null}>  $levels
+     * @return list<array{level_id: int, type: string, code: string, comune_code: string, source: string|null, valid_from: string, valid_to: string|null}>
      */
     private function existingMembers(array $levels): array
     {
@@ -211,10 +217,11 @@ final class ImportTerritorialLevelsAction
             }
 
             $members[] = [
-                'level_id' => $member->territorial_level_id,
+                'level_id' => (int) $member->territorial_level_id,
                 'type' => $level['type'],
                 'code' => $level['code'],
                 'comune_code' => $member->comune_code,
+                'source' => $member->source,
                 'valid_from' => $member->valid_from,
                 'valid_to' => $member->valid_to,
             ];
