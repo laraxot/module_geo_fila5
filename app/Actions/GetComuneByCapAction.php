@@ -10,6 +10,7 @@ use Modules\Geo\Models\Comune;
 use Spatie\QueueableAction\QueueableAction;
 
 use function Safe\preg_replace;
+use function Safe\preg_split;
 
 /**
  * Ricava comuni candidati da CAP (module_quaeris_fila5#144).
@@ -33,18 +34,23 @@ final class GetComuneByCapAction
 
         return Comune::all()
             ->filter(static function (Comune $comune) use ($normalized): bool {
+                // Confronto esatto sul singolo CAP, mai str_contains sul testo
+                // (module_quaeris_fila5#144): una sequenza a cavallo fra due
+                // CAP concatenati non e' una corrispondenza.
                 $caps = $comune->cap;
                 if (is_string($caps)) {
-                    return str_contains($caps, $normalized);
+                    $caps = preg_split('/\D+/', $caps);
                 }
                 if (! is_array($caps)) {
                     return false;
                 }
                 foreach ($caps as $value) {
-                    if (is_string($value) && str_contains($value, $normalized)) {
-                        return true;
+                    if (! is_scalar($value)) {
+                        continue;
                     }
-                    if (is_scalar($value) && str_contains((string) $value, $normalized)) {
+                    $candidate = preg_replace('/\D+/', '', (string) $value) ?? '';
+                    if ($candidate !== '' && strlen($candidate) <= 5
+                        && str_pad($candidate, 5, '0', STR_PAD_LEFT) === $normalized) {
                         return true;
                     }
                 }

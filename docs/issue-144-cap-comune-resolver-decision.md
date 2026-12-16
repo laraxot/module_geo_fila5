@@ -52,3 +52,10 @@ multi-comune → `ambiguous`; CAP ignoto → `not_found`; nessun servizio estern
   `ComuneByCapResult` con esito/regola/fonte/candidati), test Pest su fixture JSON dedicata.
   Resta fuori scope il wiring nell'import contatti (nessun CAP grezzo arriva oggi al resolver
   da un punto unico) e la risoluzione manuale degli `ambiguous`, che è un flusso operatore.
+
+## Aggiornamento 2026-12-16 (swarm-144)
+
+Wiring e tracciamento implementati come sopra nella story 0041: campo
+`cap` su tutti gli ingressi, colonne `istat_code_source`/
+`istat_code_outcome`, ambiguo/ignoto senza assegnazione ma con esito.
+Resta fuori la risoluzione manuale degli ambigui.

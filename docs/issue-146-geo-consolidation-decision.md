@@ -1,7 +1,7 @@
 ---
 title: "Issue #146 — Decisione: consolidamento gerarchie Geo e LocationDTO unico"
 issue: https://github.com/laraxot/module_quaeris_fila5/issues/146
-status: dto+resolver-done-hierarchy-open (#70/#144)
+status: dto+resolver+guardia-gerarchia-done-rimozione-tabelle-open (#70)
 owner: Geo
 related_story: docs/stories/0043-issue-146-geo-consolidation.story.md
 ---
@@ -71,15 +71,55 @@ c'erano ancora):
    `SushiCommand`/`SushiSeeder`/`config/sushi.php`, che legge la copia di
    contenuto generata per-tenant, non il catalogo del modulo.
 
+
+## Implementazione 2026-12-16 (censimento e guardia, nessuna rimozione)
+
+Rimisurati i criteri sul codice e **eseguiti** i test guardia (prima erano scritti
+e non lanciati): `LegacyLocationDtoNotImportedTest` e
+`Issue146LocationDataCanonicalTest` verdi; `CatalogPathSingleDecisionTest` era
+rosso per un `dirname` sbagliato (puntava a `tests/app`, falliva prima di
+misurare) — corretto, ora verde. Rimossa `GeoDataConfig::JSON_PATH`, costante
+morta con zero usi in tutto `laravel/` (il catalogo lo decide solo
+`GetItalianMunicipalitiesPathAction`); i riferimenti letterali al campione
+`comuni.json` in `app/` scendono a due, entrambi pipeline di contenuto tenant
+(`SushiCommand`, `SushiToJsons`), non il catalogo.
+
+Gerarchia canonica, a valle di ADR 0009 (accettata) e #144 (decisa): catalogo
+Sushi/JSON (`Comune`, `Region`, `Province`, `Locality`) per la gerarchia
+amministrativa, `TerritorialLevel`/`TerritorialLevelMember` piatti e versionati
+per ATO e perimetri (il `type` e' un dato, non una classe), CAP risolto sullo
+stesso catalogo da `GetComuneByCapAction`. `geonames_cap`/`GeoNamesCap` sono
+gia' stati eliminati da #144: resta solo il dump in `database/_dump/`.
+
+Censimento dei lettori di produzione dell'altra gerarchia (solo `app/`, commenti
+esclusi), congelato in `tests/Unit/Models/TerritorialHierarchyCanonicalTest.php`
+— l'elenco puo' solo scendere, un nuovo lettore legacy fa fallire il test:
+
+- `State`, `County`: nessun lettore applicativo, solo la propria policy. Ramo
+  morto (contesto USA/geonames, nessuna relazione con `Address`); restano
+  modello, factory, seeder (chiamato da `GeoDatabaseSeeder`) e migrazione.
+- `Place` (7 file), `PlaceType` (2), `Location` (3), `Address` (7): dominio
+  indirizzi/mappe, lettori solo dentro Geo (widget, resource, trait, due
+  Action). `Address` risolve gia' regione/provincia/localita' sul catalogo
+  `Comune`, non sulle tabelle legacy.
+- `ComuneJson` (2), `GeoJsonModel` (1): seconda facciata sullo stesso catalogo
+  con resolver unico; unico lettore fuori dalla policy `LocationForm`.
+- Nessun modulo fuori da Geo importa nessuno degli otto modelli.
+
+Verifica: Pest sulle quattro guardie #146, 14 test verdi (59 asserzioni);
+`php -l` e PHPStan sui file toccati. Nessuna tabella, migrazione o modello
+rimosso: la chiusura del primo criterio resta subordinata a #70 e al
+censimento fuori da questo repo.
+
 ## Resta aperto
 
-- **Gerarchia unica**: non fatta. Le tabelle non-Sushi (`states`, `counties`,
-  `places`, `place_types`, `locations`, `addresses`, `geonames_cap`) hanno
-  modelli ancora istanziati nei test di Geo e `Place`/`Location`/`Address`
-  sono agganciati a relazioni e widget; il destino di `geonames_cap` dipende
-  da #144 e il modello territoriale da #70. Cancellare tabelle e migrazioni
-  senza quella decisione e senza censimento dei lettori in produzione e'
-  fuori da un batch sicuro.
+- **Gerarchia unica**: direzione decisa (catalogo Sushi + livelli piatti ADR 0009,
+  CAP sul catalogo #144, `geonames_cap` gia' eliminata), rimozione delle tabelle
+  legacy non fatta. Restano `states`, `counties`, `places`, `place_types`,
+  `locations`, `addresses`: i lettori di produzione sono censiti e congelati dalla
+  guardia sotto, ma cancellare modelli, tabelle e migrazioni richiede ancora la
+  decisione #70 (perimetri ufficiali) e la verifica dei lettori in produzione e
+  negli altri progetti che condividono Geo. Fuori da un batch sicuro.
 - Le Actions di gerarchia annidata (`LoadGeoDataAction`,
   `LoadGeoHierarchyAction`, `GetRegionsAction`…) si aspettano un formato
   `{regions:[…]}` che ne' il campione `comuni.json` ne' `comuni-istat.json`

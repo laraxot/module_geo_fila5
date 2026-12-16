@@ -5,20 +5,12 @@ declare(strict_types=1);
 namespace Modules\Geo\Infrastructure\Config;
 
 /**
- * Config condivisa dati geografici (JSON comuni + cache).
+ * Config condivisa dati geografici (cache). Il catalogo dei comuni lo decide
+ * `GetItalianMunicipalitiesPathAction`, unico resolver (module_quaeris_fila5#146).
  * Non e' una QueueableAction: costanti infrastrutturali (ex app/Support).
  */
 final class GeoDataConfig
 {
-    /**
-     * Percorso (relativo a base_path) del file JSON con regioni/province/comuni.
-     *
-     * Legacy (module_quaeris_fila5#146): e' il vecchio campione `comuni.json`, una lista piatta di 4 comuni senza la
-     * chiave `regions` che `LoadGeoDataAction` e `LoadGeoHierarchyAction` pretendono, e nessun file del repo ha
-     * quella chiave. Il catalogo vero lo decide `GetItalianMunicipalitiesPathAction`.
-     */
-    public const string JSON_PATH = 'Modules/Geo/resources/json/comuni.json';
-
     /** Durata cache in secondi (24 ore). */
     public const int CACHE_TTL = 86400;
 

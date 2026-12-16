@@ -85,3 +85,30 @@ Regola CAP → comune gia' in `GetComuneByCapAction` (catalogo via
 `GetItalianMunicipalitiesPathAction`; `comuni_json_path` null = bundled). Pest copre
 fixture e bundled: CAP noto → ISTAT, ignoto → `not_found` senza invenzione, ambiguo →
 nessun codice a caso. Issue #144 resta aperta per wiring import e tracciamento esito.
+
+## Wiring ingressi e tracciamento (2026-12-16, swarm-144)
+
+La regola e' ora collegata a tutti gli ingressi contatto, con una sola
+verita' (`Modules/Quaeris/app/Actions/Territory/GetContactIstatClassificationAction`):
+
+- campo facoltativo `cap` (5 cifre) in API bulk (`CreateContactsRequest` +
+  `SurveyController::normalizeContacts`, contratto `docs/api/openapi.yaml`),
+  canale file CSV (`ImportContactsFromCsvAction`, zeri Excel ripristinati),
+  import Filament (`ContactImporter`, colonna transitoria) e creazione
+  singola (`CreateContactFromArrayAction`);
+- `istat_code` fornito vince sempre: `istat_code_source=gestore`,
+  `istat_code_outcome=provided`; solo CAP univoco assegna con
+  `source=cap`, `outcome=unique`; `ambiguous`/`not_found` non assegnano
+  niente ma l'esito resta sul contatto (migrazione additiva nullable
+  `2026_12_16_190000_add_istat_code_provenance_to_contacts_table`);
+- il CAP grezzo non si conserva: nessuna colonna, fuori dal payload
+  persistito del bulk; provenienza/esito li scrive solo il server (input
+  con quei nomi viene scartato nella creazione singola);
+- backfill da attributo (#138) dichiara `gestore`/`provided`;
+- confronto CAP reso esatto in `GetComuneByCapAction` (niente
+  `str_contains`: sequenza a cavallo di CAP concatenati non corrisponde).
+
+Residuo onesto: risoluzione manuale degli `ambiguous` (flusso operatore,
+candidati non conservati sul contatto), indirizzo testuale (nessuna
+geocodifica esterna per scelta), righe preesistenti senza provenienza
+(non si inventa a posteriori), migrazione da applicare in deploy.

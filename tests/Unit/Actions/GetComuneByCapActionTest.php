@@ -39,6 +39,9 @@ function comuneByCapActionFixtures(): array
         $base + ['id' => 1, 'codice' => '015146', 'nome' => 'Milano', 'cap' => ['20100']],
         $base + ['id' => 2, 'codice' => '015185', 'nome' => 'Sesto San Giovanni', 'cap' => ['20100']],
         $base + ['id' => 3, 'codice' => '015032', 'nome' => 'Bresso', 'cap' => ['20091']],
+        // CAP concatenati in un solo valore: la sequenza a cavallo (09120)
+        // non deve risultare una corrispondenza (#144, confronto esatto).
+        $base + ['id' => 4, 'codice' => '015999', 'nome' => 'Concatenato', 'cap' => ['2009120100']],
     ];
 }
 
@@ -111,6 +114,13 @@ it('normalizes noisy CAP input before classifying', function (): void {
     Assert::assertTrue($result->isUnique());
     Assert::assertSame('20091', $result->cap);
     Assert::assertSame('015032', $result->istatCode);
+});
+
+it('matches a CAP exactly, never a sequence spanning concatenated CAPs', function (): void {
+    $result = (new GetComuneByCapAction)->classify('09120');
+
+    Assert::assertTrue($result->isNotFound());
+    Assert::assertSame([], $result->candidates);
 });
 
 it('does not call any external service', function (): void {
