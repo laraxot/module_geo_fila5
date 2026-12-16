@@ -15,7 +15,7 @@ uses(LightTestCase::class);
 it('throws exception when api key is not configured', function (): void {
     $action = new OptimizeRouteAction;
 
-    config(['services.google.maps.key' => null]);
+    config(['geo.config.api_keys.google_maps' => null]);
 
     $locations = [
         new LocationData(latitude: 45.4642, longitude: 9.1900, address: 'Milano'),
@@ -35,7 +35,7 @@ it('throws exception when api key is not configured', function (): void {
 it('returns empty array for empty locations', function (): void {
     $action = new OptimizeRouteAction;
 
-    config(['services.google.maps.key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     $origin = new LocationData(latitude: 45.4642, longitude: 9.1900, address: 'Milano');
     $destination = new LocationData(latitude: 41.9028, longitude: 12.4964, address: 'Roma');
@@ -47,7 +47,7 @@ it('returns empty array for empty locations', function (): void {
 it('returns empty array when api returns no routes', function (): void {
     $action = new OptimizeRouteAction;
 
-    config(['services.google.maps.key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     Http::fake([
         '*' => Http::response(['routes' => []], 200),
@@ -66,7 +66,7 @@ it('returns empty array when api returns no routes', function (): void {
 it('returns route data for valid request', function (): void {
     $action = new OptimizeRouteAction;
 
-    config(['services.google.maps.key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     Http::fake([
         '*' => Http::response([
@@ -123,7 +123,7 @@ it('returns route data for valid request', function (): void {
 it('throws exception when api request fails', function (): void {
     $action = new OptimizeRouteAction;
 
-    config(['services.google.maps.key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     Http::fake([
         '*' => Http::response(null, 500),

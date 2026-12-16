@@ -231,6 +231,6 @@ declare(strict_types=1);
         */
     </script>
     <script
-        src="https://maps.googleapis.com/maps/api/js?key={{ config('services.google.maps_key') }}&libraries=places&callback=initAutocomplete"
+        src="https://maps.googleapis.com/maps/api/js?key={{ config('geo.config.api_keys.google_maps') }}&libraries=places&callback=initAutocomplete"
         async defer></script>
 @endpush

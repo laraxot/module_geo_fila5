@@ -12,7 +12,7 @@ use PHPUnit\Framework\Assert;
 
 uses(LightTestCase::class);
 it('throws exception when api key is not configured', function (): void {
-    config(['services.bing.maps_api_key' => null]);
+    config(['geo.config.api_keys.bing_maps' => null]);
 
     $action = new GetAddressFromBingMapsAction;
     try {
@@ -24,7 +24,7 @@ it('throws exception when api key is not configured', function (): void {
 });
 
 it('throws exception for invalid latitude range', function (): void {
-    config(['services.bing.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.bing_maps' => 'test_key']);
 
     Http::fake();
     try {
@@ -43,7 +43,7 @@ it('throws exception for invalid latitude range', function (): void {
 });
 
 it('throws exception for invalid longitude range', function (): void {
-    config(['services.bing.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.bing_maps' => 'test_key']);
 
     Http::fake();
     $action = new GetAddressFromBingMapsAction;
@@ -59,7 +59,7 @@ it('throws exception for invalid longitude range', function (): void {
 });
 
 it('throws exception when api response is not successful', function (): void {
-    config(['services.bing.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.bing_maps' => 'test_key']);
 
     Http::fake([
         '*' => Http::response(['statusCode' => 500], 500),
@@ -75,7 +75,7 @@ it('throws exception when api response is not successful', function (): void {
 });
 
 it('throws exception when api response is not valid json', function (): void {
-    config(['services.bing.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.bing_maps' => 'test_key']);
 
     Http::fake([
         '*' => Http::response('not valid json', 200),
@@ -91,7 +91,7 @@ it('throws exception when api response is not valid json', function (): void {
 });
 
 it('throws exception when no results in response', function (): void {
-    config(['services.bing.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.bing_maps' => 'test_key']);
 
     Http::fake([
         '*' => Http::response([
@@ -111,7 +111,7 @@ it('throws exception when no results in response', function (): void {
 });
 
 it('throws exception when point is missing in response', function (): void {
-    config(['services.bing.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.bing_maps' => 'test_key']);
 
     Http::fake([
         '*' => Http::response([
@@ -133,7 +133,7 @@ it('throws exception when point is missing in response', function (): void {
 });
 
 it('throws exception when coordinates are missing in response', function (): void {
-    config(['services.bing.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.bing_maps' => 'test_key']);
 
     Http::fake([
         '*' => Http::response([
@@ -156,7 +156,7 @@ it('throws exception when coordinates are missing in response', function (): voi
 });
 
 it('throws exception when address is missing in response', function (): void {
-    config(['services.bing.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.bing_maps' => 'test_key']);
 
     Http::fake([
         '*' => Http::response([
@@ -178,7 +178,7 @@ it('throws exception when address is missing in response', function (): void {
 });
 
 it('returns address data for valid coordinates', function (): void {
-    config(['services.bing.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.bing_maps' => 'test_key']);
 
     Http::fake([
         '*' => Http::response([

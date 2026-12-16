@@ -80,3 +80,51 @@ test('ogni chiave geo.config letta sotto app esiste in config/config.php', funct
     expect($reads)->toBeGreaterThan(20)
         ->and($missing)->toBe([]);
 });
+
+/*
+ * Residuo di #180: le chiavi API si leggono da geo.config.api_keys.*, l'unica
+ * copia. services.google.maps_api_key / maps.key / maps_key e
+ * services.bing.maps_api_key non sono definite da nessun file di
+ * configurazione base: tornavano null come le vecchie chiavi corte.
+ */
+test('nessuna chiave API Geo si legge da services.google o services.bing', function (): void {
+    $module = dirname(__DIR__, 2);
+    $offenders = [];
+
+    foreach (['app', 'resources/views'] as $dir) {
+        $files = new RecursiveIteratorIterator(new RecursiveDirectoryIterator($module.'/'.$dir, FilesystemIterator::SKIP_DOTS));
+        foreach ($files as $file) {
+            if (! $file instanceof SplFileInfo || ! in_array($file->getExtension(), ['php'], true)) {
+                continue;
+            }
+            $contents = file_get_contents($file->getPathname());
+            if (preg_match_all("/config\(\s*['\"]services\.(google|bing)\.maps/", $contents, $m, PREG_OFFSET_CAPTURE) > 0) {
+                foreach ($m[0] as [$hit, $pos]) {
+                    $offenders[] = $dir.'/'.substr($file->getPathname(), strlen($module.'/'.$dir) + 1)
+                        .':'.(substr_count(substr($contents, 0, $pos), "\n") + 1);
+                }
+            }
+        }
+    }
+
+    expect($offenders)->toBe([]);
+});
+
+/*
+ * http_client.retry.when deve nominare eccezioni che esistono e che il client
+ * HTTP di Laravel lancia davvero: i nomi corti cercati sotto
+ * \GuzzleHttp\Exception\ non corrispondevano a nulla e i retry, ora che la
+ * chiave si legge, restavano spenti.
+ */
+test('retry.when nomina classi di eccezione esistenti', function (): void {
+    $module = dirname(__DIR__, 2);
+    $config = require $module.'/config/config.php';
+    $when = is_array($config) ? ($config['http_client']['retry']['when'] ?? null) : null;
+
+    expect($when)->toBeArray()->not->toBeEmpty();
+    foreach ($when as $type) {
+        expect($type)->toBeString()
+            ->and(class_exists(ltrim($type, '\\')))->toBeTrue()
+            ->and(is_a(ltrim($type, '\\'), Throwable::class, true))->toBeTrue();
+    }
+});

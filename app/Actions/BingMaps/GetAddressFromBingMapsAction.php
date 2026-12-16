@@ -59,7 +59,7 @@ class GetAddressFromBingMapsAction
      */
     private function validateInput(string $address): void
     {
-        $apiKey = config('services.bing.maps_api_key');
+        $apiKey = config('geo.config.api_keys.bing_maps');
         if (empty($apiKey)) {
             throw new \RuntimeException('Bing Maps API key not configured');
         }
@@ -81,7 +81,7 @@ class GetAddressFromBingMapsAction
         $response = $this->client->get(self::API_URL, [
             'query' => [
                 'query' => $address,
-                'key' => config('services.bing.maps_api_key'),
+                'key' => config('geo.config.api_keys.bing_maps'),
                 'maxResults' => 1,
             ],
         ]);

@@ -40,8 +40,8 @@ it('executes without throwing error for basic call', function (): void {
     ]));
     config([
         'geo.config.driver' => null,
-        'services.google.maps_api_key' => 'test-key',
-        'services.bing.maps_api_key' => 'test-key',
+        'geo.config.api_keys.google_maps' => 'test-key',
+        'geo.config.api_keys.bing_maps' => 'test-key',
         'services.here.key' => 'test-key',
         'services.mapbox.access_token' => 'test-key',
         'services.opencage.key' => 'test-key',

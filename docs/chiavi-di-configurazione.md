@@ -26,11 +26,11 @@ Si leggono con il prefisso `geo.config.`:
 
 | Chiave | A cosa serve |
 |---|---|
-| `api_keys.google_maps` | Chiave API Google (`GOOGLE_MAPS_API_KEY`). È l'unica copia della credenziale. |
+| `api_keys.google_maps`, `api_keys.bing_maps` | Chiavi API Google (`GOOGLE_MAPS_API_KEY`) e Bing (`BING_MAPS_API_KEY`). Sono l'unica copia delle credenziali: nessuna lettura da `services.google.maps*` o `services.bing.maps_api_key`, che la configurazione base non definisce. |
 | `google_maps.language`, `google_maps.region` | Lingua e regione delle richieste di `GetGeocodingDataAction`. Default espliciti `it` e `IT`. |
 | `driver` | Provider di geocodifica preferito (`GEO_DRIVER`, default `google_maps`). |
 | `comuni_json_path` | Override del catalogo comuni. Lo risolve solo `GetItalianMunicipalitiesPathAction`. |
-| `rate_limits`, `cache`, `http_client` | Quota, cache e timeout delle chiamate ai provider. |
+| `rate_limits`, `cache`, `http_client` | Quota, cache, timeout e retry delle chiamate ai provider. `http_client.retry.when` elenca i nomi completi delle eccezioni del client HTTP di Laravel (`Illuminate\Http\Client\ConnectionException`, `...\RequestException`). |
 | `map.default_view` | Vista di partenza della mappa quando non c'è un punto salvato. |
 | `osm_proxy` | Proxy di tile e Nominatim. |
 

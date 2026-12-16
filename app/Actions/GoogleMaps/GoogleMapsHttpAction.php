@@ -166,7 +166,7 @@ class GoogleMapsHttpAction
 
         return Http::timeout($timeout)->retry($retryTimes, $retrySleep, function (\Throwable $exception) use ($whenTypes): bool {
             foreach ($whenTypes as $type) {
-                if (is_a($exception, "\\GuzzleHttp\\Exception\\{$type}")) {
+                if (is_a($exception, ltrim($type, '\\'))) {
                     return true;
                 }
             }

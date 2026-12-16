@@ -56,7 +56,7 @@ class GetAddressFromBingMapsAction
     private function getApiKey(): string
     {
         /** @var string|null $apiKey */
-        $apiKey = config('services.bing.maps_api_key');
+        $apiKey = config('geo.config.api_keys.bing_maps');
 
         if (empty($apiKey)) {
             throw InvalidLocationException::invalidData('API key di Bing Maps non configurata');

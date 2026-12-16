@@ -23,7 +23,7 @@ it('throws exception when api key is not configured', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new CalculateTravelTimeAction($client);
 
-    config(['services.google.maps_api_key' => null]);
+    config(['geo.config.api_keys.google_maps' => null]);
 
     $origin = new LocationData(latitude: 45.4642, longitude: 9.1900, address: 'Milano');
     $destination = new LocationData(latitude: 41.9028, longitude: 12.4964, address: 'Roma');
@@ -42,7 +42,7 @@ it('throws exception when origin and destination are the same', function (): voi
     $client = new Client(['handler' => $handlerStack]);
     $action = new CalculateTravelTimeAction($client);
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     $location = new LocationData(latitude: 45.4642, longitude: 9.1900, address: 'Milano');
 
@@ -60,7 +60,7 @@ it('returns error travel time data for failed api request', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new CalculateTravelTimeAction($client);
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     $mockHandler->append(new Response(500, [], 'Server Error'));
 
@@ -78,7 +78,7 @@ it('returns error for invalid response status', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new CalculateTravelTimeAction($client);
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     $mockHandler->append(new Response(200, [], json_encode([
         'status' => 'INVALID_REQUEST',
@@ -98,7 +98,7 @@ it('returns error when no route found', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new CalculateTravelTimeAction($client);
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     $mockHandler->append(new Response(200, [], json_encode([
         'status' => 'OK',
@@ -123,7 +123,7 @@ it('returns travel time data for valid route', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new CalculateTravelTimeAction($client);
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     $mockHandler->append(new Response(200, [], json_encode([
         'status' => 'OK',
@@ -156,7 +156,7 @@ it('uses duration as fallback for duration in traffic', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new CalculateTravelTimeAction($client);
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     $mockHandler->append(new Response(200, [], json_encode([
         'status' => 'OK',

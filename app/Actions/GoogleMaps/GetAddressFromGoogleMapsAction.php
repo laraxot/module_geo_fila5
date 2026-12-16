@@ -45,7 +45,7 @@ final class GetAddressFromGoogleMapsAction
 
     private function getApiKey(): string
     {
-        $apiKey = config('services.google.maps_api_key');
+        $apiKey = config('geo.config.api_keys.google_maps');
 
         if (empty($apiKey) || ! is_string($apiKey)) {
             throw GoogleMapsApiException::missingApiKey();

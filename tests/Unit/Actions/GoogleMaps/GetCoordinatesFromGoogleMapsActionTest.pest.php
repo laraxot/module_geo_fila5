@@ -24,7 +24,7 @@ it('throws exception when api key is not configured', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new GetCoordinatesFromGoogleMapsAction($client);
 
-    config(['services.google.maps_api_key' => null]);
+    config(['geo.config.api_keys.google_maps' => null]);
 
     try {
         $action->execute('Milano, Italia');
@@ -40,7 +40,7 @@ it('throws exception for empty address', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new GetCoordinatesFromGoogleMapsAction($client);
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     try {
         $action->execute('');
@@ -56,7 +56,7 @@ it('throws exception for too long address', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new GetCoordinatesFromGoogleMapsAction($client);
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     $longAddress = str_repeat('a', 1001);
 
@@ -74,7 +74,7 @@ it('throws exception for guzzle exception', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new GetCoordinatesFromGoogleMapsAction($client);
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     $mockHandler->append(new RequestException('Error', new Request('GET', 'http://test')));
 
@@ -92,7 +92,7 @@ it('throws exception when no coordinates found', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new GetCoordinatesFromGoogleMapsAction($client);
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     $mockHandler->append(new Response(200, [], json_encode([
         'status' => 'OK',
@@ -113,7 +113,7 @@ it('throws exception when status is not ok', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new GetCoordinatesFromGoogleMapsAction($client);
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     $mockHandler->append(new Response(200, [], json_encode([
         'status' => 'ZERO_RESULTS',
@@ -133,7 +133,7 @@ it('returns location data for valid address', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new GetCoordinatesFromGoogleMapsAction($client);
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     $mockHandler->append(new Response(200, [], json_encode([
         'status' => 'OK',
@@ -160,7 +160,7 @@ it('handles address with special characters', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new GetCoordinatesFromGoogleMapsAction($client);
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     $mockHandler->append(new Response(200, [], json_encode([
         'status' => 'OK',

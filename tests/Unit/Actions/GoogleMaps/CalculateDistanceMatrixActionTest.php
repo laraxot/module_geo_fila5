@@ -15,7 +15,7 @@ uses(LightTestCase::class);
 it('throws exception when google maps api key is not configured', function (): void {
     $action = new CalculateDistanceMatrixAction;
 
-    config(['services.google.maps_api_key' => null]);
+    config(['geo.config.api_keys.google_maps' => null]);
 
     $origins = collect([
         new LocationData(latitude: 45.4642, longitude: 9.1900, address: 'Milano'),
@@ -37,7 +37,7 @@ it('throws exception when google maps api key is not configured', function (): v
 it('throws exception when api key is empty string', function (): void {
     $action = new CalculateDistanceMatrixAction;
 
-    config(['services.google.maps_api_key' => '']);
+    config(['geo.config.api_keys.google_maps' => '']);
 
     $origins = collect([
         new LocationData(latitude: 45.4642, longitude: 9.1900, address: 'Milano'),
@@ -58,7 +58,7 @@ it('throws exception when api key is empty string', function (): void {
 it('throws exception when api response is not successful', function (): void {
     $action = new CalculateDistanceMatrixAction;
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     Http::fake([
         '*' => Http::response(['status' => 'REQUEST_DENIED'], 403),
@@ -84,7 +84,7 @@ it('throws exception when api response is not successful', function (): void {
 it('throws exception when response status is not OK', function (): void {
     $action = new CalculateDistanceMatrixAction;
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     Http::fake([
         '*' => Http::response(['status' => 'ZERO_RESULTS'], 200),
@@ -110,7 +110,7 @@ it('throws exception when response status is not OK', function (): void {
 it('throws exception when response has no rows', function (): void {
     $action = new CalculateDistanceMatrixAction;
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     Http::fake([
         '*' => Http::response(['status' => 'OK', 'rows' => []], 200),
@@ -136,7 +136,7 @@ it('throws exception when response has no rows', function (): void {
 it('returns distance matrix for valid locations', function (): void {
     $action = new CalculateDistanceMatrixAction;
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     Http::fake([
         '*' => Http::response([
@@ -174,7 +174,7 @@ it('returns distance matrix for valid locations', function (): void {
 it('handles multiple origins and destinations', function (): void {
     $action = new CalculateDistanceMatrixAction;
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     Http::fake([
         '*' => Http::response([
@@ -221,7 +221,7 @@ it('handles multiple origins and destinations', function (): void {
 it('handles zero results status', function (): void {
     $action = new CalculateDistanceMatrixAction;
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     Http::fake([
         '*' => Http::response([

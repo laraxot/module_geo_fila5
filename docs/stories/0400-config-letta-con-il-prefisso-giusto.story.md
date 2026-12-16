@@ -42,7 +42,8 @@ Chiavi lette ma assenti sotto ogni prefisso:
 - `geo.google_maps.api_key` si legge da `geo.config.api_keys.google_maps`, per il controllo e per
   la richiesta di `GetGeocodingDataAction`.
 - `geo.google_maps.language` e `.region`: aggiunte al file con i ripieghi di prima (`it`, `IT`).
-- `geo.markers.types.default`: aggiunta con valore null, stesso comportamento di prima.
+- `geo.markers.types.default`: nessuna chiave aggiunta; `Place::getMapIcon()` restituisce null
+  senza leggere una chiave assente (vedi `../chiavi-di-configurazione.md`).
 
 ### Consequences
 
@@ -53,13 +54,18 @@ Chiavi lette ma assenti sotto ogni prefisso:
 - Un progetto che avesse un proprio `config/geo.php` smetterebbe di essere letto (nel monorepo
   non ce n'e').
 
-Non fatto, da decidere a parte:
+Residui chiusi il 2026-12-16 (stessa issue, dopo la verifica sul codice gia' corretto):
 
-- `http_client.retry.when` elenca `ConnectionException` e `RequestException` e il codice li cerca
-  sotto `\GuzzleHttp\Exception\`; il client di Laravel lancia `Illuminate\Http\Client\*`. I retry
-  su quelle eccezioni restano spenti, come prima.
-- Altre Action di Geo leggono la chiave da `services.google.maps_api_key`, che nessun file di
-  configurazione del repository definisce.
+- `http_client.retry.when` elenca ora i nomi completi
+  `Illuminate\Http\Client\ConnectionException` e `...\RequestException`, le eccezioni che il
+  client HTTP di Laravel lancia davvero; i quattro client HTTP non antepongono piu'
+  `\GuzzleHttp\Exception\` (sotto quel prefisso `ConnectionException` non esiste e i retry,
+  ora che la chiave si legge, restavano spenti).
+- Nessuna Action di Geo legge piu' la chiave da `services.google.maps_api_key`,
+  `services.google.maps.key`, `services.google.maps_key` (vista Blade) o
+  `services.bing.maps_api_key`, che nessun file di configurazione base definisce: unica copia
+  `geo.config.api_keys.google_maps` / `geo.config.api_keys.bing_maps`, anche nei test che
+  impostavano la chiave vecchia.
 
 ### Confirmation
 
@@ -67,5 +73,12 @@ Non fatto, da decidere a parte:
   `geo.config.` ed esiste in `config/config.php`.
 - `tests/Unit/Adapters/GoogleMapsClientTest.php`: una risposta di errore non resta in cache.
 - Il controllo sulle chiavi e' stato eseguito fuori da Pest, con `test()`/`expect()` sostituiti:
-  56 letture, verde; con la configurazione vuota diventa rosso. Gli altri test sono **scritti, non
-  eseguiti**. `php -l`, Pint e PHPStan sui file toccati.
+  56 letture, verde; con la configurazione vuota diventa rosso. `php -l`, Pint e PHPStan sui
+  file toccati.
+- 2026-12-16, Pest mirato Geo eseguito nel worktree dedicato (vendor `cp -al`, `.env.testing`
+  locale): guardia sulle chiavi 4/4, test delle Action con chiave Google/Bing e adapter
+  63 passati, 2 risky preesistenti (catch vuoto senza assertion), 1 todo preesistente.
+  `tests/Unit/Adapters/GeoHttpRetryTest.php` prova che dopo una `ConnectionException` la
+  richiesta viene ritentata e che `geo.config.http_client.retry.when` risolve nell'app avviata.
+  I due file con `TestCase` completo (transazioni su connessione `geo` MySQL) non sono stati
+  eseguiti: nel worktree mancano le credenziali del DB di test.

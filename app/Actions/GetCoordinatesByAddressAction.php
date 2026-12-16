@@ -78,7 +78,7 @@ class GetCoordinatesByAddressAction
     private function getFromGoogle(string $address): ?CoordinatesData
     {
         // Come per Bing: senza chiave Google rifiuta la richiesta, quindi si passa subito al provider successivo.
-        $apiKey = config('services.google.maps_api_key');
+        $apiKey = config('geo.config.api_keys.google_maps');
         if (! is_string($apiKey) || $apiKey === '') {
             return null;
         }
@@ -142,7 +142,7 @@ class GetCoordinatesByAddressAction
 
     private function getFromBing(string $address): ?CoordinatesData
     {
-        $apiKey = config('services.bing.maps_api_key');
+        $apiKey = config('geo.config.api_keys.bing_maps');
         if (! is_string($apiKey) || $apiKey === '') {
             return null;
         }

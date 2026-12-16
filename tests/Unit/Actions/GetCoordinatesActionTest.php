@@ -35,7 +35,7 @@ it('returns coordinates for valid address', function (): void {
         ],
     ];
 
-    Config::set('services.google.maps.key', 'test-api-key');
+    Config::set('geo.config.api_keys.google_maps', 'test-api-key');
     Http::fake([
         'maps.googleapis.com/*' => Http::response($mockResponse, 200),
     ]);
@@ -55,7 +55,7 @@ it('throws exception when api key missing', function (): void {
 
     // Arrange
     $address = 'Via Roma 123, Milano, Italia';
-    Config::set('services.google.maps.key', null);
+    Config::set('geo.config.api_keys.google_maps', null);
 
     // Act & Assert
     try {
@@ -72,7 +72,7 @@ it('throws exception when api request fails', function (): void {
     // Arrange
     $address = 'Via Roma 123, Milano, Italia';
 
-    Config::set('services.google.maps.key', 'test-api-key');
+    Config::set('geo.config.api_keys.google_maps', 'test-api-key');
     Http::fake([
         'maps.googleapis.com/*' => Http::response([], 500),
     ]);
@@ -97,7 +97,7 @@ it('returns null for invalid address', function (): void {
         'results' => [],
     ];
 
-    Config::set('services.google.maps.key', 'test-api-key');
+    Config::set('geo.config.api_keys.google_maps', 'test-api-key');
     Http::fake([
         'maps.googleapis.com/*' => Http::response($mockResponse, 200),
     ]);
@@ -120,7 +120,7 @@ it('returns null for over query limit status', function (): void {
         'results' => [],
     ];
 
-    Config::set('services.google.maps.key', 'test-api-key');
+    Config::set('geo.config.api_keys.google_maps', 'test-api-key');
     Http::fake([
         'maps.googleapis.com/*' => Http::response($mockResponse, 200),
     ]);
@@ -143,7 +143,7 @@ it('returns null for request denied status', function (): void {
         'results' => [],
     ];
 
-    Config::set('services.google.maps.key', 'test-api-key');
+    Config::set('geo.config.api_keys.google_maps', 'test-api-key');
     Http::fake([
         'maps.googleapis.com/*' => Http::response($mockResponse, 200),
     ]);
@@ -166,7 +166,7 @@ it('handles empty results array', function (): void {
         'results' => [],
     ];
 
-    Config::set('services.google.maps.key', 'test-api-key');
+    Config::set('geo.config.api_keys.google_maps', 'test-api-key');
     Http::fake([
         'maps.googleapis.com/*' => Http::response($mockResponse, 200),
     ]);
@@ -208,7 +208,7 @@ it('handles multiple results and returns first', function (): void {
         ],
     ];
 
-    Config::set('services.google.maps.key', 'test-api-key');
+    Config::set('geo.config.api_keys.google_maps', 'test-api-key');
     Http::fake([
         'maps.googleapis.com/*' => Http::response($mockResponse, 200),
     ]);
@@ -244,7 +244,7 @@ it('handles special characters in address', function (): void {
         ],
     ];
 
-    Config::set('services.google.maps.key', 'test-api-key');
+    Config::set('geo.config.api_keys.google_maps', 'test-api-key');
     Http::fake([
         'maps.googleapis.com/*' => Http::response($mockResponse, 200),
     ]);
@@ -279,7 +279,7 @@ it('handles numeric coordinates correctly', function (): void {
         ],
     ];
 
-    Config::set('services.google.maps.key', 'test-api-key');
+    Config::set('geo.config.api_keys.google_maps', 'test-api-key');
     Http::fake([
         'maps.googleapis.com/*' => Http::response($mockResponse, 200),
     ]);
@@ -315,7 +315,7 @@ it('handles very long addresses', function (): void {
         ],
     ];
 
-    Config::set('services.google.maps.key', 'test-api-key');
+    Config::set('geo.config.api_keys.google_maps', 'test-api-key');
     Http::fake([
         'maps.googleapis.com/*' => Http::response($mockResponse, 200),
     ]);
@@ -350,7 +350,7 @@ it('handles coordinates with high precision', function (): void {
         ],
     ];
 
-    Config::set('services.google.maps.key', 'test-api-key');
+    Config::set('geo.config.api_keys.google_maps', 'test-api-key');
     Http::fake([
         'maps.googleapis.com/*' => Http::response($mockResponse, 200),
     ]);
@@ -370,7 +370,7 @@ it('handles network timeout gracefully', function (): void {
     // Arrange
     $address = 'Via Roma 123, Milano, Italia';
 
-    Config::set('services.google.maps.key', 'test-api-key');
+    Config::set('geo.config.api_keys.google_maps', 'test-api-key');
     Http::fake([
         'maps.googleapis.com/*' => Http::response([], 408), // Request Timeout
     ]);
@@ -390,7 +390,7 @@ it('handles invalid json response', function (): void {
     // Arrange
     $address = 'Via Roma 123, Milano, Italia';
 
-    Config::set('services.google.maps.key', 'test-api-key');
+    Config::set('geo.config.api_keys.google_maps', 'test-api-key');
     Http::fake([
         'maps.googleapis.com/*' => Http::response('Invalid JSON', 200),
     ]);

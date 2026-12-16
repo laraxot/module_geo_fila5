@@ -168,9 +168,14 @@ return [
         'retry' => [
             'times' => 3,
             'sleep' => 100,
+            // Nomi completi delle eccezioni che il client HTTP di Laravel lancia
+            // davvero: ConnectionException per i guasti di rete, RequestException
+            // per le risposte in errore. I nomi corti cercati sotto
+            // \\GuzzleHttp\\Exception\\ non corrispondevano a nessuna delle due
+            // (ConnectionException li' non esiste) e i retry non scattavano mai.
             'when' => [
-                'ConnectionException',
-                'RequestException',
+                'Illuminate\\Http\\Client\\ConnectionException',
+                'Illuminate\\Http\\Client\\RequestException',
             ],
         ],
     ],

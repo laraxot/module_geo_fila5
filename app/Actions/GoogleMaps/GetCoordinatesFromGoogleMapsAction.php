@@ -62,7 +62,7 @@ class GetCoordinatesFromGoogleMapsAction
      */
     private function validateInput(string $address): void
     {
-        $apiKey = config('services.google.maps_api_key');
+        $apiKey = config('geo.config.api_keys.google_maps');
         if (! \is_string($apiKey) || $apiKey === '') {
             throw new \RuntimeException('Google Maps API key not configured');
         }
@@ -80,7 +80,7 @@ class GetCoordinatesFromGoogleMapsAction
         $response = $this->client->get(self::API_URL, [
             'query' => [
                 'address' => $address,
-                'key' => config('services.google.maps_api_key'),
+                'key' => config('geo.config.api_keys.google_maps'),
             ],
         ]);
 

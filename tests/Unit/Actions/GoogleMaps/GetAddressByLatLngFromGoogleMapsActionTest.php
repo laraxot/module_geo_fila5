@@ -23,7 +23,7 @@ it('throws exception when api key is not configured', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new GetAddressByLatLngFromGoogleMapsAction($client);
 
-    config(['services.google.maps_api_key' => null]);
+    config(['geo.config.api_keys.google_maps' => null]);
 
     try {
         $action->execute(45.4642, 9.1900);
@@ -39,7 +39,7 @@ it('throws exception for invalid latitude below -90', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new GetAddressByLatLngFromGoogleMapsAction($client);
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     try {
         $action->execute(-91.0, 9.1900);
@@ -56,7 +56,7 @@ it('throws exception for invalid latitude above 90', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new GetAddressByLatLngFromGoogleMapsAction($client);
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     try {
         $action->execute(91.0, 9.1900);
@@ -73,7 +73,7 @@ it('throws exception for invalid longitude below -180', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new GetAddressByLatLngFromGoogleMapsAction($client);
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     try {
         $action->execute(45.0, -181.0);
@@ -90,7 +90,7 @@ it('throws exception for invalid longitude above 180', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new GetAddressByLatLngFromGoogleMapsAction($client);
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     try {
         $action->execute(45.0, 181.0);
@@ -107,7 +107,7 @@ it('throws exception for guzzle exception', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new GetAddressByLatLngFromGoogleMapsAction($client);
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     $mockHandler->append(new RequestException('Error', new Request('GET', 'http://test')));
 
@@ -125,7 +125,7 @@ it('throws exception when no results found', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new GetAddressByLatLngFromGoogleMapsAction($client);
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     $mockHandler->append(new Response(200, [], json_encode([
         'status' => 'OK',
@@ -146,7 +146,7 @@ it('throws exception for invalid response status', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new GetAddressByLatLngFromGoogleMapsAction($client);
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     $mockHandler->append(new Response(200, [], json_encode([
         'status' => 'ZERO_RESULTS',
@@ -167,7 +167,7 @@ it('returns location data for valid coordinates', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new GetAddressByLatLngFromGoogleMapsAction($client);
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     $mockHandler->append(new Response(200, [], json_encode([
         'status' => 'OK',
@@ -195,7 +195,7 @@ it('handles boundary latitude values', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new GetAddressByLatLngFromGoogleMapsAction($client);
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     $mockHandler->append(new Response(200, [], json_encode([
         'status' => 'OK',
@@ -221,7 +221,7 @@ it('handles boundary longitude values', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new GetAddressByLatLngFromGoogleMapsAction($client);
 
-    config(['services.google.maps_api_key' => 'test_key']);
+    config(['geo.config.api_keys.google_maps' => 'test_key']);
 
     $mockHandler->append(new Response(200, [], json_encode([
         'status' => 'OK',

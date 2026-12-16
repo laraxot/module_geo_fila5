@@ -64,7 +64,7 @@ class CalculateTravelTimeAction
      */
     private function validateInput(LocationData $origin, LocationData $destination): void
     {
-        $apiKey = config('services.google.maps_api_key');
+        $apiKey = config('geo.config.api_keys.google_maps');
         if (! \is_string($apiKey) || $apiKey === '') {
             throw new \RuntimeException('Google Maps API key not configured');
         }
@@ -89,7 +89,7 @@ class CalculateTravelTimeAction
                 'mode' => 'driving',
                 'departure_time' => 'now',
                 'traffic_model' => 'best_guess',
-                'key' => config('services.google.maps_api_key'),
+                'key' => config('geo.config.api_keys.google_maps'),
             ],
         ]);
 

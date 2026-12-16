@@ -60,7 +60,7 @@ class GetAddressByLatLngFromGoogleMapsAction
      */
     private function validateInput(float $latitude, float $longitude): void
     {
-        $apiKey = config('services.google.maps_api_key');
+        $apiKey = config('geo.config.api_keys.google_maps');
         if (! \is_string($apiKey) || $apiKey === '') {
             throw new \RuntimeException('Google Maps API key not configured');
         }
@@ -78,7 +78,7 @@ class GetAddressByLatLngFromGoogleMapsAction
         $response = $this->client->get(self::API_URL, [
             'query' => [
                 'latlng' => sprintf('%F,%F', $latitude, $longitude),
-                'key' => config('services.google.maps_api_key'),
+                'key' => config('geo.config.api_keys.google_maps'),
             ],
         ]);
 
