@@ -105,8 +105,11 @@ class Comune extends BaseModel
 
     public function getJsonFile(): string
     {
+<<<<<<< .merge_file_tJydJX
         // Unico resolver del catalogo (#146): override `geo.comuni_json_path`
         // e default ISTAT vivono in GetItalianMunicipalitiesPathAction.
+=======
+>>>>>>> .merge_file_tkJarY
         return app(GetItalianMunicipalitiesPathAction::class)->execute();
     }
 

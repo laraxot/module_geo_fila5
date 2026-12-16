@@ -46,10 +46,16 @@ return [
      * | Comuni JSON
      * |--------------------------------------------------------------------------
      * |
+<<<<<<< .merge_file_FQniRK
      * | Percorso del file del catalogo dei comuni, letto da Comune, Region, Province,
      * | Locality (e ComuneJson via GeoJsonModel) solo attraverso
      * | GetItalianMunicipalitiesPathAction, l'unico resolver (#146). Null = il file
      * | versionato del modulo (resources/json/comuni-istat.json).
+=======
+     * | Percorso del file del catalogo dei comuni, letto da Comune, Region, Province e
+     * | Locality tramite GetItalianMunicipalitiesPathAction. Null = il file versionato
+     * | del modulo (resources/json/comuni-istat.json).
+>>>>>>> .merge_file_m2p1BZ
      * |
      */
     'comuni_json_path' => null,
