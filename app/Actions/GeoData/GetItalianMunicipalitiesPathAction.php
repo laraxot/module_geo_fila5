@@ -7,7 +7,11 @@ namespace Modules\Geo\Actions\GeoData;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
+<<<<<<< .merge_file_65oB1d
 <<<<<<< .merge_file_gBXezO
+=======
+<<<<<<< .merge_file_Dk96y5
+>>>>>>> .merge_file_tGX09d
  * Unico resolver del catalogo dei comuni italiani (module_quaeris_fila5#146).
  *
  * Lo usano `Comune`, `Region`, `Province`, `Locality`, `ComuneJson` (via
@@ -27,7 +31,11 @@ use Spatie\QueueableAction\QueueableAction;
  * lista). Il file puo' essere cambiato con `geo.comuni_json_path` (i test). Se il file non c'e' non si ricade sul
  * piccolo `comuni.json` (4 righe, `regione` come testo): con quello un catalogo mancante sembrava presente e
  * proponeva 3 regioni. Il chiamante vede un catalogo vuoto.
+<<<<<<< .merge_file_65oB1d
 >>>>>>> .merge_file_8wn4Jm
+=======
+>>>>>>> .merge_file_OftpnH
+>>>>>>> .merge_file_tGX09d
  */
 class GetItalianMunicipalitiesPathAction
 {
