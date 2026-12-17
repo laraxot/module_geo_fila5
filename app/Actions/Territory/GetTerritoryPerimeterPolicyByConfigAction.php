@@ -51,6 +51,10 @@ final class GetTerritoryPerimeterPolicyByConfigAction
         'comune', 'comuni', 'provincia', 'province', 'provincie',
         'regione', 'regioni', 'municipio', 'municipi', 'citta',
         'state', 'county', 'place', 'city', 'town',
+        // Stessi livelli nel vocabolario Geo (lang boundary:
+        // region=Regione, municipality=Comune, D97 #142).
+        'region', 'regions', 'municipality', 'municipalities',
+        'municipalita',
     ];
 
     /**

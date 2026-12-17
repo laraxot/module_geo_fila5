@@ -56,7 +56,14 @@ class ComuneJson extends GeoJsonModel
         return ComuneIstatCode::canonicalDigits($code);
     }
 
-    /** Nome comune canonico per ricerca/confronto: NFKC, invisibili via, spazi compattati, minuscolo. */
+    /**
+     * Nome comune canonico per ricerca/confronto: NFKC, invisibili via,
+     * accenti ripiegati, apostrofo tipografico e trattino equivalenti,
+     * spazi compattati, minuscolo (D109, #146: «forli» non trovava
+     * Forli' con accento e «sant'angelo» con apostrofo tipografico
+     * non trovava Sant'Angelo, mentre la stessa forma equivalente di
+     * codice era gia' canonica ovunque).
+     */
     private static function canonicalName(string $name): string
     {
         if (! mb_check_encoding($name, 'UTF-8')) {
@@ -65,8 +72,13 @@ class ComuneJson extends GeoJsonModel
         if (class_exists(\Normalizer::class)) {
             $normalized = \Normalizer::normalize($name, \Normalizer::FORM_KC);
             $name = is_string($normalized) ? $normalized : $name;
+            $decomposed = \Normalizer::normalize($name, \Normalizer::FORM_D);
+            $name = is_string($decomposed) ? $decomposed : $name;
+            $name = preg_replace('/\p{Mn}+/u', '', $name);
         }
         $name = preg_replace('/\p{Cf}+/u', '', $name);
+        $name = strtr($name, ["\u{2019}" => "'", "\u{2018}" => "'", '`' => "'", "\u{00B4}" => "'"]);
+        $name = preg_replace('/[-\x{2010}-\x{2015}]+/u', ' ', $name);
         $name = preg_replace('/[\p{Z}\s]+/u', ' ', $name);
 
         return mb_strtolower(trim($name));
@@ -194,6 +206,13 @@ class ComuneJson extends GeoJsonModel
     public static function searchByName(string $name, int $limit = 0): Collection
     {
         $name = self::canonicalName((string) $name);
+        // D109 (#146): nome canonico vuoto (zero-width, NBSP, soli
+        // invisibili) e' nessuna ricerca, non tutti i comuni:
+        // str_contains con '' matchava ogni riga e la validazione
+        // comune_nome passava per un valore invisibile (fail-open).
+        if ($name === '') {
+            return new Collection;
+        }
         $cacheKey = self::cacheKey('search_'.md5($name).'_'.$limit);
 
         /** @var Collection<int, array{
