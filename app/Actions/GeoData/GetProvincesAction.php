@@ -23,7 +23,7 @@ class GetProvincesAction
      */
     public function execute(string $regionCode): Collection
     {
-        $cacheKey = \sprintf(GeoDataConfig::CACHE_KEY_PROVINCES, $regionCode);
+        $cacheKey = GeoDataConfig::key(GeoDataConfig::CACHE_KEY_PROVINCES, $regionCode);
 
         /** @var Collection<int, array{name: string, code: string}> $result */
         $result = Cache::remember($cacheKey, GeoDataConfig::CACHE_TTL, function () use ($regionCode): Collection {

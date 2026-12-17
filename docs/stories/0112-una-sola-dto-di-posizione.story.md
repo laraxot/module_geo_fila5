@@ -6,7 +6,7 @@ module: Geo
 epic: gara-viveracqua-territorio
 issues: [146]
 related:
-  - ./110-livelli-territoriali-i-model-che-mancavano.story.md
+  - ./0110-livelli-territoriali-i-model-che-mancavano.story.md
 qmd: "Geo LocationDTO LocationData duplicazione tre copie DataTransferObjects Datas rimozione DRY REQ-12 issue 146"
 ---
 

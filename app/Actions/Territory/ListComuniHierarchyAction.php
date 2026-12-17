@@ -7,6 +7,8 @@ namespace Modules\Geo\Actions\Territory;
 use Modules\Geo\Models\Comune;
 use Spatie\QueueableAction\QueueableAction;
 
+use function Safe\preg_match;
+
 /**
  * Per ogni comune del catalogo, la sua provincia e la sua regione (`{codice, nome}`), indicizzati per
  * `Comune.codice` (stringa di sei cifre). Serve a risalire dal comune ai livelli superiori senza una seconda
@@ -25,15 +27,28 @@ final class ListComuniHierarchyAction
     public function execute(): array
     {
         $hierarchy = [];
+        $duplicated = [];
         foreach (Comune::query()->get() as $comune) {
             $codice = $comune->codice;
             $provincia = self::unit($comune->provincia);
             $regione = self::unit($comune->regione);
-            if (! is_string($codice) || $provincia === null || $regione === null) {
+            $nome = $comune->nome;
+            if (! is_string($codice) || preg_match('/\A\d{6}\z/', $codice) !== 1
+                || ! is_string($nome) || trim($nome) === ''
+                || $provincia === null || $regione === null) {
+                continue;
+            }
+            // Codice duplicato: l'ultima riga non vince in silenzio (#138).
+            // Come nella copertura, quel comune resta non assegnato finche'
+            // il catalogo non e' ripulito.
+            if (isset($hierarchy[$codice]) || isset($duplicated[$codice])) {
+                unset($hierarchy[$codice]);
+                $duplicated[$codice] = true;
+
                 continue;
             }
 
-            $hierarchy[$codice] = ['nome' => (string) $comune->nome, 'provincia' => $provincia, 'regione' => $regione];
+            $hierarchy[$codice] = ['nome' => trim($nome), 'provincia' => $provincia, 'regione' => $regione];
         }
 
         return $hierarchy;
@@ -50,10 +65,11 @@ final class ListComuniHierarchyAction
 
         $codice = $value['codice'] ?? null;
         $nome = $value['nome'] ?? null;
-        if (! is_scalar($codice) || ! is_scalar($nome) || (string) $codice === '') {
+        if ((! is_string($codice) && ! is_int($codice)) || ! is_string($nome)
+            || trim((string) $codice) === '' || trim($nome) === '') {
             return null;
         }
 
-        return ['codice' => (string) $codice, 'nome' => (string) $nome];
+        return ['codice' => trim((string) $codice), 'nome' => trim($nome)];
     }
 }

@@ -1,5 +1,7 @@
 {
-    "source": null,
-    "reference_date": null,
-    "note": "Fonte e data del file comuni-istat.json non sono dichiarate nel repository (laraxot/module_quaeris_fila5#145). Chi l'ha scaricato le scriva qui: source (testo) e reference_date (Y-m-d). Finche' restano null gli export citano solo l'impronta SHA-256 del file."
+    "source": "matteocontrini/comuni-json (GitHub, file comuni.json del ramo master), database non ufficiale basato su dati ISTAT e CAP ANCI",
+    "reference_date": "2020-01-01",
+    "sha256": "6aff6299d2a07b8fb0c8e249688b7b15cbf820e5a2d9234ddd13f38b255fc717",
+    "verified_at": "2026-12-17",
+    "note": "Verificato il 2026-12-17 (laraxot/module_quaeris_fila5#145): comuni-istat.json e' identico byte per byte a https://raw.githubusercontent.com/matteocontrini/comuni-json/master/comuni.json, il cui README dice «La lista dei comuni e' aggiornata al 01/01/2020». La popolazione e' quella del censimento 2011. Le variazioni dei comuni dopo il 01/01/2020 (fusioni, nuovi codici ISTAT) NON ci sono. Se si sostituisce comuni-istat.json, aggiornare qui fonte, data e sha256: un test confronta sha256 con il file."
 }

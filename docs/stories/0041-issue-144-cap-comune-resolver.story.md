@@ -158,3 +158,42 @@ indirizzo senza CAP non risolto per scelta (niente servizi esterni su PII);
 preesistenti senza attributo-indirizzo e senza codice restano alla
 risoluzione manuale. Completamento stimato 97%: issue da non chiudere
 finche' la migrazione non e' applicata e verificata in deploy.
+
+## Terzo giro (2026-12-16, swarm-162c): campo CAP severo
+
+Misurato su `laraxot/dev` (bb31850cb1): `normalizeCap()` prendeva ancora le
+prime cinque cifre di qualunque sequenza. `200911` diventava `20091` e
+`Via Roma 12, 35031` diventava `12350`: comune assegnato con fonte dichiarata
+a un dato che non era un CAP. Chiuso nel codice:
+
+- Una sola regola `capTokens()` per campo CAP e indirizzo: gruppi distinti
+  di esattamente cinque cifre isolate. Un token = CAP; zero token =
+  `not_found`; piu' token distinti = `ambiguous` senza codice (anche se uno
+  solo e' noto: mai il primo a caso), candidati uniti per la risoluzione
+  manuale. `execute()`/`uniqueIstatCode()` sullo stesso input malformato
+  non assegnano niente.
+- Restano validi `20091`, ` IT-20091 `, `20091 Bresso`, `CAP 20091 (MI)`,
+  `Via Roma 12, 20091`. Diventano `not_found`: `200911`, `020091`,
+  `1220091`. Conseguenza vera: su dati reali la copertura ISTAT dichiarata
+  puo' scendere, perche' spariscono codici che non dovevano esserci.
+
+Percentuale onesta: regola CAP chiusa nel codice; residuo invariato e non
+chiudibile da qui: migrazione provenienza/esito da applicare in deploy e sul
+DB condiviso, poi verifica. 97% finche' deploy/DB non sono verificati:
+issue non chiudibile da questo worktree.
+
+## Quarto giro (2026-12-17, swarm-144d): conflitti e canali allineati
+
+QA avversaria con prove negative prima del fix (7 test Geo rossi, 3/4
+classificazione rossi). Chiusi: conflitto CAP/nome, CAP/indirizzo con
+altro CAP e localita' di altro comune (`ambiguous` senza codice, mai
+scelta silenziosa); via intitolata a un candidato non disambigua piu'
+(conta il segmento localita' dopo il CAP o dopo l'ultima virgola);
+fallback `not_found` verso indirizzo/nome dichiarati con `ambiguous`
+che resta ambiguo; import Filament a classificazione unica in
+`afterFill()` come gli altri canali; `Comune::findByCap` esatto senza
+LIKE/wildcard; catalogo duplicato deduplicato e codice non numerico
+mai `unique` senza codice; nome dichiarato con sigla provincia
+riconosciuto. Dettaglio: story Quaeris 0691. Residuo invariato:
+migrazione in deploy/DB condiviso e verifica, ricognizione dati di
+produzione (#138/#143). 97% confermata, issue non chiudibile da qui.

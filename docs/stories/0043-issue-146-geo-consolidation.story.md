@@ -1,7 +1,7 @@
 ---
 title: "Issue #146 — Consolidamento gerarchie Geo e LocationDTO unico"
 issue: https://github.com/laraxot/module_quaeris_fila5/issues/146
-status: decision-needed
+status: in-progress (dto+resolver+guardia fatti, rimozione tabelle decision-needed #70)
 date: 2026-12-11
 owner: Geo
 ---
@@ -59,3 +59,13 @@ Passi per l'integrazione centrale:
 3. Unificare il punto catalogo: un solo resolver del path comuni usato da `Comune` e dalle
    altre tre classi Sushi.
 4. Eseguire il test nuovo e la suite Geo con via libera; `php -l` e PHPStan sui file toccati.
+
+
+## Secondo giro 2026-12-16 (swarm-186b)
+
+Contratto `LocationData` fail-closed (range/finitezza, `fromArray` senza
+perdita silenziosa di campi legacy `city`/`country`) e orchestratori seeder
+che non popolano piu' il ramo morto State/County. Dettaglio, verifiche e
+residui nel decision doc `docs/issue-146-geo-consolidation-decision.md`.
+Completamento onesto circa 85%; chiusura 100% solo dopo rimozione
+modelli/tabelle legacy decisa con #70 e censimento fuori repo.

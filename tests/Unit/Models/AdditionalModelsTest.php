@@ -4,26 +4,16 @@ declare(strict_types=1);
 
 namespace Modules\Geo\Tests\Unit\Models;
 
-use Modules\Geo\Models\County;
 use Modules\Geo\Models\Locality;
 use Modules\Geo\Models\Place;
 use Modules\Geo\Models\PlaceType;
-use Modules\Geo\Models\State;
 use Modules\Geo\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
 uses(TestCase::class);
-test('State model can be instantiated', function () {
-    $state = new State;
-
-    Assert::assertFalse($state->exists);
-});
-
-test('County model can be instantiated', function () {
-    $county = new County;
-
-    Assert::assertFalse($county->exists);
-});
+// D46 (#146 opzione B): State/County rimossi come codice (nessun lettore
+// applicativo, censimento altri progetti laraxot vuoto); restano solo le
+// tabelle e le loro migrazioni storiche.
 
 test('Locality model can be instantiated', function () {
     $locality = new Locality;

@@ -71,6 +71,25 @@ return [
      */
     'comuni_json_path' => null,
     /*
+     * |----------------------------------------------------------------------
+     * | Perimetri territoriali (#142/#146, decisione D5 2026-12-17)
+     * |----------------------------------------------------------------------
+     * | Modello di default configurabile e reversibile: gerarchia canonica
+     * | catalogo comuni + livelli versionati (territorial_levels), tipi di
+     * | default ato/distretto/bacino/perimetro_rendicontazione, tipi custom
+     * | solo se dichiarati qui, fonte obbligatoria da soggetto competente.
+     * | Nessun perimetro ATO ufficiale e' incluso: le tabelle partono vuote
+     * | e i dati reali li carica chi li possiede con fonte dichiarata
+     * | (GetTerritoryPerimeterPolicyByConfigAction, ImportTerritorialLevelsAction).
+     * | Chiave completa: geo.config.territory_perimeters.
+     */
+    'territory_perimeters' => [
+        'default_types' => ['ato', 'distretto', 'bacino', 'perimetro_rendicontazione'],
+        'custom_types' => [],
+        'source_required' => true,
+        'source_kinds' => ['ente_governo_ambito', 'gestore', 'arera', 'atto_regionale'],
+    ],
+    /*
      * |--------------------------------------------------------------------------
      * | Rate Limiting
      * |--------------------------------------------------------------------------

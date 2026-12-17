@@ -20,7 +20,7 @@ class PlaceFactory extends Factory
     public function definition(): array
     {
         return [
-            'name' => $this->faker->city(),
+            'name' => $this->faker->randomElement(['Localita Test Uno', 'Localita Test Due', 'Localita Test Tre']),
             'slug' => $this->faker->slug(),
             'latitude' => $this->faker->latitude(35.0, 47.0),
             'longitude' => $this->faker->longitude(6.0, 19.0),
@@ -32,14 +32,14 @@ class PlaceFactory extends Factory
     public function hospital(): static
     {
         return $this->state([
-            'name' => 'Ospedale '.$this->faker->lastName(),
+            'name' => 'Ospedale Test',
         ]);
     }
 
     public function clinic(): static
     {
         return $this->state([
-            'name' => 'Clinica '.$this->faker->lastName(),
+            'name' => 'Clinica Test',
         ]);
     }
 }

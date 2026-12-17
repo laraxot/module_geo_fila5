@@ -46,8 +46,11 @@ class TerritorialLevel extends BaseModel
     /** L'intervallo in cui la riga vale (estremi compresi). */
     public function validity(): ValidityPeriod
     {
-        $from = $this->valid_from;
-        $to = $this->valid_to;
+        // Normalizzata come resolver e validatore (quinto giro #145):
+        // una riga manuale con spazi attorno alle date e' la stessa
+        // validita', non un errore di formato.
+        $from = trim($this->valid_from);
+        $to = $this->valid_to === null ? null : trim($this->valid_to);
 
         return new ValidityPeriod($from, $to === '' ? null : $to);
     }

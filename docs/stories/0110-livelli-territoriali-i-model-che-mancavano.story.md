@@ -6,8 +6,8 @@ module: Geo
 epic: gara-viveracqua-territorio
 issues: [142, 145]
 related:
-  - ./053-perimetri-validi-alla-data-e-versione-del-catalogo.story.md
-  - ../../../../Quaeris/docs/bmad/stories/111-territorio-la-configurazione-mai-scritta.story.md
+  - ./0053-perimetri-validi-alla-data-e-versione-del-catalogo.story.md
+  - ../../../Quaeris/docs/stories/0111-territorio-la-configurazione-mai-scritta.story.md
 qmd: "Geo territorial_levels territorial_level_members model migrazione mancante ResolvePerimeterAtDateAction classe inesistente ATO perimetro valid_from valid_to REQ-11 REQ-12 issue 142 145"
 ---
 
@@ -18,7 +18,7 @@ Issue: [laraxot/module_quaeris_fila5#142](https://github.com/laraxot/module_quae
 [#145](https://github.com/laraxot/module_quaeris_fila5/issues/145)
 («I perimetri territoriali non hanno validita' nel tempo», REQ-12).
 Fase BMAD: implementazione (Dev). Porta a termine la story
-[053](./053-perimetri-validi-alla-data-e-versione-del-catalogo.story.md), che decise la struttura
+[053](./0053-perimetri-validi-alla-data-e-versione-del-catalogo.story.md), che decise la struttura
 ma consegno' solo la meta' che non tocca il database.
 
 ## Context and Problem Statement

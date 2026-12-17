@@ -25,7 +25,7 @@ class GetCitiesAction
     public function execute(string $provinceCode): Collection
     {
         return Cache::remember(
-            \sprintf(GeoDataConfig::CACHE_KEY_CITIES, $provinceCode),
+            GeoDataConfig::key(GeoDataConfig::CACHE_KEY_CITIES, $provinceCode),
             GeoDataConfig::CACHE_TTL,
             fn (): Collection => $this->loadCities($provinceCode),
         );

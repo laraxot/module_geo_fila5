@@ -8,9 +8,9 @@ issues: [142]
 decision-makers:
   - owner (scelta dello schema: ADR 0009)
 related:
-  - ../../adr/0009-livelli-territoriali-piatti-con-appartenenza-e-validita.md
-  - ../../territorio-ato-decisione.md
-  - ../../territorio-livelli-decisione.md
+  - ../adr/0009-livelli-territoriali-piatti-con-appartenenza-e-validita.md
+  - ../territorio-ato-decisione.md
+  - ../territorio-livelli-decisione.md
   - ./0063-perimetri-alla-data-resolver-eseguibile.story.md
 qmd: "Geo livelli territoriali TerritorialLevel TerritorialLevelMember ATO migrazioni import CSV non assegnati REQ-11 issue 142"
 ---
@@ -45,7 +45,7 @@ senza inventare un solo perimetro?
 
 Chosen option: "livelli versionati e appartenenze con validita' propria", because e' lo schema che il resolver su
 `dev` gia' interroga (decisione e confronto in
-[ADR 0009](../../adr/0009-livelli-territoriali-piatti-con-appartenenza-e-validita.md)).
+[ADR 0009](../adr/0009-livelli-territoriali-piatti-con-appartenenza-e-validita.md)).
 
 - Modelli `TerritorialLevel` e `TerritorialLevelMember`; migrazioni
   `2026_12_11_000001_create_territorial_levels_table` e `2026_12_11_000002_create_territorial_level_members_table`

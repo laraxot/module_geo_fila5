@@ -31,7 +31,7 @@ final class LoadGeoHierarchyAction
     public function executeRegions(): Collection
     {
         return Cache::remember(
-            GeoDataConfig::CACHE_KEY_REGIONS,
+            GeoDataConfig::key(GeoDataConfig::CACHE_KEY_REGIONS),
             GeoDataConfig::CACHE_TTL,
             fn (): Collection => $this->loadData()->mapWithKeys(
                 static fn (array $region): array => [
@@ -47,7 +47,7 @@ final class LoadGeoHierarchyAction
     public function executeProvinces(string $regionCode): Collection
     {
         return Cache::remember(
-            sprintf(GeoDataConfig::CACHE_KEY_PROVINCES, $regionCode),
+            GeoDataConfig::key(GeoDataConfig::CACHE_KEY_PROVINCES, $regionCode),
             GeoDataConfig::CACHE_TTL,
             fn (): Collection => $this->loadProvinces($regionCode),
         );
@@ -61,7 +61,7 @@ final class LoadGeoHierarchyAction
     public function executeCities(string $provinceCode): Collection
     {
         return Cache::remember(
-            sprintf(GeoDataConfig::CACHE_KEY_CITIES, $provinceCode),
+            GeoDataConfig::key(GeoDataConfig::CACHE_KEY_CITIES, $provinceCode),
             GeoDataConfig::CACHE_TTL,
             fn (): Collection => $this->loadCities($provinceCode),
         );
@@ -69,7 +69,7 @@ final class LoadGeoHierarchyAction
 
     public function executeCap(string $provinceCode, string $cityCode): ?string
     {
-        $cacheKey = sprintf(GeoDataConfig::CACHE_KEY_CAP, $provinceCode, $cityCode);
+        $cacheKey = GeoDataConfig::key(GeoDataConfig::CACHE_KEY_CAP, $provinceCode, $cityCode);
 
         /** @var string|null $result */
         $result = Cache::remember($cacheKey, GeoDataConfig::CACHE_TTL, function () use ($provinceCode, $cityCode): ?string {
@@ -96,7 +96,7 @@ final class LoadGeoHierarchyAction
 
     public function executeClearCache(): void
     {
-        Cache::forget(GeoDataConfig::CACHE_KEY_REGIONS);
+        Cache::forget(GeoDataConfig::key(GeoDataConfig::CACHE_KEY_REGIONS));
     }
 
     /**

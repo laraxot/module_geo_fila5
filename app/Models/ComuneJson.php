@@ -7,6 +7,9 @@ namespace Modules\Geo\Models;
 use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\Cache;
+use Modules\Geo\Rules\ComuneIstatCode;
+
+use function Safe\preg_replace;
 
 /**
  * Modello unico readonly per i comuni italiani (Facade pattern).
@@ -32,6 +35,42 @@ class ComuneJson extends GeoJsonModel
      * Cache duration in seconds (1 week).
      */
     protected const int CACHE_TTL = 604800;
+
+    /**
+     * Chiave cache derivata legata all'impronta del catalogo (D71,
+     * #146): senza, regioni/province/ricerche restavano quelle del
+     * catalogo precedente fino a una settimana dopo un aggiornamento.
+     */
+    private static function cacheKey(string $suffix): string
+    {
+        return 'geo_'.static::catalogCacheStamp().'_'.$suffix;
+    }
+
+    /**
+     * Codice regione/provincia/CAP in forma canonica (D84, #146):
+     * fullwidth, cifre Nd e bordi NBSP sono lo stesso codice che
+     * ComuneIstatCode valida; cercarlo grezzo restituiva vuoto.
+     */
+    private static function canonicalCode(string $code): string
+    {
+        return ComuneIstatCode::canonicalDigits($code);
+    }
+
+    /** Nome comune canonico per ricerca/confronto: NFKC, invisibili via, spazi compattati, minuscolo. */
+    private static function canonicalName(string $name): string
+    {
+        if (! mb_check_encoding($name, 'UTF-8')) {
+            return '';
+        }
+        if (class_exists(\Normalizer::class)) {
+            $normalized = \Normalizer::normalize($name, \Normalizer::FORM_KC);
+            $name = is_string($normalized) ? $normalized : $name;
+        }
+        $name = preg_replace('/\p{Cf}+/u', '', $name);
+        $name = preg_replace('/[\p{Z}\s]+/u', ' ', $name);
+
+        return mb_strtolower(trim($name));
+    }
 
     /**
      * Get all comuni with their complete data.
@@ -78,7 +117,8 @@ class ComuneJson extends GeoJsonModel
      */
     public static function byRegion(string $regionCode): Collection
     {
-        $cacheKey = "geo_region_{$regionCode}";
+        $regionCode = self::canonicalCode($regionCode);
+        $cacheKey = self::cacheKey("region_{$regionCode}");
 
         /** @var Collection<int, array{
          *     nome: string,
@@ -114,7 +154,8 @@ class ComuneJson extends GeoJsonModel
      */
     public static function byProvince(string $provinceCode): Collection
     {
-        $cacheKey = "geo_province_{$provinceCode}";
+        $provinceCode = self::canonicalCode($provinceCode);
+        $cacheKey = self::cacheKey("province_{$provinceCode}");
 
         /** @var Collection<int, array{
          *     nome: string,
@@ -152,8 +193,8 @@ class ComuneJson extends GeoJsonModel
      */
     public static function searchByName(string $name, int $limit = 0): Collection
     {
-        $name = mb_strtolower((string) $name);
-        $cacheKey = 'geo_search_'.md5($name).'_'.$limit;
+        $name = self::canonicalName((string) $name);
+        $cacheKey = self::cacheKey('search_'.md5($name).'_'.$limit);
 
         /** @var Collection<int, array{
          *     nome: string,
@@ -166,7 +207,7 @@ class ComuneJson extends GeoJsonModel
          * }> $result */
         $result = Cache::remember($cacheKey, self::CACHE_TTL, static function () use ($name, $limit) {
             $results = static::all()
-                ->filter(static fn (array $item): bool => str_contains(mb_strtolower(self::getComuneName($item)), $name))
+                ->filter(static fn (array $item): bool => str_contains(self::canonicalName(self::getComuneName($item)), $name))
                 ->sortBy('nome');
 
             return $limit > 0 ? $results->take($limit)->values() : $results->values();
@@ -190,6 +231,7 @@ class ComuneJson extends GeoJsonModel
      */
     public static function byCap(string $cap): Collection
     {
+        $cap = self::canonicalCode($cap);
         /** @var Collection<int, array{
          *     nome: string,
          *     codice: string,
@@ -240,7 +282,7 @@ class ComuneJson extends GeoJsonModel
     public static function allRegions(): Collection
     {
         /** @var Collection<string, string> $result */
-        $result = Cache::remember('geo_all_regions', self::CACHE_TTL, fn () => static::all()
+        $result = Cache::remember(self::cacheKey('all_regions'), self::CACHE_TTL, fn () => static::all()
             ->pluck('regione.nome', 'regione.codice')
             ->unique()
             ->sort());
@@ -256,7 +298,7 @@ class ComuneJson extends GeoJsonModel
     public static function allProvinces(): Collection
     {
         /** @var Collection<string, string> $result */
-        $result = Cache::remember('geo_all_provinces', self::CACHE_TTL, fn () => static::all()
+        $result = Cache::remember(self::cacheKey('all_provinces'), self::CACHE_TTL, fn () => static::all()
             ->pluck('provincia.nome', 'provincia.codice')
             ->unique()
             ->sort());
@@ -271,7 +313,8 @@ class ComuneJson extends GeoJsonModel
      */
     public static function getProvincesByRegion(string $regionCode): Collection
     {
-        $cacheKey = "geo_region_{$regionCode}_provinces";
+        $regionCode = self::canonicalCode($regionCode);
+        $cacheKey = self::cacheKey("region_{$regionCode}_provinces");
 
         /** @var Collection<string, string> $result */
         $result = Cache::remember($cacheKey, self::CACHE_TTL, fn () => static::all()
@@ -290,9 +333,10 @@ class ComuneJson extends GeoJsonModel
      */
     public static function getCapsByCity(string $cityName): Collection
     {
+        $canonicalCity = self::canonicalName($cityName);
         /** @var Collection<int, string> $result */
         $result = static::all()
-            ->where('nome', $cityName)
+            ->filter(static fn (array $item): bool => self::canonicalName(self::getComuneName($item)) === $canonicalCity)
             ->pluck('cap')
             ->flatten()
             ->unique()
@@ -313,7 +357,7 @@ class ComuneJson extends GeoJsonModel
         $clearedKeys = [];
 
         // Chiavi base
-        $baseKeys = ['geo_all_regions', 'geo_all_provinces'];
+        $baseKeys = [self::cacheKey('all_regions'), self::cacheKey('all_provinces')];
         foreach ($baseKeys as $key) {
             Cache::forget($key);
             $clearedKeys[] = $key;
@@ -322,7 +366,7 @@ class ComuneJson extends GeoJsonModel
         // Chiavi specifiche per regione
         static::allRegions()->keys()
             ->each(static function (string $code) use (&$clearedKeys): void {
-                $keys = ["geo_region_{$code}", "geo_region_{$code}_provinces"];
+                $keys = [self::cacheKey("region_{$code}"), self::cacheKey("region_{$code}_provinces")];
                 foreach ($keys as $key) {
                     Cache::forget($key);
                     $clearedKeys[] = $key;
@@ -332,7 +376,7 @@ class ComuneJson extends GeoJsonModel
         // Chiavi specifiche per provincia
         static::allProvinces()->keys()
             ->each(static function (string $code) use (&$clearedKeys): void {
-                $key = "geo_province_{$code}";
+                $key = self::cacheKey("province_{$code}");
                 Cache::forget($key);
                 $clearedKeys[] = $key;
             });
@@ -364,7 +408,8 @@ class ComuneJson extends GeoJsonModel
      */
     public static function isValidCap(string $cap): bool
     {
-        $cacheKey = "geo_valid_cap_{$cap}";
+        $cap = self::canonicalCode($cap);
+        $cacheKey = self::cacheKey("valid_cap_{$cap}");
 
         /** @var bool $result */
         $result = Cache::remember($cacheKey, self::CACHE_TTL, static fn (): bool => static::byCap($cap)->isNotEmpty());
@@ -390,7 +435,8 @@ class ComuneJson extends GeoJsonModel
      */
     public static function getGerarchia(string $comuneNome): ?array
     {
-        $cacheKey = 'geo_gerarchia_'.md5($comuneNome);
+        $comuneNome = self::canonicalName($comuneNome);
+        $cacheKey = self::cacheKey('gerarchia_'.md5($comuneNome));
 
         /** @var array{
          *     regione: array{codice: string, nome: string}|null,
@@ -450,7 +496,7 @@ class ComuneJson extends GeoJsonModel
                 $requiredRule,
                 'string',
                 static function (string $_attribute, mixed $value, \Closure $fail): void {
-                    if (\is_string($value) && ! static::allRegions()->has($value)) {
+                    if (\is_string($value) && ! static::allRegions()->has(self::canonicalCode($value))) {
                         $fail('La regione selezionata non è valida.');
                     }
                 },
@@ -459,7 +505,7 @@ class ComuneJson extends GeoJsonModel
                 $requiredRule,
                 'string',
                 static function (string $_attribute, mixed $value, \Closure $fail): void {
-                    if (\is_string($value) && ! static::allProvinces()->has($value)) {
+                    if (\is_string($value) && ! static::allProvinces()->has(self::canonicalCode($value))) {
                         $fail('La provincia selezionata non è valida.');
                     }
                 },

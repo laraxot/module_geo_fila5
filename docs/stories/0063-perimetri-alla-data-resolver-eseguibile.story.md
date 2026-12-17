@@ -7,8 +7,8 @@ epic: gara-viveracqua-territorio
 issues: [145]
 related:
   - ./0062-livelli-territoriali-modelli-migrazioni-e-import-csv.story.md
-  - ./053-perimetri-validi-alla-data-e-versione-del-catalogo.story.md
-  - ../../adr/0009-livelli-territoriali-piatti-con-appartenenza-e-validita.md
+  - ./0053-perimetri-validi-alla-data-e-versione-del-catalogo.story.md
+  - ../adr/0009-livelli-territoriali-piatti-con-appartenenza-e-validita.md
 qmd: "Geo ResolvePerimeterAtDateAction validita temporale perimetri valid_from valid_to catalogo versione REQ-12 issue 145"
 ---
 
@@ -19,7 +19,7 @@ Issue: [laraxot/module_quaeris_fila5#145](https://github.com/laraxot/module_quae
 
 ## Context and Problem Statement
 
-La story [053](./053-perimetri-validi-alla-data-e-versione-del-catalogo.story.md) ha portato su `dev` il resolver
+La story [053](./0053-perimetri-validi-alla-data-e-versione-del-catalogo.story.md) ha portato su `dev` il resolver
 `ResolvePerimeterAtDateAction`, la versione del catalogo (`catalog_version`, `catalog_source` negli export) e i test su
 due cataloghi sintetici. Il 15/12 la verifica ha riaperto la issue: il resolver interroga `TerritorialLevel` e
 `TerritorialLevelMember`, che non erano nel tree, e PHPStan lasciava 24 errori. Che cosa manca per chiudere il criterio

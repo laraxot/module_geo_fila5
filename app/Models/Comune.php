@@ -8,9 +8,13 @@ use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Support\Collection;
 use Modules\Geo\Actions\GeoData\GetItalianMunicipalitiesPathAction;
 use Modules\Geo\Database\Factories\ComuneFactory;
+use Modules\Geo\Rules\ComuneIstatCode;
 use Modules\Tenant\Models\Traits\SushiToJson;
 use Modules\Xot\Contracts\ProfileContract;
 use Webmozart\Assert\Assert;
+
+use function Safe\preg_match;
+use function Safe\preg_split;
 
 /**
  * Modello per i comuni italiani con Sushi.
@@ -254,14 +258,67 @@ class Comune extends BaseModel
     }
 
     /**
-     * @return Collection<int, static>
+     * @return Collection<int, Comune>
      */
     public static function findByCap(string $cap): Collection
     {
-        /** @var Collection<int, static> $comuni */
-        $comuni = static::where('cap', 'like', "%{$cap}%")->get();
+        // Confronto esatto sul singolo CAP (module_quaeris_fila5#144, quarto
+        // giro): il LIKE precedente trovava comuni per frammento ('0091'),
+        // per wildcard ('%') e a cavallo fra CAP concatenati, cioe' la
+        // stessa assegnazione a caso che GetComuneByCapAction vieta.
+        // Quindicesimo giro (#138): CAP fullwidth/NBSP in ingresso,
+        // stessa canonizzazione dell'Action e del catalogo.
+        $cap = ComuneIstatCode::canonicalDigits($cap);
+        if (preg_match('/\A\d{5}\z/', $cap) !== 1) {
+            return collect();
+        }
 
-        return $comuni;
+        /** @var list<Comune> $found */
+        $found = [];
+        foreach (static::all() as $comune) {
+            $matches = (static function (self $comune) use ($cap): bool {
+                $rawCaps = $comune->cap;
+                if (is_string($rawCaps)) {
+                    $rawCaps = [$rawCaps];
+                }
+                if (! is_array($rawCaps)) {
+                    return false;
+                }
+                foreach ($rawCaps as $value) {
+                    if (! is_string($value) && ! is_int($value)) {
+                        continue;
+                    }
+                    // Tredicesimo giro (#138): stessa regola di
+                    // GetComuneByCapAction, piu' CAP in un solo elemento
+                    // separati da spazio o slash (`20998 20999/20997`)
+                    // non si trovavano, e i frammenti di «2 0094» non
+                    // sono due CAP.
+                    /** @var list<string> $tokens */
+                    // Quindicesimo giro (#138): separatori underscore/
+                    // punto/colon/bullet/trattino lungo, stessa regola.
+                    // Quattordicesimo giro (#138): stessa regola di
+                    // GetComuneByCapAction, trattino/NBSP/fullwidth.
+                    $tokens = array_values(array_filter(
+                        preg_split('/[,;|\s\/\-_.:\x{2022}\x{2013}\x{2014}]+/u', trim(ComuneIstatCode::canonicalDigits((string) $value))) ?: [],
+                        static fn (mixed $token): bool => \is_string($token) && $token !== '',
+                    ));
+                    foreach ($tokens as $candidate) {
+                        if (preg_match('/\A\d{1,5}\z/', $candidate) === 1
+                            && (\count($tokens) === 1 || \strlen($candidate) === 5)
+                            && str_pad($candidate, 5, '0', STR_PAD_LEFT) === $cap) {
+                            return true;
+                        }
+                    }
+                }
+
+                return false;
+            })($comune);
+            if ($matches) {
+                $found[] = $comune;
+            }
+        }
+
+        return collect($found);
     }
 
     /**

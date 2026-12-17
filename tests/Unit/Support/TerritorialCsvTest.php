@@ -46,3 +46,44 @@ test('una riga con un numero di campi sbagliato e scartata con la sua riga', fun
     expect($out['rejected'])->toBe([['line' => 2, 'reason' => 'malformed_row']])
         ->and($out['rows'])->toHaveCount(1);
 });
+
+test('un file senza righe dati e scartato, non un caricamento riuscito a vuoto', function (): void {
+    // #142 secondo giro: header-only (o file vuoto) prima tornava rows=[] e
+    // rejected=[], quindi il comando rispondeva SUCCESS "0 da creare": un
+    // perimetro troncato sembrava caricato. Deve essere uno scarto esplicito.
+    foreach (["tipo;codice;nome\n", "tipo;codice;nome\n\n\n", ''] as $content) {
+        $out = TerritorialCsv::parse($content, SINTETICO_COLONNE);
+
+        expect($out['rows'])->toBe([])
+            ->and($out['rejected'])->not->toBe([]);
+    }
+});
+
+test('una colonna duplicata in intestazione e scartata, non sovrascrive in silenzio', function (): void {
+    $out = TerritorialCsv::parse("tipo;codice;nome;nome\nato;A1;Uno;Due\n", SINTETICO_COLONNE);
+
+    expect($out['rows'])->toBe([])
+        ->and($out['rejected'])->toBe([['line' => 1, 'reason' => 'duplicate_column:nome']]);
+});
+
+test('csv: una colonna non dichiarata e uno scarto, non un dato perso in silenzio (quarto giro #142)', function (): void {
+    // Una colonna `fonte` per riga veniva ignorata: chi caricava credeva
+    // di aver dichiarato la fonte riga per riga e invece valeva solo
+    // quella del file. L'intestazione e' un'allowlist come il payload.
+    $out = TerritorialCsv::parse(
+        "tipo;codice;nome;fonte\nato;A1;Uno;Ente, atto 1/2020\n",
+        SINTETICO_COLONNE
+    );
+
+    expect($out['rows'])->toBe([])
+        ->and($out['rejected'])->toBe([['line' => 1, 'reason' => 'unknown_column:fonte']]);
+});
+
+test('quinto giro #142: un CSV perimetri non UTF-8 e uno scarto nominato, non un errore di database', function (): void {
+    // Excel in italiano salva in Windows-1252: la a accentata e il byte
+    // 0xE0. Senza controllo il nome arrivava grezzo alla scrittura.
+    $out = TerritorialCsv::parse("tipo;codice;nome\nato;A1;Ambito Citt\xE0\n", SINTETICO_COLONNE);
+
+    expect($out['rows'])->toBe([])
+        ->and($out['rejected'])->toBe([['line' => 1, 'reason' => 'invalid_encoding']]);
+});

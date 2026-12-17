@@ -72,3 +72,93 @@ Perimetri ATO reali (codice ISTAT -> ATO) e atto che li fonda: li procura chi ti
 con Viveracqua (discussione #70). Si caricano con
 `geo:territory:import levels|members <file> --apply --source="ente, atto, data"`, prima in
 prova senza `--apply`. Completamento #142: **75% (3/4 criteri)** — il quarto non e' codice.
+
+## Secondo giro (2026-12-16): perimetri aggirabili chiusi in codice
+
+QA avversaria sul caricamento, tre varchi riprodotti con test prima della correzione:
+
+1. **La guardia sulla fonte stava solo nel comando.** `ImportTerritorialLevelsAction`
+   e' pubblica e queueable: con `apply=true` e `source=null` scriveva livelli e
+   appartenenze senza fonte, aggirando `--source` obbligatoria. Ora l'Action stessa
+   rifiuta (`InvalidArgumentException`, fail-closed); la prova senza `--apply` resta
+   libera senza fonte. Conseguenza dichiarata: anche una correzione ridichiara la
+   fonte (prima una correzione senza fonte la conservava in silenzio); i due test che
+   usavano quella strada sono stati aggiornati, la riga storica senza fonte si simula
+   scrivendola diretta.
+2. **File vuoto o solo intestazione = successo a vuoto.** `TerritorialCsv::parse`
+   tornava `rows=[]`, `rejected=[]` e il comando rispondeva SUCCESS «0 da creare»:
+   un perimetro troncato sembrava caricato. Ora scarto esplicito `empty_file`.
+3. **Colonna duplicata in intestazione** sovrascriveva in silenzio il primo valore
+   col secondo. Ora scarto `duplicate_column:<nome>`, tutto-o-niente come il resto.
+
+Prove (worktree swarm-143b da `laraxot/dev` `1be202ae56`): rosso prima (3 failed),
+poi territorio Geo (`TerritorialCsvTest`, `TerritorialLevelTest`,
+`TerritorialRowsValidatorTest`, `ResolvePerimeterAtDateActionTest`):
+**49 passed (134 assertions)**. Pint e PHPStan puliti sui file toccati.
+
+Residuo invariato ed esterno: perimetri ATO reali e atto che li fonda (discussione
+#70); tabelle vuote, nessun perimetro inventato. **Completamento #142: 75% (3/4
+criteri)** — questi erano varchi sul quarto criterio, non il quarto criterio.
+
+## Terzo giro (2026-12-16): fonte travestita e identita' del livello senza maiuscole
+
+QA avversaria su perimetri e fonte, varchi riprodotti con test rossi prima
+(14 failed), poi chiusi:
+
+1. **Fonte travestita.** La fonte era obbligatoria ma bastava un carattere:
+   `--source="-"`, `n/a`, `...`, il solo anno o il solo ente scrivevano un
+   perimetro con una dichiarazione vuota. La forma documentata e' (ente,
+   atto, data): ora `ImportTerritorialLevelsAction::sourceIsDeclared()`
+   esige almeno un nome e un anno, nell'Action (anche in prova se la fonte
+   viene passata, cosi' si scopre prima di scrivere) e nel comando con
+   errore leggibile. La verita' della dichiarazione resta di chi la firma.
+2. **Livello gemello per maiuscole.** Il tipo si normalizzava minuscolo, il
+   codice no: `ato;A1` e `ato;a1` creavano due livelli, le versioni
+   sovrapposte in maiuscole diverse non si vedevano e i membri si
+   agganciavano a seconda della maiuscola digitata. L'identita' (tipo,
+   codice) si confronta ora senza maiuscole in validator e resolver
+   (duplicato normalizzato respinto, riscrittura aggiorna la riga esistente
+   conservandone la forma, membri agganciano lo stesso livello).
+3. **Comune assegnato e non assegnato insieme.** Una appartenenza scritta a
+   mano con comune `1001` usciva dal resolver con chiave `1001`, mentre
+   catalogo, aggregazione e comuni non assegnati cercano `001001`: il comune
+   risultava in un ATO e insieme fra i non assegnati. Chiavi e liste del
+   resolver e `ListUnassignedComuniAction::diff()` ora sono canoniche a sei
+   cifre; anche il tipo chiesto al resolver (`ATO`) trova `ato` su SQLite.
+
+Prove (worktree swarm-143c da `laraxot/dev` `e702e581c2`): rosso prima
+(14 failed, tutti nuovi), poi suite territorio Geo+Quaeris con gara
+istat/allowlist/coverage: **231 passed (552 assertions)**; nessuna regressione
+su ordine righe/versioni sovrapposte (#145) ne' CAP severo (#144). Pint e
+PHPStan puliti sui file toccati, nessuna baseline alzata.
+
+Residuo invariato ed esterno: perimetri ATO reali e atto che li fonda
+(discussione #70); tabelle vuote, nessun perimetro inventato, caricamento
+fail-closed pronto con fonte dichiarata per intero. **Completamento #142:
+75% (3/4 criteri)** — varchi sul quarto criterio, non il quarto criterio.
+Non chiudibile da codice.
+
+## Quarto giro (2026-12-17): fonte intera, CSV allowlist, membri non orfani
+
+QA avversaria, varchi riprodotti con test rossi prima, poi chiusi:
+
+1. **Segnaposto con anno appeso.** `n/a 2020`, `x 2020`, `TBD 2026`,
+   `da definire 2026`, anno futuro e caratteri di controllo passavano il
+   controllo nome+anno del terzo giro. `sourceIsDeclared()` ora esige un
+   nome di almeno tre lettere, anno non futuro, niente
+   parole-segnaposto ne' caratteri di controllo.
+2. **Colonna ignota persa in silenzio.** Una colonna `fonte` per riga
+   veniva ignorata. L'intestazione CSV e' un'allowlist: colonna ignota =
+   scarto `unknown_column:<nome>` tutto-o-niente.
+3. **Chiusura che orfana i membri.** Accorciare un livello sotto le
+   appartenenze gia' caricate le escludeva dal resolver senza scarto.
+   Ora e' `members_outside_level_validity`: prima si chiudono i membri,
+   poi il livello. Un membro gia' fuori prima non blocca una riscrittura
+   che non accorcia.
+
+Story di giro (modulo Quaeris):
+`0697-campo-territoriale-perimetri-qa-avversaria-quarto-giro-143-142`.
+
+Residuo invariato ed esterno: perimetri ATO reali e atto (discussione
+#70), tabelle vuote, nessun perimetro inventato. **Completamento #142:
+75% (3/4 criteri)**. Non chiudibile da codice.

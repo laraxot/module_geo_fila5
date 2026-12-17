@@ -22,7 +22,7 @@ class GetCapAction
      */
     public function execute(string $provinceCode, string $cityCode): ?string
     {
-        $cacheKey = \sprintf(GeoDataConfig::CACHE_KEY_CAP, $provinceCode, $cityCode);
+        $cacheKey = GeoDataConfig::key(GeoDataConfig::CACHE_KEY_CAP, $provinceCode, $cityCode);
 
         /** @var string|null $result */
         $result = Cache::remember($cacheKey, GeoDataConfig::CACHE_TTL, function () use ($provinceCode, $cityCode): ?string {
