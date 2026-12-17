@@ -3,6 +3,7 @@
 declare(strict_types=1);
 
 use Modules\Geo\Actions\Territory\GetComuniCatalogVersionAction;
+use Webmozart\Assert\Assert;
 
 use function Safe\file_get_contents;
 use function Safe\hash_file;
@@ -21,8 +22,9 @@ test('il meta del catalogo vero dichiara fonte, data e impronta coerenti col fil
     $path = __DIR__.'/../../../../resources/json/comuni-istat.json';
     $meta = json_decode(file_get_contents(__DIR__.'/../../../../resources/json/comuni-istat.meta.json'), true);
 
-    expect(is_array($meta))->toBeTrue()
-        ->and($meta['source'] ?? null)->toBeString()->toContain('matteocontrini/comuni-json')
+    Assert::isArray($meta, 'comuni-istat.meta.json non e\' un oggetto JSON');
+
+    expect($meta['source'] ?? null)->toBeString()->toContain('matteocontrini/comuni-json')
         ->and($meta['reference_date'] ?? null)->toBe('2020-01-01')
         ->and($meta['sha256'] ?? null)->toBe(hash_file('sha256', $path));
 

@@ -6,9 +6,11 @@ namespace Modules\Geo\Tests\Unit\Models;
 
 use Modules\Geo\Models\Comune;
 use Modules\Geo\Tests\UnitTestCase;
+use Webmozart\Assert\Assert;
 
 use function Safe\file_get_contents;
 use function Safe\json_decode;
+use function Safe\preg_match;
 
 /*
  * laraxot/module_quaeris_fila5#81, prima voce: il catalogo completo, codice ISTAT come stringa.
@@ -22,9 +24,9 @@ uses(UnitTestCase::class);
 test('il modello legge tutte le righe del catalogo completo', function (): void {
     $path = (new Comune)->getJsonFile();
     $rows = json_decode(file_get_contents($path), true);
+    Assert::isArray($rows);
 
-    expect(is_array($rows))->toBeTrue()
-        ->and(count($rows))->toBeGreaterThan(7000)
+    expect(count($rows))->toBeGreaterThan(7000)
         ->and(Comune::query()->count())->toBe(count($rows));
 });
 
@@ -33,7 +35,7 @@ test('ogni codice ISTAT e una stringa di sei cifre, senza doppioni', function ()
 
     expect($codici)->each->toBeString()
         ->and(array_filter($codici, static fn (mixed $c): bool => ! is_string($c) || preg_match('/^\d{6}$/', $c) !== 1))->toBe([])
-        ->and(count(array_unique($codici)))->toBe(count($codici));
+        ->and(count(array_unique(array_filter($codici, is_string(...)))))->toBe(count($codici));
 });
 
 test('lo zero iniziale resta: Torino e Padova si trovano con sei cifre, non senza', function (): void {

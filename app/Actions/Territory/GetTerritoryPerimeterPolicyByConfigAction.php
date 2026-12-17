@@ -55,6 +55,49 @@ final class GetTerritoryPerimeterPolicyByConfigAction
         // region=Regione, municipality=Comune, D97 #142).
         'region', 'regions', 'municipality', 'municipalities',
         'municipalita',
+        // Livelli restanti dello stesso vocabolario (D121 #142:
+        // country=Paese, district=Distretto gia' di default,
+        // neighborhood=Quartiere, postal_code=CAP) e in italiano
+        // stato/paese/citta_metropolitana (sostituisce la provincia):
+        // dichiarati custom riaprivano la gerarchia con altro nome.
+        'country', 'stato', 'paese', 'nazione',
+        'citta_metropolitana', 'area_metropolitana',
+        'district', 'districts', 'quartiere', 'quartieri',
+        'neighborhood', 'neighborhoods', 'postal_code', 'cap',
+        // Livelli sotto il comune e resto del vocabolario boundary
+        // (D137 #142: frazione/circoscrizione, electoral/custom
+        // generico di boundary_types) e localita/locality.
+        'frazione', 'frazioni', 'circoscrizione', 'circoscrizioni',
+        'localita', 'locality', 'electoral', 'elettorale',
+        'custom', 'personalizzato',
+        // Aggettivi degli stessi livelli e restanti forme inglesi/
+        // sotto-comunali (D153 #142): `comunale`/`regionale` e
+        // `counties`/`villages` riaprivano la gerarchia del catalogo
+        // con altro nome, il token esatto non li vedeva.
+        'comunale', 'comunali', 'provinciale', 'provinciali',
+        'regionale', 'regionali', 'municipale', 'municipali',
+        'statale', 'statali', 'nazionale', 'nazionali',
+        'metropolitano', 'metropolitana', 'metropoli', 'capoluogo',
+        'borgo', 'borghi', 'villaggio', 'villaggi', 'rione', 'rioni',
+        'contrada', 'contrade',
+        'provinces', 'counties', 'cities', 'towns', 'village',
+        'villages', 'borough', 'boroughs', 'ward', 'wards',
+        'suburb', 'suburbs', 'hamlet', 'hamlets', 'township',
+        'townships',
+        // Stessi livelli con altro nome (D169 #142): contea/
+        // cantone/dipartimento, comunita' montana, ente locale,
+        // NUTS/LAU, codice ISTAT, sezione censuaria, area urbana
+        // e comprensorio/circondario riaprivano la gerarchia del
+        // catalogo come `comunale`/`counties` in D153.
+        'contea', 'contee', 'cantone', 'cantoni', 'dipartimento',
+        'dipartimenti', 'comunita', 'comunita_montana', 'ente_locale',
+        'nuts', 'nuts1', 'nuts2', 'nuts3', 'lau', 'istat',
+        'codice_istat', 'censuaria', 'censuarie', 'sezione_censuaria',
+        'urbano', 'urbana', 'urbani', 'urbane', 'area_urbana',
+        'comprensorio', 'comprensori', 'circondario', 'circondari',
+        'mandamento', 'mandamenti', 'borgata', 'borgate', 'sobborgo',
+        'sobborghi', 'hinterland', 'conurbazione', 'parrocchia',
+        'parrocchie', 'diocesi',
     ];
 
     /**
@@ -124,9 +167,13 @@ final class GetTerritoryPerimeterPolicyByConfigAction
             $blockers[] = 'perimeter_source_must_be_required';
             $sourceRequired = true;
         }
+        // Le fonti non sono tipi (D153 #142): `atto_regionale` porta
+        // il token riservato `regionale` ma e' un soggetto competente,
+        // la guardia sui livelli del catalogo vale solo per i tipi.
         $sourceKinds = $this->typeList(
             array_key_exists('source_kinds', $config) ? $config['source_kinds'] : self::DEFAULT_SOURCE_KINDS,
             $blockers,
+            reservedCheck: false,
         );
         // Soggetti competenti (D64 #142): la configurazione puo' solo
         // restringere l'elenco, non inventare un soggetto competente
@@ -176,10 +223,62 @@ final class GetTerritoryPerimeterPolicyByConfigAction
     }
 
     /**
+     * Token riservato concatenato senza underscore (D137 #142):
+     * camelCase `comuneCustom`/`tipoRegione` in forma canonica e'
+     * `comunecustom`/`tiporegione` e l'explode su '_' di D121 non
+     * vedeva il livello del catalogo. Si toglie un affisso generico
+     * (custom/tipo/area/zona...) da testa o coda della forma senza
+     * separatori: se resta un riservato, e' lo stesso livello con
+     * altro nome. `distretto_idrico`/`zona_operativa` restano tipi
+     * custom veri: tolto l'affisso non resta nessun riservato.
+     */
+    private static function isConcatenatedReserved(string $type): bool
+    {
+        $squashed = str_replace('_', '', $type);
+        $reserved = array_map(
+            static fn (string $reservedType): string => str_replace('_', '', $reservedType),
+            self::RESERVED_TYPES,
+        );
+        // Affissi concatenati restanti (D169 #142):
+        // `supercomune`/`microcomune`/`comunevero` sono lo stesso
+        // livello con un prefisso/suffisso nuovo.
+        foreach (['custom', 'personalizzato', 'tipo', 'type', 'livello', 'level', 'area', 'zona', 'ambito', 'perimetro', 'nuovo', 'new', 'super', 'micro', 'macro', 'mega', 'mini', 'vero', 'vera', 'nuova', 'vecchio', 'vecchia'] as $affix) {
+            // Forma senza separatori: affisso a testa o a coda.
+            if (str_starts_with($squashed, $affix)
+                && self::isReservedWord(substr($squashed, strlen($affix)), $reserved)) {
+                return true;
+            }
+            if (str_ends_with($squashed, $affix)
+                && self::isReservedWord(substr($squashed, 0, -strlen($affix)), $reserved)) {
+                return true;
+            }
+        }
+
+        return false;
+    }
+
+    /**
+     * Parola riservata anche in forma leet (D153 #142): `c0mune`,
+     * `regi0ne`, `pr0vincia` sono lo stesso livello del catalogo con
+     * le cifre al posto delle lettere; la regex dei tipi le ammette
+     * e il token esatto non le vedeva.
+     *
+     * @param  list<string>  $reserved
+     */
+    private static function isReservedWord(string $word, array $reserved): bool
+    {
+        // Leet con 1 per la i (D169 #142): `reg1one`/`prov1ncia`
+        // sono lo stesso livello, la mappa con 1=l non li vedeva.
+        return in_array($word, $reserved, true)
+            || in_array(strtr($word, ['0' => 'o', '1' => 'l', '3' => 'e', '4' => 'a', '5' => 's', '7' => 't']), $reserved, true)
+            || in_array(strtr($word, ['0' => 'o', '1' => 'i', '3' => 'e', '4' => 'a', '5' => 's', '7' => 't']), $reserved, true);
+    }
+
+    /**
      * @param  list<string>  $blockers
      * @return list<string>
      */
-    private function typeList(mixed $value, array &$blockers): array
+    private function typeList(mixed $value, array &$blockers, bool $reservedCheck = true): array
     {
         if (! is_array($value) || ! array_is_list($value)) {
             // Forma associativa non e' una lista di tipi (D35 #142).
@@ -195,7 +294,16 @@ final class GetTerritoryPerimeterPolicyByConfigAction
                 continue;
             }
             $type = self::canonicalType($item);
-            if (preg_match('/\A[a-z][a-z0-9_]{1,31}\z/', $type) !== 1 || in_array($type, self::RESERVED_TYPES, true)) {
+            // Token riservato composto (D121 #142): comune_custom e
+            // tipo_regione sono lo stesso livello del catalogo con un
+            // affisso, l'esatto riservato si aggirava con un underscore.
+            $reservedToken = $reservedCheck && (self::isReservedWord($type, self::RESERVED_TYPES)
+                || array_any(
+                    explode('_', $type),
+                    static fn (string $token): bool => self::isReservedWord($token, self::RESERVED_TYPES),
+                )
+                || self::isConcatenatedReserved($type));
+            if (preg_match('/\A[a-z][a-z0-9_]{1,31}\z/', $type) !== 1 || $reservedToken) {
                 $blockers[] = 'perimeter_policy_invalid';
 
                 continue;

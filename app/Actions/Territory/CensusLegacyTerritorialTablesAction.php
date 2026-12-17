@@ -108,7 +108,6 @@ final class CensusLegacyTerritorialTablesAction
             return self::row($table, $candidate, false, null, null, null, self::VERDICT_ABSENT);
         }
 
-        $rows = null;
         $trashed = null;
         $lastChange = null;
         try {
