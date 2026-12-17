@@ -7,6 +7,8 @@ namespace Modules\Geo\Actions\GeoData;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\Cache;
 use Modules\Geo\Infrastructure\Config\GeoDataConfig;
+use Modules\Geo\Rules\ComuneIstatCode;
+use Modules\Xot\Actions\Cast\SafeStringCastAction;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
@@ -24,8 +26,11 @@ class GetCitiesAction
      */
     public function execute(string $provinceCode): Collection
     {
+        // D109 (#146): argomento canonico come in ComuneJson (D84).
+        $provinceCode = ComuneIstatCode::canonicalDigits($provinceCode);
+
         return Cache::remember(
-            \sprintf(GeoDataConfig::CACHE_KEY_CITIES, $provinceCode),
+            GeoDataConfig::key(GeoDataConfig::CACHE_KEY_CITIES, $provinceCode),
             GeoDataConfig::CACHE_TTL,
             fn (): Collection => $this->loadCities($provinceCode),
         );
@@ -39,7 +44,7 @@ class GetCitiesAction
         /** @var array<string, mixed>|null $province */
         $province = app(LoadGeoDataAction::class)->execute()->flatMap(static fn (array $region): array => \is_array($region['provinces'] ?? null)
             ? $region['provinces']
-            : [])->firstWhere('code', $provinceCode);
+            : [])->first(static fn (mixed $province): bool => is_array($province) && ComuneIstatCode::canonicalDigits(SafeStringCastAction::cast($province['code'] ?? '')) === $provinceCode);
 
         if (! $province || ! \is_array($province) || ! isset($province['cities']) || ! \is_array($province['cities'])) {
             return new Collection;
@@ -49,7 +54,9 @@ class GetCitiesAction
         $cities = $province['cities'];
 
         /** @var Collection<string, string> $cityResult */
-        $cityResult = (new Collection($cities))->pluck('name', 'code');
+        $cityResult = (new Collection($cities))->mapWithKeys(static fn (array $city): array => [
+            ComuneIstatCode::canonicalDigits(SafeStringCastAction::cast($city['code'] ?? '')) => SafeStringCastAction::cast($city['name'] ?? ''),
+        ]);
 
         return $cityResult;
     }

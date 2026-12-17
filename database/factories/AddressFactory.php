@@ -19,10 +19,10 @@ class AddressFactory extends Factory
     public function definition(): array
     {
         return [
-            'route' => $this->faker->streetName(),
-            'street_number' => $this->faker->buildingNumber(),
-            'postal_code' => $this->faker->postcode(),
-            'locality' => $this->faker->city(),
+            'route' => 'Via Esempio',
+            'street_number' => '1',
+            'postal_code' => '00000',
+            'locality' => $this->faker->randomElement(['Localita Test Uno', 'Localita Test Due', 'Localita Test Tre']),
             // Use explicit Italian regions to avoid calling unavailable faker->state()
             'administrative_area_level_1' => $this->faker->randomElement([
                 'Lombardia',
@@ -39,7 +39,7 @@ class AddressFactory extends Factory
             'country' => 'IT',
             'latitude' => $this->faker->latitude(35.0, 47.0), // Italy bounds
             'longitude' => $this->faker->longitude(6.0, 19.0),
-            'formatted_address' => $this->faker->address(),
+            'formatted_address' => 'Via Esempio 1, Localita Test Uno',
         ];
     }
 

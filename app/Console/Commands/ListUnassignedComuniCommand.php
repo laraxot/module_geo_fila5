@@ -24,7 +24,13 @@ final class ListUnassignedComuniCommand extends Command
     public function handle(ListUnassignedComuniAction $unassigned): int
     {
         $typeArgument = $this->argument('type');
-        $type = is_string($typeArgument) ? strtolower($typeArgument) : '';
+        try {
+            $type = ListUnassignedComuniAction::normalizeType(is_string($typeArgument) ? $typeArgument : '');
+        } catch (\InvalidArgumentException $e) {
+            $this->error($e->getMessage());
+
+            return self::FAILURE;
+        }
         $dateOption = $this->option('date');
         $date = is_string($dateOption) && $dateOption !== '' ? $dateOption : date('Y-m-d');
         if (! ValidityPeriod::isDate($date)) {

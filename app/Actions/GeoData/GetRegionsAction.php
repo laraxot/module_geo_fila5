@@ -25,7 +25,7 @@ class GetRegionsAction
     public function execute(): Collection
     {
         return Cache::remember(
-            GeoDataConfig::CACHE_KEY_REGIONS,
+            GeoDataConfig::key(GeoDataConfig::CACHE_KEY_REGIONS),
             GeoDataConfig::CACHE_TTL,
             fn (): Collection => app(LoadGeoDataAction::class)->execute()->mapWithKeys(
                 static fn (array $region): array => [

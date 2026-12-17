@@ -11,6 +11,9 @@ use Illuminate\Database\Seeder;
  * Seeds regions, provinces, comuni, and location data.
  *
  * @see BMAD STORY-371 (Second Brain) · Issue #387 · Discussion #392
+ *
+ * State/County rimossi come codice (D46, #146 opzione B), vedi
+ * GeoDatabaseSeeder.
  */
 class GeoDataSeeder extends Seeder
 {
@@ -21,8 +24,6 @@ class GeoDataSeeder extends Seeder
             ProvinceSeeder::class,
             ComuneSeeder::class,
             ComuneJsonSeeder::class,
-            StateSeeder::class,
-            CountySeeder::class,
             PlaceTypeSeeder::class,
             PlaceSeeder::class,
             LocationSeeder::class,

@@ -1,4 +1,5 @@
 ---
+created: 2026-12-16
 updated: 2026-12-16
 title: "La configurazione di Geo letta con il prefisso con cui e' registrata"
 type: story
@@ -7,7 +8,7 @@ date: 2026-12-16
 module: Geo
 issues: [180]
 related:
-  - ../bmad/stories/112-una-sola-dto-di-posizione.story.md
+  - 0112-una-sola-dto-di-posizione.story.md
 qmd: "Geo config geo.config prefisso registerConfig XotBaseServiceProvider null driver cache api_keys google_maps markers issue 180"
 ---
 

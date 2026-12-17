@@ -19,11 +19,11 @@ class LocalityFactory extends Factory
     public function definition(): array
     {
         return [
-            'name' => $this->faker->city(),
+            'name' => $this->faker->randomElement(['Localita Test Uno', 'Localita Test Due', 'Localita Test Tre']),
             'slug' => $this->faker->slug(),
             'latitude' => $this->faker->latitude(35.0, 47.0),
             'longitude' => $this->faker->longitude(6.0, 19.0),
-            'postal_code' => $this->faker->postcode(),
+            'postal_code' => '00000',
         ];
     }
 

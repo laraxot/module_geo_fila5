@@ -123,12 +123,19 @@ test('ResolvePerimeterAtDateAction::execute legge il perimetro dal database alla
 /*
  * #142, quarto criterio: «dichiarare la fonte». La colonna `source` c'era, ma nessuna strada la scriveva.
  */
-test('il caricamento dei livelli scrive la fonte dichiarata, e una correzione senza fonte non la cancella', function (): void {
+test('il caricamento dei livelli scrive la fonte dichiarata, e una correzione la ridichiara', function (): void {
     $import = app(ImportTerritorialLevelsAction::class);
     $csv = "tipo;codice;nome;valid_from;valid_to\nato;A1;Ambito Uno;2020-01-01;\n";
 
     $import->execute('levels', $csv, true, 'Consiglio di bacino di prova, delibera 1/2020');
-    $import->execute('levels', str_replace('Ambito Uno', 'Ambito Uno corretto', $csv), true);
+
+    // Secondo giro #142: anche una correzione scrive, quindi ridichiara la
+    // fonte; senza, l'Action rifiuta e la riga resta com'era.
+    expect(fn () => $import->execute('levels', str_replace('Ambito Uno', 'Ambito Uno corretto', $csv), true))
+        ->toThrow(\InvalidArgumentException::class);
+    expect(TerritorialLevel::query()->sole()->name)->toBe('Ambito Uno');
+
+    $import->execute('levels', str_replace('Ambito Uno', 'Ambito Uno corretto', $csv), true, 'Consiglio di bacino di prova, delibera 1/2020');
 
     $level = TerritorialLevel::query()->where('type', 'ato')->where('code', 'A1')->sole();
 
@@ -140,8 +147,13 @@ test('rilanciare lo stesso file con una fonte nuova la scrive sulle righe esiste
     $import = app(ImportTerritorialLevelsAction::class);
     $csv = "tipo;codice;nome;valid_from;valid_to\nato;A1;Ambito Uno;2020-01-01;\n";
 
-    // Caricato prima che la fonte si potesse dichiarare: riga senza fonte.
-    $import->execute('levels', $csv, true);
+    // Riga storica caricata prima che la fonte si potesse dichiarare: si
+    // simula scrivendola diretta, perche' dall'Action senza fonte non si
+    // scrive piu' (secondo giro #142).
+    TerritorialLevel::query()->create([
+        'type' => 'ato', 'code' => 'A1', 'name' => 'Ambito Uno',
+        'source' => null, 'valid_from' => '2020-01-01', 'valid_to' => null,
+    ]);
     expect(TerritorialLevel::query()->sole()->source)->toBeNull();
 
     // Stesso file, fonte dichiarata: non e' `unchanged`, e' l'update che scrive la fonte.
@@ -183,4 +195,148 @@ test('il comando non scrive livelli senza --source', function (): void {
 
     expect(Artisan::call('geo:territory:import', ['kind' => 'levels', 'file' => $file, '--apply' => true, '--source' => 'Fonte di prova, 2020']))->toBe(0)
         ->and(TerritorialLevel::query()->sole()->source)->toBe('Fonte di prova, 2020');
+});
+
+test('la fonte e obbligatoria anche chiamando l Action, non solo dal comando', function (): void {
+    // #142 secondo giro: la guardia --source stava solo nel comando; l'Action
+    // (pubblica, queueable) con apply=true e source=null scriveva perimetri
+    // senza fonte: perimetro aggirabile. La prova senza --apply resta libera.
+    $import = app(ImportTerritorialLevelsAction::class);
+    $csv = "tipo;codice;nome;valid_from;valid_to\nato;A1;Ambito Uno;2020-01-01;\n";
+
+    $dry = $import->execute('levels', $csv);
+    expect($dry['created'])->toBe(1)
+        ->and($dry['applied'])->toBeFalse()
+        ->and(TerritorialLevel::query()->count())->toBe(0);
+
+    expect(fn () => $import->execute('levels', $csv, true))
+        ->toThrow(\InvalidArgumentException::class);
+    expect(fn () => $import->execute('levels', $csv, true, '   '))
+        ->toThrow(\InvalidArgumentException::class);
+    expect(TerritorialLevel::query()->count())->toBe(0);
+});
+
+test('una fonte travestita non scrive perimetri: serve ente e data', function (string $source): void {
+    // Terzo giro #142: la fonte era obbligatoria ma bastava un carattere.
+    // '-', 'n/a' o il solo anno non dichiarano niente: la dichiarazione
+    // documentata e' (ente, atto, data), quindi almeno un nome e un anno.
+    $import = app(ImportTerritorialLevelsAction::class);
+    $csv = "tipo;codice;nome;valid_from;valid_to\nato;A1;Ambito Uno;2020-01-01;\n";
+
+    expect(fn () => $import->execute('levels', $csv, true, $source))
+        ->toThrow(\InvalidArgumentException::class);
+    expect(TerritorialLevel::query()->count())->toBe(0);
+})->with([
+    '-', 'n/a', '...', '2020', 'Ente senza data', 'x',
+    // Quarto giro #142: il segnaposto con l'anno appeso passava il
+    // controllo nome+anno del terzo giro.
+    'n/a 2020', 'x 2020', 'TBD 2026', 'da definire 2026', 'xxx 2020',
+    'Ente, delibera 1/2099', "Ente\natto 1/2020",
+]);
+
+test('il comando rifiuta una fonte travestita senza scrivere', function (): void {
+    $file = dirname(__DIR__, 2).'/Fixtures/Territory/livelli-ato-di-test.csv';
+
+    expect(Artisan::call('geo:territory:import', ['kind' => 'levels', 'file' => $file, '--apply' => true, '--source' => '-']))->toBe(1)
+        ->and(TerritorialLevel::query()->count())->toBe(0);
+});
+
+test('il resolver trova il perimetro anche col tipo chiesto maiuscolo', function (): void {
+    $level = TerritorialLevel::factory()->create([
+        'type' => 'ato', 'code' => 'A1', 'name' => 'Ambito Uno',
+        'valid_from' => '2020-01-01', 'valid_to' => null,
+    ]);
+    TerritorialLevelMember::factory()->create([
+        'territorial_level_id' => $level->id, 'comune_code' => '001001',
+        'valid_from' => '2020-01-01', 'valid_to' => null,
+    ]);
+
+    $rows = app(ResolvePerimeterAtDateAction::class)->execute('2024-03-01', 'ATO');
+
+    expect($rows)->toHaveCount(1)
+        ->and($rows[0]['comune_code'])->toBe('001001');
+});
+
+test('chiudere un livello non orfana i membri in silenzio (quarto giro #142)', function (): void {
+    // L'import dei membri rifiuta un'appartenenza fuori dalla validita'
+    // del livello (outside_level_validity), ma l'import dei livelli
+    // accorciava il livello sotto i membri gia' caricati: il resolver li
+    // escludeva e il comune risultava non assegnato senza uno scarto.
+    // Ordine dichiarato: prima si chiudono i membri, poi il livello.
+    $import = app(ImportTerritorialLevelsAction::class);
+    $source = 'Ente di prova, atto 1/2020';
+    $import->execute('levels', "tipo;codice;nome;valid_from;valid_to\nato;A1;Ambito Uno;2020-01-01;\n", true, $source);
+    $import->execute('members', "tipo;codice;comune;valid_from;valid_to\nato;A1;001001;2020-01-01;\n", true, $source);
+
+    $report = $import->execute('levels', "tipo;codice;nome;valid_from;valid_to\nato;A1;Ambito Uno;2020-01-01;2023-12-31\n", true, $source);
+
+    expect($report['applied'])->toBeFalse()
+        ->and($report['rejected'])->toBe([['line' => 2, 'reason' => 'members_outside_level_validity']])
+        ->and(TerritorialLevel::query()->sole()->valid_to)->toBeNull();
+
+    // Chiuso prima il membro, la stessa chiusura del livello passa.
+    $import->execute('members', "tipo;codice;comune;valid_from;valid_to\nato;A1;001001;2020-01-01;2023-12-31\n", true, $source);
+    $report = $import->execute('levels', "tipo;codice;nome;valid_from;valid_to\nato;A1;Ambito Uno;2020-01-01;2023-12-31\n", true, $source);
+
+    expect($report['rejected'])->toBe([])
+        ->and($report['applied'])->toBeTrue()
+        ->and(TerritorialLevel::query()->sole()->valid_to)->toBe('2023-12-31');
+});
+
+test('quinto giro #145: import corregge una riga manuale con tipo e date con spazi', function (): void {
+    // Il validatore normalizza tipo/date con spazi (quarto giro) e
+    // accetta la riscrittura, ma la scrittura cercava il tipo senza
+    // trim e la data esatta: l'update non trovava la riga, assert e
+    // rollback di tutto il file. La riga manuale deve correggersi.
+    TerritorialLevel::query()->create([
+        'type' => ' ATO ', 'code' => 'A1', 'name' => 'Ambito Uno',
+        'source' => null, 'valid_from' => ' 2020-01-01 ', 'valid_to' => null,
+    ]);
+    $import = app(ImportTerritorialLevelsAction::class);
+    $source = 'Ente di prova, atto 1/2020';
+
+    $report = $import->execute('levels', "tipo;codice;nome;valid_from;valid_to\nato;A1;Ambito Uno corretto;2020-01-01;\n", true, $source);
+
+    expect($report['rejected'])->toBe([])
+        ->and($report['updated'])->toBe(1)
+        ->and(TerritorialLevel::query()->sole()->name)->toBe('Ambito Uno corretto');
+
+    // Stesso difetto sull'appartenenza: valid_from con spazi in tabella.
+    $level = TerritorialLevel::query()->sole();
+    TerritorialLevelMember::query()->create([
+        'territorial_level_id' => $level->id, 'comune_code' => '001001',
+        'source' => null, 'valid_from' => ' 2020-01-01 ', 'valid_to' => null,
+    ]);
+
+    $report = $import->execute('members', "tipo;codice;comune;valid_from;valid_to\nato;A1;001001;2020-01-01;2023-12-31\n", true, $source);
+
+    expect($report['rejected'])->toBe([])
+        ->and($report['updated'])->toBe(1)
+        ->and(TerritorialLevelMember::query()->sole()->valid_to)->toBe('2023-12-31');
+});
+
+test('quinto giro #142: un membro orfano gia in tabella blocca l import con uno scarto nominato', function (): void {
+    // La FK membro->livello arriva con la migrazione del quinto giro, ma
+    // una riga orfana legacy (o scritta con i vincoli spenti) puo gia
+    // stare in tabella: l import la saltava in silenzio e scriveva sopra
+    // una tabella incoerente; il comune risultava non assegnato senza
+    // motivo. Qui si simula la riga legacy spegnendo i vincoli.
+    $schema = (new TerritorialLevelMember)->getConnection()->getSchemaBuilder();
+    $schema->disableForeignKeyConstraints();
+    try {
+        TerritorialLevelMember::query()->create([
+            'territorial_level_id' => 999999, 'comune_code' => '001001',
+            'source' => null, 'valid_from' => '2020-01-01', 'valid_to' => null,
+        ]);
+    } finally {
+        $schema->enableForeignKeyConstraints();
+    }
+    $import = app(ImportTerritorialLevelsAction::class);
+    $source = 'Ente di prova, atto 1/2020';
+
+    $report = $import->execute('levels', "tipo;codice;nome;valid_from;valid_to\nato;A1;Ambito Uno;2020-01-01;\n", true, $source);
+
+    expect($report['applied'])->toBeFalse()
+        ->and($report['rejected'])->toBe([['line' => 0, 'reason' => 'existing_orphan_member']])
+        ->and(TerritorialLevel::query()->count())->toBe(0);
 });

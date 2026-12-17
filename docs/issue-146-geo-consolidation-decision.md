@@ -3,7 +3,7 @@ document_type: note
 updated: 2026-12-16
 title: "Issue #146 — Decisione: consolidamento gerarchie Geo e LocationDTO unico"
 issue: https://github.com/laraxot/module_quaeris_fila5/issues/146
-status: dto+resolver+guardia-gerarchia-done-rimozione-tabelle-open (#70)
+status: dto-contratto-fail-closed+resolver+guardia+seeder-ramo-morto-off-rimozione-tabelle-open (#70)
 owner: Geo
 related_story: docs/stories/0043-issue-146-geo-consolidation.story.md
 ---
@@ -128,3 +128,47 @@ censimento fuori da questo repo.
   hanno: col file reale lanciano comunque "Regioni mancanti nel file JSON".
   Preesistente, non peggiorato dal cambio di percorso; riallinearle al
   formato piatto ISTAT e' lavoro a se' (#81/#144).
+
+
+## Implementazione secondo giro 2026-12-16 (swarm-186b, QA avversaria DTO divergenti)
+
+- **Contratto `LocationData` fail-closed**: coordinate finite e nei range
+  geografici (lat [-90, 90], lng [-180, 180]), altrimenti
+  `InvalidArgumentException` con gli stessi messaggi che
+  CalculateDistance/GetElevation gia' si aspettavano (i loro test restano
+  verdi: la costruzione invalida era dentro il try). `fromArray()` rifiuta
+  chiavi sconosciute — `city`/`country` della copia legacy ora falliscono
+  nominati invece di sparire in silenzio, che era esattamente la perdita di
+  campi dell'issue — coordinate mancanti/non numeriche (niente cast a 0.0) e
+  `name`/`address` non stringa. Le stringhe numeriche restano accettate.
+- **Ramo morto non piu' popolato**: `GeoDatabaseSeeder` e `GeoDataSeeder` non
+  chiamano piu' `StateSeeder`/`CountySeeder` (nessun lettore applicativo,
+  censimento congelato). Modelli, tabelle, migrazioni, factory e seeder
+  restano sul disco: la rimozione resta subordinata a #70 e al censimento
+  degli altri progetti che condividono Geo. Guardia nuova in
+  `TerritorialHierarchyCanonicalTest`.
+
+Verifiche: baseline guardie #146 verde, nuovi test prima rossi poi verdi,
+regressione CalculateDistance+GetElevation+Datas+OptimizeRoute verde (numeri
+nel commit). Completamento onesto: circa 85% (da 80% dichiarato nel task;
+sull'issue un commento del 2026-12-16 21:28Z dichiara 95% senza dettaglio in
+questo giro: non lo doppio-conto). Residuo: rimozione modelli/tabelle legacy
+(`states`, `counties`, poi valutare `places`/`place_types`/`locations`/
+`addresses` con lettori solo-Geo) dopo decisione #70 e censimento esterno;
+Actions di gerarchia annidata sul formato `{regions:[…]}` restano fuori
+scope (#81/#144).
+
+
+## Implementazione D46 2026-12-17 (opzione B, delega Marco)
+
+Decisione registrata: opzione B del censimento altri progetti (State/County
+senza lettori fuori da Geo; Address/Place/Location dominio indirizzi, non
+gerarchia territoriale). Rimossi modelli, policy, factory e seeder di
+State/County. Tabelle `states`/`counties` e migrazioni storiche restano,
+riscritte come migrazioni Laravel plain sulla connessione `geo` (prima
+XotBaseMigration istanziava il modello rimosso): una nuova installazione
+ricrea lo schema identico, i dati in produzione non si toccano. Guardia
+TerritorialHierarchyCanonicalTest aggiornata: allowlist State/County vuota
+e file assenti. Residuo: eventuale drop delle tabelle dopo verifica dati in
+produzione (fuori dal repository) e valutazione Place/PlaceType/Location/
+Address/ComuneJson con lettori solo-Geo.

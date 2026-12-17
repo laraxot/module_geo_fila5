@@ -7,6 +7,7 @@ namespace Modules\Geo\Actions\GeoData;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\Cache;
 use Modules\Geo\Infrastructure\Config\GeoDataConfig;
+use Modules\Geo\Rules\ComuneIstatCode;
 use Modules\Xot\Actions\Cast\SafeStringCastAction;
 use Spatie\QueueableAction\QueueableAction;
 
@@ -23,12 +24,16 @@ class GetProvincesAction
      */
     public function execute(string $regionCode): Collection
     {
-        $cacheKey = \sprintf(GeoDataConfig::CACHE_KEY_PROVINCES, $regionCode);
+        // D109 (#146): stesso codice in forma equivalente
+        // (fullwidth/Nd/NBSP) come in ComuneJson (D84), o le due
+        // gerarchie divergono sullo stesso catalogo.
+        $regionCode = ComuneIstatCode::canonicalDigits($regionCode);
+        $cacheKey = GeoDataConfig::key(GeoDataConfig::CACHE_KEY_PROVINCES, $regionCode);
 
         /** @var Collection<int, array{name: string, code: string}> $result */
         $result = Cache::remember($cacheKey, GeoDataConfig::CACHE_TTL, function () use ($regionCode): Collection {
             /** @var array<string, mixed>|null $region */
-            $region = app(LoadGeoDataAction::class)->execute()->firstWhere('code', $regionCode);
+            $region = app(LoadGeoDataAction::class)->execute()->first(static fn (array $region): bool => ComuneIstatCode::canonicalDigits(SafeStringCastAction::cast($region['code'] ?? '')) === $regionCode);
 
             if (! $region || ! \is_array($region) || ! isset($region['provinces']) || ! \is_array($region['provinces'])) {
                 /** @var Collection<int, array{name: string, code: string}> $empty */
@@ -51,7 +56,7 @@ class GetProvincesAction
 
                     return [
                         'name' => SafeStringCastAction::cast($name),
-                        'code' => SafeStringCastAction::cast($code),
+                        'code' => ComuneIstatCode::canonicalDigits(SafeStringCastAction::cast($code)),
                     ];
                 })
                 ->values();

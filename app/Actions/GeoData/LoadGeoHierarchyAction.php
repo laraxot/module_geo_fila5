@@ -8,6 +8,7 @@ use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\File;
 use Modules\Geo\Infrastructure\Config\GeoDataConfig;
+use Modules\Geo\Rules\ComuneIstatCode;
 use Modules\Xot\Actions\Cast\SafeStringCastAction;
 use Spatie\QueueableAction\QueueableAction;
 
@@ -31,11 +32,11 @@ final class LoadGeoHierarchyAction
     public function executeRegions(): Collection
     {
         return Cache::remember(
-            GeoDataConfig::CACHE_KEY_REGIONS,
+            GeoDataConfig::key(GeoDataConfig::CACHE_KEY_REGIONS),
             GeoDataConfig::CACHE_TTL,
             fn (): Collection => $this->loadData()->mapWithKeys(
                 static fn (array $region): array => [
-                    SafeStringCastAction::cast($region['code'] ?? '') => SafeStringCastAction::cast($region['name'] ?? ''),
+                    ComuneIstatCode::canonicalDigits(SafeStringCastAction::cast($region['code'] ?? '')) => SafeStringCastAction::cast($region['name'] ?? ''),
                 ],
             ),
         );
@@ -46,8 +47,11 @@ final class LoadGeoHierarchyAction
      */
     public function executeProvinces(string $regionCode): Collection
     {
+        // D109 (#146): argomento canonico come in ComuneJson (D84).
+        $regionCode = ComuneIstatCode::canonicalDigits($regionCode);
+
         return Cache::remember(
-            sprintf(GeoDataConfig::CACHE_KEY_PROVINCES, $regionCode),
+            GeoDataConfig::key(GeoDataConfig::CACHE_KEY_PROVINCES, $regionCode),
             GeoDataConfig::CACHE_TTL,
             fn (): Collection => $this->loadProvinces($regionCode),
         );
@@ -60,8 +64,10 @@ final class LoadGeoHierarchyAction
      */
     public function executeCities(string $provinceCode): Collection
     {
+        $provinceCode = ComuneIstatCode::canonicalDigits($provinceCode);
+
         return Cache::remember(
-            sprintf(GeoDataConfig::CACHE_KEY_CITIES, $provinceCode),
+            GeoDataConfig::key(GeoDataConfig::CACHE_KEY_CITIES, $provinceCode),
             GeoDataConfig::CACHE_TTL,
             fn (): Collection => $this->loadCities($provinceCode),
         );
@@ -69,14 +75,16 @@ final class LoadGeoHierarchyAction
 
     public function executeCap(string $provinceCode, string $cityCode): ?string
     {
-        $cacheKey = sprintf(GeoDataConfig::CACHE_KEY_CAP, $provinceCode, $cityCode);
+        $provinceCode = ComuneIstatCode::canonicalDigits($provinceCode);
+        $cityCode = ComuneIstatCode::canonicalDigits($cityCode);
+        $cacheKey = GeoDataConfig::key(GeoDataConfig::CACHE_KEY_CAP, $provinceCode, $cityCode);
 
         /** @var string|null $result */
         $result = Cache::remember($cacheKey, GeoDataConfig::CACHE_TTL, function () use ($provinceCode, $cityCode): ?string {
             /** @var array<string, mixed>|null $province */
             $province = $this->loadData()->flatMap(static fn (array $region): array => is_array($region['provinces'] ?? null)
                 ? $region['provinces']
-                : [])->firstWhere('code', $provinceCode);
+                : [])->first(static fn (mixed $province): bool => is_array($province) && ComuneIstatCode::canonicalDigits(SafeStringCastAction::cast($province['code'] ?? '')) === $provinceCode);
 
             if (! $province || ! is_array($province) || ! isset($province['cities']) || ! is_array($province['cities'])) {
                 return null;
@@ -86,7 +94,7 @@ final class LoadGeoHierarchyAction
             $cities = $province['cities'];
 
             /** @var array<string, mixed>|null $city */
-            $city = (new Collection($cities))->firstWhere('code', $cityCode);
+            $city = (new Collection($cities))->first(static fn (array $city): bool => ComuneIstatCode::canonicalDigits(SafeStringCastAction::cast($city['code'] ?? '')) === $cityCode);
 
             return is_array($city) && isset($city['cap']) && is_string($city['cap']) ? $city['cap'] : null;
         });
@@ -96,7 +104,7 @@ final class LoadGeoHierarchyAction
 
     public function executeClearCache(): void
     {
-        Cache::forget(GeoDataConfig::CACHE_KEY_REGIONS);
+        Cache::forget(GeoDataConfig::key(GeoDataConfig::CACHE_KEY_REGIONS));
     }
 
     /**
@@ -105,7 +113,7 @@ final class LoadGeoHierarchyAction
     private function loadProvinces(string $regionCode): Collection
     {
         /** @var array<string, mixed>|null $region */
-        $region = $this->loadData()->firstWhere('code', $regionCode);
+        $region = $this->loadData()->first(static fn (array $region): bool => ComuneIstatCode::canonicalDigits(SafeStringCastAction::cast($region['code'] ?? '')) === $regionCode);
 
         if (! $region || ! is_array($region) || ! isset($region['provinces']) || ! is_array($region['provinces'])) {
             return new Collection;
@@ -121,7 +129,7 @@ final class LoadGeoHierarchyAction
 
                 return [
                     'name' => SafeStringCastAction::cast($name),
-                    'code' => SafeStringCastAction::cast($code),
+                    'code' => ComuneIstatCode::canonicalDigits(SafeStringCastAction::cast($code)),
                 ];
             })
             ->values();
@@ -135,7 +143,7 @@ final class LoadGeoHierarchyAction
         /** @var array<string, mixed>|null $province */
         $province = $this->loadData()->flatMap(static fn (array $region): array => is_array($region['provinces'] ?? null)
             ? $region['provinces']
-            : [])->firstWhere('code', $provinceCode);
+            : [])->first(static fn (mixed $province): bool => is_array($province) && ComuneIstatCode::canonicalDigits(SafeStringCastAction::cast($province['code'] ?? '')) === $provinceCode);
 
         if (! $province || ! is_array($province) || ! isset($province['cities']) || ! is_array($province['cities'])) {
             return new Collection;
@@ -145,7 +153,9 @@ final class LoadGeoHierarchyAction
         $cities = $province['cities'];
 
         /** @var Collection<string, string> $cityResult */
-        $cityResult = (new Collection($cities))->pluck('name', 'code');
+        $cityResult = (new Collection($cities))->mapWithKeys(static fn (array $city): array => [
+            ComuneIstatCode::canonicalDigits(SafeStringCastAction::cast($city['code'] ?? '')) => SafeStringCastAction::cast($city['name'] ?? ''),
+        ]);
 
         return $cityResult;
     }

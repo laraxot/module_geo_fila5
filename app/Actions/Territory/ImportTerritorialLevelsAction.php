@@ -8,10 +8,15 @@ use Illuminate\Database\Connection;
 use Modules\Geo\Models\Comune;
 use Modules\Geo\Models\TerritorialLevel;
 use Modules\Geo\Models\TerritorialLevelMember;
+use Modules\Geo\Rules\ComuneIstatCode;
 use Modules\Geo\Support\TerritorialCsv;
 use Modules\Geo\Support\TerritorialRowsValidator;
 use Spatie\QueueableAction\QueueableAction;
 use Webmozart\Assert\Assert;
+
+use function Safe\date;
+use function Safe\preg_match;
+use function Safe\preg_replace;
 
 /**
  * Carica i perimetri territoriali (ATO, distretti...) da un CSV, in modo idempotente e tutto-o-niente
@@ -30,8 +35,20 @@ use Webmozart\Assert\Assert;
  * non avevano nemmeno la colonna. Rilanciare un file identico con una fonte nuova e' un update della sola
  * fonte, non `unchanged`: senza, la fonte su righe gia' caricate non si poteva piu' dichiarare.
  *
- * Senza `$apply` e' una prova (dry-run): stesso controllo, nessuna scrittura. Questa Action non porta nessun
+ * Senza `$apply` e' una prova (dry-run): stesso controllo, nessuna scrittura. Con `$apply` la fonte e'
+ * obbligatoria **qui**, non solo nel comando: l'Action e' pubblica e queueable, e una guardia solo nel
+ * comando si aggirava chiamandola direttamente (secondo giro #142). Questa Action non porta nessun
  * perimetro: la tabella resta vuota finche' qualcuno con una fonte dichiarata non carica un file.
+ *
+ * Dichiarata vuol dire dichiarata (terzo giro #142): bastava un carattere, e
+ * `-`, `n/a` o il solo anno scrivevano un perimetro con una fonte travestita.
+ * La forma documentata e' (ente, atto, data): si esige almeno un nome e un
+ * anno, anche in prova se la fonte viene passata, cosi' chi prepara il
+ * caricamento lo scopre prima di scrivere. Quarto giro: anche il segnaposto
+ * con l'anno appeso (`n/a 2020`, `TBD 2026`, `da definire 2026`) e' chiuso,
+ * con un nome di almeno tre lettere, niente parole-segnaposto, niente anno
+ * futuro e niente caratteri di controllo. La verita' della dichiarazione
+ * resta di chi la firma: qui si chiude solo il segnaposto.
  *
  * @phpstan-type Report array{kind: string, applied: bool, created: int, updated: int, unchanged: int, rejected: list<array{line: int, reason: string}>}
  */
@@ -46,17 +63,35 @@ final class ImportTerritorialLevelsAction
     {
         $source = $source === null || trim($source) === '' ? null : trim($source);
         Assert::nullOrMaxLength($source, 255, 'La fonte del perimetro sta in 255 caratteri: ente, atto, data.');
+        // Fail-closed: scrivere un perimetro senza fonte dichiarata non e'
+        // possibile da nessuna strada, comando o chiamata diretta (#142).
+        Assert::true(! $apply || $source !== null, 'Per scrivere un perimetro serve la fonte (ente, atto, data): senza, solo prova.');
+        Assert::true($source === null || self::sourceIsDeclared($source), 'La fonte del perimetro va dichiarata per intero (ente, atto, data con anno): un segnaposto non e\' una fonte.');
 
         Assert::inArray($kind, ['levels', 'members'], 'Il formato dei perimetri e\' `levels` o `members`.');
 
+        // Decisione D5 (#142/#146): i tipi di livello sono quelli dichiarati
+        // dalla policy (default + custom in configurazione). Un tipo nuovo
+        // in un file non crea un perimetro a sorpresa: e' uno scarto
+        // nominato e, come ogni scarto, blocca l'intera scrittura.
+        $policy = app(GetTerritoryPerimeterPolicyByConfigAction::class)->execute();
+        Assert::same([], $policy['blockers'], 'Policy perimetri invalida: '.implode(', ', $policy['blockers']));
+
         if ($kind === 'levels') {
             $parsed = TerritorialCsv::parse($csvContent, TerritorialRowsValidator::LEVEL_COLUMNS);
-            $result = TerritorialRowsValidator::levels($parsed['rows'], $this->existingLevels(), $source);
+            [$parsed, $undeclared] = $this->rejectUndeclaredTypes($parsed, $policy['allowed_types']);
+            $levels = $this->existingLevels();
+            // I membri esistenti servono al controllo simmetrico: accorciare
+            // un livello sotto le sue appartenenze le orfanava in silenzio
+            // (quarto giro #142). Un membro gia orfano blocca con uno
+            // scarto nominato (quinto giro): riga 0, non e una riga del file.
+            $existing = $this->existingMembers($levels);
+            $result = TerritorialRowsValidator::levels($parsed['rows'], $levels, $source, $existing['members']);
 
             return $this->report(
                 $kind,
                 $apply,
-                [...$parsed['rejected'], ...$result['rejected']],
+                [...$parsed['rejected'], ...$undeclared, ...$result['rejected'], ...$existing['orphans']],
                 array_map(static fn (array $row): string => $row['action'], $result['rows']),
                 function () use ($result, $source): void {
                     foreach ($result['rows'] as $row) {
@@ -67,13 +102,15 @@ final class ImportTerritorialLevelsAction
         }
 
         $parsed = TerritorialCsv::parse($csvContent, TerritorialRowsValidator::MEMBER_COLUMNS);
+        [$parsed, $undeclared] = $this->rejectUndeclaredTypes($parsed, $policy['allowed_types']);
         $levels = $this->existingLevels();
-        $result = TerritorialRowsValidator::members($parsed['rows'], $levels, $this->existingMembers($levels), $this->catalogCodes(), $source);
+        $existing = $this->existingMembers($levels);
+        $result = TerritorialRowsValidator::members($parsed['rows'], $levels, $existing['members'], $this->catalogCodes(), $source);
 
         return $this->report(
             $kind,
             $apply,
-            [...$parsed['rejected'], ...$result['rejected']],
+            [...$parsed['rejected'], ...$undeclared, ...$result['rejected'], ...$existing['orphans']],
             array_map(static fn (array $row): string => $row['action'], $result['rows']),
             function () use ($result, $source): void {
                 foreach ($result['rows'] as $row) {
@@ -81,6 +118,125 @@ final class ImportTerritorialLevelsAction
                 }
             },
         );
+    }
+
+    /**
+     * Separa le righe con tipo non dichiarato dalla policy D5.
+     *
+     * @param  array{rows: list<array{line: int, values: array<string, string>}>, rejected: list<array{line: int, reason: string}>}  $parsed
+     * @param  list<string>  $allowedTypes
+     * @return array{array{rows: list<array{line: int, values: array<string, string>}>, rejected: list<array{line: int, reason: string}>}, list<array{line: int, reason: string}>}
+     */
+    private function rejectUndeclaredTypes(array $parsed, array $allowedTypes): array
+    {
+        $rows = [];
+        $rejected = [];
+        foreach ($parsed['rows'] as $row) {
+            $type = GetTerritoryPerimeterPolicyByConfigAction::canonicalType($row['values']['tipo'] ?? '');
+            // Tipo malformato/riservato resta al validatore (motivo suo);
+            // qui si scarta solo il tipo ben formato ma non dichiarato.
+            if (preg_match('/\A[a-z][a-z0-9_]{1,31}\z/', $type) === 1
+                && ! in_array($type, TerritorialRowsValidator::RESERVED_TYPES, true)
+                && ! in_array($type, $allowedTypes, true)) {
+                $rejected[] = ['line' => $row['line'], 'reason' => 'type_not_declared'];
+
+                continue;
+            }
+            $rows[] = $row;
+        }
+        $parsed['rows'] = $rows;
+
+        return [$parsed, $rejected];
+    }
+
+    /**
+     * La fonte dichiara qualcosa? Almeno un nome e un anno (ente/atto e
+     * data): `-`, `n/a`, `...`, il solo anno o il solo ente non dichiarano
+     * da dove viene il perimetro (terzo giro #142). Pura, la usa anche il
+     * comando per rifiutare con un errore leggibile invece di un'eccezione.
+     */
+    public static function sourceIsDeclared(string $source): bool
+    {
+        $source = trim($source);
+
+        if (preg_match('/\p{Cc}/u', $source) === 1) {
+            return false;
+        }
+        // Forma canonica per i controlli (sesto giro #142): NFKC
+        // (fullwidth = stessa parola), caratteri di formato rimossi
+        // (zero-width dentro "tbd"/"sconosciuto" non nasconde il
+        // segnaposto) e separatori uniformati a spazio (NBSP e trattini
+        // in "da-definire" sono la stessa dichiarazione mancante).
+        $canonical = $source;
+        if (class_exists(\Normalizer::class)) {
+            $normalized = \Normalizer::normalize($canonical, \Normalizer::FORM_KC);
+            if (\is_string($normalized)) {
+                $canonical = $normalized;
+            }
+        }
+        $canonical = preg_replace('/\p{Cf}/u', '', $canonical) ?? $canonical;
+        // Ottavo giro #142: omoglifi cirillici/greci e diacritici
+        // combinanti sono la stessa parola per chi legge: `sc\u{043E}n\u{043E}sciut\u{043E}`
+        // o `da\u{0300} definire` passavano come fonte dichiarata con
+        // l'anno appeso. Solo per il controllo segnaposto: la fonte
+        // vera salvata resta quella scritta.
+        $canonical = strtr($canonical, [
+            "\u{0430}" => 'a', "\u{0435}" => 'e', "\u{043E}" => 'o', "\u{0440}" => 'p',
+            "\u{0441}" => 'c', "\u{0445}" => 'x', "\u{0443}" => 'y', "\u{0456}" => 'i',
+            "\u{0455}" => 's', "\u{0458}" => 'j', "\u{04BB}" => 'h',
+            "\u{0410}" => 'A', "\u{0412}" => 'B', "\u{0415}" => 'E', "\u{041A}" => 'K',
+            "\u{041C}" => 'M', "\u{041D}" => 'H', "\u{041E}" => 'O', "\u{0420}" => 'P',
+            "\u{0421}" => 'C', "\u{0422}" => 'T', "\u{0425}" => 'X', "\u{0405}" => 'S',
+            "\u{03B1}" => 'a', "\u{03B5}" => 'e', "\u{03BF}" => 'o', "\u{03C1}" => 'p',
+            "\u{03C4}" => 't', "\u{03C7}" => 'x', "\u{03BA}" => 'k', "\u{03BD}" => 'v',
+        ]);
+        if (class_exists(\Normalizer::class)) {
+            $decomposed = \Normalizer::normalize($canonical, \Normalizer::FORM_D);
+            if (is_string($decomposed)) {
+                $canonical = preg_replace('/\p{Mn}+/u', '', $decomposed) ?? $canonical;
+            }
+        }
+        // Anno in cifre decimali Unicode (dodicesimo giro #142):
+        // stessa data dichiarata, non fonte senza anno.
+        $canonical = ComuneIstatCode::asciiDigits($canonical);
+        $canonical = preg_replace('/[\s\p{Z}_\-\/\.]+/u', ' ', mb_strtolower($canonical)) ?? $canonical;
+        $canonical = trim($canonical);
+
+        if (preg_match('/\b(?:19|20)\d{2}\b/', $canonical, $year) !== 1
+            || (int) ($year[0] ?? '0') > (int) date('Y') + 1) {
+            return false;
+        }
+        // Un nome, non una lettera: `x 2020` e `n/a 2020` non dichiarano
+        // nessun ente.
+        if (preg_match('/\p{L}{3,}/u', $canonical) !== 1) {
+            return false;
+        }
+        // Parole-segnaposto anche con l'anno appeso: la dichiarazione
+        // resta da fare, e farla dopo aver scritto non e' dichiararla.
+        foreach (['tbd', 'xxx', 'n a', 'da definire', 'da dichiarare', 'da confermare', 'da inserire', 'in attesa', 'non noto', 'to be confirmed', 'sconosciut', 'ignot', 'nessun', 'placeholder', 'segnaposto'] as $placeholder) {
+            if (str_contains($canonical, $placeholder)) {
+                return false;
+            }
+        }
+        // Undicesimo giro #142: separatori dentro la parola
+        // (`t.b.d.`, `d a definire`) e sinonimi (`unknown`,
+        // `da completare`, `non disponibile`) passavano come fonte
+        // dichiarata con l'anno appeso. Controllo sulla forma
+        // compatta, senza `na` che colpirebbe parole vere.
+        $compact = str_replace(' ', '', $canonical);
+        foreach (['tbd', 'dadefinire', 'dadichiarare', 'dacompletare', 'daconfermare', 'dainserire', 'inattesa', 'nonnoto', 'sconosciut', 'segnaposto', 'placeholder', 'unknown', 'tobedefined', 'tobeconfirmed', 'nondisponibile', 'notavailable'] as $placeholder) {
+            if (str_contains($compact, $placeholder)) {
+                return false;
+            }
+        }
+        // Sinonimi a parola intera (dodicesimo giro #142): bozza/draft/
+        // pending/tbc con l'anno appeso passavano come fonte dichiarata.
+        // A parola intera, o `pending` colpirebbe `spending`.
+        if (preg_match('/\b(?:bozza|draft|pending|tbc)\b/', $canonical) === 1) {
+            return false;
+        }
+
+        return true;
     }
 
     /**
@@ -125,12 +281,22 @@ final class ImportTerritorialLevelsAction
         }
 
         if ($action === 'update') {
-            TerritorialLevel::query()
-                ->where('type', $level['type'])
+            // Identita' senza maiuscole anche in scrittura: una riga in
+            // tabella con tipo `ATO` si aggiorna per id, non si manca in
+            // silenzio dove il confronto stringhe e' esatto (SQLite).
+            // Quinto giro #145: tipo e valid_from si confrontano
+            // normalizzati come nel validatore. Una riga manuale con
+            // ` ATO ` / ` 2020-01-01 ` veniva accettata in riscrittura
+            // e poi non trovata qui (tipo senza trim, data esatta):
+            // assert e rollback di tutto il file.
+            $existing = TerritorialLevel::query()
                 ->where('code', $level['code'])
-                ->where('valid_from', $level['valid_from'])
-                // Senza fonte nuova la correzione non cancella quella gia' scritta.
-                ->update(['name' => $level['name'], 'valid_to' => $level['valid_to'], ...($source === null ? [] : ['source' => $source])]);
+                ->get()
+                ->first(static fn (TerritorialLevel $row): bool => strtolower(trim($row->type)) === $level['type']
+                    && trim($row->valid_from) === $level['valid_from']);
+            Assert::notNull($existing, 'La versione da correggere deve esistere: il validatore l\'ha vista.');
+            // Senza fonte nuova la correzione non cancella quella gia' scritta.
+            $existing->update(['name' => $level['name'], 'valid_to' => $level['valid_to'], ...($source === null ? [] : ['source' => $source])]);
         }
     }
 
@@ -150,12 +316,20 @@ final class ImportTerritorialLevelsAction
         }
 
         if ($action === 'update') {
-            TerritorialLevelMember::query()
+            // Quinto giro #145: valid_from normalizzata come nel
+            // validatore, o una riga manuale con spazi si accetta in
+            // riscrittura e non si trova in scrittura.
+            $existing = TerritorialLevelMember::query()
                 ->where('territorial_level_id', $levelId)
                 ->where('comune_code', $comuneCode)
-                ->where('valid_from', $validFrom)
-                // Senza fonte nuova la correzione non cancella quella gia' scritta.
-                ->update(['valid_to' => $validTo, ...($source === null ? [] : ['source' => $source])]);
+                ->get()
+                ->first(static fn (TerritorialLevelMember $row): bool => trim($row->valid_from) === $validFrom);
+            // Quarto giro #145: un update che non tocca righe non e' un
+            // update riuscito da riportare, e' la riga che il validatore
+            // ha visto e la scrittura non trova (forma diversa in tabella).
+            Assert::notNull($existing, 'La appartenenza da correggere deve esistere: il validatore l\'ha vista.');
+            // Senza fonte nuova la correzione non cancella quella gia' scritta.
+            $existing->update(['valid_to' => $validTo, ...($source === null ? [] : ['source' => $source])]);
         }
     }
 
@@ -198,7 +372,7 @@ final class ImportTerritorialLevelsAction
 
     /**
      * @param  list<array{id: int, type: string, code: string, name: string, source: string|null, valid_from: string, valid_to: string|null}>  $levels
-     * @return list<array{level_id: int, type: string, code: string, comune_code: string, source: string|null, valid_from: string, valid_to: string|null}>
+     * @return array{members: list<array{level_id: int, type: string, code: string, comune_code: string, source: string|null, valid_from: string, valid_to: string|null}>, orphans: list<array{line: int, reason: string}>}
      */
     private function existingMembers(array $levels): array
     {
@@ -208,11 +382,19 @@ final class ImportTerritorialLevelsAction
         }
 
         $members = [];
+        $orphans = [];
         foreach (TerritorialLevelMember::query()->get() as $member) {
             $level = $byId[$member->territorial_level_id] ?? null;
             if ($level === null) {
-                // Un'appartenenza senza il suo livello non puo' collidere con niente: la tabella e' incoerente
-                // e non la nascondo scrivendoci sopra, la salto nel controllo e basta.
+                // Un'appartenenza senza il suo livello (quinto giro #142):
+                // la FK la impedisce da ora, ma una riga legacy orfana puo
+                // gia stare in tabella, e saltarla in silenzio faceva
+                // scrivere sopra una tabella incoerente mentre il comune
+                // risultava non assegnato senza motivo. E uno scarto
+                // nominato che blocca il file finche la riga non si
+                // corregge: riga 0, non e una riga del file.
+                $orphans[] = ['line' => 0, 'reason' => 'existing_orphan_member'];
+
                 continue;
             }
 
@@ -227,7 +409,7 @@ final class ImportTerritorialLevelsAction
             ];
         }
 
-        return $members;
+        return ['members' => $members, 'orphans' => $orphans];
     }
 
     private function connection(): Connection

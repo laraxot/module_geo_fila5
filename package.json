@@ -20,7 +20,7 @@
         "laravel-vite-plugin": "^3.2.1",
         "leaflet": "^1.9.4",
         "leaflet.heat": "^1.0.1",
-        "leaflet.markercluster": "^1.5.3",
+        "leaflet.markercluster": "^2.0.0",
         "lit": "^3.3.2",
         "lodash": "^4.17.21",
         "postcss": "^8.4.33",

@@ -7,6 +7,8 @@ namespace Modules\Geo\Actions\GeoData;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\Cache;
 use Modules\Geo\Infrastructure\Config\GeoDataConfig;
+use Modules\Geo\Rules\ComuneIstatCode;
+use Modules\Xot\Actions\Cast\SafeStringCastAction;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
@@ -22,14 +24,17 @@ class GetCapAction
      */
     public function execute(string $provinceCode, string $cityCode): ?string
     {
-        $cacheKey = \sprintf(GeoDataConfig::CACHE_KEY_CAP, $provinceCode, $cityCode);
+        // D109 (#146): argomenti canonici come in ComuneJson (D84).
+        $provinceCode = ComuneIstatCode::canonicalDigits($provinceCode);
+        $cityCode = ComuneIstatCode::canonicalDigits($cityCode);
+        $cacheKey = GeoDataConfig::key(GeoDataConfig::CACHE_KEY_CAP, $provinceCode, $cityCode);
 
         /** @var string|null $result */
         $result = Cache::remember($cacheKey, GeoDataConfig::CACHE_TTL, function () use ($provinceCode, $cityCode): ?string {
             /** @var array<string, mixed>|null $province */
             $province = app(LoadGeoDataAction::class)->execute()->flatMap(static fn (array $region): array => \is_array($region['provinces'] ?? null)
                 ? $region['provinces']
-                : [])->firstWhere('code', $provinceCode);
+                : [])->first(static fn (mixed $province): bool => is_array($province) && ComuneIstatCode::canonicalDigits(SafeStringCastAction::cast($province['code'] ?? '')) === $provinceCode);
 
             if (! $province || ! \is_array($province) || ! isset($province['cities']) || ! \is_array($province['cities'])) {
                 return null;
@@ -42,7 +47,7 @@ class GetCapAction
             $cityCollection = new Collection($cities);
 
             /** @var array<string, mixed>|null $city */
-            $city = $cityCollection->firstWhere('code', $cityCode);
+            $city = $cityCollection->first(static fn (array $city): bool => ComuneIstatCode::canonicalDigits(SafeStringCastAction::cast($city['code'] ?? '')) === $cityCode);
 
             return \is_array($city) && isset($city['cap']) && \is_string($city['cap']) ? $city['cap'] : null;
         });

@@ -9,7 +9,7 @@ decision-makers:
   - owner (LocationData come unico DTO: `issue-146-geo-consolidation-decision.md`, riga «Raccomandazione»)
 related:
   - ./0060-comune-da-cap-esito-tracciato-senza-tie-break.story.md
-  - ../../../../Xot/tests/Unit/Architecture/DatasFolderConventionTest.php
+  - ../../../Xot/tests/Unit/Architecture/DatasFolderConventionTest.php
 qmd: "Geo catalogo comuni un solo punto GetItalianMunicipalitiesPathAction LocationDTO legacy LocationData guardia issue 146 REQ-12"
 ---
 

@@ -17,7 +17,7 @@ class ClearGeoDataCacheAction
 
     public function execute(): void
     {
-        Cache::forget(GeoDataConfig::CACHE_KEY_REGIONS);
+        Cache::forget(GeoDataConfig::key(GeoDataConfig::CACHE_KEY_REGIONS));
 
         // Nota: forgetPattern non esiste in Laravel Cache, usiamo forget per le chiavi specifiche
         // In un'implementazione reale, dovremmo mantenere traccia delle chiavi create

@@ -43,6 +43,14 @@ final class ImportTerritorialLevelsCommand extends Command
 
             return self::FAILURE;
         }
+        // Fonte travestita (terzo giro #142): un segnaposto non dichiara
+        // niente, e si rifiuta qui con un errore leggibile; l'Action
+        // ripete il controllo per le chiamate dirette.
+        if ($source !== '' && ! ImportTerritorialLevelsAction::sourceIsDeclared($source)) {
+            $this->error('La fonte va dichiarata per intero: --source="ente, atto, data con anno". Un segnaposto non e\' una fonte.');
+
+            return self::FAILURE;
+        }
 
         $result = $import->execute($kind, file_get_contents($file), $apply, $source === '' ? null : $source);
 
