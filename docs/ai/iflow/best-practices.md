@@ -113,12 +113,12 @@ iflow
 
 ## Integrazione con Workflow Laraxot
 
-Stesso workflow di Claude Code e Gemini. Vedi [Workflow Claude](../claude/workflow.md).
+Stesso workflow di Claude Code e Gemini. Vedi [Workflow Claude](../../wiki/reference/raccolta-funzionalita.md#workflow-66c51782f5).
 
 ---
 
 ## Collegamenti Correlati
 
-- [Workflow](./workflow.md)
-- [Execution Modes](./execution-modes.md)
-- [Troubleshooting](./troubleshooting.md)
+- [Workflow](../../wiki/reference/raccolta-funzionalita.md#workflow-c35f438475)
+- [Execution Modes](../../wiki/reference/raccolta-funzionalita.md#execution-modes-59c2985e9f)
+- [Troubleshooting](../../wiki/reference/raccolta-diagnostica.md#troubleshooting-ac341c91e9)

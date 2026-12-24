@@ -120,7 +120,7 @@ Aggiorna sempre la documentazione dopo modifiche importanti.
 - [Documentazione Progetto](../README.md)
 - [MCP Configuration](../../laravel/Modules/Xot/docs/mcp-configuration-ptvx.md)
 - [Prompt Improvements](../../laravel/Modules/Xot/docs/prompts-improvements.md)
-- [Workflow Laraxot](../project/laraxot-methodology.md)
+- [Workflow Laraxot](../wiki/reference/raccolta-funzionalita-parte-b.md#laraxot-methodology-04a8c1c882)
 
 ---
 

@@ -4,7 +4,7 @@ type: index
 unit: Geo
 status: active
 created: 2026-11-26
-updated: 2026-12-09
+updated: 2026-12-24
 ---
 
 # Architecture Decision Records — Geo

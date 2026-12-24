@@ -50,7 +50,7 @@ Chi cambia il comportamento aggiorna il contratto nello stesso commit. Template:
 - [GetAddressFromNominatimAction](get-address-from-nominatim-action.md) - geocodifica un indirizzo su Nominatim (OSM) come `AddressData`, senza passare dal proxy.
 - [GoogleMapsHttpAction](google-maps-http-action.md) - gateway HTTP verso Google Maps: reverse geocode, distance matrix, elevazione, con cache e limitatore.
 
-Inventari machine-readable: [INDEX.md](INDEX.md) e [index.md](index.md).
+Inventario machine-readable: [index.md](index.md).
 
 ## Stato di copertura
 

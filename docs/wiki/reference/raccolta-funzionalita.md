@@ -335,7 +335,7 @@ discussions: []
 - [**Architecture Overview**](raccolta-architettura.md#architecture-4e03c430fc) - Technical architecture and system design
 - [**Component Analysis**](raccolta-storie-e-requisiti-parte-i.md#story-map-component-analysis-62ab585b76) - Deep dive on map component philosophy and best practices
 - [**Project Strategy**](raccolta-funzionalita-parte-b.md#product-strategy-dbd180c124) - Strategic vision and roadmap
-- [**Technical Implementation**](./TECHNICAL.md) - Technical guidelines and patterns
+- [**Technical Implementation**](../../TECHNICAL.md) - Technical guidelines and patterns
 
 ### 🚀 Features & Capabilities
 
@@ -377,7 +377,7 @@ discussions: []
 ### 🛠️ Development & Tools
 
 - [**Sprint Planning**](raccolta-storie-e-requisiti-parte-i.md#sprint-planning-785295358b) - Sprint planning and tracking
-- [**Project Management**](./PROJECT.md) - Project management documentation
+- [**Project Management**](../../PROJECT.md) - Project management documentation
 - [**PHPStan Fixes**](raccolta-verifiche-parte-b.md#phpstanes-ee172355ed) - Code quality fixes and improvements
 - [**Vite Build Configuration**](raccolta-interfaccia.md#vite-build-configuration-81243c5640) - Vite 7.x + Tailwind 4.x setup per moduli
 - [**Configuration**](../../../config/config.php) - Module configuration
@@ -391,7 +391,7 @@ discussions: []
 
 - [**Design Rules**](raccolta-interfaccia.md#filament-extension-rules-7839f03c51) - Filament component design rules
 - [**Consolidation Analysis**](raccolta-funzionalita.md#analisi-moduli-ottimizzazioni-5b8c64b2ce) - Module consolidation guidelines
-- [**Performance Guidelines**](./TECHNICAL.md#performance) - Performance optimization patterns
+- [**Performance Guidelines**](../../TECHNICAL.md#performance) - Performance optimization patterns
 
 ### 🔗 Related Modules
 
@@ -466,7 +466,7 @@ This module has many duplicate files in docs/. Key actions taken:
 ### Consolidated Documents
 - ✅ **Model Analysis** - [analisi-modelli-doppi.md](raccolta-architettura.md#analisi-modelli-doppi-8e1dd0f0c3) - Single source of truth
 - ✅ **Map Component Analysis** - [story-map-component-analysis.md](raccolta-storie-e-requisiti-parte-i.md#story-map-component-analysis-62ab585b76) - Comprehensive guide
-- ✅ **Technical Guidelines** - [TECHNICAL.md](./TECHNICAL.md) - Single reference
+- ✅ **Technical Guidelines** - [TECHNICAL.md](../../TECHNICAL.md) - Single reference
 
 ### Categories to Clean Up
 | Pattern | Count | Action |
@@ -493,7 +493,7 @@ This module has many duplicate files in docs/. Key actions taken:
 
 ### 📞 Support
 
-- For technical questions: Check [architecture](raccolta-architettura.md#architecture-4e03c430fc) and [technical docs](./TECHNICAL.md)
+- For technical questions: Check [architecture](raccolta-architettura.md#architecture-4e03c430fc) and [technical docs](../../TECHNICAL.md)
 - For implementation issues: Review [code quality analysis](raccolta-verifiche.md#code-quality-analysis-0e66c7d3e4)
 - For integration help: See [app integration](raccolta-funzionalita.md#app-integration-6ca8d19f6a) and [Filament rules](raccolta-interfaccia.md#filament-extension-rules-7839f03c51)
 ---
@@ -12396,7 +12396,7 @@ TextColumn::make('status')->badge()
 ## 📚 Documentation Structure
 
 ### 🏛️ Architecture
-- **[Rules](../../claude/architecture/rules)** - Critical architectural rules and constraints
+- **[Rules](raccolta-interfaccia.md)** - Critical architectural rules and constraints
 - **[Patterns](architecture/patterns/)** - Proven design patterns and solutions
 - **[Principles](architecture/principles/)** - SOLID, DRY, KISS principles application
 
@@ -12412,8 +12412,8 @@ TextColumn::make('status')->badge()
 - **[Validation](../../claude/conventions/validation)** - Validation patterns and rules
 
 ### ✨ Patterns
-- **[DRY](../../claude/patterns/dry)** - Don't Repeat Yourself implementations
-- **[KISS](../../claude/patterns/kiss)** - Keep It Simple, Stupid solutions
+- **[DRY](raccolta-architettura.md)** - Don't Repeat Yourself implementations
+- **[KISS](raccolta-architettura.md)** - Keep It Simple, Stupid solutions
 - **[SOLID](patterns/solid/)** - SOLID principles in practice
 
 ### 🔍 Quality Assurance

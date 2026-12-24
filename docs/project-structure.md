@@ -1,11 +1,11 @@
 ---
-qmd: "project structure"
+qmd: "PROJECT STRUCTURE"
 issues: []
 discussions: []
 title: "Project Structure — Module Geo"
 type: documentation
 created: 2026-05-11
-updated: 2026-05-11
+updated: 2026-12-24
 tags: [structure, architecture, module]
 ---
 
@@ -102,6 +102,10 @@ graph TD
 - [Global Skills](wiki/skills)
 - [Global Commands](wiki/commands)
 - [Global Memories](wiki/memories)
+- [Global Rules — wiki globale](../../../../bashscripts/ai/wiki/rules/)
+- [Global Skills — wiki globale](../../../../bashscripts/ai/wiki/skills/)
+- [Global Commands — wiki globale](../../../../bashscripts/ai/wiki/commands/)
+- [Global Memories — wiki globale](../../../../bashscripts/ai/wiki/memories/)
 
 ## Setup Iniziale (per nuovi moduli)
 

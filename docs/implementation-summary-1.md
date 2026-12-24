@@ -303,8 +303,8 @@ discussions: []
 ## Collegamenti
 
 ### Documentazione Correlata
-- [AddressesField Component Documentation](components/addresses-field.md)
-- [Form Schema Reuse Guidelines](form-schema-reuse.md)
+- [AddressesField Component Documentation](wiki/reference/raccolta-interfaccia.md#addresses-field-013f649706)
+- [Form Schema Reuse Guidelines](wiki/reference/raccolta-interfaccia.md#form-schema-reuse-378ee7bc94)
 - [StudioResource Implementation](../../<main module>/project_docs/studio-resource-addresses-improvement.md)
 - [Critical Errors Resolved](../../<main module>/project_docs/critical-errors-resolved.md)
 

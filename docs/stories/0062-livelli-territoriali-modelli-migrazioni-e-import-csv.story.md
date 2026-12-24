@@ -9,8 +9,8 @@ decision-makers:
   - owner (scelta dello schema: ADR 0009)
 related:
   - ../adr/0009-livelli-territoriali-piatti-con-appartenenza-e-validita.md
-  - ../territorio-ato-decisione.md
-  - ../territorio-livelli-decisione.md
+  - ../wiki/reference/raccolta-conoscenza.md#territorio-ato-decisione-c06e530ce2
+  - ../wiki/reference/raccolta-conoscenza.md#territorio-livelli-decisione-e576bbd306
   - ./0063-perimetri-alla-data-resolver-eseguibile.story.md
 qmd: "Geo livelli territoriali TerritorialLevel TerritorialLevelMember ATO migrazioni import CSV non assegnati REQ-11 issue 142"
 ---

@@ -343,7 +343,7 @@ When making product decisions, prioritize based on:
 
 ### Documenti Interni
 
-- [Product Documentation Index](../../docs/project/product-docs-index.md)
+- [Product Documentation Index](../wiki/reference/raccolta-funzionalita-parte-b.md#product-docs-index-c920ee09e7)
 - [Project Structure](../../docs/project/structure.md)
 - [Coding Standards](../../docs/project/coding-standards.md)
 

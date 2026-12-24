@@ -233,7 +233,7 @@ discussions: []
 ## 📚 Documentation Structure
 
 ### 🛡️ Critical Rules
-- **[Filament Extension Rules](rules/critical-filament-rules.md)** - ABSOLUTELY FORBIDDEN direct Filament extensions
+- **[Filament Extension Rules](../../wiki/reference/raccolta-interfaccia.md#critical-filament-rules-8f4d2ab042)** - ABSOLUTELY FORBIDDEN direct Filament extensions
 - Module inheritance and extension patterns
 - Override attribute usage rules
 

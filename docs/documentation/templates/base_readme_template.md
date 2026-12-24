@@ -1,10 +1,10 @@
 ---
-title: "Base Readme Template"
+title: "base README template"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
-qmd: "Base Readme Template"
+updated: 2026-12-24
+qmd: "base README template"
 issues: []
 discussions: []
 ---
@@ -52,16 +52,6 @@ discussions: []
 - **Integration-ready**: Compatibilità con ecosistema Laraxot
 - **Enterprise-grade**: Qualità enterprise per progetti professionali
 
----
-
-title: "base README template"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "base README template"
-issues: []
-discussions: []
 ## 🏗️ Panoramica
 
 Il modulo **{{module_name}}** implementa {{business_domain}} seguendo i principi architetturali Laraxot per garantire:
@@ -388,8 +378,8 @@ return [
 - [**Extension Guide**](extension-guide.md) - Guida per estensioni custom
 
 ### Guide Amministratore
-- [**Deployment**](deployment.md) - Guida deployment produzione
-- [**Maintenance**](maintenance.md) - Operazioni di manutenzione
+- [**Deployment**](../../wiki/reference/raccolta-storie-e-requisiti-parte-i.md#deployment-6f6983902a) - Guida deployment produzione
+- [**Maintenance**](../../wiki/reference/raccolta-storie-e-requisiti-parte-i.md#maintenance-2e361d6041) - Operazioni di manutenzione
 - [**Troubleshooting**](troubleshooting.md) - Risoluzione problemi comuni
 
 ---

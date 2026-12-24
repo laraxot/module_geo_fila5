@@ -3386,7 +3386,7 @@ class CustomModuleGenerator extends BaseDocumentationGenerator
 ## 📚 Risorse & Links
 
 ### **Framework Resources**
-- [**LARAXOT Framework**](../../../../docs) - Documentazione framework principale
+- [**LARAXOT Framework**](../../../../../docs) - Documentazione framework principale
 - [**Module Standards**](../../laravel/docs/module-standards.md) - Standard sviluppo moduli
 - [**Best Practices**](../../laravel/docs/best-practices.md) - Best practices architetturali
 
@@ -14497,8 +14497,8 @@ GSD è installato e configurato per **TUTTI gli AI agents**:
 
 **Files Created**:
 - `docs/gsd/README.md` — GSD integration guide
-- `docs/gsd/COMMANDS.md` — Command reference
-- `docs/gsd/GSD_INTEGRATION_SUMMARY.md` — This file
+- `docs/gsd/commands.md` — Command reference
+- `docs/gsd/gsd_integration_summary.md` — This file
 
 **Contents**:
 - Cos'è GSD e perché usarlo
@@ -14893,7 +14893,7 @@ npx get-shit-done-cc@latest
 ### Internal Documentation
 
 - **GSD Guide**: `docs/gsd/README.md`
-- **Command Reference**: `docs/gsd/COMMANDS.md`
+- **Command Reference**: `docs/gsd/commands.md`
 - **BMAD Guide**: `docs/bmad/README.md`
 - **AI Coordination**: `docs/ai-agent-coordination.md`
 - **Project Context**: `_bmad/bmm/workflows/bmad-generate-project-context/project-context-ptvx.md`
@@ -14923,8 +14923,8 @@ gsd: Install GSD (Get Shit Done) v1.25.1 for all AI agents
 
 Documentation:
 - GSD Guide: docs/gsd/README.md
-- Command Reference: docs/gsd/COMMANDS.md
-- Integration Summary: docs/gsd/GSD_INTEGRATION_SUMMARY.md
+- Command Reference: docs/gsd/commands.md
+- Integration Summary: docs/gsd/gsd_integration_summary.md
 
 Related: #125, #126
 ```

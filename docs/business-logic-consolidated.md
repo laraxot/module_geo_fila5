@@ -247,10 +247,10 @@ User (base)
 - [Xot](../../Xot/docs/README.md)
 
 ### Documentazione Tecnica
-- [Architettura](laraxot-architecture-principles.md)
-- [Testing](testing-supreme-index.md)
-- [PHPStan](phpstan/phpstan-critical-rule.md)
-- [Factory e Seeder](factory-best-practices.md)
+- [Architettura](wiki/reference/raccolta-architettura-parte-a.md#laraxot-architecture-principles-a6f56ef851)
+- [Testing](wiki/reference/raccolta-verifiche-parte-b.md#testing-supreme-index-0dbea556d0)
+- [PHPStan](wiki/reference/raccolta-verifiche-parte-b.md#phpstan-critical-rule-7d3462ad7a)
+- [Factory e Seeder](wiki/reference/raccolta-conoscenza.md#factory-best-practices-94a7e3576b)
 
 ---
 

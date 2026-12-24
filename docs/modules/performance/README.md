@@ -283,7 +283,7 @@ $pdf = app(GetPdfContentByRecordAction::class)->execute($performance);
 
 **🎯 Modulo Performance: Valutazioni scalabili, codice pulito, documentazione completa!**
 
-**🚀 Pronto a valutare? Inizia da [Getting Started](../../navigation/getting-started.md)!**
+**🚀 Pronto a valutare? Inizia da [Getting Started](../../wiki/reference/raccolta-funzionalita-parte-b.md#getting-started-8bb78c8546)!**
 
 ---
 

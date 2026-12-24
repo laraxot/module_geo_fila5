@@ -34,10 +34,10 @@ Claude Code è l'IDE AI di Anthropic che integra Claude AI direttamente nell'amb
 ## Indice
 
 1. [Configurazione Iniziale](./configuration.md)
-2. [Setup MCP](./mcp-setup.md)
-3. [Workflow di Sviluppo](./workflow.md)
+2. [Setup MCP](../../wiki/reference/raccolta-strumenti.md#mcp-setup-aa9b0cdff1)
+3. [Workflow di Sviluppo](../../wiki/reference/raccolta-funzionalita.md#workflow-66c51782f5)
 4. [Best Practices](./best-practices.md)
-5. [Troubleshooting](./troubleshooting.md)
+5. [Troubleshooting](../../wiki/reference/raccolta-diagnostica.md#troubleshooting-ef9ca1cf82)
 
 ---
 
@@ -53,7 +53,7 @@ Claude Code è l'IDE AI di Anthropic che integra Claude AI direttamente nell'amb
 ## Quick Start
 
 1. **Installa Claude Code**: [Download ufficiale](https://claude.ai/code)
-2. **Configura MCP**: Vedi [Setup MCP](./mcp-setup.md)
+2. **Configura MCP**: Vedi [Setup MCP](../../wiki/reference/raccolta-strumenti.md#mcp-setup-aa9b0cdff1)
 3. **Apri progetto**: Apri la cartella `laravel/` come workspace
 4. **Inizia a sviluppare**: Usa la chat per interagire con Claude
 

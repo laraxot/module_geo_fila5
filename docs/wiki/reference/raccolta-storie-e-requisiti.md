@@ -28110,7 +28110,7 @@ Modules/Lang/docs/TRANSLATION_PROCESS.md
 Modules/Lang/docs/TRANSLATION_STRATEGIES.md
 Modules/Notify/docs/COMMUNICATION_SYSTEMS_ARCHITECTURE.md
 Modules/Notify/docs/CORREZIONI_PHPSTAN_COMPLETATE.md
-Modules/User/docs/BUSINESS_LOGIC_ANALYSIS.md
+Modules/User/docs/business_logic_analysis.md
 Modules/User/docs/BUSINESS_LOGIC_DEEP_DIVE.md
 Modules/User/docs/CODE_QUALITY_ANALYSIS.md
 Modules/User/docs/MODEL_INHERITANCE_ANALYSIS.md

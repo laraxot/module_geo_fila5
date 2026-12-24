@@ -118,13 +118,13 @@ Gemini userà il comando custom che include:
 
 ## Integrazione con Workflow Laraxot
 
-Stesso workflow di Claude Code. Vedi [Workflow Claude](../claude/workflow.md).
+Stesso workflow di Claude Code. Vedi [Workflow Claude](../../wiki/reference/raccolta-funzionalita.md#workflow-66c51782f5).
 
 ---
 
 ## Collegamenti Correlati
 
-- [Workflow](./workflow.md)
-- [Agent Mode](./agent-mode.md)
-- [Code Customization](./code-customization.md)
-- [Troubleshooting](./troubleshooting.md)
+- [Workflow](../../wiki/reference/raccolta-funzionalita.md#workflow-3d5e58c42f)
+- [Agent Mode](../../wiki/reference/raccolta-strumenti.md#agent-mode-3532df3688)
+- [Code Customization](../../wiki/reference/raccolta-funzionalita.md#code-customization-0b26cf704a)
+- [Troubleshooting](../../wiki/reference/raccolta-diagnostica.md#troubleshooting-e2ec75a15a)

@@ -153,7 +153,7 @@ Prima di pubblicare/aggiornare:
 
 ### Interni
 
-- [Product Documentation Index](../project/product-docs-index.md)
+- [Product Documentation Index](../wiki/reference/raccolta-funzionalita-parte-b.md#product-docs-index-c920ee09e7)
 - [Project Structure](../project/structure.md)
 - [Coding Standards](../project/coding-standards.md)
 
@@ -181,7 +181,7 @@ Prima di pubblicare/aggiornare:
 
 ### Da Fare (41/44)
 
-Tutti gli altri moduli devono ancora essere documentati. Vedi [Product Documentation Index](../project/product-docs-index.md) per la lista completa.
+Tutti gli altri moduli devono ancora essere documentati. Vedi [Product Documentation Index](../wiki/reference/raccolta-funzionalita-parte-b.md#product-docs-index-c920ee09e7) per la lista completa.
 
 ---
 

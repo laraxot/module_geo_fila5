@@ -113,10 +113,10 @@ class ProcessUserDataAction {
 
 ## 🔗 Related Documentation
 
-- [Module Structure](module-structure.md) - How modules should be organized
+- [Module Structure](../wiki/reference/raccolta-funzionalita-parte-a.md#module-structure-c23e2dbf37) - How modules should be organized
 - [Code Conventions](../development/conventions.md) - Detailed coding standards
 - [Common Pitfalls](../development/pitfalls.md) - Mistakes to avoid
-- [Eloquent Properties](../claude/eloquent-properties.md) - Model best practices
+- [Eloquent Properties](../wiki/reference/raccolta-funzionalita.md#eloquent-properties-a3a4796276) - Model best practices
 
 ---
 

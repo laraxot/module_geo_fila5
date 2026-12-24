@@ -51,7 +51,7 @@ Questa configurazione è version-controlled e condivisa con il team.
 
 Il file `laravel/.mcp.json` contiene tutti i server MCP necessari (stessa configurazione di Claude Code).
 
-Vedi [Setup MCP](./mcp-setup.md) per dettagli completi.
+Vedi [Setup MCP](../../wiki/reference/raccolta-strumenti.md#mcp-setup-c0a168affa) per dettagli completi.
 
 ---
 
@@ -107,7 +107,7 @@ Per sicurezza, le credenziali database sono gestite tramite variabili d'ambiente
 
 ## Collegamenti Correlati
 
-- [Setup MCP](./mcp-setup.md)
-- [Workflow](./workflow.md)
-- [Agent Mode](./agent-mode.md)
-- [Code Customization](./code-customization.md)
+- [Setup MCP](../../wiki/reference/raccolta-strumenti.md#mcp-setup-c0a168affa)
+- [Workflow](../../wiki/reference/raccolta-funzionalita.md#workflow-3d5e58c42f)
+- [Agent Mode](../../wiki/reference/raccolta-strumenti.md#agent-mode-3532df3688)
+- [Code Customization](../../wiki/reference/raccolta-funzionalita.md#code-customization-0b26cf704a)

@@ -502,7 +502,7 @@ class Studio extends Model
 ```
 
 ### Collegamenti
-- Vedi anche: [architecture.md](./architecture.md), [place-address-schemaorg.md](./place-address-schemaorg.md)
+- Vedi anche: [architecture.md](./architecture.md), [place-address-schemaorg.md](wiki/reference/raccolta-funzionalita-parte-b.md#place-address-schemaorg-66a624cca9)
 - Regole generali: Xot/project_docs/filosofia.md, Xot/project_docs/zen.md
 
 ## Best practice Filament
@@ -512,8 +512,8 @@ class Studio extends Model
 
 ## Collegamenti
 - [models/address.md](./models/address.md)
-- [filament.md](./filament.md)
-- [has-address-trait.md](./has-address-trait.md)
+- [filament.md](wiki/reference/raccolta-interfaccia.md#filament-d8de7d19cd)
+- [has-address-trait.md](wiki/reference/raccolta-funzionalita-parte-a.md#has-address-trait-74fcb74ed6)
 
 ## Conclusione
 

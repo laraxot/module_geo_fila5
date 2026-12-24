@@ -75,7 +75,7 @@ Gemini Code Assist è l'estensione AI di Google per IDE che integra Gemini AI di
 2. [Setup MCP](./mcp-setup.md)
 3. [Workflow di Sviluppo](./workflow.md)
 4. [Best Practices](./best-practices.md)
-5. [Agent Mode](../../ai/gemini/agent-mode.md)
+5. [Agent Mode](../reference/raccolta-strumenti.md#agent-mode-3532df3688)
 
 ## iFlow CLI - Guida Completa per PTVX
 
@@ -109,7 +109,7 @@ iFlow CLI è un assistente AI per terminale sviluppato da team affiliato Alibaba
 2. [Configurazione MCP](./mcp-setup.md)
 3. [Workflow di Sviluppo](./workflow.md)
 4. [Best Practices](./best-practices.md)
-5. [Modi di Esecuzione](../../ai/iflow/execution-modes.md)
+5. [Modi di Esecuzione](../reference/raccolta-funzionalita.md#execution-modes-59c2985e9f)
 
 ## Backup il progetto
 
@@ -200,10 +200,10 @@ Cartella dedicata a **messaggi di handoff**, note di sessione e coordinamento tr
 
 ## Handoff attivi
 
-- [prompt-start-refactor.md](../../chat/prompt-start-refactor.md) — refactor `bashscripts/tools/prompts/start.txt`: deduplica, bootstrap, lock e gate qualita'
-- [prompt-start-aggiunte.md](../../chat/prompt-start-aggiunte.md) — aggiunte a `start.txt`: prompt modulari, ponytail, context-mode, BMAD agents
-- [handoff-scheda-peso-homonym.md](../../chat/handoff-scheda-peso-homonym.md) — fix `Scheda::peso()` su CompilaScheda (ArgumentCountError)
-- [handoff-asz-relationship-revert.md](../../chat/handoff-asz-relationship-revert.md) — revert bypass `Asz00k1::query()` → `$scheda->asz()`
+- [prompt-start-refactor.md](../reference/raccolta-strumenti.md#prompt-start-refactor-96ac970fd3) — refactor `bashscripts/tools/prompts/start.txt`: deduplica, bootstrap, lock e gate qualita'
+- [prompt-start-aggiunte.md](../reference/raccolta-strumenti.md#prompt-start-aggiunte-0b22389028) — aggiunte a `start.txt`: prompt modulari, ponytail, context-mode, BMAD agents
+- [handoff-scheda-peso-homonym.md](../reference/raccolta-funzionalita.md#handoff-scheda-peso-homonym-c0ada5a1fe) — fix `Scheda::peso()` su CompilaScheda (ArgumentCountError)
+- [handoff-asz-relationship-revert.md](../reference/raccolta-architettura.md#handoff-asz-relationship-revert-d30898b49c) — revert bypass `Asz00k1::query()` → `$scheda->asz()`
 - [handoff-phpstan-modules-zero.md](handoff-phpstan-modules-zer
 
 ## Critical Architecture Rules
@@ -453,7 +453,7 @@ This section contains proven patterns and solutions for common development chall
 
 ## DRY (Don't Repeat Yourself)
 
-### [Helper Methods](../../claude/patterns/dry/helper-methods.md)
+### [Helper Methods](../reference/raccolta-architettura.md#helper-methods-797e7fe137)
 - Extract method pattern for eliminating code duplication
 - Business logic consolidation
 - Testable, maintainable helper methods
@@ -470,7 +470,7 @@ This section contains proven patterns and solutions for common development chall
 - View resolution simplification
 - Focused, single-responsibility methods
 
-### [Clean Code](../../claude/patterns/kiss/clean-code.md)
+### [Clean Code](../reference/raccolta-architettura.md#clean-code-7848069587)
 - Dead code removal
 - Debug code elimination
 - Code formatting standards
@@ -931,7 +931,7 @@ _Fonte: `patterns/readme.md`_
 | Pattern | Descrizione | File |
 |---------|-------------|------|
 | **Repository** | Astrazione accesso dati | [repository.md](./repository.md) |
-| **Service** | Business Logic complessa | [service-layer.md](../../patterns/service-layer.md) |
+| **Service** | Business Logic complessa | [service-layer.md](../reference/raccolta-architettura-parte-a.md#service-layer-4884c21124) |
 | **Action** | Single Responsibility Logic | [action.md](./action.md) |
 | **DTO** | Data Transfer Objects | [dto.md](./dto.md) |
 

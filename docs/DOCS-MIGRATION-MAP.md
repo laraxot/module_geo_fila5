@@ -13,7 +13,7 @@ Fase BMAD: documentazione/qualita. Questa mappa e una **proposta**: nessun file 
 
 File lungo per costruzione (una riga per ognuno dei 622 file della radice): e una tabella di dati, non prosa.
 
-Punto d ingresso: [INDEX.md](./INDEX.md). Registro decisioni: [decision-log.md](./decision-log.md).
+Punto d ingresso: [index.md](./index.md). Registro decisioni: [decision-log.md](./decision-log.md).
 
 ## Misura di partenza
 
@@ -74,7 +74,7 @@ Motivo del gruppo: punti d ingresso e registri da tenere in radice. Stato: `prop
 
 ## Gruppo A: Indici e navigazione (12)
 
-Motivo del gruppo: indice doppio: il punto d ingresso unico e INDEX.md. Stato di tutte le righe: `proposto`.
+Motivo del gruppo: indice doppio: il punto d ingresso unico e index.md. Stato di tutte le righe: `proposto`.
 
 | Vecchio | Nuovo proposto | Scopo | Nota | Stato |
 |---|---|---|---|---|
@@ -149,33 +149,33 @@ Motivo del gruppo: piano/roadmap/sprint: casa naturale roadmap/ (prodotto in pro
 | `launch.md` | `roadmap/launch.md` | Product Launch Plan - Geo Module | stub (<200 caratteri); link in ingresso: 0 | proposto |
 | `PRD.md` | `roadmap/PRD.md` | Product Requirements Document (PRD) - Geo Module | omonimo con contenuto diverso: `prd.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
 | `prd.md` | `roadmap/prd.md` | Geo - Product Requirements Document (PRD) | omonimo con contenuto diverso: `PRD.md`; collisione di maiuscole nella destinazione; link in ingresso: 1 | proposto |
-| `product-launch-plan.md` | `roadmap/product-launch-plan.md` | product launch plan | stub (<200 caratteri); omonimo con contenuto diverso: `PRODUCT_LAUNCH_PLAN.md`; link in ingresso: 0 | proposto |
-| `product-roadmap.md` | `roadmap/product-roadmap.md` | product roadmap | stub (<200 caratteri); omonimo con contenuto diverso: `PRODUCT_ROADMAP.md`; link in ingresso: 1 | proposto |
-| `product-strategy.md` | `roadmap/product-strategy.md` | Geo - Product Strategy | omonimo con contenuto diverso: `PRODUCT_STRATEGY.md`; link in ingresso: 0 | proposto |
-| `PRODUCT_LAUNCH_PLAN.md` | `roadmap/PRODUCT_LAUNCH_PLAN.md` | Geo Module - Product Launch Plan | omonimo con contenuto diverso: `product-launch-plan.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
+| `product-launch-plan.md` | `roadmap/product-launch-plan.md` | product launch plan | stub (<200 caratteri); omonimo con contenuto diverso: `product_launch_plan.md`; link in ingresso: 0 | proposto |
+| `product-roadmap.md` | `roadmap/product-roadmap.md` | product roadmap | stub (<200 caratteri); omonimo con contenuto diverso: `product_roadmap.md`; link in ingresso: 1 | proposto |
+| `product-strategy.md` | `roadmap/product-strategy.md` | Geo - Product Strategy | omonimo con contenuto diverso: `product_strategy.md`; link in ingresso: 0 | proposto |
+| `product_launch_plan.md` | `roadmap/PRODUCT_LAUNCH_PLAN.md` | Geo Module - Product Launch Plan | omonimo con contenuto diverso: `product-launch-plan.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
 | `product_launch_plan.md` | `roadmap/product_launch_plan.md` | product launch plan | stub (<200 caratteri); omonimo con contenuto diverso: `product-launch-plan.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
-| `PRODUCT_ROADMAP.md` | `roadmap/PRODUCT_ROADMAP.md` | Geo Module - Product Roadmap | omonimo con contenuto diverso: `product-roadmap.md`; collisione di maiuscole nella destinazione; link in ingresso: 1 | proposto |
+| `product_roadmap.md` | `roadmap/PRODUCT_ROADMAP.md` | Geo Module - Product Roadmap | omonimo con contenuto diverso: `product-roadmap.md`; collisione di maiuscole nella destinazione; link in ingresso: 1 | proposto |
 | `product_roadmap.md` | `roadmap/product_roadmap.md` | product roadmap | stub (<200 caratteri); omonimo con contenuto diverso: `product-roadmap.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
-| `PRODUCT_STRATEGY.md` | `roadmap/PRODUCT_STRATEGY.md` | Geo Module - Product Strategy | omonimo con contenuto diverso: `product-strategy.md`; collisione di maiuscole nella destinazione; link in ingresso: 1 | proposto |
+| `product_strategy.md` | `roadmap/PRODUCT_STRATEGY.md` | Geo Module - Product Strategy | omonimo con contenuto diverso: `product-strategy.md`; collisione di maiuscole nella destinazione; link in ingresso: 1 | proposto |
 | `product_strategy.md` | `roadmap/product_strategy.md` | product strategy | stub (<200 caratteri); omonimo con contenuto diverso: `product-strategy.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
-| `project-backup.md` | `roadmap/project-backup.md` | project backup | stub (<200 caratteri); omonimo con contenuto diverso: `PROJECT.md`; link in ingresso: 0 | proposto |
+| `project-backup.md` | `roadmap/project-backup.md` | project backup | stub (<200 caratteri); omonimo con contenuto diverso: `project.md`; link in ingresso: 0 | proposto |
 | `PROJECT.md` | `roadmap/PROJECT.md` | PROJECT | omonimo con contenuto diverso: `project.md`; collisione di maiuscole nella destinazione; link in ingresso: 1 | proposto |
 | `project.md` | `roadmap/project.md` | project | stub (<200 caratteri); omonimo con contenuto diverso: `PROJECT.md`; collisione di maiuscole nella destinazione; link in ingresso: 359 | proposto |
-| `PROJECT.md` | `roadmap/PROJECT.md` | project backup | omonimo con contenuto diverso: `project-backup.md`; link in ingresso: 0 | proposto |
+| `project.md` | `roadmap/PROJECT.md` | project backup | omonimo con contenuto diverso: `project-backup.md`; link in ingresso: 0 | proposto |
 | `research.md` | `roadmap/research.md` | User Research - Geo Module | stub (<200 caratteri); link in ingresso: 0 | proposto |
 | `roadmap-and-issues.md` | `roadmap/roadmap-and-issues.md` | Geo Module - Roadmap, Issues & Optimization | link in ingresso: 0 | proposto |
 | `roadmap-vision.md` | `roadmap/roadmap-vision.md` | Geo Module Roadmap 2026 | link in ingresso: 0 | proposto |
 | `ROADMAP.md` | `roadmap/ROADMAP.md` | ROADMAP - Modulo Geo | omonimo con contenuto diverso: `roadmap.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
 | `roadmap.md` | `roadmap/roadmap.md` | Roadmap (Module Geo) | omonimo con contenuto diverso: `ROADMAP.md`; collisione di maiuscole nella destinazione; link in ingresso: 370 | proposto |
-| `sprint-planning.md` | `roadmap/sprint-planning.md` | sprint planning | stub (<200 caratteri); omonimo con contenuto diverso: `SPRINT_PLANNING.md`; link in ingresso: 0 | proposto |
+| `sprint-planning.md` | `roadmap/sprint-planning.md` | sprint planning | stub (<200 caratteri); omonimo con contenuto diverso: `sprint_planning.md`; link in ingresso: 0 | proposto |
 | `sprint.md` | `roadmap/sprint.md` | Sprint Planning Meeting - Geo Module | stub (<200 caratteri); link in ingresso: 0 | proposto |
-| `SPRINT_PLANNING.md` | `roadmap/SPRINT_PLANNING.md` | Geo Module - Sprint Planning | omonimo con contenuto diverso: `sprint-planning.md`; collisione di maiuscole nella destinazione; link in ingresso: 1 | proposto |
+| `sprint_planning.md` | `roadmap/SPRINT_PLANNING.md` | Geo Module - Sprint Planning | omonimo con contenuto diverso: `sprint-planning.md`; collisione di maiuscole nella destinazione; link in ingresso: 1 | proposto |
 | `sprint_planning.md` | `roadmap/sprint_planning.md` | sprint planning | stub (<200 caratteri); omonimo con contenuto diverso: `sprint-planning.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
 | `stabilization-roadmap.md` | `roadmap/stabilization-roadmap.md` | Stabilization Roadmap - Geo Module | link in ingresso: 1 | proposto |
 | `strategy.md` | `roadmap/strategy.md` | Product Strategy Doc - Geo Module | link in ingresso: 0 | proposto |
 | `todo.md` | `roadmap/todo.md` | Geo Module - PHPStan Error Resolution Roadmap | link in ingresso: 0 | proposto |
-| `user-research.md` | `roadmap/user-research.md` | user research | stub (<200 caratteri); omonimo con contenuto diverso: `USER_RESEARCH.md`; link in ingresso: 0 | proposto |
-| `USER_RESEARCH.md` | `roadmap/USER_RESEARCH.md` | Geo Module - User Research | omonimo con contenuto diverso: `user-research.md`; collisione di maiuscole nella destinazione; link in ingresso: 2 | proposto |
+| `user-research.md` | `roadmap/user-research.md` | user research | stub (<200 caratteri); omonimo con contenuto diverso: `user_research.md`; link in ingresso: 0 | proposto |
+| `user_research.md` | `roadmap/USER_RESEARCH.md` | Geo Module - User Research | omonimo con contenuto diverso: `user-research.md`; collisione di maiuscole nella destinazione; link in ingresso: 2 | proposto |
 | `user_research.md` | `roadmap/user_research.md` | user research | stub (<200 caratteri); omonimo con contenuto diverso: `user-research.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
 
 ## Gruppo D: Report PHPStan e qualita del codice (82)
@@ -320,10 +320,10 @@ Motivo del gruppo: analisi di duplicati e ridondanza: casa naturale analysis/. S
 | `duplicate_methods_report.md` | `analysis/duplicate_methods_report.md` | Report: Metodi con nome duplicato nei moduli e nei temi | link in ingresso: 0 | proposto |
 | `elenco-relazioni-metodi-duplicate.md` | `analysis/elenco-relazioni-metodi-duplicate.md` | Elenco metodi che restituiscono relazioni duplicate | link in ingresso: 0 | proposto |
 | `geo-models-domain-analysis.md` | `analysis/geo-models-domain-analysis.md` | Analisi dominio modelli Geo (app/Models) | link in ingresso: 3 | proposto |
-| `metodi-duplicati-analisi.md` | `analysis/metodi-duplicati-analisi.md` | metodi duplicati analisi | stub (<200 caratteri); omonimo con contenuto diverso: `METODI_DUPLICATI_ANALISI.md`; link in ingresso: 0 | proposto |
+| `metodi-duplicati-analisi.md` | `analysis/metodi-duplicati-analisi.md` | metodi duplicati analisi | stub (<200 caratteri); omonimo con contenuto diverso: `metodi_duplicati_analisi.md`; link in ingresso: 0 | proposto |
 | `metodi-duplicati-report.md` | `analysis/metodi-duplicati-report.md` | Analisi Metodi Duplicati | link in ingresso: 0 | proposto |
 | `metodi-relazione-duplicati.md` | `analysis/metodi-relazione-duplicati.md` | Metodi Relazione Duplicati | link in ingresso: 0 | proposto |
-| `METODI_DUPLICATI_ANALISI.md` | `analysis/METODI_DUPLICATI_ANALISI.md` | METODI DUPLICATI ANALISI | stub (<200 caratteri); omonimo con contenuto diverso: `metodi-duplicati-analisi.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
+| `metodi_duplicati_analisi.md` | `analysis/METODI_DUPLICATI_ANALISI.md` | METODI DUPLICATI ANALISI | stub (<200 caratteri); omonimo con contenuto diverso: `metodi-duplicati-analisi.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
 | `metodi_duplicati_analisi.md` | `analysis/metodi_duplicati_analisi.md` | ANALISI METODI DUPLICATI - SUPER MUCCA EDITION | omonimo con contenuto diverso: `metodi-duplicati-analisi.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
 | `metodiuplicati-analisi.md` | `analysis/metodiuplicati-analisi.md` | metodiuplicati analisi | stub (<200 caratteri); nome corrotto o sospetto; link in ingresso: 0 | proposto |
 | `model-analysis.md` | `analysis/model-analysis.md` | Geo Models Analysis: Address vs Place | identico anche a `models/model-analysis.md`; link in ingresso: 0 | proposto |
@@ -354,7 +354,7 @@ Motivo del gruppo: analisi di duplicati e ridondanza: casa naturale analysis/. S
 | `redundancy-audit.md` | `analysis/redundancy-audit-2026-05-21.md` | Geo redundancy audit 2026-05-21 | link in ingresso: 0 | proposto |
 | `redundancy-audit.md` | `analysis/redundancy-audit.md` | Geo redundancy audit 2026-05-21 | link in ingresso: 0 | proposto |
 | `redundancy-report.md` | `analysis/redundancy-report.md` | Redundancy Report - Geo Module | omonimo con contenuto diverso: `redundancy_report.md`; link in ingresso: 0 | proposto |
-| `REDUNDANCY_ANALYSIS.md` | `analysis/REDUNDANCY_ANALYSIS.md` | REDUNDANCY ANALYSIS | stub (<200 caratteri); omonimo con contenuto diverso: `redundancy-analysis.md`; link in ingresso: 0 | proposto |
+| `redundancy_analysis.md` | `analysis/REDUNDANCY_ANALYSIS.md` | REDUNDANCY ANALYSIS | stub (<200 caratteri); omonimo con contenuto diverso: `redundancy-analysis.md`; link in ingresso: 0 | proposto |
 | `redundancy_analysis.md` | `wiki/_archive/duplicates/redundancy_analysis.md` | redundancy analysis | copia byte-identica di `redundancy-analysis.md`; stub (<200 caratteri); link in ingresso: 0 | proposto |
 | `redundancy_report.md` | `analysis/redundancy_report.md` | Analisi di Codice Ridondante | omonimo con contenuto diverso: `redundancy-report.md`; link in ingresso: 0 | proposto |
 | `relationship-methods-duplicate-list.md` | `analysis/relationship-methods-duplicate-list.md` | Elenco metodi relazione duplicate | canonico delle copie byte-identiche; link in ingresso: 0 | proposto |
@@ -759,9 +759,9 @@ Motivo del gruppo: non e documentazione: copia di tooling del modulo. Stato di t
 | `enums.mdc` | `config/enums.mdc` | (senza titolo, 172 byte) | assente nella radice del modulo; link in ingresso: 0 | proposto |
 | `index.html` | `config/index.html` | (senza titolo, 126 byte) | assente nella radice del modulo; link in ingresso: 0 | proposto |
 | `LICENSE` | `config/LICENSE` | (senza titolo, 1063 byte) | omonimo con contenuto diverso: `license.md`; collisione di maiuscole nella destinazione; assente nella radice del modulo; link in ingresso: 4 | proposto |
-| `license` | `config/license` | (senza titolo, 1063 byte) | omonimo con contenuto diverso: `license.md`; collisione di maiuscole nella destinazione; assente nella radice del modulo; link in ingresso: 0 | proposto |
+| `LICENSE` | `config/license` | (senza titolo, 1063 byte) | omonimo con contenuto diverso: `license.md`; collisione di maiuscole nella destinazione; assente nella radice del modulo; link in ingresso: 0 | proposto |
 | `license.md` | `config/license.md` | LICENSE | omonimo con contenuto diverso: `license.md`; collisione di maiuscole nella destinazione; assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `license.md` | `config/license.md` | license | identico anche a `raw/history/license.md`; omonimo con contenuto diverso: `license.md`; collisione di maiuscole nella destinazione; assente nella radice del modulo; link in ingresso: 0 | proposto |
+| `license.md` | `config/license.md` | LICENSE | identico anche a `raw/history/license.md`; omonimo con contenuto diverso: `license.md`; collisione di maiuscole nella destinazione; assente nella radice del modulo; link in ingresso: 0 | proposto |
 | `location-select.mdc` | `config/location-select.mdc` | Regola: Path LocationForm | assente nella radice del modulo; link in ingresso: 0 | proposto |
 | `mcp-config.json` | `config/mcp-config.json` | (senza titolo, 943 byte) | assente nella radice del modulo; link in ingresso: 0 | proposto |
 | `module.json` | `config/module.json` | (senza titolo, 6629 byte) | diverso dal file di pari nome nella radice del modulo; link in ingresso: 0 | proposto |
@@ -812,4 +812,4 @@ Motivo del gruppo: scratch di prova (file di test vuoti o quasi) o nome malforma
 1. Una persona approva i gruppi uno alla volta e cambia lo stato in `approvato` nella riga o nel `decision-log.md`.
 2. Per ogni gruppo approvato: `git mv` file per file (nessun comando che cancelli), poi `docs-organizer.py links ... --fix`.
 3. Rimisurare: `docs-organizer.py links laravel/Modules/Geo/docs` deve restituire zero eventi `fixed`; gli `unresolved` residui puntano a file inesistenti e vanno annotati (`--annotate`) o riscritti, mai inventando bersagli.
-4. Aggiornare `INDEX.md` e `wiki/log.md` con la voce dello spostamento.
+4. Aggiornare `index.md` e `wiki/log.md` con la voce dello spostamento.

@@ -67,4 +67,4 @@ updated: 2026-09-26
 qmd: "checklist"
 issues: []
 discussions: []
-**Vedi anche**: [Action Pattern](./action.md), [Repository Pattern](./repository.md)
+**Vedi anche**: [Action Pattern](../wiki/reference/raccolta-architettura-parte-a.md#action-58e52065b6), [Repository Pattern](../wiki/reference/raccolta-architettura-parte-a.md#repository-ab4bc385f1)

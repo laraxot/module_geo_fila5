@@ -63,7 +63,7 @@ enum ComuneType: string implements HasLabel
 - Vedi: [Filament Enums Docs](https://filamentphp.com/docs/3.x/support/enums)
 
 ## Collegamenti
-- [Implementazione Enum](enums-implementation.md)
+- [Implementazione Enum](wiki/reference/raccolta-funzionalita-parte-a.md#enums-implementation-72e8fd5d28)
 - [Best Practices Enum](enums-best-practices.md)
 - [Filament Enums](https://filamentphp.com/docs/3.x/support/enums)
 

@@ -15,31 +15,31 @@ This section contains proven patterns and solutions for common development chall
 
 ## DRY (Don't Repeat Yourself)
 
-### [Helper Methods](dry/helper-methods.md)
+### [Helper Methods](../../wiki/reference/raccolta-architettura.md#helper-methods-797e7fe137)
 - Extract method pattern for eliminating code duplication
 - Business logic consolidation
 - Testable, maintainable helper methods
 
-### [Consolidation](dry/consolidation.md)
+### [Consolidation](../../wiki/reference/raccolta-architettura.md#consolidation-edebaf48f7)
 - Date handling normalization
 - Type casting standardization
 - Collection processing patterns
 
 ## KISS (Keep It Simple, Stupid)
 
-### [Simplification](kiss/simplification.md)
+### [Simplification](../../wiki/reference/raccolta-architettura.md#simplification-b9ac4ef467)
 - Method complexity reduction
 - View resolution simplification
 - Focused, single-responsibility methods
 
-### [Clean Code](kiss/clean-code.md)
+### [Clean Code](../../wiki/reference/raccolta-architettura.md#clean-code-7848069587)
 - Dead code removal
 - Debug code elimination
 - Code formatting standards
 
 ## Special Patterns
 
-### [Magic Numbers](magic-numbers.md)
+### [Magic Numbers](../../wiki/reference/raccolta-architettura.md#magic-numbers-f53fcefb52)
 - Named constants for hardcoded values
 - Configuration-driven values
 - Self-documenting business rules

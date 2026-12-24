@@ -129,14 +129,14 @@ TextColumn::make('status')->badge()
 ## 📚 Documentation Structure
 
 ### 🏛️ Architecture
-- **[Rules](architecture/rules/)** - Critical architectural rules and constraints
+- **[Rules](../wiki/reference/raccolta-interfaccia.md)** - Critical architectural rules and constraints
 - **[Patterns](architecture/patterns/)** - Proven design patterns and solutions
 - **[Principles](architecture/principles/)** - SOLID, DRY, KISS principles application
 
 ### 🔧 Development
 - **[Workflow](development/workflow/)** - Development processes and commands
 - **[Tools](development/tools/)** - Development tools and utilities
-- **[Bugfix Guide](development/bugfix-guide.md)** - Complete guide for bug fixing and best practices
+- **[Bugfix Guide](../wiki/reference/raccolta-diagnostica.md#bugfix-guide-d8f5aa22c1)** - Complete guide for bug fixing and best practices
 - **[Deployment](development/deployment/)** - Deployment strategies and procedures
 
 ### 📏 Conventions
@@ -145,8 +145,8 @@ TextColumn::make('status')->badge()
 - **[Validation](conventions/validation/)** - Validation patterns and rules
 
 ### ✨ Patterns
-- **[DRY](patterns/dry/)** - Don't Repeat Yourself implementations
-- **[KISS](patterns/kiss/)** - Keep It Simple, Stupid solutions
+- **[DRY](../wiki/reference/raccolta-architettura.md)** - Don't Repeat Yourself implementations
+- **[KISS](../wiki/reference/raccolta-architettura.md)** - Keep It Simple, Stupid solutions
 - **[SOLID](patterns/solid/)** - SOLID principles in practice
 
 ### 🔍 Quality Assurance

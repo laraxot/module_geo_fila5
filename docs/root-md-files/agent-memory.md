@@ -85,7 +85,7 @@ bmad-document-project
 | github | GitHub API |
 | ollama | Ollama AI |
 
-→ [docs/mcp/mcp-overview.md](../mcp/mcp-overview.md)
+→ [docs/mcp/mcp-overview.md](../wiki/reference/raccolta-interfaccia.md#mcp-overview-42cf2edec7)
 
 ---
 

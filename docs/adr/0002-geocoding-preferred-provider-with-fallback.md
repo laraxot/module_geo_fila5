@@ -10,7 +10,7 @@ updated: 2026-11-26
 related:
   - ../../app/Actions/GetAddressDataFromFullAddressAction.php
   - ../../config/config.php
-  - ../chiavi-di-configurazione.md
+  - ../wiki/reference/raccolta-strumenti.md#chiavi-di-configurazione-2873a9acad
   - ../contracts/get-address-data-from-full-address-action.md
   - ../../tests/Unit/Actions/GetAddressDataFromFullAddressActionTest.php
 ---

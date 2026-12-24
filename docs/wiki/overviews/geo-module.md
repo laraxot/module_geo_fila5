@@ -9,7 +9,7 @@ type: overview
 module: Geo
 sources:
   - ../../architecture.md
-  - ../../business-logic-overview.md
+  - ../reference/raccolta-interfaccia.md#business-logic-overview-08162978a7
   - ../../address-implementation.md
   - ../../structure.md
 confidence: high

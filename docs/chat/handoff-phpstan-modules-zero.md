@@ -9,7 +9,7 @@ tags: [handoff, phpstan, bootstrap, quality-gate]
 updated: 2026-11-23
 related:
   - ../wiki/memories/phpstan-modules-inventory.md
-  - ../wiki/reflective.md
+  - ../wiki/reference/raccolta-conoscenza.md#reflective-02b1f6f82f
   - ../../laravel/Modules/Ptv/docs/wiki/log.md
 ---
 
@@ -33,7 +33,7 @@ cd laravel && ./vendor/bin/phpstan analyse Modules
 
 ## Aperto (handoff precedente)
 
-- **Lang:** 8 errori chiavi duplicate (`locale_switcher_refresh`, `translation_editor`) — vedi [handoff-job-lang-merge-phpstan-confidence.md](handoff-job-lang-merge-phpstan-confidence.md)
+- **Lang:** 8 errori chiavi duplicate (`locale_switcher_refresh`, `translation_editor`) — vedi [handoff-job-lang-merge-phpstan-confidence.md](../wiki/reference/raccolta-verifiche.md#handoff-job-lang-merge-phpstan-confidence-71b8786f5e)
 - **Merge marker sweep:** `git grep '^<<<<<<< '`
 
 ## Regole sessione

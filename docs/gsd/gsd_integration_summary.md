@@ -3,7 +3,7 @@ title: "GSD Integration Summary"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
+updated: 2026-12-24
 qmd: "GSD Integration Summary"
 issues: []
 discussions: []
@@ -16,16 +16,6 @@ discussions: []
 **GSD Version**: v1.25.1  
 **Integration**: GSD + BMAD-METHOD
 
----
-
-title: "GSD INTEGRATION SUMMARY"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "GSD INTEGRATION SUMMARY"
-issues: []
-discussions: []
 ## 🎯 What is GSD?
 
 **GSD (Get Shit Done)** è un framework di **meta-prompting, context engineering, e spec-driven development** per AI coding assistants.

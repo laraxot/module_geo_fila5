@@ -1,243 +1,227 @@
 ---
-title: "index"
+title: "Index"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
-qmd: "index"
+updated: 2026-12-24
+qmd: "INDEX"
 issues: []
 discussions: []
 ---
 
-# PTVX - Documentazione Completa
+# Geo Module Documentation Index
 
-> Sistema Modulare per la Gestione della Pubblica Amministrazione
+<!-- p4-docs-geo: ingresso unico -->
+**Punto d'ingresso unico della documentazione del modulo Geo.** `00-index.md` e `00-index.md` sono superseded da questo file (restano per cronologia, non vengono aggiornati).
 
-## 🚀 Quick Start
+## Navigazione rapida
 
-- **[Introduzione](./README.md)** - Panoramica del progetto
+- [Mappa di migrazione della radice](./DOCS-MIGRATION-MAP.md) - dove andrebbe ognuno dei 622 file della radice di `docs/` (proposta, nessuno spostamento eseguito)
+- [Story BMAD](./stories/index.md) - cronologia e backlog delle story del modulo
+- [Wiki del modulo](./wiki/index.md) - concept, regole e troubleshooting; indice dei concept in [wiki/concepts/index.md](./wiki/concepts/index.md)
+- [Log del wiki](./wiki/log.md) - cronologia dei cambiamenti alla conoscenza del modulo
+- [Registro decisioni](./decision-log.md) - decisioni di struttura e di allineamento
+- [Panoramica del modulo](./README.md)
+
+## Documentation Structure
+
+### 📚 Core Documentation
+
+- [**Architecture Overview**](./architecture.md) - Technical architecture and system design
+- [**Component Analysis**](wiki/reference/raccolta-storie-e-requisiti-parte-i.md#story-map-component-analysis-62ab585b76) - Deep dive on map component philosophy and best practices
+- [**Project Strategy**](./product_strategy.md) - Strategic vision and roadmap
+- [**Technical Implementation**](./technical.md) - Technical guidelines and patterns
+
+### 🚀 Features & Capabilities
+
+- [**Address Implementation**](./address-implementation.md) - Address handling and validation
+- [**Address Autocomplete**](wiki/reference/raccolta-funzionalita.md#address-autocomplete-dd70f0d409) - Smart address suggestions
+- [**Map Components**](wiki/reference/raccolta-funzionalita-parte-b.md#leaflet-marker-map-input-1f7678dadb) - Interactive map components
+- [**Advanced Features**](wiki/reference/raccolta-funzionalita.md#advanced-features-14f53a11a4) - Power user features
+- [**Product Roadmap**](./product_roadmap.md) - Future development plans
+
+### 🔧 Integration & Usage
+
+- [**Coordinate Picker Purpose & Architecture**](./coordinate-picker-purpose.md) - Scopo, utilità e implementazione del componente mappa per wizard ticket
+- [**Mappa di sola lettura (`<x-geo::point-map>`, `CoordinatePicker::readOnly()`)**](./wiki/concepts/point-map-readonly.md) - Mostrare un punto senza poterlo modificare (riepilogo wizard, DCP-33)
+- [**SVG Icon Architecture**](./coordinate-picker-purpose.md#-svg-icon-architecture-no-hardcoded-svg) - Regola DRY: SVG separati in `resources/svg/`, no inline hardcoded
+- [**Filament Components**](wiki/reference/raccolta-interfaccia.md#filament-forms-components-421e593ffe) - Filament forms components, web components (Lit.dev), and integration patterns
+- [**Filament Integration**](wiki/reference/raccolta-interfaccia.md#filament-extension-rules-7839f03c51) - Filament PHP integration patterns
+
+### 🎨 Assets & Icons
+
+**SVG Icons (resources/svg/)**:
+- `magnifying-glass.svg` - Search icon for address input
+- `location.svg` - Geolocation button
+- `layer.svg` - Layer switcher (street/satellite/topo)
+- `crosshair.svg` - Center map crosshair
+- `arrows-pointing-out.svg` / `arrows-pointing-in.svg` - Fullscreen toggle
+- `map-icon-plus.svg` / `map-icon-minus.svg` - Zoom controls
+- [**Web Components & Build Architecture**](wiki/reference/raccolta-interfaccia.md#filament-forms-components-421e593ffe) - Lit.dev web component pattern, module vs theme asset separation
+- [**MCP Servers**](wiki/reference/raccolta-strumenti.md#mcp-server-recommended-1a40b1adf4) - Recommended Model Context Protocol servers
+- [**App Integration**](wiki/reference/raccolta-funzionalita.md#app-integration-6ca8d19f6a) - Integration with main application
+- [**Address Migration**](wiki/reference/raccolta-architettura.md#address-migration-guide-e9b7799616) - Migration guides and patterns
+
+### 📊 Analysis & Research
+
+- [**Model Analysis**](wiki/reference/raccolta-architettura.md#analisi-modelli-doppi-8e1dd0f0c3) - Duplicate models analysis and recommendations
+- [**Code Quality Analysis**](./analysis/code-quality-analysis.md) - Code quality metrics and improvements
+- [**User Research**](./user_research.md) - User experience research findings
+- [**Domain Research**](./_integration/archive/here-com.md) - Geographic domain research
+
+### 🛠️ Development & Tools
+
+- [**Sprint Planning**](./sprint_planning.md) - Sprint planning and tracking
+- [**Project Management**](./project.md) - Project management documentation
+- [**PHPStan Fixes**](./phpstanes.md) - Code quality fixes and improvements
+- [**Vite Build Configuration**](./vite-build-configuration.md) - Vite 7.x + Tailwind 4.x setup per moduli
+- [**Configuration**](../config/config.php) - Module configuration
+
+### 📁 Stories & Tasks
+
+- [**Map Component Enhancement Story**](../../_bmad/bmm/4-implementation/bmad-create-story/story-map-ticket-wizard.md) - Enhanced map component for ticket wizard
+- [**Address Input Story**](../../_bmad/bmm/4-implementation/bmad-create-story/discover-inputs.md) - Address input implementation
+
+### 📋 Guidelines & Best Practices
+
+- [**Design Rules**](wiki/reference/raccolta-interfaccia.md#filament-extension-rules-7839f03c51) - Filament component design rules
+- [**Consolidation Analysis**](wiki/reference/raccolta-funzionalita.md#analisi-moduli-ottimizzazioni-5b8c64b2ce) - Module consolidation guidelines
+- [**Performance Guidelines**](./technical.md#performance) - Performance optimization patterns
+
+### 🔗 Related Modules
+
+- **Fixcity Module** - Main application module using Geo components
+  - [Ticket Wizard Implementation](../../Fixcity/docs/ticket-wizard-frontoffice.md)
+  - [Address Integration](../../Fixcity/docs/address-implementation.md)
+
+## Quick Reference
+
+| Topic | File | Status |
+|-------|------|--------|
+| **AddressInput Component** | [address-input-component.md](wiki/reference/raccolta-interfaccia.md#address-input-component-37e71a1d93) | ✅ Active |
+| **Location Spinner UX** | [location-spinner-ux.md](wiki/reference/raccolta-funzionalita-parte-b.md#location-spinner-ux-ed05e1672b) | ✅ Active |
+| AddressField Component (legacy) | [address-field-component.md](wiki/reference/raccolta-interfaccia.md#address-field-component-d7bfa1a37e) | ⚠️ Legacy |
+| AddressResource | [address-resource.md](wiki/reference/raccolta-interfaccia.md#address-resource-a220b4c29b) | ✅ Active |
+| Module Boundary Philosophy | [../Fixcity/docs/MODULE-BOUNDARY-PHILOSOPHY.md](../../Fixcity/docs/MODULE-BOUNDARY-PHILOSOPHY.md) | ✅ Active |
+| README / Overview | [README.md](./README.md) | ✅ Active |
+
+## Filament Components
+
+### Forms
+- **AddressInput** — Single address input with geolocation → [address-input-component.md](wiki/reference/raccolta-interfaccia.md#address-input-component-37e71a1d93)
+- **AddressField** (Forms/Components) — Full address section with cascading selects
+- **AddressesField** — Repeater for multiple addresses
+- **LeafletMarkerMapInput** — Interactive map with draggable marker → [story-map-component-analysis.md](wiki/reference/raccolta-storie-e-requisiti-parte-i.md#story-map-component-analysis-62ab585b76)
+
+### Resources
+- **AddressResource** — CRUD for addresses → `./filament/address-resource.md`
+- **LocationResource** — CRUD for locations
+
+### Widgets
+- **LocationWidget** — Map display widget
+- **LocationMapTableWidget** — Table with map integration
+
+## Architecture
+
+- [README.md](./README.md) — Module overview
+- [architectural-philosophy.md](wiki/reference/raccolta-architettura.md#architectural-philosophy-6e4aae0370) — Architecture patterns
+- [00-index.md](./00-index.md) — Legacy index
+
+## Actions (Geocoding)
+
+| Action | File |
+|--------|------|
+| GetCoordinatesFromAddressAction | `app/Actions/GetCoordinatesByAddressAction.php` |
+| GetAddressFromNominatimAction | `app/Actions/Nominatim/GetAddressFromNominatimAction.php` |
+| GetAddressFromGoogleMapsAction | `app/Actions/GoogleMaps/GetAddressFromGoogleMapsAction.php` |
+| GetAddressFromMapboxAction | `app/Actions/Mapbox/GetAddressFromMapboxAction.php` |
+| CalculateDistanceAction | `app/Actions/CalculateDistanceAction.php` |
+
+## Models
+
+- **Address** — `app/Models/Address.php`
+- **Location** — `app/Models/Location.php`
+- **Locality** — `app/Models/Locality.php`
+- **Province** — `app/Models/Province.php`
+- **Region** — `app/Models/Region.php`
+- **ComuneJson** — `app/Models/ComuneJson.php` (preferred over Comune)
+- **Place** — `app/Models/Place.php` (enhanced with geolocation)
+
+## Translations
+
+- Italian: `lang/it/address.php`
+- English: `lang/en/address.php`
+
+---
+
+## 📋 DEDUPLICATION NOTICE
+
+This module has many duplicate files in docs/. Key actions taken:
+
+### Consolidated Documents
+- ✅ **Model Analysis** - [analisi-modelli-doppi.md](wiki/reference/raccolta-architettura.md#analisi-modelli-doppi-8e1dd0f0c3) - Single source of truth
+- ✅ **Map Component Analysis** - [story-map-component-analysis.md](wiki/reference/raccolta-storie-e-requisiti-parte-i.md#story-map-component-analysis-62ab585b76) - Comprehensive guide
+- ✅ **Technical Guidelines** - [technical.md](./technical.md) - Single reference
+
+### Categories to Clean Up
+| Pattern | Count | Action |
+|---------|-------|--------|
+| `*sumy.md`, `*-summary.md`, `*summary.md` | ~20 | Consolidated into main docs |
+| `*backup.md`, `*-backup.md`, `*_BACKUP.md` | ~15 | Delete (git preserves) |
+| `*--*.md`, `*.md` (empty name) | ~5 | Delete |
+| Multiple address-resource-*.md | ~30 | Consolidated into one |
+| Multiple address-implementation*.md | ~15 | Consolidated into one |
+
+### 📖 Quick Start
+
+1. **Architecture**: Start with [architecture overview](./architecture.md)
+2. **Components**: Learn about [address components](./address-implementation.md) and [map components](wiki/reference/raccolta-storie-e-requisiti-parte-i.md#story-map-component-analysis-62ab585b76)
+3. **Integration**: Follow [Filament integration guide](wiki/reference/raccolta-interfaccia.md#filament-extension-rules-7839f03c51)
+4. **Examples**: Check [app integration](wiki/reference/raccolta-funzionalita.md#app-integration-6ca8d19f6a)
+
+### 🤝 Contributing
+
+- Follow the [BMad methodology](../../../_bmad/README.md) for development
+- Maintain [design system compliance](../../DesignComuni/README.md)
+- Ensure [accessibility standards](./user_research.md#accessibility) are met
+- Run quality checks with [PHPStan](./phpstanes.md)
+
+### 📞 Support
+
+- For technical questions: Check [architecture](./architecture.md) and [technical docs](./technical.md)
+- For implementation issues: Review [code quality analysis](./analysis/code-quality-analysis.md)
+- For integration help: See [app integration](wiki/reference/raccolta-funzionalita.md#app-integration-6ca8d19f6a) and [Filament rules](wiki/reference/raccolta-interfaccia.md#filament-extension-rules-7839f03c51)
+---
+
+## ⚠️ Architectural Rules
+
+- **[No Http Controllers — Folio + Actions + Filament](../../../../docs/wiki/rules/no-controllers-rule.md)** — Absolute rule: no `Http/Controllers/` in app/ or modules. Geo uses Folio for API endpoints and Actions for business logic.
+
+## Altre voci
+
 - **[Getting Started](./getting-started/)** - Setup e primi passi
-- **[Installation](./installation.md)** - Guida installazione completa
-
-## 🏗️ Architettura
-
-### Fondamenti
 - **[Architecture Overview](./architecture/)** - Architettura generale del sistema
-- **[Directory Structure](./directory-structure.md)** - Struttura cartelle e organizzazione
-- **[Module System](./development/module-development.md)** - Sistema modulare
-- **[Dependency Management](./dependencies.md)** - Gestione dipendenze
-
-### Moduli Core
+- **[Dependency Management](wiki/reference/raccolta-funzionalita-parte-a.md#dependencies-1bdc56ae5b)** - Gestione dipendenze
 - **[Xot Module](../../Xot/docs/README.md)** - Framework base
 - **[User Module](../../User/docs/README.md)** - Autenticazione e autorizzazione
 - **[UI Module](../../UI/docs/README.md)** - Componenti interfaccia
 - **[Tenant Module](../../Tenant/docs/README.md)** - Multi-tenancy
 - **[Lang Module](../../Lang/docs/README.md)** - Gestione traduzioni
-
-### Design Patterns
-- **[Service Providers](./service-provider-best-practices.md)** - Pattern service providers
-- **[Data Transfer Objects](./best-practices/dto-pattern.md)** - DTO con Spatie Laravel Data
-- **[Actions Pattern](./actions.md)** - Spatie QueueableActions
-- **[Event Sourcing](../../Activity/docs/event-sourcing.md)** - Event sourcing pattern
-
-## 💻 Sviluppo
-
-### Guide per Sviluppatori
+- **[Event Sourcing](../../Activity/docs/wiki/reference/raccolta-funzionalita-parte-a.md#event-sourcing-af5d5c03b3)** - Event sourcing pattern
 - **[Development Guide](./development/)** - Guida completa sviluppo
-- **[Module Development](./development/module-development.md)** - Creare nuovi moduli
 - **[Coding Conventions](./conventions/)** - Convenzioni di codice
 - **[Best Practices](./best-practices/)** - Best practices raccomandate
-
-### Framework e Stack
-- **[Laravel](./core/laravel.md)** - Framework Laravel
 - **[Filament](./filament/)** - Admin panel Filament
-- **[Livewire](./core/livewire.md)** - Componenti reattivi
-- **[Blade Components](./blade-components.md)** - Componenti Blade
-
-### Database
-- **[Migrations](./database-migrations.md)** - Sistema migrazioni
-- **[Models](./core/models.md)** - Eloquent models
-- **[Repositories](./repositories.md)** - Pattern repository
-- **[EAV System](./eav-system.md)** - Entity-Attribute-Value
-
-## 🎨 Frontend
-
-### UI/UX
 - **[UI Components](./ui_components/)** - Componenti UI custom
-- **[Theme System](./themes/)** - Sistema di temi
-- **[Blade Components](./blade-components.md)** - Componenti Blade
-- **[Forms](./filament/forms.md)** - Form builder
-
-### Filament
-- **[Resources](./filament/resources.md)** - Filament Resources
-- **[Pages](./filament/pages.md)** - Custom pages
-- **[Widgets](./filament/widgets.md)** - Dashboard widgets
-- **[Actions](./filament/actions.md)** - Custom actions
-- **[Relation Managers](./filament/relation-managers.md)** - Gestione relazioni
-
-## 🔒 Sicurezza
-
-### Autenticazione e Autorizzazione
-- **[Authentication](./core/authentication.md)** - Sistema autenticazione
-- **[Authorization](./authorization.md)** - Autorizzazione e permessi
-- **[Roles & Permissions](../../User/docs/roles-permissions.md)** - Gestione ruoli
-- **[Teams](./teams.md)** - Gestione team
-
-### Sicurezza Dati
-- **[Security Best Practices](./SECURITY.md)** - Sicurezza applicazione
-- **[GDPR Compliance](./gdpr-compliance.md)** - Conformità GDPR
+- **[Relation Managers](wiki/reference/raccolta-interfaccia.md#relation-managers-edbdd95e45)** - Gestione relazioni
 - **[Audit Log](../../Activity/docs/README.md)** - Logging attività
-
-## 🧪 Testing
-
-### Strategia di Testing
 - **[Testing Strategy](./testing/)** - Strategia generale
-- **[Unit Testing](./testing/unit-testing.md)** - Test unitari
-- **[Feature Testing](./testing/feature-testing.md)** - Test funzionali
-- **[Integration Testing](./testing/integration-testing.md)** - Test di integrazione
-
-### Qualità del Codice
-- **[PHPStan](./best-practices/phpstan.md)** - Analisi statica
-- **[Code Quality](./best-practices/code-quality.md)** - Qualità del codice
-- **[Testing Guidelines](./testing/guidelines.md)** - Linee guida testing
-
-## 📊 Performance
-## 🗺️ Geo Filament Components
-
-### Filosofia e Regole
-- [**Filament Geo Pickers Philosophy**](filament-geo-pickers-philosophy.md) - Filosofia, visione e regole per i componenti Geo picker
-- [**Map Picker Prompt**](/prompts/map-picker.txt) - Prompt per implementazione MapPicker
-
-### Pickers Components
-- CoordinatePicker - Il maestro Zen
-- MapPicker / LocationPicker - Alias backward-compatible
-- LatitudeLongitudeInput - Le viscere grezze
-- PlacePicker - La guida al specifico
-- MapPositioner - Il righello di prospettiva
-- MapLocationInput - Input nascosto sincronizzato
-- LeafletMarkerMapInput - L'amarker con memoria
-- GeopointPicker - Il punto geografico puro
-
-## 📋 Convenzioni e Standard
-
-### Ottimizzazione
+- [**Filament Geo Pickers Philosophy**](wiki/reference/raccolta-interfaccia.md#filament-geo-pickers-philosophy-f916c382fd) - Filosofia, visione e regole per i componenti Geo picker
 - **[Performance Optimization](./performance-optimization.md)** - Ottimizzazione generale
-- **[Cache Management](./cache-management.md)** - Gestione cache
-- **[Queue Management](./queue-management.md)** - Code e job
-- **[Database Optimization](./performance/database.md)** - Ottimizzazione DB
-
-### Monitoring
-- **[Metrics Dashboard](./metrics-dashboard.md)** - Dashboard metriche
-- **[Performance Monitoring](./performance/monitoring.md)** - Monitoraggio performance
-
-## 🌐 Internazionalizzazione
-
-### Traduzioni
-- **[Lang Service](../../Lang/docs/README.md)** - Sistema traduzioni
 - **[Translation Guidelines](./conventions/translations.md)** - Linee guida traduzioni
-- **[Multi-language Support](./core/i18n.md)** - Supporto multilingua
-
-## 🔧 Configurazione
-
-### Setup e Configurazione
-- **[Environment Setup](./getting-started/environment.md)** - Setup ambiente
-- **[Configuration Files](./core/configuration.md)** - File di configurazione
-- **[Module Configuration](./development/module-configuration.md)** - Configurazione moduli
-
-## 🐛 Troubleshooting
-
-### Risoluzione Problemi
-- **[Common Errors](troubleshooting/common-errors.md)** - Errori comuni
-- **[Debugging Guide](./troubleshooting/debugging.md)** - Guida al debugging
-- **[Conflicts Resolution](./conflicts-resolution.md)** - Risoluzione conflitti
+- **[Common Errors](wiki/reference/raccolta-diagnostica.md#common-errors-8d4b074aba)** - Errori comuni
+- **[Debugging Guide](wiki/reference/raccolta-diagnostica.md#debugging-a0282cadf5)** - Guida al debugging
 - **[Git Conflicts](./git-conflict-resolution.md)** - Conflitti Git
-
-## 🚢 Deploy e Produzione
-
-### Deployment
-- **[Deployment Guide](./deployment/)** - Guida al deployment
-- **[Server Configuration](./deployment/server.md)** - Configurazione server
-- **[CI/CD](./deployment/ci-cd.md)** - Continuous Integration/Deployment
-
-## 📚 Riferimenti
-
-### API e Integrazioni
-- **[API Development](./api-development.md)** - Sviluppo API
 - **[External Integrations](./integrations/)** - Integrazioni esterne
 - **[OAuth](./oauth/)** - Autenticazione OAuth
-
-### Moduli Specifici PA
-- **[Performance Module](../laravel/Modules/Performance/docs/README.md)** - Valutazioni
-- **[Presenze Assenze](../laravel/Modules/PresenzeAssenze/docs/README.md)** - Timbrature
-- **[Progressioni](../laravel/Modules/Progressioni/docs/README.md)** - Carriere
-- **[Indennità](../laravel/Modules/IndennitaCondizioniLavoro/docs/README.md)** - Indennità
-
-## 🗺️ Roadmap
-
-### Sviluppo Futuro
-- **[Project Roadmap](./project-roadmap.md)** - Roadmap generale
-- **[Filament 4 Upgrade](./filament-4-upgrade-guide.md)** - Upgrade Filament 4
-- **[Laravel 11 Migration](./core/laravel-11-migration.md)** - Migrazione Laravel 11
-
-## 📝 Convenzioni e Standard
-
-### Naming e Style
-- **[Documentation Conventions](./documentation-conventions.md)** - Convenzioni documentazione
-- **[Naming Conventions](./conventions/naming.md)** - Convenzioni naming
-- **[Code Style](./conventions/code-style.md)** - Stile del codice
-
-### Regole Cursor/Windsurf
-- **[Cursor Rules](../.cursor/rules/)** - Regole Cursor AI
-- **[Windsurf Rules](../.windsurf/rules/)** - Regole Windsurf AI
-
-## 🤝 Contribuire
-
-### Come Contribuire
-- **[Contributing Guide](./contributing/)** - Guida per contribuire
-- **[Code of Conduct](./code-of-conduct.md)** - Codice di condotta
-- **[Pull Request Process](./contributing/pr-process.md)** - Processo PR
-
-## 📖 Risorse Aggiuntive
-
-### Learning Resources
-- **[Laravel Documentation](https://laravel.com/docs)** - Docs Laravel ufficiale
-- **[Filament Documentation](https://filamentphp.com/docs)** - Docs Filament ufficiale
-- **[PHPStan Documentation](https://phpstan.org/user-guide/)** - Guida PHPStan
-
-### Community
-- **GitHub Discussions**: [Link discussions]
-- **Issues Tracker**: [Link issues]
-- **Wiki**: [Link wiki]
-
----
-
-title: "index"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "index"
-issues: []
-discussions: []
-## 🔍 Cerca nella Documentazione
-
-Usa Ctrl/Cmd + F per cercare in questa pagina, oppure:
 - [Cerca nei moduli](../..)
-- [Cerca nelle regole AI](../.cursor/rules/)
-- [Cerca negli script](../../../../bashscripts)
-
-## 📧 Supporto
-
-- **Email**: marco.sottana@gmail.com
-- **Issues**: [GitHub Issues](link-issues)
-- **Discussions**: [GitHub Discussions](link-discussions)
-
----
-
-**Ultima Revisione**: 2025-01-29  
-**Versione Documentazione**: 1.0.0  
-**Responsabile Documentazione**: AI Assistant
-
-**Versione**: 3.0
-**Autore**: AI Assistant
-**Stato**: Consolidata e Aggiornata

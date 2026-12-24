@@ -207,7 +207,7 @@ Select::make('cap')
 - [Squire PHP](https://github.com/squirephp/squire)
 - [GeoJsonModel: struttura e motivazione](./geo-json-model.md)
 - [json-database.md](./json-database.md)
-- [squire-integration.md](./squire-integration.md)
+- [squire-integration.md](wiki/reference/raccolta-funzionalita-parte-c.md#squire-integration-008faa47b6)
 
 ## Esempio pratico: modello unico Comune
 
@@ -231,7 +231,7 @@ class Comune extends GeoJsonModel
 ```
 
 - Tutti i filtri e le select dinamiche ora usano solo il modello Comune.
-- Vedi anche [geo-entities.md](./geo-entities.md) per motivazione e percentuali di adozione.
+- Vedi anche [geo-entities.md](wiki/reference/raccolta-funzionalita-parte-a.md#geo-entities-5055ce5ba8) per motivazione e percentuali di adozione.
 
 ## Analisi: Comune come modello Sushi
 
@@ -310,7 +310,7 @@ updated: 2026-09-26
 qmd: "geo json model 1"
 issues: []
 discussions: []
-- Vedi anche [geo-entities.md](./geo-entities.md) per motivazione e percentuali di adozione.
+- Vedi anche [geo-entities.md](wiki/reference/raccolta-funzionalita-parte-a.md#geo-entities-5055ce5ba8) per motivazione e percentuali di adozione.
 
 ## Approfondimento: Sushi (calebporzio/sushi) per modelli geografici
 
@@ -387,7 +387,7 @@ class ComuneSushi extends Model
 - [Sito ufficiale Sushi](https://usesushi.dev/)
 - [GitHub Sushi](https://github.com/calebporzio/sushi)
 - [Esempi avanzati](https://jasonlbeggs.com/blog/laravel-sushi)
-- [geo-entities.md](./geo-entities.md)
+- [geo-entities.md](wiki/reference/raccolta-funzionalita-parte-a.md#geo-entities-5055ce5ba8)
 
 ---
 
@@ -426,7 +426,7 @@ class ComuneSushi extends Model
 
 ---
 
-- Vedi anche [geo-entities.md](./geo-entities.md) e [squire-integration.md](./squire-integration.md) per altri confronti e strategie.
+- Vedi anche [geo-entities.md](wiki/reference/raccolta-funzionalita-parte-a.md#geo-entities-5055ce5ba8) e [squire-integration.md](wiki/reference/raccolta-funzionalita-parte-c.md#squire-integration-008faa47b6) per altri confronti e strategie.
 
 ## Approccio avanzato: SushiToJsons (CRUD, multi-tenant, Eloquent + JSON)
 
@@ -510,4 +510,4 @@ trait SushiToJsons
 
 ---
 
-- Vedi anche [geo-entities.md](./geo-entities.md) e [squire-integration.md](./squire-integration.md) per altri confronti e strategie.
+- Vedi anche [geo-entities.md](wiki/reference/raccolta-funzionalita-parte-a.md#geo-entities-5055ce5ba8) e [squire-integration.md](wiki/reference/raccolta-funzionalita-parte-c.md#squire-integration-008faa47b6) per altri confronti e strategie.

@@ -466,8 +466,8 @@ return [
 
 - [Address Model Documentation](../models/address.md)
 - [Architecture Documentation](../architecture.md)
-- [HasAddress Trait](../traits/hasaddress-implementation.md)
-- [Filament AddressResource](../filament/address-resource.md)
+- [HasAddress Trait](../wiki/reference/raccolta-funzionalita-parte-c.md#hasaddress-implementation-de0bd79524)
+- [Filament AddressResource](../wiki/reference/raccolta-interfaccia.md#address-resource-a220b4c29b)
 - [Google Places API - Address Components](https://developers.google.com/maps/documentation/places/web-service/details#AddressComponent)
 
 ## Changelog

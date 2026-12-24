@@ -80,7 +80,7 @@ Per `laravel-boost` la configurazione consigliata e' portabile:
 }
 ```
 
-Vedi [Setup MCP](./mcp-setup.md) per dettagli completi.
+Vedi [Setup MCP](../../wiki/reference/raccolta-strumenti.md#mcp-setup-aa9b0cdff1) per dettagli completi.
 
 ---
 
@@ -115,6 +115,6 @@ claude mcp test filesystem
 
 ## Collegamenti Correlati
 
-- [Setup MCP](./mcp-setup.md)
-- [Workflow](./workflow.md)
+- [Setup MCP](../../wiki/reference/raccolta-strumenti.md#mcp-setup-aa9b0cdff1)
+- [Workflow](../../wiki/reference/raccolta-funzionalita.md#workflow-66c51782f5)
 - [Best Practices](./best-practices.md)

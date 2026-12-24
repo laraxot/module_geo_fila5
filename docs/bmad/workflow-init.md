@@ -470,8 +470,8 @@ bmad-generate-project-context
 
 ## 📖 Risorse
 
-- **Quick Start**: [docs/bmad/bmad-quickstart-guide.md](./bmad-quickstart-guide.md)
-- **Workflow Catalog**: [docs/bmad/bmad-workflow-catalog.md](./bmad-workflow-catalog.md)
+- **Quick Start**: [docs/bmad/bmad-quickstart-guide.md](../wiki/reference/raccolta-storie-e-requisiti.md#bmad-quickstart-guide-7dcbb63fdb)
+- **Workflow Catalog**: [docs/bmad/bmad-workflow-catalog.md](../wiki/reference/raccolta-storie-e-requisiti.md#bmad-workflow-catalog-bf2ba3b7ca)
 - **Project Context**: [_bmad-output/project-context.md](../../_bmad-output/project-context.md)
 - **Official Docs**: [docs.bmad-method.org](https://docs.bmad-method.org)
 - **Discord**: [discord.gg/gk8jAdXWmj](https://discord.gg/gk8jAdXWmj)

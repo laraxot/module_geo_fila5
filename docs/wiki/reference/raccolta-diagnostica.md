@@ -3689,7 +3689,7 @@ PTVX/
 ### Prima di chiedere:
 1. Leggi [Errori Comuni](raccolta-funzionalita.md#common-pitfalls-6375144603)
 2. Cerca in [Troubleshooting](../../troubleshooting)
-3. Verifica con [Quick Reference](../../quick-reference)
+3. Verifica con [Quick Reference](raccolta-diagnostica.md)
 
 ### Documentazione Collegata:
 - **[Regole Fondamentali](../claude/core.md)** - Leggi per prime

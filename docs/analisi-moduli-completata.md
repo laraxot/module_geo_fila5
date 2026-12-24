@@ -103,7 +103,7 @@ Creato file `optimization-recommendations.md` in ogni modulo con:
 
 3. **User Restructuring** (1 giorno)
    - Problema: README gigantesco + hardcoding
-   - Soluzione: [User optimization-recommendations.md](../../User/docs/optimization-recommendations.md)
+   - Soluzione: [User optimization-recommendations.md](../../User/docs/wiki/reference/raccolta-funzionalita.md#optimization-recommendations-da7f8ff3b4)
 
 4. **Cms Generalization** (1 giorno)
    - Problema: Content troppo specifico

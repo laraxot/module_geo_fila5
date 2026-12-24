@@ -119,6 +119,6 @@ iflow
 
 ## Collegamenti Correlati
 
-- [Configurazione MCP](./mcp-setup.md)
-- [Workflow](./workflow.md)
+- [Configurazione MCP](../../wiki/reference/raccolta-strumenti.md#mcp-setup-bbbaa8616c)
+- [Workflow](../../wiki/reference/raccolta-funzionalita.md#workflow-c35f438475)
 - [Best Practices](./best-practices.md)

@@ -74,8 +74,8 @@ discussions: []
 
 ## 7. Collegamenti
 - [geo-json-model.md](geo-json-model.md)
-- [geo-sushi-comparison.md](geo-sushi-comparison.md)
-- [module-geo.md](module-geo.md)
+- [geo-sushi-comparison.md](wiki/reference/raccolta-funzionalita-parte-a.md#geo-sushi-comparison-e459c5c6a0)
+- [module-geo.md](wiki/reference/raccolta-funzionalita-parte-b.md#module-geo-0c88934726)
 - [Xot/module-structure.md](../../xot/project_docs/module-structure.md)
 
 ---

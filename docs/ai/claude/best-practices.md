@@ -211,7 +211,7 @@ Step 4: Verifica con PHPStan
 
 ## Collegamenti Correlati
 
-- [Workflow](./workflow.md)
+- [Workflow](../../wiki/reference/raccolta-funzionalita.md#workflow-66c51782f5)
 - [Configurazione](./configuration.md)
-- [Setup MCP](./mcp-setup.md)
-- [Troubleshooting](./troubleshooting.md)
+- [Setup MCP](../../wiki/reference/raccolta-strumenti.md#mcp-setup-aa9b0cdff1)
+- [Troubleshooting](../../wiki/reference/raccolta-diagnostica.md#troubleshooting-ef9ca1cf82)

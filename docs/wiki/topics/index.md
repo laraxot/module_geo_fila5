@@ -67,22 +67,22 @@ _Fonte: `docs_project/index.md`_
 
 ### Documentazione Consolidata
 - [**Business Logic Consolidata**](../../business-logic-consolidated.md) - Analisi completa della business logic del sistema sanitario
-- [**Factory e Seeder Consolidati**](../../factory-seeder-consolidated.md) - Stato completo di factory e seeder per tutti i moduli
+- [**Factory e Seeder Consolidati**](../reference/raccolta-funzionalita-parte-a.md#factory-seeder-consolidated-15fd2ee9e9) - Stato completo di factory e seeder per tutti i moduli
 - [**Business Logic Analysis**](../../business-logic-analysis.md) - Analisi dettagliata della business logic
-- [**Laraxot Architecture Principles**](../../laraxot-architecture-principles.md) - Principi architetturali del framework
+- [**Laraxot Architecture Principles**](../reference/raccolta-architettura-parte-a.md#laraxot-architecture-principles-a6f56ef851) - Principi architetturali del framework
 
 ### Analisi Moduli
-- [**Analisi Moduli e Ottimizzazioni**](../../analisi-moduli-ottimizzazioni.md) - Analisi completa dei moduli esistenti
-- [**Modules Optimization Summary**](../../modules-optimization-summary.md) - Riepilogo delle ottimizzazioni implementate
-- [**Anti-patterns**](../../anti-patterns.md) - Pattern da evitare nel progetto
+- [**Analisi Moduli e Ottimizzazioni**](../reference/raccolta-funzionalita.md#analisi-moduli-ottimizzazioni-5b8c64b2ce) - Analisi completa dei moduli esistenti
+- [**Modules Optimization Summary**](../reference/raccolta-funzionalita-parte-b.md#modules-optimization-summary-cba7067cd3) - Riepilogo delle ottimizzazioni implementate
+- [**Anti-patterns**](../reference/raccolta-architettura.md#anti-patterns-09c3bc2dd7) - Pattern da evitare nel progetto
 
 ## 🧪 Testing e Qualità
 
 ### Strategie di Testing
-- [**Testing Supreme Index**](../../testing-supreme-index.md) - Indice completo delle strategie di testing
+- [**Testing Supreme Index**](../reference/raccolta-verifiche-parte-b.md#testing-supreme-index-0dbea556d0) - Indice completo delle strategie di testing
 - [**Testing Strategy Modules**](testing-strategy-modules.md) - Strategie di testing per moduli
 - [**Testing Implementation Complete**](testing-implementation-complete.md) - Implementazione completa del testing
-- [**Testing Principles**](../../testing/testing-principles.md) - Principi fondamentali del testing
+- [**Testing Principles**](../reference/raccolta-verifiche-parte-b.md#testing-principles-7a4a97adda) - Principi fondamentali del testing
 - [**Testing Priority Rule**](testing-priority-rule.md) - Regole di priorità per il testing
 - [**Testing Business Behavior Supreme Rule**](testing-business-behavior-suprem
 

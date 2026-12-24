@@ -5,7 +5,7 @@ discussions: []
 title: "On-Demand Pattern — Module Geo"
 type: documentation
 created: 2026-05-11
-updated: 2026-05-11
+updated: 2026-12-24
 tags: [on-demand, pattern, wiki, qmd]
 related:
   - ../../../../docs/wiki/rules/on-demand-pattern.md

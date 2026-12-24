@@ -167,7 +167,7 @@ class MyModel extends Model
 }
 ```
 
-Per dettagli sull'utilizzo del trait, vedere la [documentazione del trait HasAddress](../traits/hasaddress-implementation.md).
+Per dettagli sull'utilizzo del trait, vedere la [documentazione del trait HasAddress](../wiki/reference/raccolta-funzionalita-parte-c.md#hasaddress-implementation-de0bd79524).
 
 ## Integrazioni Filament
 
@@ -182,7 +182,7 @@ use Modules\Geo\Filament\Resources\AddressResource;
     ->schema(AddressResource::getFormSchema()),
 ```
 
-Per dettagli sull'utilizzo della risorsa Filament, vedere la [documentazione di AddressResource](../filament/address-resource.md).
+Per dettagli sull'utilizzo della risorsa Filament, vedere la [documentazione di AddressResource](../wiki/reference/raccolta-interfaccia.md#address-resource-a220b4c29b).
 
 ## Best Practices
 
@@ -194,7 +194,7 @@ Per dettagli sull'utilizzo della risorsa Filament, vedere la [documentazione di 
 
 ## Riferimenti
 
-- [Trait HasAddress](../traits/hasaddress-implementation.md)
-- [Risorse Filament](../filament/address-resource.md)
+- [Trait HasAddress](../wiki/reference/raccolta-funzionalita-parte-c.md#hasaddress-implementation-de0bd79524)
+- [Risorse Filament](../wiki/reference/raccolta-interfaccia.md#address-resource-a220b4c29b)
 - [Schema.org PostalAddress](https://schema.org/PostalAddress)
-- [Pattern Relazioni Polimorfe](../morphs-relationship-patterns.md)
+- [Pattern Relazioni Polimorfe](../wiki/reference/raccolta-architettura-parte-a.md#morphs-relationship-patterns-0dee430a1a)

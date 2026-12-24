@@ -3,7 +3,7 @@ title: "Commands"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-11-23
+updated: 2026-12-24
 qmd: "Commands"
 issues: []
 discussions: []
@@ -15,16 +15,6 @@ discussions: []
 **For**: PTVX Fila5 Mono  
 **Frameworks**: GSD v1.25.1 + BMAD-METHOD v6.2.0
 
----
-
-title: "COMMANDS"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "COMMANDS"
-issues: []
-discussions: []
 ## 🚀 Essential Commands
 
 ### Project Initialization

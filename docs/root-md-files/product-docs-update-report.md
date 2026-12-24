@@ -52,7 +52,7 @@ Creato indice centrale della documentazione product:
 
 | Documento | File | Status |
 |-----------|------|--------|
-| Product Docs Index | [docs/project/product-docs-index.md](../project/product-docs-index.md) | ✅ Complete |
+| Product Docs Index | [docs/project/product-docs-index.md](../wiki/reference/raccolta-funzionalita-parte-b.md#product-docs-index-c920ee09e7) | ✅ Complete |
 
 **Contenuti:**
 - Panoramica 6 categorie Notion
@@ -193,7 +193,7 @@ Per ogni modulo, verificare:
 
 ### Documenti Correlati
 
-- [Product Documentation Index](../project/product-docs-index.md)
+- [Product Documentation Index](../wiki/reference/raccolta-funzionalita-parte-b.md#product-docs-index-c920ee09e7)
 - [Templates README](docs/templates/README.md)
 - [Notion Product Templates](https://www.notion.com/templates/category/product)
 

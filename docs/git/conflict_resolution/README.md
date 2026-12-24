@@ -151,4 +151,4 @@ Per problemi o miglioramenti, controlla:
 
 - [Documentazione Git Conflicts](../docs/git_conflicts_resolution.md)
 - [Script Documentation](../docs/fix_all_git_conflicts.md)
-- [Best Practices Git](../../git-management/git_scripts.md)
+- [Best Practices Git](../../wiki/reference/raccolta-strumenti.md#git-scripts-fa73c7fa7f)

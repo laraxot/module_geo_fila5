@@ -75,7 +75,7 @@ After every change:
 
 ## Documentation
 
-- [GSD Methodology](../../docs/project/gsd-methodology.md)
+- [GSD Methodology](../wiki/reference/raccolta-funzionalita-parte-b.md#gsd-methodology-bfd1aed362)
 - [UI Components](../../laravel/Modules/UI/docs/components.md)
 - [AGENTS.md](../../AGENTS.md)
 

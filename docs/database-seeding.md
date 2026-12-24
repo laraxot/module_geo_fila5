@@ -234,7 +234,7 @@ php bashscripts/database/seeding/<nome progetto>-1000-records.php
 ## Collegamenti e Riferimenti
 
 - [README BashScripts](../../../../bashscripts/README.md)
-- [Quick Start Seeding](./database/seeding/quick-start.md)
+- [Quick Start Seeding](wiki/reference/raccolta-architettura.md#quick-start-767ada09cf)
 - [Documentazione Modulo <nome progetto>](../laravel/Modules/<nome progetto>/docs/)
 - [Documentazione Modulo <nome modulo>](../laravel/Modules/<nome modulo>/docs/)
 - [Documentazione Modulo <nome progetto>](../laravel/Modules/<nome progetto>/docs/)

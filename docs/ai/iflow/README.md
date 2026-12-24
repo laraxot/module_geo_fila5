@@ -34,11 +34,11 @@ iFlow CLI è un assistente AI per terminale sviluppato da team affiliato Alibaba
 ## Indice
 
 1. [Installazione e Setup](./installation.md)
-2. [Configurazione MCP](./mcp-setup.md)
-3. [Workflow di Sviluppo](./workflow.md)
+2. [Configurazione MCP](../../wiki/reference/raccolta-strumenti.md#mcp-setup-bbbaa8616c)
+3. [Workflow di Sviluppo](../../wiki/reference/raccolta-funzionalita.md#workflow-c35f438475)
 4. [Best Practices](./best-practices.md)
-5. [Modi di Esecuzione](./execution-modes.md)
-6. [Troubleshooting](./troubleshooting.md)
+5. [Modi di Esecuzione](../../wiki/reference/raccolta-funzionalita.md#execution-modes-59c2985e9f)
+6. [Troubleshooting](../../wiki/reference/raccolta-diagnostica.md#troubleshooting-ac341c91e9)
 
 ---
 
@@ -56,7 +56,7 @@ iFlow CLI è un assistente AI per terminale sviluppato da team affiliato Alibaba
 ## Quick Start
 
 1. **Installa iFlow CLI**: Vedi [Installazione](./installation.md)
-2. **Configura MCP**: Vedi [Setup MCP](./mcp-setup.md)
+2. **Configura MCP**: Vedi [Setup MCP](../../wiki/reference/raccolta-strumenti.md#mcp-setup-bbbaa8616c)
 3. **Apri progetto**: `cd /var/www/_bases/base_ptvx_fila5_mono/laravel`
 4. **Inizia**: `iflow` e descrivi il tuo task
 

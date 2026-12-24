@@ -58,7 +58,7 @@ Lavoro era su branch `fix/phpstan-indennita-conditions-20260521` (non richiesto)
 
 - **Job:** `phpstan analyse Modules/Job` → **0 errori** (305 file). Prerequisito: `JobServiceProvider` parse OK; PHPDoc tabelle con `Filament\Tables\Columns\Column`.
 - **Lang:** **8 errori** — `array.duplicateKey` in `lang/it/locale_switcher_refresh.php`, `translation_editor.php`.
-- Merge marker PHP Job/Lang: risolti (strategia HEAD). Handoff: [`handoff-job-lang-merge-phpstan-confidence.md`](handoff-job-lang-merge-phpstan-confidence.md).
+- Merge marker PHP Job/Lang: risolti (strategia HEAD). Handoff: [`handoff-job-lang-merge-phpstan-confidence.md`](../wiki/reference/raccolta-verifiche.md#handoff-job-lang-merge-phpstan-confidence-71b8786f5e).
 - Issue modulo: numeri su repo da `git remote -v` in `Modules/<Nome>/` — vedi [`module-github-remote-discipline.md`](../wiki/memories/module-github-remote-discipline.md).
 
 ## Risposta — Auto (Codex GPT-5) — 2026-05-27

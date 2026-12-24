@@ -22,7 +22,7 @@ related:
 - [picker-marker-and-controls-on-host-pages](./concepts/picker-marker-and-controls-on-host-pages.md) - marker con tipo/stato e pulsanti opachi nelle pagine ospiti (DCP-152)
 - [coordinate-picker-field](./concepts/coordinate-picker-field.md) - il campo Filament del picker e il suo componente Lit
 - [coordinate-picker-design-comuni-runtime-rule](./concepts/coordinate-picker-design-comuni-runtime-rule.md) - regola runtime del picker nelle pagine Design Comuni
-- [geo-map-lit](entities/geo-map-lit.md) - il componente mappa `geo-map-lit`
+- [geo-map-lit](reference/raccolta-conoscenza.md#geo-map-lit-cde24e6b71) - il componente mappa `geo-map-lit`
 - [Elenco completo dei concept](./concepts/index.md) - tutti i 148 concept della cartella, uno per riga
 
 ## AI / second brain
@@ -69,7 +69,7 @@ related:
 - [bem-modifier-dom-contract.md](rules/bem-modifier-dom-contract.md) — vietato `.popup--loading .popup__footer`
 
 
-Il **guscio** delle pagine pub (Tailwind + [DaisyUI docs](https://daisyui.com/docs/) + parity classi Design Comuni) è di competenza del tema; i componenti **Lit** mappa (`coordinate-picker-lit`, `map-lit`, …) non dipendono da DaisyUI ma convivono nello stesso bundle Vite del tema. Indice stack: [design-comuni-class-mapping](../../../../Themes/Sixteen/docs/wiki/entities/design-comuni-class-mapping.md). **Valutazione DaisyUI** (pro/contro, percentuali): [daisyui-pro-contro-metriche](../../../../Modules/Cms/docs/daisyui-pro-contro-metriche.md).
+Il **guscio** delle pagine pub (Tailwind + [DaisyUI docs](https://daisyui.com/docs/) + parity classi Design Comuni) è di competenza del tema; i componenti **Lit** mappa (`coordinate-picker-lit`, `map-lit`, …) non dipendono da DaisyUI ma convivono nello stesso bundle Vite del tema. Indice stack: [design-comuni-class-mapping](../../../../Themes/Sixteen/docs/wiki/entities/design-comuni-class-mapping.md). **Valutazione DaisyUI** (pro/contro, percentuali): [daisyui-pro-contro-metriche](../../../Cms/docs/wiki/reference/raccolta-funzionalita-parte-b.md#daisyui-pro-contro-metriche-b13bc457f3).
 
 ## On-Demand Workflow
 

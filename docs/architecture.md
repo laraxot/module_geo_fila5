@@ -68,7 +68,7 @@ Seeders for geographical data are provided to populate the database with initial
 Per tutti gli indirizzi italiani è obbligatorio:
 - Salvare **regione** e **provincia** come campi separati (mai concatenati)
 - La provincia va sempre salvata come sigla (es. MI), la regione come nome completo (es. Lombardia)
-- Seguire la struttura e i mapping descritti in [place-address-schemaorg.md](./place-address-schemaorg.md)
+- Seguire la struttura e i mapping descritti in [place-address-schemaorg.md](wiki/reference/raccolta-funzionalita-parte-b.md#place-address-schemaorg-66a624cca9)
 
 ## Perché tutti i modelli Geo DEVONO estendere BaseModel (e NON Model)?
 

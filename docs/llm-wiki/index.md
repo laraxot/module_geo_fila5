@@ -29,7 +29,7 @@ discussions: []
 
 - [Litelement in JS only rule](concepts/litelement-in-js-only-rule.md)
 - [No docs archive rule](concepts/no-docs-archive-rule.md)
-- [Wiki sacred structure rule](concepts/wiki-sacred-structure-rule.md)
+- [Wiki sacred structure rule](../wiki/reference/raccolta-conoscenza.md#wiki-sacred-structure-rule-bf04b78220)
 - [CoordinatePicker Architecture](concepts/coordinate-picker-architecture.md)
 
 ## Entities

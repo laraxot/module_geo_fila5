@@ -2238,7 +2238,7 @@ Quando PHPStan analizza un modulo grande (Gdpr: 15K+ LoC), ha bisogno di respiro
 - **BMAD-METHOD Docs**: [../wiki/rules/bmad-method-integration.md](raccolta-storie-e-requisiti.md#bmad-method-integration-fa83fc307c)
 - **GitHub Issue Template**: [../wiki/_templates/phpstan-module-github-issue.md](../wiki/_templates/phpstan-module-github-issue.md)
 - **PHPStan Prompt (Skills)**: `bashscripts/tools/prompts/phpstan_module.txt`
-- **Laravel CLAUDE.md (On-Demand Pattern)**: [../../laravel/CLAUDE.md](../../../../../CLAUDE.md)
+- **Laravel CLAUDE.md (On-Demand Pattern)**: [../../laravel/CLAUDE.md](../../../../../../CLAUDE.md)
 
 ---
 

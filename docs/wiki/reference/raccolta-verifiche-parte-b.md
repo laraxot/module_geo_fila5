@@ -13444,7 +13444,7 @@ cd /var/www/html/_bases/<directory progetto>/laravel
 - [Root PHPStan Error Analysis Guide](../../project_docs/phpstan-error-analysis-guide.md)
 - [Geo Module Structure](raccolta-funzionalita-parte-c.md#structure-762facfb81)
 - [Geo Module Architecture](raccolta-architettura.md#architecture-4e03c430fc)
-- [Google Maps Service Documentation](../../services)
+- [Google Maps Service Documentation](raccolta-funzionalita-parte-c.md)
 
 
 <a id="phpstan-compliance-status-b169b42b5a"></a>

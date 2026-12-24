@@ -55,7 +55,7 @@ Frontmatter: `title`, `type: decision`, `status`, `module`, `decision-makers`, `
 | [no-service-geo-integrations](no-service-geo-integrations.md) | accepted | Variante senza numero di 0004. | - |
 | [route-cache-includes-proxy](route-cache-includes-proxy.md) | accepted | Variante senza numero di 0005. | - |
 | [0000-template](0000-template.md) | - | Modello per i nuovi ADR. | - |
-| [INDEX](INDEX.md), [index](index.md) | - | Inventari machine-readable della cartella. | - |
+| [INDEX](index.md), [index](index.md) | - | Inventari machine-readable della cartella. | - |
 
 ## Stato di copertura
 

@@ -545,6 +545,6 @@ git checkout -- app/Models/Comune.php
 
 ## Documentazione Correlata
 - [Sushi Documentation](https://github.com/calebporzio/sushi)
-- [Comune Model](comune-model.md)
-- [Sushi Configuration](sushi-configuration.md)
-- [Sushi Command](sushi-command.md)
+- [Comune Model](wiki/reference/raccolta-architettura.md#comune-model-63df37f9a6)
+- [Sushi Configuration](wiki/reference/raccolta-strumenti.md#sushi-configuration-f1b3e80423)
+- [Sushi Command](wiki/reference/raccolta-funzionalita-parte-c.md#sushi-command-573b626cf7)

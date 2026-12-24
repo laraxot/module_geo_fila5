@@ -10593,7 +10593,7 @@ Related:
 
 ## Related Documentation
 
-- [Project Wiki Integration](../README.md)
+- [Project Wiki Integration](../../README.md)
 - [Project Wiki Agent Instructions](raccolta-strumenti.md#agents-254792b8f5)
 - [Module Documentation](../../README.md)
 
@@ -12901,8 +12901,8 @@ Ogni documento deve includere:
 ## Collegamenti Correlati
 - [Architecture Overview](../../docs/architecture-overview.md)
 - [Coding Standards](../../docs/coding-standards.md)
-- [Testing Guidelines](../../docs/testing-guidelines.md)
-- [Filament Best Practices](../raw/history/filament-best-practices.md)
+- [Testing Guidelines](raccolta-verifiche-parte-b.md#testing-guidelines-5909fc696e)
+- [Filament Best Practices](raccolta-storie-e-requisiti-parte-a.md#filament-best-practices-83b022ac09)
 - [Translation Rules](../../docs/translation-rules.md)
 - [Frontend Guidelines](../../docs/frontend-guidelines.md)
 ```

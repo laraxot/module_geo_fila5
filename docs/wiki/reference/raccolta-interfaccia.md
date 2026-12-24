@@ -13420,11 +13420,11 @@ Fonte `performance/Performance/docs/html2pdf/index.md`
 Questa sezione fornisce una panoramica generale della libreria Html2Pdf, le novità dell'ultima versione, le istruzioni per l'installazione e l'architettura di integrazione nel progetto.
 
 **Menu di Navigazione:**
-*   [Utilizzo Base e Layout](../../../../gdpr/docs/html2pdf/usage.md)
-*   [Guida agli Stili](../../../../gdpr/docs/html2pdf/styling.md)
-*   [Funzionalità Avanzate](../../../../gdpr/docs/html2pdf/advanced.md)
-*   [Integrazione con Laravel e Best Practices](../../../../gdpr/docs/html2pdf/laravel.md)
-*   [Configurazione della Sicurezza](../../../../gdpr/docs/html2pdf/security.md)
+*   [Utilizzo Base e Layout](../../gdpr/docs/html2pdf/usage.md)
+*   [Guida agli Stili](../../gdpr/docs/html2pdf/styling.md)
+*   [Funzionalità Avanzate](../../gdpr/docs/html2pdf/advanced.md)
+*   [Integrazione con Laravel e Best Practices](../../gdpr/docs/html2pdf/laravel.md)
+*   [Configurazione della Sicurezza](../../gdpr/docs/html2pdf/security.md)
 
 ---
 
@@ -13441,7 +13441,7 @@ Questa sezione fornisce una panoramica generale della libreria Html2Pdf, le novi
 ## 🆕 **Novità Versione 5.3.x (2025)**
 
 ### 🔒 **Security Service Avanzato**
-Html2Pdf 5.3+ include un [servizio di sicurezza](../../../../gdpr/docs/html2pdf/security.md) configurabile per proteggere da accessi non autorizzati.
+Html2Pdf 5.3+ include un [servizio di sicurezza](../../gdpr/docs/html2pdf/security.md) configurabile per proteggere da accessi non autorizzati.
 
 ### 📝 **Supporto Readonly Attributes**
 Nuovo supporto per attributi `readonly` negli elementi input e textarea.

@@ -34,12 +34,12 @@ Gemini Code Assist è l'estensione AI di Google per IDE che integra Gemini AI di
 ## Indice
 
 1. [Configurazione Iniziale](./configuration.md)
-2. [Setup MCP](./mcp-setup.md)
-3. [Workflow di Sviluppo](./workflow.md)
+2. [Setup MCP](../../wiki/reference/raccolta-strumenti.md#mcp-setup-c0a168affa)
+3. [Workflow di Sviluppo](../../wiki/reference/raccolta-funzionalita.md#workflow-3d5e58c42f)
 4. [Best Practices](./best-practices.md)
-5. [Agent Mode](./agent-mode.md)
-6. [Code Customization](./code-customization.md)
-7. [Troubleshooting](./troubleshooting.md)
+5. [Agent Mode](../../wiki/reference/raccolta-strumenti.md#agent-mode-3532df3688)
+6. [Code Customization](../../wiki/reference/raccolta-funzionalita.md#code-customization-0b26cf704a)
+7. [Troubleshooting](../../wiki/reference/raccolta-diagnostica.md#troubleshooting-e2ec75a15a)
 
 ---
 
@@ -56,7 +56,7 @@ Gemini Code Assist è l'estensione AI di Google per IDE che integra Gemini AI di
 ## Quick Start
 
 1. **Installa Gemini Code Assist**: [VS Code Extension](https://marketplace.visualstudio.com/items?itemName=GoogleCloudTools.cloud-code) o [IntelliJ Plugin](https://plugins.jetbrains.com/plugin/22324-google-cloud-code)
-2. **Configura MCP**: Vedi [Setup MCP](./mcp-setup.md)
+2. **Configura MCP**: Vedi [Setup MCP](../../wiki/reference/raccolta-strumenti.md#mcp-setup-c0a168affa)
 3. **Apri progetto**: Apri la cartella `laravel/` come workspace
 4. **Inizia a sviluppare**: Usa la chat per interagire con Gemini
 
