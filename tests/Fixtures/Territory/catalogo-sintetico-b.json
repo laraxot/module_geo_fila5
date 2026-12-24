@@ -1,0 +1,5 @@
+[
+    {"nome": "Alfa Sintetico", "codice": "001001", "cap": ["10001"]},
+    {"nome": "Beta Sintetico", "codice": "001002", "cap": ["10002"]},
+    {"nome": "Gamma Sintetico", "codice": "001003", "cap": ["10003"]}
+]
