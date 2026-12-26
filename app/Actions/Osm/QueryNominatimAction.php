@@ -144,7 +144,6 @@ final class QueryNominatimAction
         return $params;
     }
 
-    /** @phpstan-impure */
     /** @phpstan-impure consuma un posto del RateLimiter a ogni chiamata: due chiamate di fila possono dare esiti diversi. */
     private function takeClientBudget(?string $client): bool
     {
@@ -155,7 +154,7 @@ final class QueryNominatimAction
         if (RateLimiter::tooManyAttempts($key, $this->perClientPerMinute())) {
             return false;
         }
-        RateLimiter::hit($key, 60);
+        RateLimiter::increment($key, 60);
 
         return true;
     }
