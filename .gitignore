@@ -150,6 +150,8 @@ archivio/
 package-lock.json
 pnpm-lock.yaml
 bun.lockb
+# Eccezione: Geo compila il suo bundle (public/) e la CI del base esegue `npm ci` in laravel/Modules/Geo: il lockfile serve
+!/package-lock.json
 
 # Grafo di graphify: output generato e rigenerabile (graphify update .), mai versionato (ADR Xot 0058)
 docs/graphify/
