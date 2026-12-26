@@ -41,7 +41,22 @@ describe('Province Business Logic', function () {
     test('province can get rows from comune data', function () {
         $rows = (new Province())->getRows();
 
-        Assert::assertGreaterThanOrEqual(0, count($rows));
+        // Il catalogo ISTAT e' distribuito col modulo: una provincia per codice, ordinate per nome.
+        Assert::assertNotEmpty($rows);
+        $ids = [];
+        $names = [];
+        foreach ($rows as $row) {
+            Assert::assertNotNull($row['region_id']);
+            Assert::assertIsScalar($row['id']);
+            Assert::assertIsString($row['name']);
+            Assert::assertNotSame('', $row['name']);
+            $ids[] = (string) $row['id'];
+            $names[] = $row['name'];
+        }
+        Assert::assertSame(array_values(array_unique($ids)), $ids);
+        $sorted = $names;
+        sort($sorted, SORT_STRING);
+        Assert::assertSame($sorted, $names);
     });
 
     test('province model can be instantiated without errors', function () {

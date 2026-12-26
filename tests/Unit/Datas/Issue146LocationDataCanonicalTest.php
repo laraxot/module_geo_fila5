@@ -91,16 +91,10 @@ describe('LocationData (canonica, #146)', function () {
     });
 
     test('coordinate fuori range o non finite sono rifiutate, confini inclusi', function () {
-        $rejected = 0;
         foreach ([[100.0, 9.0], [-100.0, 9.0], [45.0, 200.0], [45.0, -200.0], [NAN, 9.0], [45.0, INF]] as [$lat, $lng]) {
-            try {
-                new LocationData(latitude: $lat, longitude: $lng);
-                Assert::fail('coordinate invalide accettate: '.$lat.','.$lng);
-            } catch (\InvalidArgumentException) {
-                $rejected++;
-            }
+            expect(static fn () => new LocationData(latitude: $lat, longitude: $lng))
+                ->toThrow(\InvalidArgumentException::class, message: 'coordinate invalide accettate: '.$lat.','.$lng);
         }
-        Assert::assertSame(6, $rejected);
 
         Assert::assertSame(90.0, (new LocationData(latitude: 90.0, longitude: 180.0))->latitude);
         Assert::assertSame(-180.0, (new LocationData(latitude: -90.0, longitude: -180.0))->longitude);
@@ -109,21 +103,15 @@ describe('LocationData (canonica, #146)', function () {
     test('fromArray non perde campi e non inventa coordinate', function () {
         // `city`/`country` erano i campi della copia legacy: passarli alla
         // canonica deve fallire nominandoli, non sparire in silenzio (#146).
-        $rejected = 0;
         foreach ([
             ['latitude' => 45.0, 'longitude' => 9.0, 'city' => 'Milano'],
             ['latitude' => 'abc', 'longitude' => 9.0],
             ['longitude' => 9.0],
             ['latitude' => 45.0, 'longitude' => 9.0, 'name' => ['Milano']],
         ] as $data) {
-            try {
-                LocationData::fromArray($data);
-                Assert::fail('fromArray ha accettato: '.json_encode($data));
-            } catch (\InvalidArgumentException) {
-                $rejected++;
-            }
+            expect(static fn () => LocationData::fromArray($data))
+                ->toThrow(\InvalidArgumentException::class, message: 'fromArray ha accettato: '.json_encode($data));
         }
-        Assert::assertSame(4, $rejected);
 
         $fromStrings = LocationData::fromArray(['latitude' => '45.4654', 'longitude' => '9.1866']);
         Assert::assertSame(45.4654, $fromStrings->latitude);
@@ -133,7 +121,6 @@ describe('LocationData (canonica, #146)', function () {
         // from(array) passa da fromArray() e rifiuta le chiavi extra; gli altri
         // ingressi Spatie (stringa JSON, oggetto, Arrayable, piu' payload)
         // devono rifiutarle uguale: city/email non spariscono in silenzio.
-        $rejected = 0;
         foreach ([
             static fn () => LocationData::from('{"latitude":45,"longitude":9,"city":"Milano","email":"a@example.test"}'),
             static fn () => LocationData::from((object) ['latitude' => 45, 'longitude' => 9, 'city' => 'Milano']),
@@ -150,14 +137,8 @@ describe('LocationData (canonica, #146)', function () {
             static fn () => LocationData::from('{"latitude":45,"longitude":9,"name":123}'),
             static fn () => LocationData::from((object) ['latitude' => 45, 'longitude' => 9, 'name' => 123]),
         ] as $attempt) {
-            try {
-                $attempt();
-                Assert::fail('percorso Spatie ha accettato campi extra o tipi sbagliati');
-            } catch (\InvalidArgumentException) {
-                $rejected++;
-            }
+            expect($attempt)->toThrow(\InvalidArgumentException::class, message: 'percorso Spatie ha accettato campi extra o tipi sbagliati');
         }
-        Assert::assertSame(6, $rejected);
 
         // Gli stessi ingressi con le sole chiavi ammesse restano validi.
         Assert::assertSame(45.0, LocationData::from('{"latitude":45,"longitude":9,"name":"Milano"}')->latitude);
@@ -194,16 +175,10 @@ describe('LocationData (canonica, #146)', function () {
         // NUL, controlli C0 e UTF-8 invalido in name/address: a valle
         // json_encode fallisce e il DB puo' troncare. La DTO canonica li
         // rifiuta alla costruzione, da qualunque ingresso.
-        $rejected = 0;
         foreach (["Mi\0lano", "Milano\x07", "\xC3\x28"] as $name) {
-            try {
-                new LocationData(latitude: 45.0, longitude: 9.0, name: $name);
-                Assert::fail('nome non serializzabile accettato');
-            } catch (\InvalidArgumentException) {
-                $rejected++;
-            }
+            expect(static fn () => new LocationData(latitude: 45.0, longitude: 9.0, name: $name))
+                ->toThrow(\InvalidArgumentException::class, message: 'nome non serializzabile accettato');
         }
-        Assert::assertSame(3, $rejected);
 
         // Testo normale con accenti, apostrofi e a capo nell'indirizzo resta valido.
         $data = new LocationData(latitude: 45.0, longitude: 9.0, name: "Città Sant'Angelo", address: "Via Roma 1\n20121 Milano");
@@ -217,16 +192,10 @@ describe('LocationData (canonica, #146)', function () {
         // rovesciato in admin/PDF) e a-capo nel nome, che e' un'etichetta
         // su una riga (log/header injection a valle). L'indirizzo resta
         // multilinea legittimo, i segni direzionali U+200E/U+200F restano.
-        $rejected = 0;
         foreach (["Milano\u{0085}", "Milano\u{009F}", "Milano\u{202E}gnp", "Milano\u{2066}x\u{2069}", "Mi\nlano", "Mi\rlano"] as $name) {
-            try {
-                new LocationData(latitude: 45.0, longitude: 9.0, name: $name);
-                Assert::fail('nome con controlli accettato');
-            } catch (\InvalidArgumentException) {
-                $rejected++;
-            }
+            expect(static fn () => new LocationData(latitude: 45.0, longitude: 9.0, name: $name))
+                ->toThrow(\InvalidArgumentException::class, message: 'nome con controlli accettato');
         }
-        Assert::assertSame(6, $rejected);
 
         $data = new LocationData(latitude: 45.0, longitude: 9.0, name: "Milano\u{200F}", address: "Via Roma 1\n20121 Milano");
         Assert::assertSame("Via Roma 1\n20121 Milano", $data->address);
@@ -245,7 +214,6 @@ describe('LocationData (canonica, #146)', function () {
         $model->forceFill(['latitude' => 45, 'longitude' => 9, 'city' => 'Milano']);
 
         $original = config('data.normalizers');
-        $rejected = 0;
         try {
             foreach ([
                 ['\\'.ModelNormalizer::class, ArrayableNormalizer::class],
@@ -258,20 +226,14 @@ describe('LocationData (canonica, #146)', function () {
                 $pipelines = new \ReflectionProperty(DataConfig::class, 'resolvedDataPipelines');
                 $pipelines->setValue(app(DataConfig::class), []);
                 Assert::assertSame([ArrayableNormalizer::class], LocationData::normalizers());
-                try {
-                    LocationData::from($model);
-                    Assert::fail('ModelNormalizer variante ha perso city in silenzio');
-                } catch (\InvalidArgumentException $exception) {
-                    Assert::assertStringContainsString('city', $exception->getMessage());
-                    $rejected++;
-                }
+                expect(static fn () => LocationData::from($model))
+                    ->toThrow(\InvalidArgumentException::class, 'city', 'ModelNormalizer variante ha perso city in silenzio');
             }
         } finally {
             config(['data.normalizers' => $original]);
             $pipelines = new \ReflectionProperty(DataConfig::class, 'resolvedDataPipelines');
             $pipelines->setValue(app(DataConfig::class), []);
         }
-        Assert::assertSame(3, $rejected);
     });
 
     test('properties are readonly', function () {
