@@ -5,20 +5,29 @@ senza conoscere coordinate o provider.
 
 Accesso: dentro i form dell'applicazione ospitante (campo indirizzo
 con autocomplete, selettore posizione, mappa), se la base li attiva.
+Non hai un pannello Geo proprio.
 
-Operazioni:
+## Operazioni
+
 1. Scrivi l'indirizzo e scegli il suggerimento: comune, CAP e
    coordinate vengono compilati dal geocoding.
 2. Se la mappa mostra il segnaposto, spostalo solo se il form lo
    consente e l'indirizzo è impreciso.
 3. Controlla comune e CAP proposti prima di salvare.
 
-Cosa non puoi fare: gestire l'elenco indirizzi/luoghi, cambiare
-provider di geocoding, entrare nel pannello admin.
+## Cosa non puoi fare
 
-Errori frequenti: indirizzo senza numero civico geocodificato al
-centro del comune; CAP che appartiene a un altro comune.
+Gestire l'elenco indirizzi/luoghi, cambiare provider di geocoding,
+entrare nel pannello admin. Se il form ospitante non espone campi
+Geo, con questo modulo non interagisci affatto.
 
-Screenshot da catturare: campo indirizzo con suggerimenti aperti
-(utente normale, form ospitante con indirizzo di esempio);
-mappa con segnaposto in form (stesso ruolo e dati).
+## Errori frequenti
+
+Indirizzo senza numero civico geocodificato al centro del comune;
+CAP che appartiene a un altro comune.
+
+## Screenshot
+
+Nessuno reale in repo. Da catturare:
+`assets/geo-address-field-autocomplete.webp` e
+`assets/geo-address-map-pin.webp` (tabella in [README.md](README.md)).
