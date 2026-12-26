@@ -27,6 +27,8 @@ beforeEach(function (): void {
     Storage::fake('local');
     Cache::flush();
     RateLimiter::clear(QueryNominatimAction::RATE_LIMIT_KEY);
+    RateLimiter::clear(QueryNominatimAction::CLIENT_RATE_LIMIT_PREFIX.hash('xxh128', '127.0.0.1'));
+    RateLimiter::clear(QueryNominatimAction::CLIENT_RATE_LIMIT_PREFIX.hash('xxh128', '10.0.0.9'));
     Sleep::fake();
     config([
         'app.name' => 'CivicApp',
@@ -148,3 +150,22 @@ it('never sends Nominatim more than one request per second for the whole site', 
     Http::assertSentCount(1);
     Sleep::assertSlept(fn (CarbonInterval $duration): bool => $duration->totalSeconds === 1.0, 1);
 })->group('GEO-NOMINATIM-INV-1');
+
+it('gives each client its own budget of uncached lookups, before the site-wide slot, and keeps cached answers free', function (): void {
+    config(['geo.config.osm_proxy.nominatim.per_client_per_minute' => 2]);
+    Http::fake(['nominatim.openstreetmap.org/*' => Http::response([['display_name' => 'Via Roma']])]);
+    $query = app(QueryNominatimAction::class);
+    $lookup = static function (string $q, string $client) use ($query): int {
+        RateLimiter::clear(QueryNominatimAction::RATE_LIMIT_KEY); // lo slot da 1/s ha il suo test (INV-1)
+
+        return $query->execute('search', ['q' => $q], 'it', $client)['status'];
+    };
+
+    expect($lookup('via roma 1', '127.0.0.1'))->toBe(200)
+        ->and($lookup('via roma 2', '127.0.0.1'))->toBe(200)
+        ->and($lookup('via roma 3', '127.0.0.1'))->toBe(429) // budget finito: non tocca lo slot di tutti
+        ->and($lookup('via roma 1', '127.0.0.1'))->toBe(200) // gia' in cache: gratis
+        ->and($lookup('via roma 3', '10.0.0.9'))->toBe(200); // un altro client ha il suo budget
+
+    Http::assertSentCount(3);
+})->group('GEO-NOMINATIM-INV-9');

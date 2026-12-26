@@ -172,6 +172,8 @@ return [
             'enabled' => (bool) Env::get('GEO_NOMINATIM_ENABLED', true),
             'upstream' => 'https://nominatim.openstreetmap.org',
             'cache_days' => 30,
+            // Richieste non in cache per IP al minuto, prima dello slot globale da 1/s (audit #783).
+            'per_client_per_minute' => 10,
         ],
     ],
     /*

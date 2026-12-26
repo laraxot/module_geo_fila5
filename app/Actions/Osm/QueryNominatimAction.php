@@ -31,6 +31,9 @@ final class QueryNominatimAction
 {
     public const string RATE_LIMIT_KEY = 'geo:nominatim:upstream';
 
+    /** Prefisso del budget per client (IP) delle richieste che vanno davvero a Nominatim. */
+    public const string CLIENT_RATE_LIMIT_PREFIX = 'geo:nominatim:client:';
+
     /** @var array<string, list<string>> */
     private const array ALLOWED = [
         'search' => ['q', 'limit', 'addressdetails', 'countrycodes', 'viewbox', 'bounded'],
@@ -42,9 +45,10 @@ final class QueryNominatimAction
     /**
      * @param  'search'|'reverse'  $endpoint
      * @param  array<string, mixed>  $input
+     * @param  string|null  $client  IP di chi chiede: budget per client sulle richieste non in cache (null = nessun budget)
      * @return array{status: int, data: mixed}
      */
-    public function execute(string $endpoint, array $input, string $language): array
+    public function execute(string $endpoint, array $input, string $language, ?string $client = null): array
     {
         if (! (bool) config('geo.config.osm_proxy.nominatim.enabled', true)) {
             return ['status' => 503, 'data' => ['error' => 'geocoding disabled']];
@@ -62,6 +66,12 @@ final class QueryNominatimAction
         $cached = Cache::get($cacheKey);
         if ($cached !== null) {
             return ['status' => 200, 'data' => $cached];
+        }
+
+        // Budget per client prima dello slot globale: senza, pochi IP con `q` sempre diversi (mai in cache) tenevano
+        // occupato l'unico posto al secondo e la ricerca indirizzi del wizard dava 429 a tutti (audit #783).
+        if (! $this->takeClientBudget($client)) {
+            return ['status' => 429, 'data' => ['error' => 'too many lookups, retry later']];
         }
 
         // 1 richiesta al secondo per tutta l'app: se il posto e' occupato si aspetta il secondo successivo, una volta.
@@ -135,6 +145,29 @@ final class QueryNominatimAction
     }
 
     /** @phpstan-impure */
+    /** @phpstan-impure consuma un posto del RateLimiter a ogni chiamata: due chiamate di fila possono dare esiti diversi. */
+    private function takeClientBudget(?string $client): bool
+    {
+        if ($client === null || $client === '') {
+            return true;
+        }
+        $key = self::CLIENT_RATE_LIMIT_PREFIX.hash('xxh128', $client);
+        if (RateLimiter::tooManyAttempts($key, $this->perClientPerMinute())) {
+            return false;
+        }
+        RateLimiter::hit($key, 60);
+
+        return true;
+    }
+
+    private function perClientPerMinute(): int
+    {
+        $value = config('geo.config.osm_proxy.nominatim.per_client_per_minute');
+
+        return is_numeric($value) ? max(1, (int) $value) : 10;
+    }
+
+    /** @phpstan-impure consuma un posto del RateLimiter a ogni chiamata: due chiamate di fila possono dare esiti diversi. */
     private function takeSlot(): bool
     {
         if (RateLimiter::tooManyAttempts(self::RATE_LIMIT_KEY, 1)) {

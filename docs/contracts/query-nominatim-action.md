@@ -60,6 +60,7 @@ Configurazione (`geo.config.osm_proxy`): `nominatim.enabled` (interruttore senza
 | GEO-NOMINATIM-INV-6 | Ogni richiesta porta lo User-Agent identificabile di `BuildOsmUserAgentAction` (`<app>/osm-proxy ...`). | `GEO-NOMINATIM-INV-6` |
 | GEO-NOMINATIM-INV-7 | Con `nominatim.enabled = false` risponde 503 senza chiamare Nominatim, prima di toccare cache e rate limiter. | `GEO-NOMINATIM-INV-7` |
 | GEO-NOMINATIM-INV-8 | Solo le risposte 2xx di Nominatim finiscono in cache; 502 e 429 no (la `Cache::put` sta dopo i `return` di errore, righe 76-92). | — (non dimostrato) |
+| GEO-NOMINATIM-INV-9 | Ogni client (IP, chiave `geo:nominatim:client:<xxh128>`) ha un budget di richieste **non in cache** al minuto (`nominatim.per_client_per_minute`, default 10), controllato prima dello slot globale: chi lo esaurisce riceve 429 senza occupare il posto di tutti; le risposte in cache restano gratis. Aggiunto il 2026-12-26 (audit #783). | `GEO-NOMINATIM-INV-9` |
 
 **Dimostrato** (`OsmProxyTest.php`): INV-2, INV-3, INV-4 e INV-6 da un'unica richiesta con `limit=50` e
 `polygon_geojson=1` (a Nominatim arriva `limit=10`, nessun `polygon_geojson`, `accept-language=it`, due richieste

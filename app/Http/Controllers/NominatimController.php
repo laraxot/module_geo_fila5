@@ -23,7 +23,7 @@ final class NominatimController
 
         /** @var array<string, mixed> $input */
         $input = $request->query();
-        $result = $query->execute($endpoint, $input, $language);
+        $result = $query->execute($endpoint, $input, $language, $request->ip());
 
         return new JsonResponse($result['data'], $result['status'], $result['status'] === 200 ? ['Cache-Control' => 'public, max-age=3600'] : []);
     }
