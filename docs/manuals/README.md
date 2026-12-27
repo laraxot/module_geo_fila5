@@ -54,3 +54,9 @@ catturare nei manuali di ruolo.
 | `assets/geo-address-detail-map.webp` | Admin della base | Scheda indirizzo | 1 indirizzo sintetico | Mappa coerente con le coordinate |
 | `assets/geo-location-map.webp` | Admin della base | Pagina mappa attiva nella base | Luoghi sintetici | Segnaposti/cluster |
 | `assets/geo-setting.webp` | Admin della base | `SettingPage` | Nessuna chiave API visibile | Solo opzioni esposte in UI |
+
+## Ospite non loggato e cap docs
+
+- [Ospite non loggato (guest)](guest.md)
+
+Regola: `docs/` max 100 file `.md` ricorsivi e 10 sottocartelle ricorsive; guard `scripts/check-docs-cap.mjs` da eseguire prima di ogni push che tocca `docs/`.

@@ -1,0 +1,3023 @@
+{
+ "rule": "docs max 100 .md ricorsivi, max 10 sottocartelle ricorsive, manuals utente reale + guest",
+ "source_md": 435,
+ "manuals_kept": [
+  "README.md",
+  "admin.md",
+  "guest.md",
+  "superadmin.md",
+  "user.md"
+ ],
+ "exact_duplicates_dropped": [
+  {
+   "path": "questionari/docs/html2pdf/index.md",
+   "duplicate_of": "presenze-assenze/docs/html2pdf/index.md"
+  },
+  {
+   "path": "questionari/docs/html2pdf/security.md",
+   "duplicate_of": "presenze-assenze/docs/html2pdf/security.md"
+  },
+  {
+   "path": "raw/README.md",
+   "duplicate_of": "outputs/README.md"
+  },
+  {
+   "path": "wiki/lint/README.md",
+   "duplicate_of": "wiki/conventions/README.md"
+  },
+  {
+   "path": "wiki/overviews/README.md",
+   "duplicate_of": "wiki/conventions/README.md"
+  },
+  {
+   "path": "wiki/queries/README.md",
+   "duplicate_of": "wiki/conventions/README.md"
+  },
+  {
+   "path": "wiki/raw/README.md",
+   "duplicate_of": "wiki/conventions/README.md"
+  }
+ ],
+ "assignment": {
+  "architecture/actions-over-services.md": "wiki/architecture-01.md",
+  "architecture/models.md": "wiki/architecture-01.md",
+  "architecture/structure.md": "wiki/architecture-01.md",
+  "architecture.md": "wiki/architecture-01.md",
+  "base/structure.md": "wiki/architecture-01.md",
+  "best-practices/naming-conventions.md": "wiki/architecture-01.md",
+  "claude/architecture/README.md": "wiki/architecture-01.md",
+  "claude/architecture-rules.md": "wiki/architecture-01.md",
+  "claude/conventions/README.md": "wiki/architecture-01.md",
+  "claude/conventions/naming/README.md": "wiki/architecture-01.md",
+  "claude/conventions/structure/README.md": "wiki/architecture-01.md",
+  "claude/conventions/validation/README.md": "wiki/architecture-01.md",
+  "claude/patterns/README.md": "wiki/architecture-01.md",
+  "claude/patterns/checklist.md": "wiki/architecture-01.md",
+  "conventions/translations.md": "wiki/architecture-01.md",
+  "development/conventions.md": "wiki/architecture-01.md",
+  "fundamentals/architecture-rules.md": "wiki/architecture-01.md",
+  "gdpr/docs/architecture-rules.md": "wiki/architecture-01.md",
+  "migration-naming.md": "wiki/architecture-01.md",
+  "models/model-inheritance-pattern.md": "wiki/architecture-01.md",
+  "modules/indennitaresponsabilita/architecture.md": "wiki/architecture-01.md",
+  "naming-conventions.md": "wiki/architecture-01.md",
+  "on-demand-pattern.md": "wiki/architecture-01.md",
+  "patterns/README.md": "wiki/architecture-01.md",
+  "patterns/checklist.md": "wiki/architecture-01.md",
+  "performance/Performance/docs/architecture-rules.md": "wiki/architecture-01.md",
+  "project/structure.md": "wiki/architecture-01.md",
+  "project-structure.md": "wiki/architecture-01.md",
+  "structure.md": "wiki/architecture-01.md",
+  "wiki/architecture/document-root-security.md": "wiki/architecture-01.md",
+  "wiki/conventions/README.md": "wiki/architecture-01.md",
+  "wiki/coordinate-picker-filament5-save-pattern.md": "wiki/architecture-01.md",
+  "contracts/README.md": "wiki/contracts-01.md",
+  "contracts/_template.md": "wiki/contracts-01.md",
+  "contracts/fetch-osm-tile-action.md": "wiki/contracts-01.md",
+  "contracts/get-address-data-from-full-address-action.md": "wiki/contracts-01.md",
+  "contracts/get-address-from-google-maps-action.md": "wiki/contracts-01.md",
+  "contracts/get-address-from-nominatim-action.md": "wiki/contracts-01.md",
+  "contracts/get-coordinates-action.md": "wiki/contracts-01.md",
+  "contracts/get-coordinates-by-address-action.md": "wiki/contracts-01.md",
+  "contracts/google-maps-http-action.md": "wiki/contracts-01.md",
+  "contracts/index.md": "wiki/contracts-01.md",
+  "contracts/query-nominatim-action.md": "wiki/contracts-01.md",
+  "contracts/record-geolocation-report-action.md": "wiki/contracts-01.md",
+  "contracts/update-client-coordinates-bulk-action.md": "wiki/contracts-01.md",
+  "contracts/update-coordinates-action.md": "wiki/contracts-01.md",
+  "contracts/update-coordinates-from-address-action.md": "wiki/contracts-01.md",
+  "adr/0000-template.md": "wiki/decisions-01.md",
+  "adr/0001-map-components-lit-light-dom.md": "wiki/decisions-01.md",
+  "adr/0002-geocoding-preferred-provider-with-fallback.md": "wiki/decisions-01.md",
+  "adr/0003-osm-proxy-tile-nominatim.md": "wiki/decisions-01.md",
+  "adr/0004-no-service-geo-integrations.md": "wiki/decisions-01.md",
+  "adr/0005-route-cache-includes-proxy.md": "wiki/decisions-01.md",
+  "adr/0006-mobile-geolocation-strategy.md": "wiki/decisions-01.md",
+  "adr/0007-validita-temporale-catalogo-geografico.md": "wiki/decisions-01.md",
+  "adr/0008-get-by-vs-resolve-naming.md": "wiki/decisions-01.md",
+  "adr/0009-livelli-territoriali-piatti-con-appartenenza-e-validita.md": "wiki/decisions-01.md",
+  "adr/README.md": "wiki/decisions-01.md",
+  "adr/geo-uses-proxy-for-osm.md": "wiki/decisions-01.md",
+  "adr/geocoding-preferred-provider-with-fallback.md": "wiki/decisions-01.md",
+  "adr/index.md": "wiki/decisions-01.md",
+  "adr/map-components-lit-light-dom.md": "wiki/decisions-01.md",
+  "adr/no-service-geo-integrations.md": "wiki/decisions-01.md",
+  "adr/osm-proxy-tile-nominatim.md": "wiki/decisions-01.md",
+  "adr/route-cache-includes-proxy.md": "wiki/decisions-01.md",
+  "wiki/decisions/README.md": "wiki/decisions-01.md",
+  "00-index.md": "wiki/domain-01.md",
+  "BEST_PRACTICES.md": "wiki/domain-01.md",
+  "DOCS-MIGRATION-MAP.md": "wiki/domain-01.md",
+  "README.md": "wiki/domain-01.md",
+  "actions/update-coordinates-action.md": "wiki/domain-01.md",
+  "activity/aggregati.md": "wiki/domain-01.md",
+  "address-field.md": "wiki/domain-01.md",
+  "address-implementation.md": "wiki/domain-01.md",
+  "address-translation-fixes-1.md": "wiki/domain-01.md",
+  "address-translation-fixes.md": "wiki/domain-01.md",
+  "addressresource-improvements.md": "wiki/domain-01.md",
+  "addressresource_analysis.md": "wiki/domain-01.md",
+  "addressresource_improvements.md": "wiki/domain-01.md",
+  "addressresource_summary.md": "wiki/domain-02.md",
+  "agent_guide.md": "wiki/domain-02.md",
+  "ai/README.md": "wiki/domain-02.md",
+  "ai/claude/README.md": "wiki/domain-02.md",
+  "ai/claude/best-practices.md": "wiki/domain-02.md",
+  "ai/claude/configuration.md": "wiki/domain-02.md",
+  "ai/gemini/README.md": "wiki/domain-02.md",
+  "ai/gemini/best-practices.md": "wiki/domain-02.md",
+  "ai/gemini/configuration.md": "wiki/domain-02.md",
+  "ai/iflow/README.md": "wiki/domain-02.md",
+  "ai/iflow/best-practices.md": "wiki/domain-02.md",
+  "amministrazione/backup/README.md": "wiki/domain-02.md",
+  "analisi-moduli-completata.md": "wiki/domain-02.md",
+  "best-practices.md": "wiki/domain-02.md",
+  "business-logic-analysis.md": "wiki/domain-02.md",
+  "business-logic-consolidated.md": "wiki/domain-02.md",
+  "case-conflicts.md": "wiki/domain-02.md",
+  "changelog.md": "wiki/domain-02.md",
+  "chat/README.md": "wiki/domain-02.md",
+  "claude/README.md": "wiki/domain-02.md",
+  "claude/code-quality.md": "wiki/domain-02.md",
+  "claude/development/README.md": "wiki/domain-02.md",
+  "claude/examples/README.md": "wiki/domain-02.md",
+  "claude/framework-specifics.md": "wiki/domain-02.md",
+  "claude/modules/README.md": "wiki/domain-02.md",
+  "claude/quick-reference/README.md": "wiki/domain-02.md",
+  "claude/testing/README.md": "wiki/domain-02.md",
+  "code-quality.md": "wiki/domain-02.md",
+  "components/index.md": "wiki/domain-02.md",
+  "comune-unificazione-analisi.md": "wiki/domain-02.md",
+  "conflict-resolution-1.md": "wiki/domain-02.md",
+  "consolidamento-modelli-geografici.md": "wiki/domain-02.md",
+  "coordinate-picker-purpose.md": "wiki/domain-02.md",
+  "copilot-redundancy-audit.md": "wiki/domain-02.md",
+  "correzioni_phpstan_multiple_completate.md": "wiki/domain-02.md",
+  "coverage.md": "wiki/domain-02.md",
+  "daisyui.md": "wiki/domain-02.md",
+  "database/produzione_migration_checklist.md": "wiki/domain-02.md",
+  "database-seeding.md": "wiki/domain-02.md",
+  "decision-log.md": "wiki/domain-02.md",
+  "development/coding-standards.md": "wiki/domain-02.md",
+  "development/packages.md": "wiki/domain-02.md",
+  "development/standards.md": "wiki/domain-02.md",
+  "development/testing.md": "wiki/domain-02.md",
+  "docs_project/index.md": "wiki/domain-02.md",
+  "documentation/README.md": "wiki/domain-03.md",
+  "documentation/templates/base-readme-template.md": "wiki/domain-03.md",
+  "documentation/templates/base_readme_template.md": "wiki/domain-03.md",
+  "dry-kiss-analysis.md": "wiki/domain-03.md",
+  "enums/address-item-enum.md": "wiki/domain-03.md",
+  "enums.md": "wiki/domain-03.md",
+  "features/performance.md": "wiki/domain-03.md",
+  "filament/theme.md": "wiki/domain-03.md",
+  "filament-extension-rules.md": "wiki/domain-03.md",
+  "gdpr/docs/html2pdf/advanced.md": "wiki/domain-03.md",
+  "gdpr/docs/html2pdf/index.md": "wiki/domain-03.md",
+  "gdpr/docs/html2pdf/laravel.md": "wiki/domain-03.md",
+  "gdpr/docs/html2pdf/security.md": "wiki/domain-03.md",
+  "gdpr/docs/html2pdf/styling.md": "wiki/domain-03.md",
+  "gdpr/docs/html2pdf/usage.md": "wiki/domain-03.md",
+  "geo-actions-sumy.md": "wiki/domain-03.md",
+  "geo-json-model-1.md": "wiki/domain-03.md",
+  "geo-json-model.md": "wiki/domain-03.md",
+  "geo-models-domain-analysis.md": "wiki/domain-03.md",
+  "geo-sushi-comparison-1.md": "wiki/domain-03.md",
+  "git/README.md": "wiki/domain-03.md",
+  "git/conflict_resolution/README.md": "wiki/domain-03.md",
+  "git/git-conflicts-report.md": "wiki/domain-03.md",
+  "git/git-conflicts-resolution.md": "wiki/domain-03.md",
+  "git/gitignore/README.md": "wiki/domain-03.md",
+  "git/gitignore-readme.md": "wiki/domain-03.md",
+  "git-conflict-resolution.md": "wiki/domain-03.md",
+  "git-management/git-conflict-resolution.md": "wiki/domain-03.md",
+  "git-management/git-conflicts-resolution.md": "wiki/domain-03.md",
+  "github_interaction_log.md": "wiki/domain-03.md",
+  "gsd/README.md": "wiki/domain-03.md",
+  "gsd/commands.md": "wiki/domain-04.md",
+  "here.md": "wiki/domain-04.md",
+  "implementation-summary-1.md": "wiki/domain-04.md",
+  "includes/README.md": "wiki/domain-04.md",
+  "includes/snippets.md": "wiki/domain-04.md",
+  "index.md": "wiki/domain-04.md",
+  "issue-144-cap-comune-resolver-decision.md": "wiki/domain-04.md",
+  "it/README.md": "wiki/domain-04.md",
+  "it/config/auth.md": "wiki/domain-04.md",
+  "it/links/links.md": "wiki/domain-04.md",
+  "json-database.md": "wiki/domain-04.md",
+  "json-usage-1.md": "wiki/domain-04.md",
+  "jsonatabase.md": "wiki/domain-04.md",
+  "laravel-13-upgrade/plan.md": "wiki/domain-04.md",
+  "laravel-13-upgrade/research.md": "wiki/domain-04.md",
+  "laravel-13-upgrade/story.md": "wiki/domain-04.md",
+  "laraxot/best-practices.md": "wiki/domain-04.md",
+  "lib/README.md": "wiki/domain-04.md",
+  "license.md": "wiki/domain-04.md",
+  "llm-wiki/AGENTS.md": "wiki/domain-04.md",
+  "llm-wiki/index.md": "wiki/domain-04.md",
+  "llm-wiki/log.md": "wiki/domain-04.md",
+  "location-select.md": "wiki/domain-04.md",
+  "logging-performance.md": "wiki/domain-04.md",
+  "manuale-uso-attori.md": "wiki/domain-04.md",
+  "mcp-server-recommended.md": "wiki/domain-04.md",
+  "merge-conflicts/merge_conflicts_resolution.md": "wiki/domain-04.md",
+  "merge-conflicts-resolution.md": "wiki/domain-04.md",
+  "metodi-duplicati-analisi.md": "wiki/domain-04.md",
+  "metodi_duplicati_analisi.md": "wiki/domain-04.md",
+  "migration-guide.md": "wiki/domain-04.md",
+  "model/action/update.md": "wiki/domain-04.md",
+  "models/address.md": "wiki/domain-04.md",
+  "models/model-classification.md": "wiki/domain-04.md",
+  "models/model-factory-seeder-audit.md": "wiki/domain-04.md",
+  "module-geo-1.md": "wiki/domain-04.md",
+  "modules/performance/README.md": "wiki/domain-04.md",
+  "modules/ptv/README.md": "wiki/domain-04.md",
+  "modules/test.md": "wiki/domain-04.md",
+  "modules/user/README.md": "wiki/domain-04.md",
+  "modules/user/organization.md": "wiki/domain-04.md",
+  "open_sources/links.md": "wiki/domain-04.md",
+  "optimization-recommendations.md": "wiki/domain-04.md",
+  "outputs/README.md": "wiki/domain-04.md",
+  "parcheggio/README.md": "wiki/domain-04.md",
+  "pdf/README.md": "wiki/domain-04.md",
+  "performance/bottlenecks.md": "wiki/domain-04.md",
+  "performance/media-optimizations.md": "wiki/domain-04.md",
+  "performance/performance/docs/html2pdf/index.md": "wiki/domain-04.md",
+  "performance/performance/docs/html2pdf/security.md": "wiki/domain-05.md",
+  "performance-optimization.md": "wiki/domain-05.md",
+  "philosophy.md": "wiki/domain-05.md",
+  "phpstan.md": "wiki/domain-05.md",
+  "phpstanes.md": "wiki/domain-05.md",
+  "ponytail-audit.md": "wiki/domain-05.md",
+  "prd.md": "wiki/domain-05.md",
+  "presenze-assenze/docs/html2pdf/index.md": "wiki/domain-05.md",
+  "presenze-assenze/docs/html2pdf/security.md": "wiki/domain-05.md",
+  "product-launch-plan.md": "wiki/domain-05.md",
+  "product-roadmap.md": "wiki/domain-05.md",
+  "product-strategy.md": "wiki/domain-05.md",
+  "product_launch_plan.md": "wiki/domain-05.md",
+  "product_roadmap.md": "wiki/domain-05.md",
+  "product_strategy.md": "wiki/domain-05.md",
+  "project/coding-standards.md": "wiki/domain-05.md",
+  "project/commands.md": "wiki/domain-05.md",
+  "project/stack.md": "wiki/domain-05.md",
+  "project/testing.md": "wiki/domain-05.md",
+  "project.md": "wiki/domain-05.md",
+  "prompts/docs.md": "wiki/domain-05.md",
+  "prompts/docs4.md": "wiki/domain-05.md",
+  "prompts/phpstan.md": "wiki/domain-05.md",
+  "prompts/roadmap.md": "wiki/domain-05.md",
+  "raw/index.md": "wiki/domain-05.md",
+  "raw/report/phpstan.md": "wiki/domain-05.md",
+  "readme-en.md": "wiki/domain-05.md",
+  "redundancy-analysis.md": "wiki/domain-05.md",
+  "redundancy-audit.md": "wiki/domain-05.md",
+  "redundancy_analysis.md": "wiki/domain-05.md",
+  "research.md": "wiki/domain-05.md",
+  "roadmap.md": "wiki/domain-05.md",
+  "root-file-policy.md": "wiki/domain-05.md",
+  "root-files-hygiene.md": "wiki/domain-05.md",
+  "root-md-files/CLAUDE.md": "wiki/domain-05.md",
+  "root-md-files/CONTRIBUTING.md": "wiki/domain-05.md",
+  "root-md-files/LICENSE.md": "wiki/domain-05.md",
+  "root-md-files/SECURITY.md": "wiki/domain-05.md",
+  "root-md-files/agent-memory.md": "wiki/domain-05.md",
+  "root-md-files/agents-policy.md": "wiki/domain-05.md",
+  "root-md-files/changelog-analytics.md": "wiki/domain-05.md",
+  "root-md-files/incentivi-documentation-index.md": "wiki/domain-05.md",
+  "root-md-files/phase7-summary.md": "wiki/domain-05.md",
+  "root-md-files/product-docs-update-report.md": "wiki/domain-05.md",
+  "root-md-files/semantic-versioning-analysis.md": "wiki/domain-05.md",
+  "root-md-files/test.md": "wiki/domain-05.md",
+  "rules/00-index.md": "wiki/domain-06.md",
+  "rules/index.md": "wiki/domain-06.md",
+  "schema/AGENTS.md": "wiki/domain-06.md",
+  "sprint-planning.md": "wiki/domain-06.md",
+  "sprint_planning.md": "wiki/domain-06.md",
+  "sushi-implementation.md": "wiki/domain-06.md",
+  "system/README.md": "wiki/domain-06.md",
+  "technical.md": "wiki/domain-06.md",
+  "templates/README.md": "wiki/domain-06.md",
+  "templates/filament-version.md": "wiki/domain-06.md",
+  "templates/git-conflict-composer-json.md": "wiki/domain-06.md",
+  "templates/git-conflict-package-json.md": "wiki/domain-06.md",
+  "templates/git-conflict-readme-md.md": "wiki/domain-06.md",
+  "templates/git-conflict-subtree-error-resolution.md": "wiki/domain-06.md",
+  "templates/git-conflict-template.md": "wiki/domain-06.md",
+  "templates/module-docs-template.md": "wiki/domain-06.md",
+  "templates/module-template.md": "wiki/domain-06.md",
+  "templates/prd-template.md": "wiki/domain-06.md",
+  "templates/prd.md": "wiki/domain-06.md",
+  "templates/product-launch-plan-template.md": "wiki/domain-06.md",
+  "templates/product-roadmap-template.md": "wiki/domain-06.md",
+  "templates/product-strategy-template.md": "wiki/domain-06.md",
+  "templates/roadmap.md": "wiki/domain-06.md",
+  "templates/sprint-planning-template.md": "wiki/domain-06.md",
+  "templates/theme-docs-template.md": "wiki/domain-06.md",
+  "templates/user-research-template.md": "wiki/domain-06.md",
+  "test.md": "wiki/domain-06.md",
+  "test1.md": "wiki/domain-06.md",
+  "testing/README.md": "wiki/domain-06.md",
+  "testing/test.md": "wiki/domain-06.md",
+  "testing/testing-guidelines.md": "wiki/domain-06.md",
+  "testing/testing-implementation-complete.md": "wiki/domain-06.md",
+  "testing/testing-rules.md": "wiki/domain-06.md",
+  "testing/testing-strategy-modules.md": "wiki/domain-06.md",
+  "testing/testing.md": "wiki/domain-06.md",
+  "testing-implementation-complete.md": "wiki/domain-06.md",
+  "testing-strategy-modules.md": "wiki/domain-06.md",
+  "todo.md": "wiki/domain-06.md",
+  "tooling/claude-code-router.md": "wiki/domain-06.md",
+  "translations/best-practices.md": "wiki/domain-06.md",
+  "update-coordinates-refactoring-completed.md": "wiki/domain-06.md",
+  "user-research.md": "wiki/domain-06.md",
+  "user_research.md": "wiki/domain-06.md",
+  "utils/README.md": "wiki/domain-06.md",
+  "utils/php/README.md": "wiki/domain-06.md",
+  "verification-report.md": "wiki/domain-06.md",
+  "vite-build-configuration.md": "wiki/domain-06.md",
+  "wiki/AGENTS.md": "wiki/domain-06.md",
+  "wiki/README.md": "wiki/domain-06.md",
+  "wiki/_archive/README.md": "wiki/domain-06.md",
+  "wiki/_templates/README.md": "wiki/domain-06.md",
+  "wiki/_templates/concept.md": "wiki/domain-06.md",
+  "wiki/_templates/entity.md": "wiki/domain-06.md",
+  "wiki/_templates/source.md": "wiki/domain-06.md",
+  "wiki/bmad-method.md": "wiki/domain-06.md",
+  "wiki/comparisons/README.md": "wiki/domain-06.md",
+  "wiki/comparisons/documentation-sprawl.md": "wiki/domain-06.md",
+  "wiki/entities/README.md": "wiki/domain-06.md",
+  "wiki/index.md": "wiki/domain-06.md",
+  "wiki/legacy/README.md": "wiki/domain-06.md",
+  "wiki/log.md": "wiki/domain-06.md",
+  "wiki/overviews/geo-module.md": "wiki/domain-06.md",
+  "wiki/projecthome.md": "wiki/domain-06.md",
+  "wiki/reference/raccolta-architettura-parte-a.md": "wiki/domain-07.md",
+  "wiki/reference/raccolta-architettura.md": "wiki/domain-08.md",
+  "wiki/reference/raccolta-conoscenza.md": "wiki/domain-09.md",
+  "wiki/reference/raccolta-diagnostica.md": "wiki/domain-10.md",
+  "wiki/reference/raccolta-funzionalita-parte-a.md": "wiki/domain-11.md",
+  "wiki/reference/raccolta-funzionalita-parte-b.md": "wiki/domain-12.md",
+  "wiki/reference/raccolta-funzionalita-parte-c.md": "wiki/domain-13.md",
+  "wiki/reference/raccolta-funzionalita.md": "wiki/domain-14.md",
+  "wiki/reference/raccolta-interfaccia.md": "wiki/domain-15.md",
+  "wiki/reference/raccolta-sicurezza.md": "wiki/domain-16.md",
+  "wiki/reference/raccolta-storie-e-requisiti-parte-a.md": "wiki/domain-17.md",
+  "wiki/reference/raccolta-storie-e-requisiti-parte-b.md": "wiki/domain-18.md",
+  "wiki/reference/raccolta-storie-e-requisiti-parte-c.md": "wiki/domain-19.md",
+  "wiki/reference/raccolta-storie-e-requisiti-parte-d.md": "wiki/domain-20.md",
+  "wiki/reference/raccolta-storie-e-requisiti-parte-e.md": "wiki/domain-21.md",
+  "wiki/reference/raccolta-storie-e-requisiti-parte-f.md": "wiki/domain-22.md",
+  "wiki/reference/raccolta-storie-e-requisiti-parte-g.md": "wiki/domain-23.md",
+  "wiki/reference/raccolta-storie-e-requisiti-parte-h.md": "wiki/domain-24.md",
+  "wiki/reference/raccolta-storie-e-requisiti-parte-i.md": "wiki/domain-25.md",
+  "wiki/reference/raccolta-storie-e-requisiti.md": "wiki/domain-26.md",
+  "wiki/reference/raccolta-strumenti.md": "wiki/domain-27.md",
+  "wiki/reference/raccolta-verifiche-parte-a.md": "wiki/domain-28.md",
+  "wiki/reference/raccolta-verifiche-parte-b.md": "wiki/domain-29.md",
+  "wiki/reference/raccolta-verifiche.md": "wiki/domain-30.md",
+  "wiki/schema.md": "wiki/domain-31.md",
+  "wiki/topics/index.md": "wiki/domain-31.md",
+  "wiki/topics/readme.md": "wiki/domain-31.md",
+  "windsurf-enums.md": "wiki/domain-31.md",
+  "windsurf.md": "wiki/domain-31.md",
+  "_integration/here.md": "wiki/integrations-01.md",
+  "_integration/here_com.md": "wiki/integrations-01.md",
+  "filament-integration.md": "wiki/integrations-01.md",
+  "gsd/gsd_integration_summary.md": "wiki/integrations-01.md",
+  "laraxot/filament-integration.md": "wiki/integrations-01.md",
+  "mcp_tools_integration.md": "wiki/integrations-01.md",
+  "squire-integration-1.md": "wiki/integrations-01.md",
+  "manuals/manuale-utente.md": "wiki/manuals-extended-01.md",
+  "manuals/user-manual.md": "wiki/manuals-extended-01.md",
+  "ai/iflow/installation.md": "wiki/operations-01.md",
+  "base/installation.md": "wiki/operations-01.md",
+  "docker/README.md": "wiki/operations-01.md",
+  "filament/installation.md": "wiki/operations-01.md",
+  "getting-started/installation.md": "wiki/operations-01.md",
+  "install/auth.md": "wiki/operations-01.md",
+  "maintenance/README.md": "wiki/operations-01.md",
+  "qmd-setup.md": "wiki/operations-01.md",
+  "setup/README.md": "wiki/operations-01.md",
+  "troubleshooting/phpstan.md": "wiki/operations-01.md",
+  "bmad/README.md": "wiki/product-stories-01.md",
+  "bmad/filament-blueprint.md": "wiki/product-stories-01.md",
+  "bmad/livewire-inventory.md": "wiki/product-stories-01.md",
+  "bmad/workflow-init.md": "wiki/product-stories-01.md",
+  "roadmap/00-index.md": "wiki/product-stories-01.md",
+  "roadmap/README.md": "wiki/product-stories-01.md",
+  "roadmap/chaos-readiness.md": "wiki/product-stories-01.md",
+  "roadmap/index.md": "wiki/product-stories-01.md",
+  "roadmap/quality.md": "wiki/product-stories-01.md",
+  "roadmap/security.md": "wiki/product-stories-01.md",
+  "stories/0002-geo-phpstan-fix.story.md": "wiki/product-stories-01.md",
+  "stories/0006-retire-geo-test-livewire.story.md": "wiki/product-stories-01.md",
+  "stories/0018-quality-gate-closure.story.md": "wiki/product-stories-01.md",
+  "stories/0025-phpstan-cleanup-geo.dev.md": "wiki/product-stories-01.md",
+  "stories/0025-phpstan-cleanup-geo.story.md": "wiki/product-stories-01.md",
+  "stories/0029-dcp-127-mappa-centratura-senza-https.story.md": "wiki/product-stories-01.md",
+  "stories/0033-geo-test-suite-green.story.md": "wiki/product-stories-01.md",
+  "stories/0034-placeholder-translations-cleanup.story.md": "wiki/product-stories-01.md",
+  "stories/0037-phpstan-ignore-removal.story.md": "wiki/product-stories-01.md",
+  "stories/0040-issue-142-territorio-ato.story.md": "wiki/product-stories-01.md",
+  "stories/0041-issue-144-cap-comune-resolver.story.md": "wiki/product-stories-01.md",
+  "stories/0042-issue-145-validita-temporale-perimetri.story.md": "wiki/product-stories-01.md",
+  "stories/0043-issue-146-geo-consolidation.story.md": "wiki/product-stories-01.md",
+  "stories/0044-issue-81-territorio-comune-ato.story.md": "wiki/product-stories-01.md",
+  "stories/0045-mappe-sotto-i-modali.story.md": "wiki/product-stories-01.md",
+  "stories/0053-perimetri-validi-alla-data-e-versione-del-catalogo.story.md": "wiki/product-stories-01.md",
+  "stories/0061-geo-un-solo-punto-del-catalogo-e-guardia-locationdto-legacy.story.md": "wiki/product-stories-01.md",
+  "stories/0062-livelli-territoriali-modelli-migrazioni-e-import-csv.story.md": "wiki/product-stories-01.md",
+  "stories/0063-perimetri-alla-data-resolver-eseguibile.story.md": "wiki/product-stories-01.md",
+  "stories/0110-livelli-territoriali-i-model-che-mancavano.story.md": "wiki/product-stories-01.md",
+  "stories/0112-una-sola-dto-di-posizione.story.md": "wiki/product-stories-01.md",
+  "stories/0400-config-letta-con-il-prefisso-giusto.story.md": "wiki/product-stories-01.md",
+  "stories/0430-test-dei-livelli-territoriali-relazione-e-comando.story.md": "wiki/product-stories-01.md",
+  "stories/0540-perimetri-accettati-o-rifiutati-secondo-l-ordine-delle-righe.story.md": "wiki/product-stories-01.md",
+  "stories/0541-due-migrazioni-creavano-le-stesse-tabelle-territoriali.story.md": "wiki/product-stories-01.md",
+  "stories/0542-un-campo-cap-che-non-e-un-cap-assegnava-un-comune.story.md": "wiki/product-stories-01.md",
+  "stories/0762-territorio-ventidue-caselle-gia-vere-e-tre-dati-esterni.story.md": "wiki/product-stories-01.md",
+  "stories/3500-censimento-tabelle-territoriali-legacy.story.md": "wiki/product-stories-01.md",
+  "stories/index.md": "wiki/product-stories-01.md",
+  "stories/issue-142-fonte-perimetro-appartenenze.story.md": "wiki/product-stories-01.md",
+  "stories/issue-145-perimetri-sovrapposti-fail-closed.story.md": "wiki/product-stories-01.md",
+  "analysis/code-quality-analysis.md": "wiki/testing-quality-01.md",
+  "chat/handoff-phpstan-modules-zero.md": "wiki/testing-quality-01.md",
+  "chat/handoff-phpstan-session.md": "wiki/testing-quality-01.md",
+  "chat/phpstan-modules-coordination.md": "wiki/testing-quality-01.md",
+  "chat/session-phpstan-random-analysis.md": "wiki/testing-quality-01.md",
+  "ci/links.md": "wiki/testing-quality-01.md",
+  "ci/php_codesniffer.md": "wiki/testing-quality-01.md",
+  "ci/phpcheckstyle.md": "wiki/testing-quality-01.md",
+  "ci/scrutinizer.md": "wiki/testing-quality-01.md",
+  "code-quality-analysis.md": "wiki/testing-quality-01.md",
+  "code-quality-report.md": "wiki/testing-quality-01.md",
+  "phpstan/phpstan-fixes-uppercase.md": "wiki/testing-quality-01.md",
+  "phpstan/phpstan-roadmap.md": "wiki/testing-quality-01.md",
+  "phpstan/phpstanes-uppercase.md": "wiki/testing-quality-01.md",
+  "phpstan/summary.md": "wiki/testing-quality-01.md",
+  "phpstan-fixes-2.md": "wiki/testing-quality-01.md",
+  "phpstan-fixes-3.md": "wiki/testing-quality-01.md",
+  "phpstan-fixes-gennaio-2025.md": "wiki/testing-quality-01.md",
+  "phpstan-fixes.md": "wiki/testing-quality-01.md",
+  "quality-assurance/code-quality.md": "wiki/testing-quality-01.md",
+  "test-plans/live_sync_test_plan.md": "wiki/testing-quality-01.md",
+  "questionari/docs/html2pdf/index.md": "wiki/domain-05.md",
+  "questionari/docs/html2pdf/security.md": "wiki/domain-05.md",
+  "raw/README.md": "wiki/domain-04.md",
+  "wiki/lint/README.md": "wiki/architecture-01.md",
+  "wiki/overviews/README.md": "wiki/architecture-01.md",
+  "wiki/queries/README.md": "wiki/architecture-01.md",
+  "wiki/raw/README.md": "wiki/architecture-01.md"
+ },
+ "deleted_source_paths": [
+  "00-index.md",
+  "BEST_PRACTICES.md",
+  "DOCS-MIGRATION-MAP.md",
+  "README.md",
+  "_integration/here.md",
+  "_integration/here_com.md",
+  "actions/update-coordinates-action.md",
+  "activity/aggregati.md",
+  "address-field.md",
+  "address-implementation.md",
+  "address-translation-fixes-1.md",
+  "address-translation-fixes.md",
+  "addressresource-improvements.md",
+  "addressresource_analysis.md",
+  "addressresource_improvements.md",
+  "addressresource_summary.md",
+  "adr/0000-template.md",
+  "adr/0001-map-components-lit-light-dom.md",
+  "adr/0002-geocoding-preferred-provider-with-fallback.md",
+  "adr/0003-osm-proxy-tile-nominatim.md",
+  "adr/0004-no-service-geo-integrations.md",
+  "adr/0005-route-cache-includes-proxy.md",
+  "adr/0006-mobile-geolocation-strategy.md",
+  "adr/0007-validita-temporale-catalogo-geografico.md",
+  "adr/0008-get-by-vs-resolve-naming.md",
+  "adr/0009-livelli-territoriali-piatti-con-appartenenza-e-validita.md",
+  "adr/README.md",
+  "adr/geo-uses-proxy-for-osm.md",
+  "adr/geocoding-preferred-provider-with-fallback.md",
+  "adr/index.md",
+  "adr/map-components-lit-light-dom.md",
+  "adr/no-service-geo-integrations.md",
+  "adr/osm-proxy-tile-nominatim.md",
+  "adr/route-cache-includes-proxy.md",
+  "agent_guide.md",
+  "ai/README.md",
+  "ai/claude/README.md",
+  "ai/claude/best-practices.md",
+  "ai/claude/configuration.md",
+  "ai/gemini/README.md",
+  "ai/gemini/best-practices.md",
+  "ai/gemini/configuration.md",
+  "ai/iflow/README.md",
+  "ai/iflow/best-practices.md",
+  "ai/iflow/installation.md",
+  "amministrazione/backup/README.md",
+  "analisi-moduli-completata.md",
+  "analysis/code-quality-analysis.md",
+  "architecture.md",
+  "architecture/actions-over-services.md",
+  "architecture/models.md",
+  "architecture/structure.md",
+  "base/installation.md",
+  "base/structure.md",
+  "best-practices.md",
+  "best-practices/naming-conventions.md",
+  "bmad/README.md",
+  "bmad/filament-blueprint.md",
+  "bmad/livewire-inventory.md",
+  "bmad/workflow-init.md",
+  "business-logic-analysis.md",
+  "business-logic-consolidated.md",
+  "case-conflicts.md",
+  "changelog.md",
+  "chat/README.md",
+  "chat/handoff-phpstan-modules-zero.md",
+  "chat/handoff-phpstan-session.md",
+  "chat/phpstan-modules-coordination.md",
+  "chat/session-phpstan-random-analysis.md",
+  "ci/links.md",
+  "ci/php_codesniffer.md",
+  "ci/phpcheckstyle.md",
+  "ci/scrutinizer.md",
+  "claude/README.md",
+  "claude/architecture-rules.md",
+  "claude/architecture/README.md",
+  "claude/code-quality.md",
+  "claude/conventions/README.md",
+  "claude/conventions/naming/README.md",
+  "claude/conventions/structure/README.md",
+  "claude/conventions/validation/README.md",
+  "claude/development/README.md",
+  "claude/examples/README.md",
+  "claude/framework-specifics.md",
+  "claude/modules/README.md",
+  "claude/patterns/README.md",
+  "claude/patterns/checklist.md",
+  "claude/quick-reference/README.md",
+  "claude/testing/README.md",
+  "code-quality-analysis.md",
+  "code-quality-report.md",
+  "code-quality.md",
+  "components/index.md",
+  "comune-unificazione-analisi.md",
+  "conflict-resolution-1.md",
+  "consolidamento-modelli-geografici.md",
+  "contracts/README.md",
+  "contracts/_template.md",
+  "contracts/fetch-osm-tile-action.md",
+  "contracts/get-address-data-from-full-address-action.md",
+  "contracts/get-address-from-google-maps-action.md",
+  "contracts/get-address-from-nominatim-action.md",
+  "contracts/get-coordinates-action.md",
+  "contracts/get-coordinates-by-address-action.md",
+  "contracts/google-maps-http-action.md",
+  "contracts/index.md",
+  "contracts/query-nominatim-action.md",
+  "contracts/record-geolocation-report-action.md",
+  "contracts/update-client-coordinates-bulk-action.md",
+  "contracts/update-coordinates-action.md",
+  "contracts/update-coordinates-from-address-action.md",
+  "conventions/translations.md",
+  "coordinate-picker-purpose.md",
+  "copilot-redundancy-audit.md",
+  "correzioni_phpstan_multiple_completate.md",
+  "coverage.md",
+  "daisyui.md",
+  "database-seeding.md",
+  "database/produzione_migration_checklist.md",
+  "decision-log.md",
+  "development/coding-standards.md",
+  "development/conventions.md",
+  "development/packages.md",
+  "development/standards.md",
+  "development/testing.md",
+  "docker/README.md",
+  "docs_project/index.md",
+  "documentation/README.md",
+  "documentation/templates/base-readme-template.md",
+  "documentation/templates/base_readme_template.md",
+  "dry-kiss-analysis.md",
+  "enums.md",
+  "enums/address-item-enum.md",
+  "features/performance.md",
+  "filament-extension-rules.md",
+  "filament-integration.md",
+  "filament/installation.md",
+  "filament/theme.md",
+  "fundamentals/architecture-rules.md",
+  "gdpr/docs/architecture-rules.md",
+  "gdpr/docs/html2pdf/advanced.md",
+  "gdpr/docs/html2pdf/index.md",
+  "gdpr/docs/html2pdf/laravel.md",
+  "gdpr/docs/html2pdf/security.md",
+  "gdpr/docs/html2pdf/styling.md",
+  "gdpr/docs/html2pdf/usage.md",
+  "geo-actions-sumy.md",
+  "geo-json-model-1.md",
+  "geo-json-model.md",
+  "geo-models-domain-analysis.md",
+  "geo-sushi-comparison-1.md",
+  "getting-started/installation.md",
+  "git-conflict-resolution.md",
+  "git-management/git-conflict-resolution.md",
+  "git-management/git-conflicts-resolution.md",
+  "git/README.md",
+  "git/conflict_resolution/README.md",
+  "git/git-conflicts-report.md",
+  "git/git-conflicts-resolution.md",
+  "git/gitignore-readme.md",
+  "git/gitignore/README.md",
+  "github_interaction_log.md",
+  "gsd/README.md",
+  "gsd/commands.md",
+  "gsd/gsd_integration_summary.md",
+  "here.md",
+  "implementation-summary-1.md",
+  "includes/README.md",
+  "includes/snippets.md",
+  "index.md",
+  "install/auth.md",
+  "issue-144-cap-comune-resolver-decision.md",
+  "it/README.md",
+  "it/config/auth.md",
+  "it/links/links.md",
+  "json-database.md",
+  "json-usage-1.md",
+  "jsonatabase.md",
+  "laravel-13-upgrade/plan.md",
+  "laravel-13-upgrade/research.md",
+  "laravel-13-upgrade/story.md",
+  "laraxot/best-practices.md",
+  "laraxot/filament-integration.md",
+  "lib/README.md",
+  "license.md",
+  "llm-wiki/AGENTS.md",
+  "llm-wiki/index.md",
+  "llm-wiki/log.md",
+  "location-select.md",
+  "logging-performance.md",
+  "maintenance/README.md",
+  "manuale-uso-attori.md",
+  "manuals/manuale-utente.md",
+  "manuals/user-manual.md",
+  "mcp-server-recommended.md",
+  "mcp_tools_integration.md",
+  "merge-conflicts-resolution.md",
+  "merge-conflicts/merge_conflicts_resolution.md",
+  "metodi-duplicati-analisi.md",
+  "metodi_duplicati_analisi.md",
+  "migration-guide.md",
+  "migration-naming.md",
+  "model/action/update.md",
+  "models/address.md",
+  "models/model-classification.md",
+  "models/model-factory-seeder-audit.md",
+  "models/model-inheritance-pattern.md",
+  "module-geo-1.md",
+  "modules/indennitaresponsabilita/architecture.md",
+  "modules/performance/README.md",
+  "modules/ptv/README.md",
+  "modules/test.md",
+  "modules/user/README.md",
+  "modules/user/organization.md",
+  "naming-conventions.md",
+  "on-demand-pattern.md",
+  "open_sources/links.md",
+  "optimization-recommendations.md",
+  "outputs/README.md",
+  "parcheggio/README.md",
+  "patterns/README.md",
+  "patterns/checklist.md",
+  "pdf/README.md",
+  "performance-optimization.md",
+  "performance/Performance/docs/architecture-rules.md",
+  "performance/bottlenecks.md",
+  "performance/media-optimizations.md",
+  "performance/performance/docs/html2pdf/index.md",
+  "performance/performance/docs/html2pdf/security.md",
+  "philosophy.md",
+  "phpstan-fixes-2.md",
+  "phpstan-fixes-3.md",
+  "phpstan-fixes-gennaio-2025.md",
+  "phpstan-fixes.md",
+  "phpstan.md",
+  "phpstan/phpstan-fixes-uppercase.md",
+  "phpstan/phpstan-roadmap.md",
+  "phpstan/phpstanes-uppercase.md",
+  "phpstan/summary.md",
+  "phpstanes.md",
+  "ponytail-audit.md",
+  "prd.md",
+  "presenze-assenze/docs/html2pdf/index.md",
+  "presenze-assenze/docs/html2pdf/security.md",
+  "product-launch-plan.md",
+  "product-roadmap.md",
+  "product-strategy.md",
+  "product_launch_plan.md",
+  "product_roadmap.md",
+  "product_strategy.md",
+  "project-structure.md",
+  "project.md",
+  "project/coding-standards.md",
+  "project/commands.md",
+  "project/stack.md",
+  "project/structure.md",
+  "project/testing.md",
+  "prompts/docs.md",
+  "prompts/docs4.md",
+  "prompts/phpstan.md",
+  "prompts/roadmap.md",
+  "qmd-setup.md",
+  "quality-assurance/code-quality.md",
+  "questionari/docs/html2pdf/index.md",
+  "questionari/docs/html2pdf/security.md",
+  "raw/README.md",
+  "raw/index.md",
+  "raw/report/phpstan.md",
+  "readme-en.md",
+  "redundancy-analysis.md",
+  "redundancy-audit.md",
+  "redundancy_analysis.md",
+  "research.md",
+  "roadmap.md",
+  "roadmap/00-index.md",
+  "roadmap/README.md",
+  "roadmap/chaos-readiness.md",
+  "roadmap/index.md",
+  "roadmap/quality.md",
+  "roadmap/security.md",
+  "root-file-policy.md",
+  "root-files-hygiene.md",
+  "root-md-files/CLAUDE.md",
+  "root-md-files/CONTRIBUTING.md",
+  "root-md-files/LICENSE.md",
+  "root-md-files/SECURITY.md",
+  "root-md-files/agent-memory.md",
+  "root-md-files/agents-policy.md",
+  "root-md-files/changelog-analytics.md",
+  "root-md-files/incentivi-documentation-index.md",
+  "root-md-files/phase7-summary.md",
+  "root-md-files/product-docs-update-report.md",
+  "root-md-files/semantic-versioning-analysis.md",
+  "root-md-files/test.md",
+  "rules/00-index.md",
+  "rules/index.md",
+  "schema/AGENTS.md",
+  "setup/README.md",
+  "sprint-planning.md",
+  "sprint_planning.md",
+  "squire-integration-1.md",
+  "stories/0002-geo-phpstan-fix.story.md",
+  "stories/0006-retire-geo-test-livewire.story.md",
+  "stories/0018-quality-gate-closure.story.md",
+  "stories/0025-phpstan-cleanup-geo.dev.md",
+  "stories/0025-phpstan-cleanup-geo.story.md",
+  "stories/0029-dcp-127-mappa-centratura-senza-https.story.md",
+  "stories/0033-geo-test-suite-green.story.md",
+  "stories/0034-placeholder-translations-cleanup.story.md",
+  "stories/0037-phpstan-ignore-removal.story.md",
+  "stories/0040-issue-142-territorio-ato.story.md",
+  "stories/0041-issue-144-cap-comune-resolver.story.md",
+  "stories/0042-issue-145-validita-temporale-perimetri.story.md",
+  "stories/0043-issue-146-geo-consolidation.story.md",
+  "stories/0044-issue-81-territorio-comune-ato.story.md",
+  "stories/0045-mappe-sotto-i-modali.story.md",
+  "stories/0053-perimetri-validi-alla-data-e-versione-del-catalogo.story.md",
+  "stories/0061-geo-un-solo-punto-del-catalogo-e-guardia-locationdto-legacy.story.md",
+  "stories/0062-livelli-territoriali-modelli-migrazioni-e-import-csv.story.md",
+  "stories/0063-perimetri-alla-data-resolver-eseguibile.story.md",
+  "stories/0110-livelli-territoriali-i-model-che-mancavano.story.md",
+  "stories/0112-una-sola-dto-di-posizione.story.md",
+  "stories/0400-config-letta-con-il-prefisso-giusto.story.md",
+  "stories/0430-test-dei-livelli-territoriali-relazione-e-comando.story.md",
+  "stories/0540-perimetri-accettati-o-rifiutati-secondo-l-ordine-delle-righe.story.md",
+  "stories/0541-due-migrazioni-creavano-le-stesse-tabelle-territoriali.story.md",
+  "stories/0542-un-campo-cap-che-non-e-un-cap-assegnava-un-comune.story.md",
+  "stories/0762-territorio-ventidue-caselle-gia-vere-e-tre-dati-esterni.story.md",
+  "stories/3500-censimento-tabelle-territoriali-legacy.story.md",
+  "stories/index.md",
+  "stories/issue-142-fonte-perimetro-appartenenze.story.md",
+  "stories/issue-145-perimetri-sovrapposti-fail-closed.story.md",
+  "structure.md",
+  "sushi-implementation.md",
+  "system/README.md",
+  "technical.md",
+  "templates/README.md",
+  "templates/filament-version.md",
+  "templates/git-conflict-composer-json.md",
+  "templates/git-conflict-package-json.md",
+  "templates/git-conflict-readme-md.md",
+  "templates/git-conflict-subtree-error-resolution.md",
+  "templates/git-conflict-template.md",
+  "templates/module-docs-template.md",
+  "templates/module-template.md",
+  "templates/prd-template.md",
+  "templates/prd.md",
+  "templates/product-launch-plan-template.md",
+  "templates/product-roadmap-template.md",
+  "templates/product-strategy-template.md",
+  "templates/roadmap.md",
+  "templates/sprint-planning-template.md",
+  "templates/theme-docs-template.md",
+  "templates/user-research-template.md",
+  "test-plans/live_sync_test_plan.md",
+  "test.md",
+  "test1.md",
+  "testing-implementation-complete.md",
+  "testing-strategy-modules.md",
+  "testing/README.md",
+  "testing/test.md",
+  "testing/testing-guidelines.md",
+  "testing/testing-implementation-complete.md",
+  "testing/testing-rules.md",
+  "testing/testing-strategy-modules.md",
+  "testing/testing.md",
+  "todo.md",
+  "tooling/claude-code-router.md",
+  "translations/best-practices.md",
+  "troubleshooting/phpstan.md",
+  "update-coordinates-refactoring-completed.md",
+  "user-research.md",
+  "user_research.md",
+  "utils/README.md",
+  "utils/php/README.md",
+  "verification-report.md",
+  "vite-build-configuration.md",
+  "wiki/AGENTS.md",
+  "wiki/README.md",
+  "wiki/_archive/README.md",
+  "wiki/_templates/README.md",
+  "wiki/_templates/concept.md",
+  "wiki/_templates/entity.md",
+  "wiki/_templates/source.md",
+  "wiki/architecture/document-root-security.md",
+  "wiki/bmad-method.md",
+  "wiki/comparisons/README.md",
+  "wiki/comparisons/documentation-sprawl.md",
+  "wiki/conventions/README.md",
+  "wiki/coordinate-picker-filament5-save-pattern.md",
+  "wiki/decisions/README.md",
+  "wiki/entities/README.md",
+  "wiki/index.md",
+  "wiki/legacy/README.md",
+  "wiki/lint/README.md",
+  "wiki/log.md",
+  "wiki/overviews/README.md",
+  "wiki/overviews/geo-module.md",
+  "wiki/projecthome.md",
+  "wiki/queries/README.md",
+  "wiki/raw/README.md",
+  "wiki/reference/raccolta-architettura-parte-a.md",
+  "wiki/reference/raccolta-architettura.md",
+  "wiki/reference/raccolta-conoscenza.md",
+  "wiki/reference/raccolta-diagnostica.md",
+  "wiki/reference/raccolta-funzionalita-parte-a.md",
+  "wiki/reference/raccolta-funzionalita-parte-b.md",
+  "wiki/reference/raccolta-funzionalita-parte-c.md",
+  "wiki/reference/raccolta-funzionalita.md",
+  "wiki/reference/raccolta-interfaccia.md",
+  "wiki/reference/raccolta-sicurezza.md",
+  "wiki/reference/raccolta-storie-e-requisiti-parte-a.md",
+  "wiki/reference/raccolta-storie-e-requisiti-parte-b.md",
+  "wiki/reference/raccolta-storie-e-requisiti-parte-c.md",
+  "wiki/reference/raccolta-storie-e-requisiti-parte-d.md",
+  "wiki/reference/raccolta-storie-e-requisiti-parte-e.md",
+  "wiki/reference/raccolta-storie-e-requisiti-parte-f.md",
+  "wiki/reference/raccolta-storie-e-requisiti-parte-g.md",
+  "wiki/reference/raccolta-storie-e-requisiti-parte-h.md",
+  "wiki/reference/raccolta-storie-e-requisiti-parte-i.md",
+  "wiki/reference/raccolta-storie-e-requisiti.md",
+  "wiki/reference/raccolta-strumenti.md",
+  "wiki/reference/raccolta-verifiche-parte-a.md",
+  "wiki/reference/raccolta-verifiche-parte-b.md",
+  "wiki/reference/raccolta-verifiche.md",
+  "wiki/schema.md",
+  "wiki/topics/index.md",
+  "wiki/topics/readme.md",
+  "windsurf-enums.md",
+  "windsurf.md"
+ ],
+ "asset_moves": [
+  {
+   "from": ".dockerignore",
+   "to": "wiki/assets/.dockerignore"
+  },
+  {
+   "from": ".env.example",
+   "to": "wiki/assets/.env.example"
+  },
+  {
+   "from": ".git-hooks/pre-commit",
+   "to": "wiki/assets/.git-hooks__pre-commit"
+  },
+  {
+   "from": ".md",
+   "to": "wiki/assets/.md"
+  },
+  {
+   "from": ".php_cs",
+   "to": "wiki/assets/.php_cs"
+  },
+  {
+   "from": ".windsurfrules",
+   "to": "wiki/assets/.windsurfrules"
+  },
+  {
+   "from": ".wslconfig",
+   "to": "wiki/assets/.wslconfig"
+  },
+  {
+   "from": "LICENSE",
+   "to": "wiki/assets/LICENSE"
+  },
+  {
+   "from": "_integration/.md",
+   "to": "wiki/assets/_integration__.md"
+  },
+  {
+   "from": "a.git",
+   "to": "wiki/assets/a.git"
+  },
+  {
+   "from": "assets/images/jigsaw.png",
+   "to": "wiki/assets/assets__images__jigsaw.png"
+  },
+  {
+   "from": "assets/img/docsearch.png",
+   "to": "wiki/assets/assets__img__docsearch.png"
+  },
+  {
+   "from": "assets/img/icon-stack.svg",
+   "to": "wiki/assets/assets__img__icon-stack.svg"
+  },
+  {
+   "from": "assets/img/icon-terminal.svg",
+   "to": "wiki/assets/assets__img__icon-terminal.svg"
+  },
+  {
+   "from": "assets/img/icon-window.svg",
+   "to": "wiki/assets/assets__img__icon-window.svg"
+  },
+  {
+   "from": "assets/img/laragon-config.png",
+   "to": "wiki/assets/assets__img__laragon-config.png"
+  },
+  {
+   "from": "assets/img/logo-large.svg",
+   "to": "wiki/assets/assets__img__logo-large.svg"
+  },
+  {
+   "from": "assets/img/logo.png",
+   "to": "wiki/assets/assets__img__logo.png"
+  },
+  {
+   "from": "assets/img/logo.svg",
+   "to": "wiki/assets/assets__img__logo.svg"
+  },
+  {
+   "from": "assets/img/magnifying-glass.svg",
+   "to": "wiki/assets/assets__img__magnifying-glass.svg"
+  },
+  {
+   "from": "assets/img/php-extentions.png",
+   "to": "wiki/assets/assets__img__php-extentions.png"
+  },
+  {
+   "from": "bmm-workflow-status.yaml",
+   "to": "wiki/assets/bmm-workflow-status.yaml"
+  },
+  {
+   "from": "chat/handoff-phpstan-modules-zero",
+   "to": "wiki/assets/chat__handoff-phpstan-modules-zero"
+  },
+  {
+   "from": "chat/handoff-phpstan-random-scan",
+   "to": "wiki/assets/chat__handoff-phpstan-random-scan"
+  },
+  {
+   "from": "chat/handoff-phpstan-session",
+   "to": "wiki/assets/chat__handoff-phpstan-session"
+  },
+  {
+   "from": "chat/md-rename-remove-dates-log.json",
+   "to": "wiki/assets/chat__md-rename-remove-dates-log.json"
+  },
+  {
+   "from": "chat/phpstan-lang-duplicates",
+   "to": "wiki/assets/chat__phpstan-lang-duplicates"
+  },
+  {
+   "from": "chat/phpstan-results-collector",
+   "to": "wiki/assets/chat__phpstan-results-collector"
+  },
+  {
+   "from": "chat/phpstan-swarm",
+   "to": "wiki/assets/chat__phpstan-swarm"
+  },
+  {
+   "from": "chat/phpstan-xot-user-analysis",
+   "to": "wiki/assets/chat__phpstan-xot-user-analysis"
+  },
+  {
+   "from": "chat/session-phpstan-random-analysis",
+   "to": "wiki/assets/chat__session-phpstan-random-analysis"
+  },
+  {
+   "from": "chat/sigma-phpstan-analysis",
+   "to": "wiki/assets/chat__sigma-phpstan-analysis"
+  },
+  {
+   "from": "chat/swarm-phpstan-random",
+   "to": "wiki/assets/chat__swarm-phpstan-random"
+  },
+  {
+   "from": "composer/composer.json",
+   "to": "wiki/assets/composer__composer.json"
+  },
+  {
+   "from": "composer/composer_init.sh",
+   "to": "wiki/assets/composer__composer_init.sh"
+  },
+  {
+   "from": "composer/get_composer.sh",
+   "to": "wiki/assets/composer__get_composer.sh"
+  },
+  {
+   "from": "composer.json",
+   "to": "wiki/assets/composer.json"
+  },
+  {
+   "from": "composer_6x.json",
+   "to": "wiki/assets/composer_6x.json"
+  },
+  {
+   "from": "config/.gitignore",
+   "to": "wiki/assets/config__.gitignore"
+  },
+  {
+   "from": "config/common_libraries.json",
+   "to": "wiki/assets/config__common_libraries.json"
+  },
+  {
+   "from": "config/composer.json",
+   "to": "wiki/assets/config__composer.json"
+  },
+  {
+   "from": "config/package.json",
+   "to": "wiki/assets/config__package.json"
+  },
+  {
+   "from": "config/phpunit.xml",
+   "to": "wiki/assets/config__phpunit.xml"
+  },
+  {
+   "from": "config/postcss.config.js",
+   "to": "wiki/assets/config__postcss.config.js"
+  },
+  {
+   "from": "config/tailwind.config.js",
+   "to": "wiki/assets/config__tailwind.config.js"
+  },
+  {
+   "from": "css/style.css",
+   "to": "wiki/assets/css__style.css"
+  },
+  {
+   "from": "cursor.mdc",
+   "to": "wiki/assets/cursor.mdc"
+  },
+  {
+   "from": "database/check_mysql.sh",
+   "to": "wiki/assets/database__check_mysql.sh"
+  },
+  {
+   "from": "database/check_mysql_win.sh",
+   "to": "wiki/assets/database__check_mysql_win.sh"
+  },
+  {
+   "from": "development/composer_init.sh",
+   "to": "wiki/assets/development__composer_init.sh"
+  },
+  {
+   "from": "development/get_composer.sh",
+   "to": "wiki/assets/development__get_composer.sh"
+  },
+  {
+   "from": "docs-naming/fix-docs-naming.sh",
+   "to": "wiki/assets/docs-naming__fix-docs-naming.sh"
+  },
+  {
+   "from": "docs_naming/fix_user_docs_naming.sh",
+   "to": "wiki/assets/docs_naming__fix_user_docs_naming.sh"
+  },
+  {
+   "from": "docs_update/migrate_docs.sh",
+   "to": "wiki/assets/docs_update__migrate_docs.sh"
+  },
+  {
+   "from": "docs_update/update_docs.sh",
+   "to": "wiki/assets/docs_update__update_docs.sh"
+  },
+  {
+   "from": "docs_update/update_module_roadmaps_links.sh",
+   "to": "wiki/assets/docs_update__update_module_roadmaps_links.sh"
+  },
+  {
+   "from": "docs_update/update_roadmap_phpstan_links.sh",
+   "to": "wiki/assets/docs_update__update_roadmap_phpstan_links.sh"
+  },
+  {
+   "from": "documentation/docs-consolidation-radical.sh",
+   "to": "wiki/assets/documentation__docs-consolidation-radical.sh"
+  },
+  {
+   "from": "documentation/docs-naming-audit.sh",
+   "to": "wiki/assets/documentation__docs-naming-audit.sh"
+  },
+  {
+   "from": "documentation/docs-refactoring-dry-kiss.sh",
+   "to": "wiki/assets/documentation__docs-refactoring-dry-kiss.sh"
+  },
+  {
+   "from": "documentation/docs-refactoring-safe.sh",
+   "to": "wiki/assets/documentation__docs-refactoring-safe.sh"
+  },
+  {
+   "from": "documentation/refactor-docs-naming.sh",
+   "to": "wiki/assets/documentation__refactor-docs-naming.sh"
+  },
+  {
+   "from": "documentation/utils/sync-docs.sh",
+   "to": "wiki/assets/documentation__utils__sync-docs.sh"
+  },
+  {
+   "from": "enums.mdc",
+   "to": "wiki/assets/enums.mdc"
+  },
+  {
+   "from": "gdpr/docs/raw/.gitkeep",
+   "to": "wiki/assets/gdpr__docs__raw__.gitkeep"
+  },
+  {
+   "from": "gdpr/docs/wiki/.gitkeep",
+   "to": "wiki/assets/gdpr__docs__wiki__.gitkeep"
+  },
+  {
+   "from": "geo/convert-comune-to-sushi.sh",
+   "to": "wiki/assets/geo__convert-comune-to-sushi.sh"
+  },
+  {
+   "from": "git/.gitignore-template",
+   "to": "wiki/assets/git__.gitignore-template"
+  },
+  {
+   "from": "git/check_before_phpstan.sh",
+   "to": "wiki/assets/git__check_before_phpstan.sh"
+  },
+  {
+   "from": "git/conflict_resolution/auto_resolve_head_conflicts.sh",
+   "to": "wiki/assets/git__conflict_resolution__auto_resolve_head_conflicts.sh"
+  },
+  {
+   "from": "git/conflict_resolution/clean_bad_resolution_markers.sh",
+   "to": "wiki/assets/git__conflict_resolution__clean_bad_resolution_markers.sh"
+  },
+  {
+   "from": "git/conflict_resolution/fix_head_conflicts_simple.sh",
+   "to": "wiki/assets/git__conflict_resolution__fix_head_conflicts_simple.sh"
+  },
+  {
+   "from": "git/conflict_resolution/fix_helper_conflicts.sh",
+   "to": "wiki/assets/git__conflict_resolution__fix_helper_conflicts.sh"
+  },
+  {
+   "from": "git/conflict_resolution/fix_merge_conflicts_no_vendor.sh",
+   "to": "wiki/assets/git__conflict_resolution__fix_merge_conflicts_no_vendor.sh"
+  },
+  {
+   "from": "git/conflict_resolution/resolve_case_duplicates.sh",
+   "to": "wiki/assets/git__conflict_resolution__resolve_case_duplicates.sh"
+  },
+  {
+   "from": "git/conflict_resolution/resolve_conflicts.sh",
+   "to": "wiki/assets/git__conflict_resolution__resolve_conflicts.sh"
+  },
+  {
+   "from": "git/conflict_resolution/resolve_conflicts_current_change.sh",
+   "to": "wiki/assets/git__conflict_resolution__resolve_conflicts_current_change.sh"
+  },
+  {
+   "from": "git/conflict_resolution/resolve_conflicts_current_change_v6.sh",
+   "to": "wiki/assets/git__conflict_resolution__resolve_conflicts_current_change_v6.sh"
+  },
+  {
+   "from": "git/conflict_resolution/resolve_git_conflict.sh",
+   "to": "wiki/assets/git__conflict_resolution__resolve_git_conflict.sh"
+  },
+  {
+   "from": "git/conflict_resolution/resolve_git_conflicts.sh",
+   "to": "wiki/assets/git__conflict_resolution__resolve_git_conflicts.sh"
+  },
+  {
+   "from": "git/conflict_resolution/resolve_git_conflicts_from_root.sh",
+   "to": "wiki/assets/git__conflict_resolution__resolve_git_conflicts_from_root.sh"
+  },
+  {
+   "from": "git/conflict_resolution/resolve_git_conflicts_helper.sh",
+   "to": "wiki/assets/git__conflict_resolution__resolve_git_conflicts_helper.sh"
+  },
+  {
+   "from": "git/conflict_resolution/resolve_head_conflicts.sh",
+   "to": "wiki/assets/git__conflict_resolution__resolve_head_conflicts.sh"
+  },
+  {
+   "from": "git/conflict_resolution/resolve_head_conflicts_advanced.sh",
+   "to": "wiki/assets/git__conflict_resolution__resolve_head_conflicts_advanced.sh"
+  },
+  {
+   "from": "git/conflict_resolution/resolve_head_conflicts_advanced_backup.sh",
+   "to": "wiki/assets/git__conflict_resolution__resolve_head_conflicts_advanced_backup.sh"
+  },
+  {
+   "from": "git/conflict_resolution/resolve_head_conflicts_robust.sh",
+   "to": "wiki/assets/git__conflict_resolution__resolve_head_conflicts_robust.sh"
+  },
+  {
+   "from": "git/conflict_resolution/resolve_merge_conflicts.sh",
+   "to": "wiki/assets/git__conflict_resolution__resolve_merge_conflicts.sh"
+  },
+  {
+   "from": "git/conflict_resolution/resolve_remaining_conflicts.sh",
+   "to": "wiki/assets/git__conflict_resolution__resolve_remaining_conflicts.sh"
+  },
+  {
+   "from": "git/copy_to_mono.sh",
+   "to": "wiki/assets/git__copy_to_mono.sh"
+  },
+  {
+   "from": "git/emergency_fix_conflicts.sh",
+   "to": "wiki/assets/git__emergency_fix_conflicts.sh"
+  },
+  {
+   "from": "git/final_organization.sh",
+   "to": "wiki/assets/git__final_organization.sh"
+  },
+  {
+   "from": "git/fix_directory_structure.sh",
+   "to": "wiki/assets/git__fix_directory_structure.sh"
+  },
+  {
+   "from": "git/fix_structure.sh",
+   "to": "wiki/assets/git__fix_structure.sh"
+  },
+  {
+   "from": "git/git_add_subtrees.sh",
+   "to": "wiki/assets/git__git_add_subtrees.sh"
+  },
+  {
+   "from": "git/git_change_full_org.sh",
+   "to": "wiki/assets/git__git_change_full_org.sh"
+  },
+  {
+   "from": "git/git_change_org.sh",
+   "to": "wiki/assets/git__git_change_org.sh"
+  },
+  {
+   "from": "git/git_change_org1.sh",
+   "to": "wiki/assets/git__git_change_org1.sh"
+  },
+  {
+   "from": "git/git_delete_history_recursive.sh",
+   "to": "wiki/assets/git__git_delete_history_recursive.sh"
+  },
+  {
+   "from": "git/git_delete_old_branches.sh",
+   "to": "wiki/assets/git__git_delete_old_branches.sh"
+  },
+  {
+   "from": "git/git_init.sh",
+   "to": "wiki/assets/git__git_init.sh"
+  },
+  {
+   "from": "git/git_prune.sh",
+   "to": "wiki/assets/git__git_prune.sh"
+  },
+  {
+   "from": "git/git_pull_org.sh",
+   "to": "wiki/assets/git__git_pull_org.sh"
+  },
+  {
+   "from": "git/git_pull_subtree.sh",
+   "to": "wiki/assets/git__git_pull_subtree.sh"
+  },
+  {
+   "from": "git/git_pull_subtree_org.sh",
+   "to": "wiki/assets/git__git_pull_subtree_org.sh"
+  },
+  {
+   "from": "git/git_pull_subtrees.sh",
+   "to": "wiki/assets/git__git_pull_subtrees.sh"
+  },
+  {
+   "from": "git/git_push_org.sh",
+   "to": "wiki/assets/git__git_push_org.sh"
+  },
+  {
+   "from": "git/git_push_subtree.sh",
+   "to": "wiki/assets/git__git_push_subtree.sh"
+  },
+  {
+   "from": "git/git_push_subtree_org.sh",
+   "to": "wiki/assets/git__git_push_subtree_org.sh"
+  },
+  {
+   "from": "git/git_push_subtrees.sh",
+   "to": "wiki/assets/git__git_push_subtrees.sh"
+  },
+  {
+   "from": "git/git_rebase.sh",
+   "to": "wiki/assets/git__git_rebase.sh"
+  },
+  {
+   "from": "git/git_rebase_noai.sh",
+   "to": "wiki/assets/git__git_rebase_noai.sh"
+  },
+  {
+   "from": "git/git_remote_add_org.sh",
+   "to": "wiki/assets/git__git_remote_add_org.sh"
+  },
+  {
+   "from": "git/git_sync_org.sh",
+   "to": "wiki/assets/git__git_sync_org.sh"
+  },
+  {
+   "from": "git/git_sync_subtree.sh",
+   "to": "wiki/assets/git__git_sync_subtree.sh"
+  },
+  {
+   "from": "git/git_sync_subtrees.sh",
+   "to": "wiki/assets/git__git_sync_subtrees.sh"
+  },
+  {
+   "from": "git/git_up.sh",
+   "to": "wiki/assets/git__git_up.sh"
+  },
+  {
+   "from": "git/git_up_noai.sh",
+   "to": "wiki/assets/git__git_up_noai.sh"
+  },
+  {
+   "from": "git/git_up_oco.sh",
+   "to": "wiki/assets/git__git_up_oco.sh"
+  },
+  {
+   "from": "git/git_up_quick.sh",
+   "to": "wiki/assets/git__git_up_quick.sh"
+  },
+  {
+   "from": "git/git_up_quick_noai.sh",
+   "to": "wiki/assets/git__git_up_quick_noai.sh"
+  },
+  {
+   "from": "git/gitignore/fix_remaining_gitignore.sh",
+   "to": "wiki/assets/git__gitignore__fix_remaining_gitignore.sh"
+  },
+  {
+   "from": "git/gitignore/update_gitignore.sh",
+   "to": "wiki/assets/git__gitignore__update_gitignore.sh"
+  },
+  {
+   "from": "git/init-subtrees.sh",
+   "to": "wiki/assets/git__init-subtrees.sh"
+  },
+  {
+   "from": "git/maintenance/git_add_subtrees.sh",
+   "to": "wiki/assets/git__maintenance__git_add_subtrees.sh"
+  },
+  {
+   "from": "git/maintenance/git_change_full_org.sh",
+   "to": "wiki/assets/git__maintenance__git_change_full_org.sh"
+  },
+  {
+   "from": "git/maintenance/git_change_org.sh",
+   "to": "wiki/assets/git__maintenance__git_change_org.sh"
+  },
+  {
+   "from": "git/maintenance/git_delete_history_recursive.sh",
+   "to": "wiki/assets/git__maintenance__git_delete_history_recursive.sh"
+  },
+  {
+   "from": "git/maintenance/git_delete_old_branches.sh",
+   "to": "wiki/assets/git__maintenance__git_delete_old_branches.sh"
+  },
+  {
+   "from": "git/maintenance/git_init.sh",
+   "to": "wiki/assets/git__maintenance__git_init.sh"
+  },
+  {
+   "from": "git/maintenance/git_prune.sh",
+   "to": "wiki/assets/git__maintenance__git_prune.sh"
+  },
+  {
+   "from": "git/maintenance/git_pull_org.sh",
+   "to": "wiki/assets/git__maintenance__git_pull_org.sh"
+  },
+  {
+   "from": "git/maintenance/git_pull_subtree.sh",
+   "to": "wiki/assets/git__maintenance__git_pull_subtree.sh"
+  },
+  {
+   "from": "git/maintenance/git_pull_subtree_org.sh",
+   "to": "wiki/assets/git__maintenance__git_pull_subtree_org.sh"
+  },
+  {
+   "from": "git/maintenance/git_pull_subtrees.sh",
+   "to": "wiki/assets/git__maintenance__git_pull_subtrees.sh"
+  },
+  {
+   "from": "git/maintenance/git_push_org.sh",
+   "to": "wiki/assets/git__maintenance__git_push_org.sh"
+  },
+  {
+   "from": "git/maintenance/git_push_subtree.sh",
+   "to": "wiki/assets/git__maintenance__git_push_subtree.sh"
+  },
+  {
+   "from": "git/maintenance/git_push_subtree_org.sh",
+   "to": "wiki/assets/git__maintenance__git_push_subtree_org.sh"
+  },
+  {
+   "from": "git/maintenance/git_push_subtrees.sh",
+   "to": "wiki/assets/git__maintenance__git_push_subtrees.sh"
+  },
+  {
+   "from": "git/maintenance/git_rebase.sh",
+   "to": "wiki/assets/git__maintenance__git_rebase.sh"
+  },
+  {
+   "from": "git/maintenance/git_rebase_noai.sh",
+   "to": "wiki/assets/git__maintenance__git_rebase_noai.sh"
+  },
+  {
+   "from": "git/maintenance/git_remote_add_org.sh",
+   "to": "wiki/assets/git__maintenance__git_remote_add_org.sh"
+  },
+  {
+   "from": "git/maintenance/git_sync_org.sh",
+   "to": "wiki/assets/git__maintenance__git_sync_org.sh"
+  },
+  {
+   "from": "git/maintenance/git_sync_subtree.sh",
+   "to": "wiki/assets/git__maintenance__git_sync_subtree.sh"
+  },
+  {
+   "from": "git/maintenance/git_sync_subtrees.sh",
+   "to": "wiki/assets/git__maintenance__git_sync_subtrees.sh"
+  },
+  {
+   "from": "git/maintenance/git_up.sh",
+   "to": "wiki/assets/git__maintenance__git_up.sh"
+  },
+  {
+   "from": "git/maintenance/git_up_noai.sh",
+   "to": "wiki/assets/git__maintenance__git_up_noai.sh"
+  },
+  {
+   "from": "git/maintenance/git_up_oco.sh",
+   "to": "wiki/assets/git__maintenance__git_up_oco.sh"
+  },
+  {
+   "from": "git/maintenance/git_up_quick.sh",
+   "to": "wiki/assets/git__maintenance__git_up_quick.sh"
+  },
+  {
+   "from": "git/maintenance/git_up_quick_noai.sh",
+   "to": "wiki/assets/git__maintenance__git_up_quick_noai.sh"
+  },
+  {
+   "from": "git/organize_files.sh",
+   "to": "wiki/assets/git__organize_files.sh"
+  },
+  {
+   "from": "git/rebase_keep_last_commits.sh",
+   "to": "wiki/assets/git__rebase_keep_last_commits.sh"
+  },
+  {
+   "from": "git/reset_subtrees.sh",
+   "to": "wiki/assets/git__reset_subtrees.sh"
+  },
+  {
+   "from": "git/resolve-conflicts-keep-incoming.sh",
+   "to": "wiki/assets/git__resolve-conflicts-keep-incoming.sh"
+  },
+  {
+   "from": "git/resolve-merge-conflicts.sh",
+   "to": "wiki/assets/git__resolve-merge-conflicts.sh"
+  },
+  {
+   "from": "git/resolve_git_conflict.sh",
+   "to": "wiki/assets/git__resolve_git_conflict.sh"
+  },
+  {
+   "from": "git/resolve_git_conflicts.sh",
+   "to": "wiki/assets/git__resolve_git_conflicts.sh"
+  },
+  {
+   "from": "git/resolve_head_conflicts.sh",
+   "to": "wiki/assets/git__resolve_head_conflicts.sh"
+  },
+  {
+   "from": "git/resolve_head_conflicts_advanced.sh",
+   "to": "wiki/assets/git__resolve_head_conflicts_advanced.sh"
+  },
+  {
+   "from": "git/resolve_head_conflicts_simple.sh",
+   "to": "wiki/assets/git__resolve_head_conflicts_simple.sh"
+  },
+  {
+   "from": "git/submodules/sync_submodules.sh",
+   "to": "wiki/assets/git__submodules__sync_submodules.sh"
+  },
+  {
+   "from": "git/subtrees/init-subtrees.sh",
+   "to": "wiki/assets/git__subtrees__init-subtrees.sh"
+  },
+  {
+   "from": "git/subtrees/reset_subtrees.sh",
+   "to": "wiki/assets/git__subtrees__reset_subtrees.sh"
+  },
+  {
+   "from": "git/sync_submodules.sh",
+   "to": "wiki/assets/git__sync_submodules.sh"
+  },
+  {
+   "from": "git/sync_to_disk.sh",
+   "to": "wiki/assets/git__sync_to_disk.sh"
+  },
+  {
+   "from": "git/test_parse.sh",
+   "to": "wiki/assets/git__test_parse.sh"
+  },
+  {
+   "from": "git/test_resolve_head_conflicts.sh",
+   "to": "wiki/assets/git__test_resolve_head_conflicts.sh"
+  },
+  {
+   "from": "git/test_simple.sh",
+   "to": "wiki/assets/git__test_simple.sh"
+  },
+  {
+   "from": "git/update-gitignore.sh",
+   "to": "wiki/assets/git__update-gitignore.sh"
+  },
+  {
+   "from": "git/update_gitignore.sh",
+   "to": "wiki/assets/git__update_gitignore.sh"
+  },
+  {
+   "from": "git-management/git_add_subtrees.sh",
+   "to": "wiki/assets/git-management__git_add_subtrees.sh"
+  },
+  {
+   "from": "git-management/git_change_full_org.sh",
+   "to": "wiki/assets/git-management__git_change_full_org.sh"
+  },
+  {
+   "from": "git-management/git_change_org.sh",
+   "to": "wiki/assets/git-management__git_change_org.sh"
+  },
+  {
+   "from": "git-management/git_delete_history_recursive.sh",
+   "to": "wiki/assets/git-management__git_delete_history_recursive.sh"
+  },
+  {
+   "from": "git-management/git_delete_old_branches.sh",
+   "to": "wiki/assets/git-management__git_delete_old_branches.sh"
+  },
+  {
+   "from": "git-management/git_init.sh",
+   "to": "wiki/assets/git-management__git_init.sh"
+  },
+  {
+   "from": "git-management/git_prune.sh",
+   "to": "wiki/assets/git-management__git_prune.sh"
+  },
+  {
+   "from": "git-management/git_pull_org.sh",
+   "to": "wiki/assets/git-management__git_pull_org.sh"
+  },
+  {
+   "from": "git-management/git_pull_subtree.sh",
+   "to": "wiki/assets/git-management__git_pull_subtree.sh"
+  },
+  {
+   "from": "git-management/git_pull_subtree_org.sh",
+   "to": "wiki/assets/git-management__git_pull_subtree_org.sh"
+  },
+  {
+   "from": "git-management/git_pull_subtrees.sh",
+   "to": "wiki/assets/git-management__git_pull_subtrees.sh"
+  },
+  {
+   "from": "git-management/git_push_org.sh",
+   "to": "wiki/assets/git-management__git_push_org.sh"
+  },
+  {
+   "from": "git-management/git_push_subtree.sh",
+   "to": "wiki/assets/git-management__git_push_subtree.sh"
+  },
+  {
+   "from": "git-management/git_push_subtree_org.sh",
+   "to": "wiki/assets/git-management__git_push_subtree_org.sh"
+  },
+  {
+   "from": "git-management/git_push_subtrees.sh",
+   "to": "wiki/assets/git-management__git_push_subtrees.sh"
+  },
+  {
+   "from": "git-management/git_rebase.sh",
+   "to": "wiki/assets/git-management__git_rebase.sh"
+  },
+  {
+   "from": "git-management/git_rebase_noai.sh",
+   "to": "wiki/assets/git-management__git_rebase_noai.sh"
+  },
+  {
+   "from": "git-management/git_remote_add_org.sh",
+   "to": "wiki/assets/git-management__git_remote_add_org.sh"
+  },
+  {
+   "from": "git-management/git_sync_org.sh",
+   "to": "wiki/assets/git-management__git_sync_org.sh"
+  },
+  {
+   "from": "git-management/git_sync_subtree.sh",
+   "to": "wiki/assets/git-management__git_sync_subtree.sh"
+  },
+  {
+   "from": "git-management/git_sync_subtrees.sh",
+   "to": "wiki/assets/git-management__git_sync_subtrees.sh"
+  },
+  {
+   "from": "git-management/git_up.sh",
+   "to": "wiki/assets/git-management__git_up.sh"
+  },
+  {
+   "from": "git-management/git_up_noai.sh",
+   "to": "wiki/assets/git-management__git_up_noai.sh"
+  },
+  {
+   "from": "git-management/git_up_oco.sh",
+   "to": "wiki/assets/git-management__git_up_oco.sh"
+  },
+  {
+   "from": "git-management/git_up_quick.sh",
+   "to": "wiki/assets/git-management__git_up_quick.sh"
+  },
+  {
+   "from": "git-management/git_up_quick_noai.sh",
+   "to": "wiki/assets/git-management__git_up_quick_noai.sh"
+  },
+  {
+   "from": "git-management/init-subtrees.sh",
+   "to": "wiki/assets/git-management__init-subtrees.sh"
+  },
+  {
+   "from": "git-management/parse_gitmodules_ini.sh",
+   "to": "wiki/assets/git-management__parse_gitmodules_ini.sh"
+  },
+  {
+   "from": "git-management/rebase_keep_last_commits.sh",
+   "to": "wiki/assets/git-management__rebase_keep_last_commits.sh"
+  },
+  {
+   "from": "git-management/reset_subtrees.sh",
+   "to": "wiki/assets/git-management__reset_subtrees.sh"
+  },
+  {
+   "from": "git-management/resolve_git_conflict.sh",
+   "to": "wiki/assets/git-management__resolve_git_conflict.sh"
+  },
+  {
+   "from": "git-management/resolve_git_conflicts.sh",
+   "to": "wiki/assets/git-management__resolve_git_conflicts.sh"
+  },
+  {
+   "from": "git-management/sync_submodules.sh",
+   "to": "wiki/assets/git-management__sync_submodules.sh"
+  },
+  {
+   "from": "img/create_user.jpg",
+   "to": "wiki/assets/img__create_user.jpg"
+  },
+  {
+   "from": "img/debug-segnalazione-crea.png",
+   "to": "wiki/assets/img__debug-segnalazione-crea.png"
+  },
+  {
+   "from": "img/roles_list.jpg",
+   "to": "wiki/assets/img__roles_list.jpg"
+  },
+  {
+   "from": "img/set_password.jpg",
+   "to": "wiki/assets/img__set_password.jpg"
+  },
+  {
+   "from": "index.html",
+   "to": "wiki/assets/index.html"
+  },
+  {
+   "from": "js/script.js",
+   "to": "wiki/assets/js__script.js"
+  },
+  {
+   "from": "legacy-vue/map/ExampleComponent.vue",
+   "to": "wiki/assets/legacy-vue__map__ExampleComponent.vue"
+  },
+  {
+   "from": "legacy-vue/map/Map1.vue",
+   "to": "wiki/assets/legacy-vue__map__Map1.vue"
+  },
+  {
+   "from": "legacy-vue/map/Map2.vue",
+   "to": "wiki/assets/legacy-vue__map__Map2.vue"
+  },
+  {
+   "from": "legacy-vue/map/Map6.vue",
+   "to": "wiki/assets/legacy-vue__map__Map6.vue"
+  },
+  {
+   "from": "legacy-vue/map/MapPane.vue",
+   "to": "wiki/assets/legacy-vue__map__MapPane.vue"
+  },
+  {
+   "from": "legacy-vue/map/VueExamples.vue",
+   "to": "wiki/assets/legacy-vue__map__VueExamples.vue"
+  },
+  {
+   "from": "lib/custom.sh",
+   "to": "wiki/assets/lib__custom.sh"
+  },
+  {
+   "from": "lib/logging.sh",
+   "to": "wiki/assets/lib__logging.sh"
+  },
+  {
+   "from": "lib/parse_gitmodules_ini.sh",
+   "to": "wiki/assets/lib__parse_gitmodules_ini.sh"
+  },
+  {
+   "from": "location-select.mdc",
+   "to": "wiki/assets/location-select.mdc"
+  },
+  {
+   "from": "maintenance/backup.sh",
+   "to": "wiki/assets/maintenance__backup.sh"
+  },
+  {
+   "from": "maintenance/check_mysql_win.sh",
+   "to": "wiki/assets/maintenance__check_mysql_win.sh"
+  },
+  {
+   "from": "maintenance/fix_directory_structure.sh",
+   "to": "wiki/assets/maintenance__fix_directory_structure.sh"
+  },
+  {
+   "from": "maintenance/fix_errors.sh",
+   "to": "wiki/assets/maintenance__fix_errors.sh"
+  },
+  {
+   "from": "maintenance/fix_structure.sh",
+   "to": "wiki/assets/maintenance__fix_structure.sh"
+  },
+  {
+   "from": "maintenance/fixes/fix_directory_structure.sh",
+   "to": "wiki/assets/maintenance__fixes__fix_directory_structure.sh"
+  },
+  {
+   "from": "maintenance/fixes/fix_errors.sh",
+   "to": "wiki/assets/maintenance__fixes__fix_errors.sh"
+  },
+  {
+   "from": "maintenance/fixes/fix_structure.sh",
+   "to": "wiki/assets/maintenance__fixes__fix_structure.sh"
+  },
+  {
+   "from": "maintenance/manage_translations.sh",
+   "to": "wiki/assets/maintenance__manage_translations.sh"
+  },
+  {
+   "from": "maintenance/optimize_filament_memory.sh",
+   "to": "wiki/assets/maintenance__optimize_filament_memory.sh"
+  },
+  {
+   "from": "maintenance/optimize_filament_memory_usage.sh",
+   "to": "wiki/assets/maintenance__optimize_filament_memory_usage.sh"
+  },
+  {
+   "from": "maintenance/optimize_memory.sh",
+   "to": "wiki/assets/maintenance__optimize_memory.sh"
+  },
+  {
+   "from": "maintenance/rename_additional_files.sh",
+   "to": "wiki/assets/maintenance__rename_additional_files.sh"
+  },
+  {
+   "from": "maintenance/rename_docs_files.sh",
+   "to": "wiki/assets/maintenance__rename_docs_files.sh"
+  },
+  {
+   "from": "maintenance/snapshot/backup.sh",
+   "to": "wiki/assets/maintenance__snapshot__backup.sh"
+  },
+  {
+   "from": "maintenance/sync_to_disk.sh",
+   "to": "wiki/assets/maintenance__sync_to_disk.sh"
+  },
+  {
+   "from": "maintenance/update.sh",
+   "to": "wiki/assets/maintenance__update.sh"
+  },
+  {
+   "from": "maintenance/update_docs.sh",
+   "to": "wiki/assets/maintenance__update_docs.sh"
+  },
+  {
+   "from": "maintenance/update_enums.sh",
+   "to": "wiki/assets/maintenance__update_enums.sh"
+  },
+  {
+   "from": "mcp/mcp-manager-v2.sh",
+   "to": "wiki/assets/mcp__mcp-manager-v2.sh"
+  },
+  {
+   "from": "mcp/mcp-manager.sh",
+   "to": "wiki/assets/mcp__mcp-manager.sh"
+  },
+  {
+   "from": "mcp/mysql",
+   "to": "wiki/assets/mcp__mysql"
+  },
+  {
+   "from": "mcp/start-mcp",
+   "to": "wiki/assets/mcp__start-mcp"
+  },
+  {
+   "from": "mcp/start-mysql-mcp.sh",
+   "to": "wiki/assets/mcp__start-mysql-mcp.sh"
+  },
+  {
+   "from": "mcp/stop-mcp",
+   "to": "wiki/assets/mcp__stop-mcp"
+  },
+  {
+   "from": "mcp-config.json",
+   "to": "wiki/assets/mcp-config.json"
+  },
+  {
+   "from": "module.json",
+   "to": "wiki/assets/module.json"
+  },
+  {
+   "from": "mysql/check_mysql.sh",
+   "to": "wiki/assets/mysql__check_mysql.sh"
+  },
+  {
+   "from": "mysql/check_mysql_win.sh",
+   "to": "wiki/assets/mysql__check_mysql_win.sh"
+  },
+  {
+   "from": "mysql/mysql_diagnostics.sh",
+   "to": "wiki/assets/mysql__mysql_diagnostics.sh"
+  },
+  {
+   "from": "mysql/start.sh",
+   "to": "wiki/assets/mysql__start.sh"
+  },
+  {
+   "from": "mysql/stop.sh",
+   "to": "wiki/assets/mysql__stop.sh"
+  },
+  {
+   "from": "package.json",
+   "to": "wiki/assets/package.json"
+  },
+  {
+   "from": "parcheggio/ImprovedLocationMapWidget.wip",
+   "to": "wiki/assets/parcheggio__ImprovedLocationMapWidget.wip"
+  },
+  {
+   "from": "parcheggio/app/Actions/ClusterLocationsAction.wip",
+   "to": "wiki/assets/parcheggio__app__Actions__ClusterLocationsAction.wip"
+  },
+  {
+   "from": "parcheggio/app/Filament/Pages/DotswanMap.php.disabled",
+   "to": "wiki/assets/parcheggio__app__Filament__Pages__DotswanMap.php.disabled"
+  },
+  {
+   "from": "parcheggio/app/Filament/Pages/WebbingbrasilMap.php.disabled",
+   "to": "wiki/assets/parcheggio__app__Filament__Pages__WebbingbrasilMap.php.disabled"
+  },
+  {
+   "from": "parcheggio/app/Filament/Resources/UserResource.maybe_profile",
+   "to": "wiki/assets/parcheggio__app__Filament__Resources__UserResource.maybe_profile"
+  },
+  {
+   "from": "parcheggio/app/Filament/Widgets/LocationMapTableWidget.php.disabled",
+   "to": "wiki/assets/parcheggio__app__Filament__Widgets__LocationMapTableWidget.php.disabled"
+  },
+  {
+   "from": "parcheggio/app/Filament/Widgets/LocationMapTableWidget.php.fila3",
+   "to": "wiki/assets/parcheggio__app__Filament__Widgets__LocationMapTableWidget.php.fila3"
+  },
+  {
+   "from": "parcheggio/app/Filament/Widgets/LocationMapWidget.php.disabled",
+   "to": "wiki/assets/parcheggio__app__Filament__Widgets__LocationMapWidget.php.disabled"
+  },
+  {
+   "from": "parcheggio/app/Filament/Widgets/OSMMapWidget.php.disabled",
+   "to": "wiki/assets/parcheggio__app__Filament__Widgets__OSMMapWidget.php.disabled"
+  },
+  {
+   "from": "parcheggio/app/Filament/Widgets/OSMMapWidget.php.disabled2",
+   "to": "wiki/assets/parcheggio__app__Filament__Widgets__OSMMapWidget.php.disabled2"
+  },
+  {
+   "from": "parcheggio/app/Filament/Widgets/WebbingbrasilMap.php.disabled",
+   "to": "wiki/assets/parcheggio__app__Filament__Widgets__WebbingbrasilMap.php.disabled"
+  },
+  {
+   "from": "parcheggio/app/Filament/Widgets/WebbingbrasilMap.php.disabled2",
+   "to": "wiki/assets/parcheggio__app__Filament__Widgets__WebbingbrasilMap.php.disabled2"
+  },
+  {
+   "from": "parcheggio/app/Filament/Widgets/WebbingbrasilMap.php.disabled3",
+   "to": "wiki/assets/parcheggio__app__Filament__Widgets__WebbingbrasilMap.php.disabled3"
+  },
+  {
+   "from": "parcheggio/app/Filament/Widgets/WebbingbrasilMap.php.disabled4",
+   "to": "wiki/assets/parcheggio__app__Filament__Widgets__WebbingbrasilMap.php.disabled4"
+  },
+  {
+   "from": "pdf/.gitignore",
+   "to": "wiki/assets/pdf__.gitignore"
+  },
+  {
+   "from": "pdf/analyze_complete.py",
+   "to": "wiki/assets/pdf__analyze_complete.py"
+  },
+  {
+   "from": "pdf/analyze_pdf.py",
+   "to": "wiki/assets/pdf__analyze_pdf.py"
+  },
+  {
+   "from": "pdf/analyze_pdf.sh",
+   "to": "wiki/assets/pdf__analyze_pdf.sh"
+  },
+  {
+   "from": "pdf/convert_to_markdown.py",
+   "to": "wiki/assets/pdf__convert_to_markdown.py"
+  },
+  {
+   "from": "pdf/convert_with_pdftotext.sh",
+   "to": "wiki/assets/pdf__convert_with_pdftotext.sh"
+  },
+  {
+   "from": "pdf/converti_pdf.sh",
+   "to": "wiki/assets/pdf__converti_pdf.sh"
+  },
+  {
+   "from": "pdf/enhance_markdown.py",
+   "to": "wiki/assets/pdf__enhance_markdown.py"
+  },
+  {
+   "from": "pdf/enhance_markdown.sh",
+   "to": "wiki/assets/pdf__enhance_markdown.sh"
+  },
+  {
+   "from": "pdf/enhance_markdown_safely.py",
+   "to": "wiki/assets/pdf__enhance_markdown_safely.py"
+  },
+  {
+   "from": "pdf/enhance_safely.sh",
+   "to": "wiki/assets/pdf__enhance_safely.sh"
+  },
+  {
+   "from": "pdf/fix_markdown.py",
+   "to": "wiki/assets/pdf__fix_markdown.py"
+  },
+  {
+   "from": "pdf/fix_markdown.sh",
+   "to": "wiki/assets/pdf__fix_markdown.sh"
+  },
+  {
+   "from": "pdf/improve_markdown.py",
+   "to": "wiki/assets/pdf__improve_markdown.py"
+  },
+  {
+   "from": "pdf/improve_markdown.sh",
+   "to": "wiki/assets/pdf__improve_markdown.sh"
+  },
+  {
+   "from": "pdf/pdf_to_markdown.py",
+   "to": "wiki/assets/pdf__pdf_to_markdown.py"
+  },
+  {
+   "from": "pdf/pdf_to_md.py",
+   "to": "wiki/assets/pdf__pdf_to_md.py"
+  },
+  {
+   "from": "pdf/pdf_to_md_ocr.py",
+   "to": "wiki/assets/pdf__pdf_to_md_ocr.py"
+  },
+  {
+   "from": "pdf/process_markdown.py",
+   "to": "wiki/assets/pdf__process_markdown.py"
+  },
+  {
+   "from": "pdf/process_markdown.sh",
+   "to": "wiki/assets/pdf__process_markdown.sh"
+  },
+  {
+   "from": "pdf/test_conversione.sh",
+   "to": "wiki/assets/pdf__test_conversione.sh"
+  },
+  {
+   "from": "performance/performance/docs/raw/.gitkeep",
+   "to": "wiki/assets/performance__performance__docs__raw__.gitkeep"
+  },
+  {
+   "from": "performance/performance/docs/wiki/.gitkeep",
+   "to": "wiki/assets/performance__performance__docs__wiki__.gitkeep"
+  },
+  {
+   "from": "phpstan/analyse_module.sh",
+   "to": "wiki/assets/phpstan__analyse_module.sh"
+  },
+  {
+   "from": "phpstan/analyze_all_modules.sh",
+   "to": "wiki/assets/phpstan__analyze_all_modules.sh"
+  },
+  {
+   "from": "phpstan/analyze_first_100_errors.sh",
+   "to": "wiki/assets/phpstan__analyze_first_100_errors.sh"
+  },
+  {
+   "from": "phpstan/analyze_module.sh",
+   "to": "wiki/assets/phpstan__analyze_module.sh"
+  },
+  {
+   "from": "phpstan/analyze_modules.sh",
+   "to": "wiki/assets/phpstan__analyze_modules.sh"
+  },
+  {
+   "from": "phpstan/analyze_modules_quality.sh",
+   "to": "wiki/assets/phpstan__analyze_modules_quality.sh"
+  },
+  {
+   "from": "phpstan/analyze_modules_simple.sh",
+   "to": "wiki/assets/phpstan__analyze_modules_simple.sh"
+  },
+  {
+   "from": "phpstan/analyze_modules_structure.sh",
+   "to": "wiki/assets/phpstan__analyze_modules_structure.sh"
+  },
+  {
+   "from": "phpstan/analyze_phpstan.sh",
+   "to": "wiki/assets/phpstan__analyze_phpstan.sh"
+  },
+  {
+   "from": "phpstan/analyze_specific_functions.sh",
+   "to": "wiki/assets/phpstan__analyze_specific_functions.sh"
+  },
+  {
+   "from": "phpstan/check_before_phpstan.sh",
+   "to": "wiki/assets/phpstan__check_before_phpstan.sh"
+  },
+  {
+   "from": "phpstan/composer_init.sh",
+   "to": "wiki/assets/phpstan__composer_init.sh"
+  },
+  {
+   "from": "phpstan/create_phpstan_readme.sh",
+   "to": "wiki/assets/phpstan__create_phpstan_readme.sh"
+  },
+  {
+   "from": "phpstan/generate_phpstan_summary.sh",
+   "to": "wiki/assets/phpstan__generate_phpstan_summary.sh"
+  },
+  {
+   "from": "phpstan/phpstan-analyze-first-100.sh",
+   "to": "wiki/assets/phpstan__phpstan-analyze-first-100.sh"
+  },
+  {
+   "from": "phpstan/phpstan-capture-100-errors.sh",
+   "to": "wiki/assets/phpstan__phpstan-capture-100-errors.sh"
+  },
+  {
+   "from": "phpstan/phpstan-limit-100.sh",
+   "to": "wiki/assets/phpstan__phpstan-limit-100.sh"
+  },
+  {
+   "from": "phpstan/phpstan_analyze.sh",
+   "to": "wiki/assets/phpstan__phpstan_analyze.sh"
+  },
+  {
+   "from": "phpstan/phpstan_analyze_modules.sh",
+   "to": "wiki/assets/phpstan__phpstan_analyze_modules.sh"
+  },
+  {
+   "from": "phpstan/phpstan_docs_generator.sh",
+   "to": "wiki/assets/phpstan__phpstan_docs_generator.sh"
+  },
+  {
+   "from": "phpstan/phpstan_docs_generator_single.sh",
+   "to": "wiki/assets/phpstan__phpstan_docs_generator_single.sh"
+  },
+  {
+   "from": "phpstan/run_all_analysis.sh",
+   "to": "wiki/assets/phpstan__run_all_analysis.sh"
+  },
+  {
+   "from": "phpstan/run_phpstan.sh",
+   "to": "wiki/assets/phpstan__run_phpstan.sh"
+  },
+  {
+   "from": "phpstan/run_phpstan_analysis_all_levels.sh",
+   "to": "wiki/assets/phpstan__run_phpstan_analysis_all_levels.sh"
+  },
+  {
+   "from": "phpstan/run_phpstan_modules.sh",
+   "to": "wiki/assets/phpstan__run_phpstan_modules.sh"
+  },
+  {
+   "from": "phpstan/update_roadmap_phpstan_links.sh",
+   "to": "wiki/assets/phpstan__update_roadmap_phpstan_links.sh"
+  },
+  {
+   "from": "phpstan-sigma-ignore.neon",
+   "to": "wiki/assets/phpstan-sigma-ignore.neon"
+  },
+  {
+   "from": "phpstan-sigma-test.neon",
+   "to": "wiki/assets/phpstan-sigma-test.neon"
+  },
+  {
+   "from": "phpstan-single.neon",
+   "to": "wiki/assets/phpstan-single.neon"
+  },
+  {
+   "from": "phpstan-temp.neon",
+   "to": "wiki/assets/phpstan-temp.neon"
+  },
+  {
+   "from": "phpstan.neon",
+   "to": "wiki/assets/phpstan.neon"
+  },
+  {
+   "from": "phpstan.neon.test",
+   "to": "wiki/assets/phpstan.neon.test"
+  },
+  {
+   "from": "phpunit.xml",
+   "to": "wiki/assets/phpunit.xml"
+  },
+  {
+   "from": "postcss.config.js",
+   "to": "wiki/assets/postcss.config.js"
+  },
+  {
+   "from": "prd.json",
+   "to": "wiki/assets/prd.json"
+  },
+  {
+   "from": "presenze-assenze/docs/raw/.gitkeep",
+   "to": "wiki/assets/presenze-assenze__docs__raw__.gitkeep"
+  },
+  {
+   "from": "presenze-assenze/docs/wiki/.gitkeep",
+   "to": "wiki/assets/presenze-assenze__docs__wiki__.gitkeep"
+  },
+  {
+   "from": "prompt/.gitkeep",
+   "to": "wiki/assets/prompt__.gitkeep"
+  },
+  {
+   "from": "ptvx.local.conf",
+   "to": "wiki/assets/ptvx.local.conf"
+  },
+  {
+   "from": "quality-assurance/fix_errors.sh",
+   "to": "wiki/assets/quality-assurance__fix_errors.sh"
+  },
+  {
+   "from": "questionari/docs/raw/.gitkeep",
+   "to": "wiki/assets/questionari__docs__raw__.gitkeep"
+  },
+  {
+   "from": "questionari/docs/wiki/.gitkeep",
+   "to": "wiki/assets/questionari__docs__wiki__.gitkeep"
+  },
+  {
+   "from": "raw/articles/.gitkeep",
+   "to": "wiki/assets/raw__articles__.gitkeep"
+  },
+  {
+   "from": "raw/comparisons/.gitkeep",
+   "to": "wiki/assets/raw__comparisons__.gitkeep"
+  },
+  {
+   "from": "raw/concepts/.gitkeep",
+   "to": "wiki/assets/raw__concepts__.gitkeep"
+  },
+  {
+   "from": "raw/entities/.gitkeep",
+   "to": "wiki/assets/raw__entities__.gitkeep"
+  },
+  {
+   "from": "raw/notes/-dup.gitkeep",
+   "to": "wiki/assets/raw__notes__-dup.gitkeep"
+  },
+  {
+   "from": "raw/notes/.gitkeep",
+   "to": "wiki/assets/raw__notes__.gitkeep"
+  },
+  {
+   "from": "raw/overviews/.gitkeep",
+   "to": "wiki/assets/raw__overviews__.gitkeep"
+  },
+  {
+   "from": "raw/papers/.gitkeep",
+   "to": "wiki/assets/raw__papers__.gitkeep"
+  },
+  {
+   "from": "raw/screenshots/.gitkeep",
+   "to": "wiki/assets/raw__screenshots__.gitkeep"
+  },
+  {
+   "from": "raw/summaries/.gitkeep",
+   "to": "wiki/assets/raw__summaries__.gitkeep"
+  },
+  {
+   "from": "readme.md.cleaned",
+   "to": "wiki/assets/readme.md.cleaned"
+  },
+  {
+   "from": "refactor/docs_radical_refactor.sh",
+   "to": "wiki/assets/refactor__docs_radical_refactor.sh"
+  },
+  {
+   "from": "refactor/fix_autoload_psr4.sh",
+   "to": "wiki/assets/refactor__fix_autoload_psr4.sh"
+  },
+  {
+   "from": "refactor/move_project_specific_files.sh",
+   "to": "wiki/assets/refactor__move_project_specific_files.sh"
+  },
+  {
+   "from": "scripts/docs/check_docs_naming_convention.sh",
+   "to": "wiki/assets/scripts__docs__check_docs_naming_convention.sh"
+  },
+  {
+   "from": "scripts/docs/cleanup-markdown-duplicates.sh",
+   "to": "wiki/assets/scripts__docs__cleanup-markdown-duplicates.sh"
+  },
+  {
+   "from": "scripts/docs/docs-audit-dry-kiss.sh",
+   "to": "wiki/assets/scripts__docs__docs-audit-dry-kiss.sh"
+  },
+  {
+   "from": "scripts/docs/docs-consolidation.sh",
+   "to": "wiki/assets/scripts__docs__docs-consolidation.sh"
+  },
+  {
+   "from": "scripts/docs/docs-final-optimization.sh",
+   "to": "wiki/assets/scripts__docs__docs-final-optimization.sh"
+  },
+  {
+   "from": "scripts/docs/docs-naming-audit.sh",
+   "to": "wiki/assets/scripts__docs__docs-naming-audit.sh"
+  },
+  {
+   "from": "scripts/docs/fix-docs-naming-final.sh",
+   "to": "wiki/assets/scripts__docs__fix-docs-naming-final.sh"
+  },
+  {
+   "from": "scripts/docs/fix-docs-naming.sh",
+   "to": "wiki/assets/scripts__docs__fix-docs-naming.sh"
+  },
+  {
+   "from": "scripts/docs/fix_docs_naming_violations.sh",
+   "to": "wiki/assets/scripts__docs__fix_docs_naming_violations.sh"
+  },
+  {
+   "from": "scripts/docs/organize_docs_structure.sh",
+   "to": "wiki/assets/scripts__docs__organize_docs_structure.sh"
+  },
+  {
+   "from": "scripts/docs/radical-docs-refactor.sh",
+   "to": "wiki/assets/scripts__docs__radical-docs-refactor.sh"
+  },
+  {
+   "from": "scripts/docs/raw/.gitkeep",
+   "to": "wiki/assets/scripts__docs__raw__.gitkeep"
+  },
+  {
+   "from": "scripts/docs/rename_docs_files.sh",
+   "to": "wiki/assets/scripts__docs__rename_docs_files.sh"
+  },
+  {
+   "from": "scripts/docs/update_docs.sh",
+   "to": "wiki/assets/scripts__docs__update_docs.sh"
+  },
+  {
+   "from": "scripts/docs/update_module_roadmaps_links.sh",
+   "to": "wiki/assets/scripts__docs__update_module_roadmaps_links.sh"
+  },
+  {
+   "from": "scripts/docs/update_roadmap_phpstan_links.sh",
+   "to": "wiki/assets/scripts__docs__update_roadmap_phpstan_links.sh"
+  },
+  {
+   "from": "scripts/docs/wiki/.gitkeep",
+   "to": "wiki/assets/scripts__docs__wiki__.gitkeep"
+  },
+  {
+   "from": "scripts/fix/fix-psr4-autoloading-violations.sh",
+   "to": "wiki/assets/scripts__fix__fix-psr4-autoloading-violations.sh"
+  },
+  {
+   "from": "scripts/fix/fix_directory_structure.sh",
+   "to": "wiki/assets/scripts__fix__fix_directory_structure.sh"
+  },
+  {
+   "from": "scripts/fix/fix_errors.sh",
+   "to": "wiki/assets/scripts__fix__fix_errors.sh"
+  },
+  {
+   "from": "scripts/fix/fix_structure.sh",
+   "to": "wiki/assets/scripts__fix__fix_structure.sh"
+  },
+  {
+   "from": "scripts/fix_git_conflicts.sh",
+   "to": "wiki/assets/scripts__fix_git_conflicts.sh"
+  },
+  {
+   "from": "scripts/git/init-subtrees.sh",
+   "to": "wiki/assets/scripts__git__init-subtrees.sh"
+  },
+  {
+   "from": "scripts/git/rebase_keep_last_commits.sh",
+   "to": "wiki/assets/scripts__git__rebase_keep_last_commits.sh"
+  },
+  {
+   "from": "scripts/git/reset_subtrees.sh",
+   "to": "wiki/assets/scripts__git__reset_subtrees.sh"
+  },
+  {
+   "from": "scripts/git/resolve_git_conflict.sh",
+   "to": "wiki/assets/scripts__git__resolve_git_conflict.sh"
+  },
+  {
+   "from": "scripts/git/resolve_git_conflicts.sh",
+   "to": "wiki/assets/scripts__git__resolve_git_conflicts.sh"
+  },
+  {
+   "from": "scripts/git/sync_submodules.sh",
+   "to": "wiki/assets/scripts__git__sync_submodules.sh"
+  },
+  {
+   "from": "scripts/phpstan/check_before_phpstan.sh",
+   "to": "wiki/assets/scripts__phpstan__check_before_phpstan.sh"
+  },
+  {
+   "from": "scripts/phpstan/create_phpstan_readme.sh",
+   "to": "wiki/assets/scripts__phpstan__create_phpstan_readme.sh"
+  },
+  {
+   "from": "scripts/phpstan/fix_translations.sh",
+   "to": "wiki/assets/scripts__phpstan__fix_translations.sh"
+  },
+  {
+   "from": "scripts/phpstan/generate_phpstan_summary.sh",
+   "to": "wiki/assets/scripts__phpstan__generate_phpstan_summary.sh"
+  },
+  {
+   "from": "scripts/phpstan/phpstan_docs_generator.sh",
+   "to": "wiki/assets/scripts__phpstan__phpstan_docs_generator.sh"
+  },
+  {
+   "from": "scripts/phpstan/phpstan_docs_generator_single.sh",
+   "to": "wiki/assets/scripts__phpstan__phpstan_docs_generator_single.sh"
+  },
+  {
+   "from": "scripts/phpstan/update_enums.sh",
+   "to": "wiki/assets/scripts__phpstan__update_enums.sh"
+  },
+  {
+   "from": "scripts/snapshot/backup.sh",
+   "to": "wiki/assets/scripts__snapshot__backup.sh"
+  },
+  {
+   "from": "scripts/snapshot/copy_to_mono.sh",
+   "to": "wiki/assets/scripts__snapshot__copy_to_mono.sh"
+  },
+  {
+   "from": "scripts/snapshot/sync_to_disk.sh",
+   "to": "wiki/assets/scripts__snapshot__sync_to_disk.sh"
+  },
+  {
+   "from": "scripts/utils/organize_files.sh",
+   "to": "wiki/assets/scripts__utils__organize_files.sh"
+  },
+  {
+   "from": "scripts/utils/parse_gitmodules_ini.sh",
+   "to": "wiki/assets/scripts__utils__parse_gitmodules_ini.sh"
+  },
+  {
+   "from": "scripts/wiki/accessible-search.sh",
+   "to": "wiki/assets/scripts__wiki__accessible-search.sh"
+  },
+  {
+   "from": "scripts/wiki/benchmark-search.sh",
+   "to": "wiki/assets/scripts__wiki__benchmark-search.sh"
+  },
+  {
+   "from": "scripts/wiki/cache-manager.sh",
+   "to": "wiki/assets/scripts__wiki__cache-manager.sh"
+  },
+  {
+   "from": "scripts/wiki/test-suite.sh",
+   "to": "wiki/assets/scripts__wiki__test-suite.sh"
+  },
+  {
+   "from": "scripts/wiki/wiki-backlink-discovery.sh",
+   "to": "wiki/assets/scripts__wiki__wiki-backlink-discovery.sh"
+  },
+  {
+   "from": "scripts/wiki/wiki-link-renderer.sh",
+   "to": "wiki/assets/scripts__wiki__wiki-link-renderer.sh"
+  },
+  {
+   "from": "scripts/wiki/wiki-reference-generator.sh",
+   "to": "wiki/assets/scripts__wiki__wiki-reference-generator.sh"
+  },
+  {
+   "from": "scripts/wiki/wiki-relations",
+   "to": "wiki/assets/scripts__wiki__wiki-relations"
+  },
+  {
+   "from": "scripts/wiki/wiki-search",
+   "to": "wiki/assets/scripts__wiki__wiki-search"
+  },
+  {
+   "from": "sedhkvjre",
+   "to": "wiki/assets/sedhkvjre"
+  },
+  {
+   "from": "setup/composer_init.sh",
+   "to": "wiki/assets/setup__composer_init.sh"
+  },
+  {
+   "from": "setup/get_composer.sh",
+   "to": "wiki/assets/setup__get_composer.sh"
+  },
+  {
+   "from": "setup/package.json",
+   "to": "wiki/assets/setup__package.json"
+  },
+  {
+   "from": "setup/phpunit.xml",
+   "to": "wiki/assets/setup__phpunit.xml"
+  },
+  {
+   "from": "setup/postcss.config.js",
+   "to": "wiki/assets/setup__postcss.config.js"
+  },
+  {
+   "from": "setup/sync_to_disk.sh",
+   "to": "wiki/assets/setup__sync_to_disk.sh"
+  },
+  {
+   "from": "setup/tailwind.config.js",
+   "to": "wiki/assets/setup__tailwind.config.js"
+  },
+  {
+   "from": "source/_assets/css/main.css",
+   "to": "wiki/assets/source___assets__css__main.css"
+  },
+  {
+   "from": "source/_assets/js/main.js",
+   "to": "wiki/assets/source___assets__js__main.js"
+  },
+  {
+   "from": "source/_assets/sass/_base.scss",
+   "to": "wiki/assets/source___assets__sass___base.scss"
+  },
+  {
+   "from": "source/_assets/sass/_documentation.scss",
+   "to": "wiki/assets/source___assets__sass___documentation.scss"
+  },
+  {
+   "from": "source/_assets/sass/_navigation.scss",
+   "to": "wiki/assets/source___assets__sass___navigation.scss"
+  },
+  {
+   "from": "source/_assets/sass/_search.scss",
+   "to": "wiki/assets/source___assets__sass___search.scss"
+  },
+  {
+   "from": "source/_assets/sass/main.scss",
+   "to": "wiki/assets/source___assets__sass__main.scss"
+  },
+  {
+   "from": "source/assets/images/jigsaw.png",
+   "to": "wiki/assets/source__assets__images__jigsaw.png"
+  },
+  {
+   "from": "source/assets/img/docsearch.png",
+   "to": "wiki/assets/source__assets__img__docsearch.png"
+  },
+  {
+   "from": "source/assets/img/icon-stack.svg",
+   "to": "wiki/assets/source__assets__img__icon-stack.svg"
+  },
+  {
+   "from": "source/assets/img/icon-terminal.svg",
+   "to": "wiki/assets/source__assets__img__icon-terminal.svg"
+  },
+  {
+   "from": "source/assets/img/icon-window.svg",
+   "to": "wiki/assets/source__assets__img__icon-window.svg"
+  },
+  {
+   "from": "source/assets/img/logo-large.svg",
+   "to": "wiki/assets/source__assets__img__logo-large.svg"
+  },
+  {
+   "from": "source/assets/img/logo.png",
+   "to": "wiki/assets/source__assets__img__logo.png"
+  },
+  {
+   "from": "source/assets/img/logo.svg",
+   "to": "wiki/assets/source__assets__img__logo.svg"
+  },
+  {
+   "from": "source/assets/img/magnifying-glass.svg",
+   "to": "wiki/assets/source__assets__img__magnifying-glass.svg"
+  },
+  {
+   "from": "source/docs/raw/.gitkeep",
+   "to": "wiki/assets/source__docs__raw__.gitkeep"
+  },
+  {
+   "from": "source/docs/wiki/.gitkeep",
+   "to": "wiki/assets/source__docs__wiki__.gitkeep"
+  },
+  {
+   "from": "source/favicon.ico",
+   "to": "wiki/assets/source__favicon.ico"
+  },
+  {
+   "from": "sprint-status.yaml",
+   "to": "wiki/assets/sprint-status.yaml"
+  },
+  {
+   "from": "submodules/parse_gitmodules_ini.sh",
+   "to": "wiki/assets/submodules__parse_gitmodules_ini.sh"
+  },
+  {
+   "from": "submodules/sync_submodules.sh",
+   "to": "wiki/assets/submodules__sync_submodules.sh"
+  },
+  {
+   "from": "subtrees/git_add_subtrees.sh",
+   "to": "wiki/assets/subtrees__git_add_subtrees.sh"
+  },
+  {
+   "from": "subtrees/git_pull_subtree.sh",
+   "to": "wiki/assets/subtrees__git_pull_subtree.sh"
+  },
+  {
+   "from": "subtrees/git_pull_subtrees.sh",
+   "to": "wiki/assets/subtrees__git_pull_subtrees.sh"
+  },
+  {
+   "from": "subtrees/git_push_subtree.sh",
+   "to": "wiki/assets/subtrees__git_push_subtree.sh"
+  },
+  {
+   "from": "subtrees/git_push_subtrees.sh",
+   "to": "wiki/assets/subtrees__git_push_subtrees.sh"
+  },
+  {
+   "from": "subtrees/git_sync_subtree.sh",
+   "to": "wiki/assets/subtrees__git_sync_subtree.sh"
+  },
+  {
+   "from": "subtrees/git_sync_subtrees.sh",
+   "to": "wiki/assets/subtrees__git_sync_subtrees.sh"
+  },
+  {
+   "from": "subtrees/init-subtrees.sh",
+   "to": "wiki/assets/subtrees__init-subtrees.sh"
+  },
+  {
+   "from": "subtrees/reset_subtrees.sh",
+   "to": "wiki/assets/subtrees__reset_subtrees.sh"
+  },
+  {
+   "from": "subtrees/sync_remote_repo.sh",
+   "to": "wiki/assets/subtrees__sync_remote_repo.sh"
+  },
+  {
+   "from": "system/check_mysql.sh",
+   "to": "wiki/assets/system__check_mysql.sh"
+  },
+  {
+   "from": "tailwind.config.js",
+   "to": "wiki/assets/tailwind.config.js"
+  },
+  {
+   "from": "testing/check_before_phpstan.sh",
+   "to": "wiki/assets/testing__check_before_phpstan.sh"
+  },
+  {
+   "from": "testing/check_mysql.sh",
+   "to": "wiki/assets/testing__check_mysql.sh"
+  },
+  {
+   "from": "testing/check_mysql_win.sh",
+   "to": "wiki/assets/testing__check_mysql_win.sh"
+  },
+  {
+   "from": "testing/fix_pest_files.sh",
+   "to": "wiki/assets/testing__fix_pest_files.sh"
+  },
+  {
+   "from": "testing/fix_refreshdatabase_tests.sh",
+   "to": "wiki/assets/testing__fix_refreshdatabase_tests.sh"
+  },
+  {
+   "from": "testing/mysql/check_mysql.sh",
+   "to": "wiki/assets/testing__mysql__check_mysql.sh"
+  },
+  {
+   "from": "testing/mysql/check_mysql_win.sh",
+   "to": "wiki/assets/testing__mysql__check_mysql_win.sh"
+  },
+  {
+   "from": "testing/phpstan/check_before_phpstan.sh",
+   "to": "wiki/assets/testing__phpstan__check_before_phpstan.sh"
+  },
+  {
+   "from": "testing/phpunit.xml",
+   "to": "wiki/assets/testing__phpunit.xml"
+  },
+  {
+   "from": "testing/test_parse.sh",
+   "to": "wiki/assets/testing__test_parse.sh"
+  },
+  {
+   "from": "testing/validate-shared-scripts.sh",
+   "to": "wiki/assets/testing__validate-shared-scripts.sh"
+  },
+  {
+   "from": "testing/verify_assets.sh",
+   "to": "wiki/assets/testing__verify_assets.sh"
+  },
+  {
+   "from": "testing/zibibbo-2025-04-22.test",
+   "to": "wiki/assets/testing__zibibbo-2025-04-22.test"
+  },
+  {
+   "from": "testing/zibibbo.test",
+   "to": "wiki/assets/testing__zibibbo.test"
+  },
+  {
+   "from": "testing/zibibbo03.test",
+   "to": "wiki/assets/testing__zibibbo03.test"
+  },
+  {
+   "from": "testing/zibibbo04.test",
+   "to": "wiki/assets/testing__zibibbo04.test"
+  },
+  {
+   "from": "tools/copy_to_mono.sh",
+   "to": "wiki/assets/tools__copy_to_mono.sh"
+  },
+  {
+   "from": "tools/phpstan_analyze.sh",
+   "to": "wiki/assets/tools__phpstan_analyze.sh"
+  },
+  {
+   "from": "translations/check_duplicate_translations.sh",
+   "to": "wiki/assets/translations__check_duplicate_translations.sh"
+  },
+  {
+   "from": "translations/fix_all_english_translations.sh",
+   "to": "wiki/assets/translations__fix_all_english_translations.sh"
+  },
+  {
+   "from": "translations/fix_english_translations.sh",
+   "to": "wiki/assets/translations__fix_english_translations.sh"
+  },
+  {
+   "from": "translations/fix_salutemo_translations.sh",
+   "to": "wiki/assets/translations__fix_salutemo_translations.sh"
+  },
+  {
+   "from": "translations/fix_saluteora_translations.sh",
+   "to": "wiki/assets/translations__fix_saluteora_translations.sh"
+  },
+  {
+   "from": "translations/fix_translations.sh",
+   "to": "wiki/assets/translations__fix_translations.sh"
+  },
+  {
+   "from": "translations/improve_salutemo_translations.sh",
+   "to": "wiki/assets/translations__improve_salutemo_translations.sh"
+  },
+  {
+   "from": "translations/manage_translations.sh",
+   "to": "wiki/assets/translations__manage_translations.sh"
+  },
+  {
+   "from": "translations/rewrite_salutemo_translations.sh",
+   "to": "wiki/assets/translations__rewrite_salutemo_translations.sh"
+  },
+  {
+   "from": "translations/update_enums.sh",
+   "to": "wiki/assets/translations__update_enums.sh"
+  },
+  {
+   "from": "translations/verify_translations_syntax.sh",
+   "to": "wiki/assets/translations__verify_translations_syntax.sh"
+  },
+  {
+   "from": "utilities/create_svg_structure.sh",
+   "to": "wiki/assets/utilities__create_svg_structure.sh"
+  },
+  {
+   "from": "utilities/fix_docs_case.sh",
+   "to": "wiki/assets/utilities__fix_docs_case.sh"
+  },
+  {
+   "from": "utilities/fix_docs_naming.sh",
+   "to": "wiki/assets/utilities__fix_docs_naming.sh"
+  },
+  {
+   "from": "utilities/fix_docs_naming_final.sh",
+   "to": "wiki/assets/utilities__fix_docs_naming_final.sh"
+  },
+  {
+   "from": "utilities/fix_docs_naming_v2.sh",
+   "to": "wiki/assets/utilities__fix_docs_naming_v2.sh"
+  },
+  {
+   "from": "utilities/generate_doc_links.sh",
+   "to": "wiki/assets/utilities__generate_doc_links.sh"
+  },
+  {
+   "from": "utilities/genericize_docs.sh",
+   "to": "wiki/assets/utilities__genericize_docs.sh"
+  },
+  {
+   "from": "utilities/migrate_docs.sh",
+   "to": "wiki/assets/utilities__migrate_docs.sh"
+  },
+  {
+   "from": "utilities/organize_docs_structure.sh",
+   "to": "wiki/assets/utilities__organize_docs_structure.sh"
+  },
+  {
+   "from": "utilities/organize_files.sh",
+   "to": "wiki/assets/utilities__organize_files.sh"
+  },
+  {
+   "from": "utilities/parse_gitmodules_ini.sh",
+   "to": "wiki/assets/utilities__parse_gitmodules_ini.sh"
+  },
+  {
+   "from": "utilities/rename_docs_files.sh",
+   "to": "wiki/assets/utilities__rename_docs_files.sh"
+  },
+  {
+   "from": "utilities/update_docs.sh",
+   "to": "wiki/assets/utilities__update_docs.sh"
+  },
+  {
+   "from": "utilities/update_module_roadmaps_links.sh",
+   "to": "wiki/assets/utilities__update_module_roadmaps_links.sh"
+  },
+  {
+   "from": "utils/analyse_module.sh",
+   "to": "wiki/assets/utils__analyse_module.sh"
+  },
+  {
+   "from": "utils/analyze_docs_structure.sh",
+   "to": "wiki/assets/utils__analyze_docs_structure.sh"
+  },
+  {
+   "from": "utils/backup.sh",
+   "to": "wiki/assets/utils__backup.sh"
+  },
+  {
+   "from": "utils/check_absolute_paths.sh",
+   "to": "wiki/assets/utils__check_absolute_paths.sh"
+  },
+  {
+   "from": "utils/check_italian_model_names.sh",
+   "to": "wiki/assets/utils__check_italian_model_names.sh"
+  },
+  {
+   "from": "utils/check_mysql.sh",
+   "to": "wiki/assets/utils__check_mysql.sh"
+  },
+  {
+   "from": "utils/check_mysql_win.sh",
+   "to": "wiki/assets/utils__check_mysql_win.sh"
+  },
+  {
+   "from": "utils/composer/composer_init.sh",
+   "to": "wiki/assets/utils__composer__composer_init.sh"
+  },
+  {
+   "from": "utils/copy_to_mono.sh",
+   "to": "wiki/assets/utils__copy_to_mono.sh"
+  },
+  {
+   "from": "utils/fix_composer_stability.sh",
+   "to": "wiki/assets/utils__fix_composer_stability.sh"
+  },
+  {
+   "from": "utils/fix_directory_structure.sh",
+   "to": "wiki/assets/utils__fix_directory_structure.sh"
+  },
+  {
+   "from": "utils/fix_docs_naming.sh",
+   "to": "wiki/assets/utils__fix_docs_naming.sh"
+  },
+  {
+   "from": "utils/fix_docs_naming_convention.sh",
+   "to": "wiki/assets/utils__fix_docs_naming_convention.sh"
+  },
+  {
+   "from": "utils/fix_docs_uppercase_robust.sh",
+   "to": "wiki/assets/utils__fix_docs_uppercase_robust.sh"
+  },
+  {
+   "from": "utils/fix_encryption_error.sh",
+   "to": "wiki/assets/utils__fix_encryption_error.sh"
+  },
+  {
+   "from": "utils/fix_errors.sh",
+   "to": "wiki/assets/utils__fix_errors.sh"
+  },
+  {
+   "from": "utils/fix_structure.sh",
+   "to": "wiki/assets/utils__fix_structure.sh"
+  },
+  {
+   "from": "utils/get_composer.sh",
+   "to": "wiki/assets/utils__get_composer.sh"
+  },
+  {
+   "from": "utils/init-subtrees.sh",
+   "to": "wiki/assets/utils__init-subtrees.sh"
+  },
+  {
+   "from": "utils/manage_translations.sh",
+   "to": "wiki/assets/utils__manage_translations.sh"
+  },
+  {
+   "from": "utils/migrate_docs.sh",
+   "to": "wiki/assets/utils__migrate_docs.sh"
+  },
+  {
+   "from": "utils/organize_remaining.sh",
+   "to": "wiki/assets/utils__organize_remaining.sh"
+  },
+  {
+   "from": "utils/organize_scripts.sh",
+   "to": "wiki/assets/utils__organize_scripts.sh"
+  },
+  {
+   "from": "utils/parse_gitmodules_ini.sh",
+   "to": "wiki/assets/utils__parse_gitmodules_ini.sh"
+  },
+  {
+   "from": "utils/rebase_keep_last_commits.sh",
+   "to": "wiki/assets/utils__rebase_keep_last_commits.sh"
+  },
+  {
+   "from": "utils/reset_subtrees.sh",
+   "to": "wiki/assets/utils__reset_subtrees.sh"
+  },
+  {
+   "from": "utils/resolve_conflicts.sh",
+   "to": "wiki/assets/utils__resolve_conflicts.sh"
+  },
+  {
+   "from": "utils/restore_from_disk.sh",
+   "to": "wiki/assets/utils__restore_from_disk.sh"
+  },
+  {
+   "from": "utils/sync_submodules.sh",
+   "to": "wiki/assets/utils__sync_submodules.sh"
+  },
+  {
+   "from": "utils/sync_to_disk.sh",
+   "to": "wiki/assets/utils__sync_to_disk.sh"
+  },
+  {
+   "from": "utils/test_parse.sh",
+   "to": "wiki/assets/utils__test_parse.sh"
+  },
+  {
+   "from": "utils/update_composer_stability.sh",
+   "to": "wiki/assets/utils__update_composer_stability.sh"
+  },
+  {
+   "from": "utils/update_docs.sh",
+   "to": "wiki/assets/utils__update_docs.sh"
+  },
+  {
+   "from": "utils/update_module_roadmaps_links.sh",
+   "to": "wiki/assets/utils__update_module_roadmaps_links.sh"
+  },
+  {
+   "from": "utils/verify_assets.sh",
+   "to": "wiki/assets/utils__verify_assets.sh"
+  },
+  {
+   "from": "vite.config.js",
+   "to": "wiki/assets/vite.config.js"
+  },
+  {
+   "from": "webmin/webmin-setup-repo.sh",
+   "to": "wiki/assets/webmin__webmin-setup-repo.sh"
+  },
+  {
+   "from": "webpack.mix.js",
+   "to": "wiki/assets/webpack.mix.js"
+  },
+  {
+   "from": "wiki/.gitignore",
+   "to": "wiki/assets/wiki__.gitignore"
+  },
+  {
+   "from": "wiki/glossary/.gitkeep",
+   "to": "wiki/assets/wiki__glossary__.gitkeep"
+  },
+  {
+   "from": "wiki/index/.gitkeep",
+   "to": "wiki/assets/wiki__index__.gitkeep"
+  },
+  {
+   "from": "wiki/reference/.gitkeep",
+   "to": "wiki/assets/wiki__reference__.gitkeep"
+  },
+  {
+   "from": "windsurf-enums.mdc",
+   "to": "wiki/assets/windsurf-enums.mdc"
+  },
+  {
+   "from": "windsurf.mdc",
+   "to": "wiki/assets/windsurf.mdc"
+  },
+  {
+   "from": "workbench/app/models/.gitkeep",
+   "to": "wiki/assets/workbench__app__models__.gitkeep"
+  },
+  {
+   "from": "workbench/database/factories/.gitkeep",
+   "to": "wiki/assets/workbench__database__factories__.gitkeep"
+  },
+  {
+   "from": "workbench/database/migrations/.gitkeep",
+   "to": "wiki/assets/workbench__database__migrations__.gitkeep"
+  },
+  {
+   "from": "workbench/database/seeders/.gitkeep",
+   "to": "wiki/assets/workbench__database__seeders__.gitkeep"
+  },
+  {
+   "from": "workbench/resources/views/.gitkeep",
+   "to": "wiki/assets/workbench__resources__views__.gitkeep"
+  },
+  {
+   "from": "workbench/routes/.gitkeep",
+   "to": "wiki/assets/workbench__routes__.gitkeep"
+  }
+ ],
+ "symlinks_seen": [],
+ "result_md": 45,
+ "chunk_bytes": 216316,
+ "note": "contenuto sorgente accodato verbatim nelle pagine wiki; sintesi editoriale successiva bucket per bucket senza perdere fonti"
+}
