@@ -41,10 +41,10 @@ return [
             'label' => 'Via',
         ],
         'locality' => [
-            'label' => 'Comune',
+            'label' => 'Località',
         ],
         'administrative_area_level_3' => [
-            'label' => 'Frazione / area',
+            'label' => 'Comune',
         ],
         'administrative_area_level_2' => [
             'label' => 'Provincia',

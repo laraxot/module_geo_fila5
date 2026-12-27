@@ -99,4 +99,9 @@ return [
     'label' => 'Location',
     'plural_label' => 'Location (Plurale)',
     'title' => 'Tutte le località',
+    'model' => [
+        'label' => 'località',
+        'plural' => 'Località',
+        'create' => 'Nuova località',
+    ],
 ];

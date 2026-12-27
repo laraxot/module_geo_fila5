@@ -72,4 +72,9 @@ return [
     ],
     'label' => 'Indirizzo',
     'plural_label' => 'Indirizzi',
+    'model' => [
+        'label' => 'indirizzo',
+        'plural' => 'Indirizzi',
+        'create' => 'Nuovo indirizzo',
+    ],
 ];

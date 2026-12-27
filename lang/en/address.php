@@ -2,12 +2,6 @@
 
 declare(strict_types=1);
 
-/**
- * Address component translations.
- *
- * Used by: AddressInput (Geo module), CreateTicketWizardWidget (Fixcity module)
- * Namespace: geo::address.* (fallback) or fixcity::create_ticket_wizard.fields.address.*
- */
 return [
     'fields' => [
         'use_my_location' => [
@@ -39,4 +33,9 @@ return [
     ],
     'label' => 'Address',
     'plural_label' => 'Addresses',
+    'model' => [
+        'label' => 'address',
+        'plural' => 'Addresses',
+        'create' => 'New address',
+    ],
 ];
