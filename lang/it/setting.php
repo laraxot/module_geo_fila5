@@ -15,6 +15,10 @@ return [
         'icon' => 'ui-settings',
     ],
     'fields' => [
+        'nominatim_per_client_per_minute' => [
+            'label' => 'Ricerche di indirizzi al minuto per visitatore',
+            'helper_text' => "Quante ricerche di indirizzi non gia' in memoria puo' fare un visitatore in un minuto. Il servizio OpenStreetMap ne accetta una al secondo per tutto il sito.",
+        ],
         'default_map_provider' => [
             'label' => 'Provider Mappa Predefinito',
             'tooltip' => '',
@@ -47,9 +51,6 @@ return [
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
-        ],
-        'enabled' => [
-            'label' => 'Funzioni geografiche attive',
         ],
     ],
     'providers' => [

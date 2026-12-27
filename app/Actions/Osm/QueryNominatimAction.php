@@ -9,6 +9,7 @@ use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\RateLimiter;
+use Modules\Geo\Datas\GeoConfigData;
 use Illuminate\Support\Sleep;
 
 use function Safe\preg_match;
@@ -159,11 +160,10 @@ final class QueryNominatimAction
         return true;
     }
 
+    /** Limite del tenant (pagina Impostazioni di Geo), mai sotto 1. */
     private function perClientPerMinute(): int
     {
-        $value = config('geo.config.osm_proxy.nominatim.per_client_per_minute');
-
-        return is_numeric($value) ? max(1, (int) $value) : 10;
+        return max(1, GeoConfigData::make()->nominatim_per_client_per_minute);
     }
 
     /** @phpstan-impure consuma un posto del RateLimiter a ogni chiamata: due chiamate di fila possono dare esiti diversi. */

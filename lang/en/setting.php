@@ -15,8 +15,9 @@ return [
         'icon' => 'ui-settings',
     ],
     'fields' => [
-        'enabled' => [
-            'label' => 'Geo features enabled',
+        'nominatim_per_client_per_minute' => [
+            'label' => 'Address lookups per minute per visitor',
+            'helper_text' => 'How many uncached address lookups a visitor can make in one minute. OpenStreetMap accepts one per second for the whole site.',
         ],
         'default_map_provider' => [
             'label' => 'Provider Mappa Predefinito',

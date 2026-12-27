@@ -14,6 +14,7 @@ use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Sleep;
 use Modules\Geo\Actions\Osm\QueryNominatimAction;
 use Modules\Geo\Tests\TestCase;
+use Modules\Tenant\Actions\Config\GetTenantConfigArrayAction;
 
 uses(TestCase::class);
 
@@ -152,7 +153,14 @@ it('never sends Nominatim more than one request per second for the whole site', 
 })->group('GEO-NOMINATIM-INV-1');
 
 it('gives each client its own budget of uncached lookups, before the site-wide slot, and keeps cached answers free', function (): void {
-    config(['geo.config.osm_proxy.nominatim.per_client_per_minute' => 2]);
+    // Il limite e' un'impostazione del tenant (GeoConfigData): si sostituisce chi legge il file del tenant, senza scriverlo.
+    app()->instance(GetTenantConfigArrayAction::class, new class extends GetTenantConfigArrayAction
+    {
+        public function execute(string $name): array
+        {
+            return $name === 'geo' ? ['nominatim_per_client_per_minute' => 2] : [];
+        }
+    });
     Http::fake(['nominatim.openstreetmap.org/*' => Http::response([['display_name' => 'Via Roma']])]);
     $query = app(QueryNominatimAction::class);
     $lookup = static function (string $q, string $client) use ($query): int {
