@@ -41,7 +41,6 @@ class GetAddressDataFromFullAddressAction
      *
      * @param  string  $fullAddress  L'indirizzo da cercare
      * @return AddressData|null I dati dell'indirizzo trovato, null se nessun provider risponde
-     * @return AddressData|null I dati dell'indirizzo trovato, null se nessun provider risponde
      *
      * @throws \RuntimeException Se la richiesta fallisce o l'indirizzo non viene trovato
      */

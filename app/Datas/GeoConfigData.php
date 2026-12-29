@@ -14,7 +14,7 @@ use Spatie\LaravelData\Data;
  * Prima c'era solo `enabled`, che nessun codice leggeva: la pagina mostrava un interruttore senza effetto.
  *
  * @see QueryNominatimAction
- * @see Modules/Geo/docs/contracts/query-nominatim-action.md
+ * @see Modules/Geo/docs/contracts/README.md
  */
 final class GeoConfigData extends Data
 {

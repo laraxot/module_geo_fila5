@@ -15,6 +15,10 @@ return [
         'icon' => 'ui-settings',
     ],
     'fields' => [
+        'nominatim_per_client_per_minute' => [
+            'label' => 'Adresssuchen pro Minute und Besucher',
+            'helper_text' => 'Wie viele noch nicht zwischengespeicherte Adresssuchen ein Besucher pro Minute ausführen darf. Der OpenStreetMap-Dienst erlaubt eine pro Sekunde für die gesamte Website.',
+        ],
         'default_map_provider' => [
             'label' => 'Standard-Kartenanbieter',
             'tooltip' => '',
