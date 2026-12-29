@@ -14,7 +14,7 @@ uses(LightTestCase::class);
 it('throws exception when api key is not configured', function (): void {
     $action = new GetAddressFromLocationIQAction;
 
-    config(['services.locationiq.key' => null]);
+    config(['geo.config.api_keys.locationiq' => null]);
 
     try {
         $action->execute('Milano, Italia');
@@ -28,7 +28,7 @@ it('throws exception when api key is not configured', function (): void {
 it('returns null when api response is not successful', function (): void {
     $action = new GetAddressFromLocationIQAction;
 
-    config(['services.locationiq.key' => 'test_key']);
+    config(['geo.config.api_keys.locationiq' => 'test_key']);
 
     Http::fake([
         '*' => Http::response(null, 500),
@@ -42,7 +42,7 @@ it('returns null when api response is not successful', function (): void {
 it('returns null when no results found', function (): void {
     $action = new GetAddressFromLocationIQAction;
 
-    config(['services.locationiq.key' => 'test_key']);
+    config(['geo.config.api_keys.locationiq' => 'test_key']);
 
     Http::fake([
         '*' => Http::response([], 200),
@@ -56,7 +56,7 @@ it('returns null when no results found', function (): void {
 it('returns null when first result is empty', function (): void {
     $action = new GetAddressFromLocationIQAction;
 
-    config(['services.locationiq.key' => 'test_key']);
+    config(['geo.config.api_keys.locationiq' => 'test_key']);
 
     Http::fake([
         '*' => Http::response([[]], 200),
@@ -70,7 +70,7 @@ it('returns null when first result is empty', function (): void {
 it('returns address data for valid response', function (): void {
     $action = new GetAddressFromLocationIQAction;
 
-    config(['services.locationiq.key' => 'test_key']);
+    config(['geo.config.api_keys.locationiq' => 'test_key']);
 
     Http::fake([
         '*' => Http::response([[
@@ -106,7 +106,7 @@ it('returns address data for valid response', function (): void {
 
     Assert::assertSame('it', $result->country_code);
 
-    Assert::assertSame(20100, $result->postal_code);
+    Assert::assertSame('20100', $result->postal_code);
 
     Assert::assertSame('Centro', $result->locality);
 
@@ -124,7 +124,7 @@ it('returns address data for valid response', function (): void {
 it('uses default country when missing', function (): void {
     $action = new GetAddressFromLocationIQAction;
 
-    config(['services.locationiq.key' => 'test_key']);
+    config(['geo.config.api_keys.locationiq' => 'test_key']);
 
     Http::fake([
         '*' => Http::response([[
@@ -146,7 +146,7 @@ it('uses default country when missing', function (): void {
 it('falls back to town and village for city', function (): void {
     $action = new GetAddressFromLocationIQAction;
 
-    config(['services.locationiq.key' => 'test_key']);
+    config(['geo.config.api_keys.locationiq' => 'test_key']);
 
     Http::fake([
         '*' => Http::response([[

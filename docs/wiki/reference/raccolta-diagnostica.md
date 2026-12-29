@@ -3,7 +3,8 @@ title: "Geo · Diagnostica"
 type: reference
 qmd: "Geo Diagnostica indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Geo · Diagnostica
@@ -24,18 +25,18 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [conflict resolutiones](#conflict-resolutiones-ffe81d6c69) · `conflict-resolutiones.md`
 - [conflict resolution](#conflict-resolution-494c63cde7) · `conflict_resolution.md`
 - [conflict resolution fixes](#conflict-resolution-fixes-40709d4c39) · `conflict_resolution_fixes.md`
-- [README](#readme-ea1094106b) · `git/conflict_resolution/README.md`
+- [Git Conflict Resolution Scripts](#readme-ea1094106b) · `git/conflict_resolution/README.md` · stato draft
 - [google maps service provider error](#google-maps-service-provider-error-0f383c5a7a) · `google-maps-service-provider-error.md`
 - [helper text normalization fix](#helper-text-normalization-fix-46f6a29e9e) · `helper-text-normalization-fix-.md`
 - [Helper Text Normalization Fix - Modulo Geo](#helper-text-normalization-fix-modulo-geo-9c20f3ebed) · `helper-text-normalization-fix-modulo-geo.md`
 - [troubleshooting](#troubleshooting-28c857f4f0) · `includes/troubleshooting.md`
-- [Issue #144 — Decisione: resolver CAP/indirizzo → Comune](#issue-144-cap-comune-resolver-decision-bcbffda759) · `issue-144-cap-comune-resolver-decision.md`
+- [Issue #144 — Decisione: resolver CAP/indirizzo → Comune](#issue-144-cap-comune-resolver-decision-bcbffda759) · `issue-144-cap-comune-resolver-decision.md` · stato accepted
 - [Issue #146 — Decisione: consolidamento gerarchie Geo e LocationDTO unico](#issue-146-geo-consolidation-decision-3adf8ae900) · `issue-146-geo-consolidation-decision.md`
 - [error curl](#error-curl-d7fff699d7) · `laragon/error-curl.md`
 - [merge conflicts resolution](#merge-conflicts-resolution-824ca5a035) · `merge-conflicts/merge-conflicts-resolution.md`
-- [merge conflicts resolution (superseded alias)](#merge-conflicts-resolution-ccbf7ca84c) · `merge-conflicts/merge_conflicts_resolution.md`
+- [Risoluzione Conflitti di Merge - Modulo Geo](#merge-conflicts-resolution-ccbf7ca84c) · `merge-conflicts/merge_conflicts_resolution.md` · stato superseded
 - [merges resolution](#merges-resolution-30db66eb2b) · `merge-conflicts/merges-resolution.md`
-- [merge conflicts resolution](#merge-conflicts-resolution-87057dd772) · `merge-conflicts-resolution.md`
+- [Risoluzione Conflitti di Merge - Modulo Geo](#merge-conflicts-resolution-87057dd772) · `merge-conflicts-resolution.md` · stato draft
 - [merge conflicts resolution](#merge-conflicts-resolution-782412d983) · `merge_conflicts_resolution.md`
 - [merges resolution](#merges-resolution-e6893d493a) · `merges-resolution.md`
 - [errors](#errors-ffc0a012da) · `quick-reference/errors.md`
@@ -55,22 +56,6 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 ## troubleshooting
 
 Fonte `ai/claude/troubleshooting.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "troubleshooting"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "troubleshooting"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Troubleshooting Claude Code per PTVX
 
@@ -286,22 +271,6 @@ npx -y @modelcontextprotocol/server-fetch
 
 Fonte `ai/gemini/troubleshooting.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "troubleshooting"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "troubleshooting"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Troubleshooting Gemini Code Assist per PTVX
 
 ---
@@ -375,22 +344,6 @@ Stessi problemi di Claude Code. Vedi [Troubleshooting Claude](raccolta-diagnosti
 ## troubleshooting
 
 Fonte `ai/iflow/troubleshooting.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "troubleshooting"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "troubleshooting"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Troubleshooting iFlow CLI per PTVX
 
@@ -503,25 +456,6 @@ Stessi problemi di Claude Code e Gemini. Vedi [Troubleshooting Claude](raccolta-
 ## Errori Comuni
 
 Fonte `base/issues.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "issues"
-issues: []
-discussions: []
-title: Errori Comuni
-description: Come Risolvere gli Errori più Comuni
-extends: _layouts.documentation
-section: content
-status: draft
-~~~
-
-</details>
 
 # Come Risolvere gli Errori più Comuni {#issues}
 
@@ -670,22 +604,6 @@ E' possibile fare un backup del progetto con il file
 
 Fonte `chat/handoff-function-extra-relation-typeerror.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "handoff function extra relation typeerror"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "handoff function extra relation typeerror"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Handoff: FunctionExtra TypeError + disciplina bugfix
 
 ## Stato
@@ -747,23 +665,6 @@ Repo: `provtv/module_sigma_fila5`
 ## Token Overflow Solution — Endpoint Compression & Context Management
 
 Fonte `chat/token-overflow-solution.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "token overflow solution"
-issues: []
-discussions: []
-title: Token Overflow Solution — Endpoint Compression & Context Management
-type: guide
-tags: [token-budget, compression, infrastructure, context-management, anthropic-api]
-created: 2026-05-19
-updated: 2026-05-19
-references: [context-compaction-strategy.md, file-locking-pattern.md, tool-chain-setup.md]
-status: draft
-~~~
-
-</details>
 
 # Token Overflow Solution — Endpoint Compression & Context Management
 
@@ -970,22 +871,6 @@ TOTAL: 66K ✅
 ## class not found errors
 
 Fonte `class_not_found_errors.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "class not found errors"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "class not found errors"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # PHPStan Class Not Found Errors - Legacy Module References
 
@@ -1243,7 +1128,7 @@ Includere controlli PHPStan nella pipeline:
 ## Backlink
 
 - [Root PHPStan Rules](../../../../docs/project/phpstan_rules.md)
-- [Geo Module Structure](raccolta-funzionalita-parte-c.md#structure-762facfb81)
+- [Geo Module Structure](raccolta-funzionalita-parte-a.md#structure-762facfb81)
 - [Employee PHPStan Covariance](../../employee/project_docs/phpstan_covariance_issues.md)
 
 
@@ -1253,239 +1138,24 @@ Includere controlli PHPStan nella pipeline:
 
 Fonte `claude/development/bugfix-guide.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [bugfix](raccolta-strumenti.md#bugfix-cf63c91e6f). Originale: `git cat-file -p baa01b980bf02db917bd302cb2fa6e89aa51d3ad`.
 
-~~~yaml
-title: "bugfix guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "bugfix guide"
-issues: []
-discussions: []
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Guida Completa per Bug Fixing - Laraxot
+**Guida Completa per Bug Fixing - Laraxot**
 
-## Principi Fondamentali
 
-### Analisi Sistematica
-- **Comprensione della causa radice**: Analisi approfondita del codice e del contesto
-- **Approccio metodico**: Seguire sempre un processo sistematico di risoluzione
-- **Integrità documentazione**: Mantenere la documentazione aggiornata durante tutto il processo
-- **Rispetto dei confini**: Rispettare i confini e le responsabilità dei moduli
-- **Aggiornamento continuo**: Aggiornare costantemente le cartelle docs come fonte primaria di memoria
+**Causa Tipica**
 
-## Processo di Documentazione
-
-### Prima di Apportare Modifiche
-1. **Studio della documentazione**: Analizzare la documentazione nella cartella `docs` del modulo (NON nella cartella `docs` della root)
-2. **Collegamenti bidirezionali**: Creare collegamenti tra documentazione del modulo e documentazione root
-3. **Aggiornamento preventivo**: Aggiornare la documentazione pertinente prima di implementare le correzioni
-4. **Verifica duplicazioni**: Controllare che non esistano già file che trattano lo stesso argomento
-
-### Struttura della Documentazione
-- **Documentazione locale**: `Modules/<ModuleName>/docs/` per contenuti specifici del modulo
-- **Documentazione root**: `/docs/` per panoramiche generali e collegamenti
-- **File .mdc**: Posizionare in `.windsurf/rules/` e `.cursor/rules/` della root del progetto
-- **Convenzioni naming**: Tutti i file e cartelle in `docs/` devono essere in minuscolo (eccetto `README.md`)
-
-## Organizzazione del Codice
-
-### Struttura Namespace
-- **Corretto**: `Modules\<module>\` (NON `Modules\<module>\App\`)
-- **Componenti Filament**: `Modules\<module>\Filament`
-- **Estensioni**: Mai estendere classi Filament direttamente - utilizzare classi XotBase
-- **ServiceProvider**: Estendere `Modules\Xot\Providers\XotBaseServiceProvider` invece di `Illuminate\Support\ServiceProvider`
-
-### Regole per le Traduzioni
-- **Mai utilizzare `->label()`**: Crea accoppiamento stretto e viola la separazione delle responsabilità
-- **LangServiceProvider**: Utilizzare per tutte le traduzioni automatiche
-- **Posizionamento**: Memorizzare traduzioni in `Modules/<module>/lang/<language>/`
-- **Struttura espansa**: Seguire sempre la struttura di traduzione espansa
-- **Placeholder file upload**: Deve indicare l'azione da compiere (es. "Carica Fattura") NON il contenuto
-
-## Pattern di Correzione Comuni
-
-### 1. Classi Resource
-- **Rimuovere metodi vuoti**: `getTableColumn`, `getTableFilters`, `getBulkActions` se vuoti
-- **Rimuovere `getPages`**: Se restituisce solo pagine di default
-- **Array associativi**: Utilizzare array associativi con chiavi stringa per tutti i metodi
-- **Implementare `getTableColumns()`**: Con chiavi stringa univoche
-
-### 2. Gestione Form
-- **Enum per type safety**: Convertire opzioni array in enum
-- **Regole di validazione**: Utilizzare regole di validazione appropriate
-- **Gestione errori**: Implementare gestione errori appropriata
-
-### 3. ServiceProvider
-- **Proprietà `$name`**: Dichiarare `public string $name = '<ModuleName>';` immediatamente dopo la dichiarazione della classe
-- **Nessun docblock**: Non utilizzare docblock sopra questa proprietà
-- **Visibilità public**: Mantenere per compatibilità con la classe base
-
-## Strategia di Implementazione
-
-### 1. Fase di Analisi
-- **Contesto dell'errore**: Comprendere il contesto completo
-- **Componenti correlati**: Controllare componenti correlati
-- **Modifiche recenti**: Rivedere modifiche recenti
-- **Classi estese**: Analizzare classi estese e traits correlati
-
-### 2. Aggiornamento Documentazione
-- **Documentazione modulo**: Aggiornare documentazione del modulo
-- **Documentazione root**: Creare/aggiornare documentazione root
-- **Collegamenti bidirezionali**: Aggiungere collegamenti bidirezionali
-- **Coerenza**: Verificare coerenza con documentazione esistente
-
-### 3. Implementazione
-- **Principi DRY e KISS**: Seguire principi di codice pulito
-- **Implicazioni architetturali**: Considerare implicazioni architetturali
-- **Compatibilità**: Mantenere compatibilità all'indietro
-- **Spatie Laravel Data**: Utilizzare per DTO
-- **Spatie QueableActions**: Preferire invece di services tradizionali
-
-### 4. Testing e Qualità
-- **Test della correzione**: Testare la correzione implementata
-- **Controllo regressioni**: Controllare regressioni
-- **Aggiornamento test**: Aggiornare test se necessario
-- **Test di regressione**: Scrivere test di regressione
-- **Integrazione moduli**: Verificare integrazione con moduli interconnessi
-
-## Controllo Qualità
-
-### Standard di Codice
-- **PHPStan**: Eseguire PHPStan (livello 10)
-- **PSR-12**: Garantire conformità PSR-12
-- **Type safety**: Verificare type safety
-- **Sicurezza**: Controllare implicazioni di sicurezza
-- **Strict types**: Utilizzare `declare(strict_types=1);` in tutti i file PHP
-
-### Best Practices
-- **Modifiche minime**: Mantenere modifiche minime e focalizzate
-- **Documentazione decisioni**: Documentare decisioni e motivazioni
-- **Performance**: Considerare implicazioni di performance
-- **Principio sorpresa minima**: Seguire il principio della sorpresa minima
-- **Type hints espliciti**: Utilizzare type hints espliciti e specifici
-- **Evitare mixed**: Evitare l'uso di `mixed` quando possibile
-
-## Errori Comuni da Evitare
-
-### Anti-Pattern Architetturali
-- **Estensioni dirette Filament**: Mai estendere direttamente classi Filament
-- **Stringhe hardcoded**: Evitare stringhe e label hardcoded
-- **Confini moduli**: Non ignorare confini dei moduli
-- **Documentazione**: Non saltare aggiornamenti documentazione
-- **ServiceProvider sbagliato**: Non utilizzare `Illuminate\Support\ServiceProvider`
-- **Metodi `getHeaderActions`**: Che restituiscono solo `DeleteAction`
-
-### Errori di Sintassi Comuni
-- **Metodi fuori dalla classe**: ParseError per metodi dichiarati fuori dal blocco della classe
-- **Parentesi graffa finale**: La chiusura della classe (`}`) deve essere l'ultima istruzione del file
-- **Metodi orfani**: Controllare sempre che non restino metodi orfani dopo refactor
-
-### Esempio Corretto
-```php
-class Example {
-    public function foo() {}
-    // ...
-} // <--- questa DEVE essere l'ultima parentesi graffa
-```
-
-## Gestione ParseError Specifici
-
-### Causa Tipica
 Un errore `ParseError: syntax error, unexpected token "protected", expecting end of file` si verifica quando una funzione viene dichiarata **fuori dal blocco della classe**. Questo accade spesso dopo una parentesi graffa di chiusura `}` della classe, lasciando il metodo "orfano".
-
-### Soluzione
-1. **Spostare metodi**: Sempre all'interno della classe corretta
-2. **Verificare chiusura**: La parentesi graffa di chiusura della classe sia l'ultima istruzione
-3. **Eliminare se inutile**: Se il metodo non serve più, eliminarlo
-
-### Best Practice
-- Ogni funzione/membro deve essere dichiarato **all'interno** della classe
-- La chiusura della classe (`}`) deve essere l'ultima istruzione del file
-- Dopo ogni refactor, controllare che non restino metodi orfani
-- Utilizzare sempre editor con linting attivo per prevenire errori di sintassi
-
-## Processo di Revisione
-
-### Auto-Revisione
-- **Revisione modifiche**: Auto-revisione delle modifiche
-- **Problemi simili**: Controllare problemi simili nel codebase
-- **Documentazione**: Aggiornare documentazione pertinente
-- **Test automatizzati**: Considerare creazione test automatizzati
-- **Categorizzazione**: Categorizzare sistematicamente i bugfix
-
-### Gestione Post-Fix
-- **Test di regressione**: Implementare test di regressione
-- **Moduli interconnessi**: Verificare impatti su moduli interconnessi
-- **Pattern documentation**: Documentare pattern e anti-pattern identificati
-- **Contesto completo**: Registrare contesto completo del bug
-- **Commit standardizzati**: Utilizzare formato `fix(modulo): breve descrizione`
-
-## Filosofia e Principi
-
-### Approccio Olistico
-- **Filosofia**: "Il codice pulito riflette una mente ordinata"
-- **Politica**: "Ogni decisione tecnica ha implicazioni architetturali"
-- **Religione**: "La coerenza del codice è sacra"
-- **Zen**: "Semplicità e funzionalità in equilibrio perfetto"
-
-### Principi di Sostenibilità
-- **Debito tecnico**: Prevenire accumulo di debito tecnico
-- **Longevità**: Progettare per la longevità del codice
-- **Manutenibilità**: Prioritizzare la manutenibilità
-- **Trasparenza**: Documentare ogni decisione importante
-
-## Aggiornamento Continuo
-
-### Sistema di Apprendimento
-- **Regole personali**: Aggiornare `.windsurf/rules`, `.cursor/rules`, `.cursor/memories`
-- **Knowledge base**: Creare sistema di intelligenza artificiale personale
-- **Prevenzione errori**: Implementare sistema di prevenzione errori
-- **Accumulo conoscenza**: Accumulare conoscenza procedurale
-
-### Categorizzazione Sistematica
-- **Aree problematiche**: Identificare aree problematiche nel tempo
-- **Pattern ricorrenti**: Riconoscere pattern ricorrenti
-- **Opportunità refactoring**: Identificare opportunità di refactoring
-- **Miglioramento continuo**: Utilizzare informazioni per miglioramento continuo
-
----
-
-*Ultimo aggiornamento: 2025-08-04*
-*Versione: 2.0*
-*Compatibilità: Laraxot <nome progetto>, PHP 8.2+, Laravel 12+, Filament 3.4+*
 
 
 <a id="codex-error-fix-f27ee691d0"></a>
 
 ## codex error fix
 
-Fonte `codex-error-fix.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "codex error fix"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "codex error fix"
-issues: []
-discussions: []
-module: theme
-topic: codex-error-fix
-canonical: ../../../Themes/docs/shared-components/codex-error-fix.md
-status: stub
-~~~
-
-</details>
+Fonte `codex-error-fix.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/codex-error-fix.md
 
@@ -1494,7 +1164,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/codex-error-
 
 ## conflict resolution fixes
 
-Fonte `conflict-resolution-fixes.md`
+Fonte `conflict-resolution-fixes.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -1513,61 +1183,7 @@ superseded_by: conflict-resolutiones.md
 
 </details>
 
-# Risoluzione Conflitti Git - Modulo Geo
-
-## Panoramica
-Documentazione della risoluzione dei conflitti Git nel modulo Geo che bloccavano l'analisi PHPStan.
-
-## File Interessati
-
-### 1. app/Filament/Widgets/LocationMapTableWidget.php
-**Problema**: Marker di conflitto  causavano ParseError
-**Risoluzione**: Selezione della "current change" per tutti i conflitti
-
-**Conflitti risolti**:
-- Importazioni Filament Forms e Tables
-- Metodo `table()` con signature corretta
-- Organizzazione delle importazioni
-
-**Esempi di risoluzione**:
-```php
-// PRIMA (conflitto)
-use Filament\Tables\Columns\TextColumn;
-use Filament\Tables\Table;
-use Filament\Forms;
-use Filament\Forms\Components\TextInput;
-use Filament\Forms\Components\Section;
-use Filament\Tables\Columns\TextColumn;
-
-// DOPO (risolto)
-use Filament\Forms;
-use Filament\Forms\Components\TextInput;
-use Filament\Forms\Components\Section;
-use Filament\Tables\Columns\TextColumn;
-use Filament\Tables\Table;
-```
-
-## Metodologia di Risoluzione
-1. **Identificazione**: Script automatico per trovare tutti i marker
-2. **Selezione**: Sempre "current change" (contenuto tra `=======` e `>>>>>>>`)
-3. **Backup**: Backup automatico prima delle modifiche
-4. **Verifica**: Controllo che non rimangano marker di conflitto
-
-## Risultati
-- ✅ **0 marker di conflitto** rimasti
-- ✅ **ParseError risolti** - PHPStan può procedere
-- ✅ **Funzionalità preservate** - nessuna perdita di codice
-- ✅ **Conformità** agli standard di qualità
-
-## Script Utilizzato
-- `bashscripts/fix_git_conflicts_current_change.sh` v4.0
-- Algoritmo AWK robusto per parsing sicuro
-- Modalità dry-run per test
-- Backup automatico completo
-
-## Collegamenti
-- [Script Risoluzione Conflitti](../../../bashscripts/docs/conflict_resolution_script_improvements.md)
-- [Report Completo PHPStan Fixes](../../../bashscripts/docs/phpstan_fixes_comprehensive_report.md)
+Testo uguale o quasi a [conflict resolutiones](#conflict-resolutiones-ffe81d6c69). Originale: `git cat-file -p 2cbc30373a60b9693b0ea2b0a32120934349b1b5`.
 
 
 <a id="conflict-resolution-a4141ba3a2"></a>
@@ -1576,179 +1192,12 @@ use Filament\Tables\Table;
 
 Fonte `conflict-resolution.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Risoluzione Conflitti Git - Modulo Geo](../argomenti/git-e-conflitti.md#conflict-resolution-1-34909097cb). Originale: `git cat-file -p c10f26bd9b18926750f6d73829e7eb7e26e68d33`. Pagina prima della riduzione: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-diagnostica.md`.
 
-~~~yaml
-title: "conflict resolution"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "conflict resolution"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Risoluzione Conflitti Git - Modulo Geo
-
-## Data: [DATE]
-
-## File Corretti
-
-### 1. AddressResource.php
-**Percorso**: `laravel/Modules/Geo/app/Filament/Resources/AddressResource.php`
-
-**Conflitti Risolti**:
-- Rimosso codice commentato obsoleto per Comune::query()
-- Mantenuta implementazione corretta con Locality::query()
-- Risolto conflitto nella gestione del campo postal_code
-
-**Modifiche Applicate**:
-```php
-// VERSIONE CORRETTA
-$res=Locality::query()
-    ->where('region_id', $region)
-    ->where('province_id', $province)
-    ->when($city, fn($query) => $query->where('id', $city))
-    ->select('postal_code')
-    ->distinct()
-    ->orderBy('postal_code')
-    ->get()
-    ->pluck('postal_code', 'postal_code')
-    ->toArray();
-```
-
-### 2. Locality.php
-**Percorso**: `laravel/Modules/Geo/app/Models/Locality.php`
-
-**Conflitti Risolti**:
-- Aggiunto import corretto: `use function Safe\json_decode;`
-- Mantenuta implementazione con map() per gestione postal_code
-- Risolto conflitto nella gestione dei dati JSON
-
-**Modifiche Applicate**:
-```php
-use function Safe\json_decode;
-
-// Nel metodo getRows()
-->get()
-->map(function($row){
-    /** @phpstan-ignore offsetAccess.nonOffsetAccessible, property.notFound */
-    $postal_code=json_decode($row->postal_code)[0];
-    /** @phpstan-ignore property.notFound */
-    $row->postal_code=$postal_code;
-    return $row;
-});
-```
-
-### 3. File di Traduzione
-**Percorso**: `laravel/Modules/Geo/lang/en/`
-
-**File Corretti**:
-- `webbingbrasil-map.php`: Traduzioni in inglese corrette
-- `geo.php`: Traduzioni in inglese per messaggi di errore
-
-**Modifiche Applicate**:
-```php
-// webbingbrasil-map.php
-'label' => 'Webbingbrasil Map',
-'group' => 'Territory Management',
-
-// geo.php
-'network_error' => 'Network error',
-'not_found' => 'Location not found',
-```
-
-## File del Tema Two Corretti
-
-### 1. doctor_states.php
-**Percorsi**:
-- `laravel/Themes/Two/lang/it/doctor_states.php`
-- `laravel/Themes/Two/lang/en/doctor_states.php`
-- `laravel/Themes/Two/lang/de/doctor_states.php`
-
-**Conflitti Risolti**:
-- Rimossa duplicazione delle chiavi integration_*
-- Mantenuta struttura corretta senza ripetizioni
-- Aggiunto `declare(strict_types=1);` dove mancante
-
-### 2. patient_states.php
-**Percorsi**:
-- `laravel/Themes/Two/lang/it/patient_states.php`
-- `laravel/Themes/Two/lang/en/patient_states.php`
-- `laravel/Themes/Two/lang/de/patient_states.php`
-
-**Conflitti Risolti**:
-- Rimossa duplicazione delle chiavi integration_*
-- Mantenuta struttura corretta senza ripetizioni
-- Aggiunto `declare(strict_types=1);` dove mancante
-
-## Verifiche Post-Correzione
+Righe presenti solo qui:
 
 
-### 2. Validazione PHPStan
-```bash
-cd laravel
-./vendor/bin/phpstan analyze Modules/Geo --level=9
-```
-**Risultato**: Errori risolti per Locality model
-
-### 3. Test Traduzioni
-```bash
-php artisan lang:check
-```
-**Risultato**: Struttura traduzioni corretta
-
-## Impatto sulle Funzionalità
-
-### 1. AddressResource
-- ✅ Funzionalità di ricerca indirizzi mantenuta
-- ✅ Filtri per regione/provincia funzionanti
-- ✅ Gestione postal_code corretta
-
-### 2. Locality Model
-- ✅ Sushi model funzionante
-- ✅ Gestione JSON postal_code corretta
-- ✅ Relazioni con Region/Province mantenute
-
-### 3. Traduzioni
-- ✅ Tutte le lingue (IT, EN, DE) corrette
-- ✅ Struttura coerente tra moduli
-- ✅ Nessuna duplicazione di chiavi
-
-## Documentazione Aggiornata
-
-### Collegamenti Correlati
-- [Address Implementation](raccolta-funzionalita.md#address-implementation-6500a25a36)
-- [Locality Model](models/locality.md)
-- [Filament Integration](raccolta-interfaccia.md#filament-integration-565a2b0d77)
-- [Translation Guidelines](../../../../docs/project/translation-standards.md)
-
-### Note per Sviluppatori
-1. **Sempre** usare `declare(strict_types=1);` nei file di traduzione
-2. **Evitare** duplicazioni nelle chiavi di traduzione
-3. **Mantenere** coerenza tra le tre lingue (IT, EN, DE)
-4. **Testare** PHPStan dopo modifiche ai modelli
-5. **Documentare** conflitti risolti per riferimento futuro
-
-## Checklist Post-Correzione
-
-- [x] Tutti i conflitti Git risolti
-- [x] PHPStan passa senza errori
-- [x] Traduzioni coerenti in tutte le lingue
-- [x] Funzionalità AddressResource testate
-- [x] Locality model funzionante
-- [x] Documentazione aggiornata
-- [x] Collegamenti bidirezionali creati
-
----
-
-**Ultimo aggiornamento**: [DATE]
-**Autore**: Sistema di correzione automatica
-**Stato**: ✅ Completato
+**Risoluzione Conflitti Git - Modulo Geo**
 
 
 <a id="conflict-resolutiones-ffe81d6c69"></a>
@@ -1756,22 +1205,6 @@ php artisan lang:check
 ## conflict resolutiones
 
 Fonte `conflict-resolutiones.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "conflict resolutiones"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "conflict resolutiones"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Risoluzione Conflitti Git - Modulo Geo
 
@@ -1836,185 +1269,14 @@ use Filament\Tables\Table;
 
 Fonte `conflict_resolution.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "conflict resolution"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "conflict resolution"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Risoluzione Conflitti Git - Modulo Geo
-
-## Data: 2025-01-06
-
-## File Corretti
-
-### 1. AddressResource.php
-**Percorso**: `laravel/Modules/Geo/app/Filament/Resources/AddressResource.php`
-
-**Conflitti Risolti**:
-- Rimosso codice commentato obsoleto per Comune::query()
-- Mantenuta implementazione corretta con Locality::query()
-- Risolto conflitto nella gestione del campo postal_code
-
-**Modifiche Applicate**:
-```php
-// VERSIONE CORRETTA
-$res=Locality::query()
-    ->where('region_id', $region)
-    ->where('province_id', $province)
-    ->when($city, fn($query) => $query->where('id', $city))
-    ->select('postal_code')
-    ->distinct()
-    ->orderBy('postal_code')
-    ->get()
-    ->pluck('postal_code', 'postal_code')
-    ->toArray();
-```
-
-### 2. Locality.php
-**Percorso**: `laravel/Modules/Geo/app/Models/Locality.php`
-
-**Conflitti Risolti**:
-- Aggiunto import corretto: `use function Safe\json_decode;`
-- Mantenuta implementazione con map() per gestione postal_code
-- Risolto conflitto nella gestione dei dati JSON
-
-**Modifiche Applicate**:
-```php
-use function Safe\json_decode;
-
-// Nel metodo getRows()
-->get()
-->map(function($row){
-    /** @phpstan-ignore offsetAccess.nonOffsetAccessible, property.notFound */
-    $postal_code=json_decode($row->postal_code)[0];
-    /** @phpstan-ignore property.notFound */
-    $row->postal_code=$postal_code;
-    return $row;
-});
-```
-
-### 3. File di Traduzione
-**Percorso**: `laravel/Modules/Geo/lang/en/`
-
-**File Corretti**:
-- `webbingbrasil-map.php`: Traduzioni in inglese corrette
-- `geo.php`: Traduzioni in inglese per messaggi di errore
-
-**Modifiche Applicate**:
-```php
-// webbingbrasil-map.php
-'label' => 'Webbingbrasil Map',
-'group' => 'Territory Management',
-
-// geo.php
-'network_error' => 'Network error',
-'not_found' => 'Location not found',
-```
-
-## File del Tema Two Corretti
-
-### 1. doctor_states.php
-**Percorsi**:
-- `laravel/Themes/Two/lang/it/doctor_states.php`
-- `laravel/Themes/Two/lang/en/doctor_states.php`
-- `laravel/Themes/Two/lang/de/doctor_states.php`
-
-**Conflitti Risolti**:
-- Rimossa duplicazione delle chiavi integration_*
-- Mantenuta struttura corretta senza ripetizioni
-- Aggiunto `declare(strict_types=1);` dove mancante
-
-### 2. patient_states.php
-**Percorsi**:
-- `laravel/Themes/Two/lang/it/patient_states.php`
-- `laravel/Themes/Two/lang/en/patient_states.php`
-- `laravel/Themes/Two/lang/de/patient_states.php`
-
-**Conflitti Risolti**:
-- Rimossa duplicazione delle chiavi integration_*
-- Mantenuta struttura corretta senza ripetizioni
-- Aggiunto `declare(strict_types=1);` dove mancante
-
-## Verifiche Post-Correzione
-
-
-### 2. Validazione PHPStan
-```bash
-cd laravel
-./vendor/bin/phpstan analyze Modules/Geo --level=9
-```
-**Risultato**: Errori risolti per Locality model
-
-### 3. Test Traduzioni
-```bash
-php artisan lang:check
-```
-**Risultato**: Struttura traduzioni corretta
-
-## Impatto sulle Funzionalità
-
-### 1. AddressResource
-- ✅ Funzionalità di ricerca indirizzi mantenuta
-- ✅ Filtri per regione/provincia funzionanti
-- ✅ Gestione postal_code corretta
-
-### 2. Locality Model
-- ✅ Sushi model funzionante
-- ✅ Gestione JSON postal_code corretta
-- ✅ Relazioni con Region/Province mantenute
-
-### 3. Traduzioni
-- ✅ Tutte le lingue (IT, EN, DE) corrette
-- ✅ Struttura coerente tra moduli
-- ✅ Nessuna duplicazione di chiavi
-
-## Documentazione Aggiornata
-
-### Collegamenti Correlati
-- [Address Implementation](raccolta-funzionalita.md#address-implementation-6500a25a36)
-- [Locality Model](models/locality.md)
-- [Filament Integration](raccolta-interfaccia.md#filament-integration-565a2b0d77)
-- [Translation Guidelines](../../../../docs/project/translation-standards.md)
-
-### Note per Sviluppatori
-1. **Sempre** usare `declare(strict_types=1);` nei file di traduzione
-2. **Evitare** duplicazioni nelle chiavi di traduzione
-3. **Mantenere** coerenza tra le tre lingue (IT, EN, DE)
-4. **Testare** PHPStan dopo modifiche ai modelli
-5. **Documentare** conflitti risolti per riferimento futuro
-
-## Checklist Post-Correzione
-
-- [x] Tutti i conflitti Git risolti
-- [x] PHPStan passa senza errori
-- [x] Traduzioni coerenti in tutte le lingue
-- [x] Funzionalità AddressResource testate
-- [x] Locality model funzionante
-- [x] Documentazione aggiornata
-- [x] Collegamenti bidirezionali creati
-
----
-
-**Autore**: Sistema di correzione automatica
-**Stato**: ✅ Completato
+Testo uguale o quasi a [Risoluzione Conflitti Git - Modulo Geo](../argomenti/git-e-conflitti.md#conflict-resolution-1-34909097cb). Originale: `git cat-file -p 74041057c8a97e2bd7bbc69ec695caebdc31e2d9`.
 
 
 <a id="conflict-resolution-fixes-40709d4c39"></a>
 
 ## conflict resolution fixes
 
-Fonte `conflict_resolution_fixes.md`
+Fonte `conflict_resolution_fixes.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -2033,92 +1295,27 @@ superseded_by: conflict-resolutiones.md
 
 </details>
 
-# Risoluzione Conflitti Git - Modulo Geo
+Testo uguale o quasi a [conflict resolutiones](#conflict-resolutiones-ffe81d6c69). Originale: `git cat-file -p d56a46791c79d0a25638678cd6e4a5d5b3c0c8f7`.
 
-## Panoramica
-Documentazione della risoluzione dei conflitti Git nel modulo Geo che bloccavano l'analisi PHPStan.
+Righe presenti solo qui:
 
-## File Interessati
 
-### 1. app/Filament/Widgets/LocationMapTableWidget.php
-**Problema**: Marker di conflitto  causavano ParseError
-**Risoluzione**: Selezione della "current change" per tutti i conflitti
+**Metodologia di Risoluzione**
 
-**Conflitti risolti**:
-- Importazioni Filament Forms e Tables
-- Metodo `table()` con signature corretta
-- Organizzazione delle importazioni
-
-**Esempi di risoluzione**:
-```php
-// PRIMA (conflitto)
-use Filament\Tables\Columns\TextColumn;
-use Filament\Tables\Table;
-use Filament\Forms;
-use Filament\Forms\Components\TextInput;
-use Filament\Forms\Components\Section;
-use Filament\Tables\Columns\TextColumn;
-
-// DOPO (risolto)
-use Filament\Forms;
-use Filament\Forms\Components\TextInput;
-use Filament\Forms\Components\Section;
-use Filament\Tables\Columns\TextColumn;
-use Filament\Tables\Table;
-```
-
-## Metodologia di Risoluzione
-1. **Identificazione**: Script automatico per trovare tutti i marker
 2. **Selezione**: Sempre "current change" (contenuto tra `-------` e `CONFLICT_END`)
-3. **Backup**: Backup automatico prima delle modifiche
-4. **Verifica**: Controllo che non rimangano marker di conflitto
-
-## Risultati
-- ✅ **0 marker di conflitto** rimasti
-- ✅ **ParseError risolti** - PHPStan può procedere
-- ✅ **Funzionalità preservate** - nessuna perdita di codice
-- ✅ **Conformità** agli standard di qualità
-
-## Script Utilizzato
-- `bashscripts/fix_git_conflicts_current_change.sh` v4.0
-- Algoritmo AWK robusto per parsing sicuro
-- Modalità dry-run per test
-- Backup automatico completo
-
-## Collegamenti
-- [Script Risoluzione Conflitti](../../../bashscripts/docs/conflict_resolution_script_improvements.md)
-- [Report Completo PHPStan Fixes](../../../bashscripts/docs/phpstan_fixes_comprehensive_report.md)
 
 
 <a id="readme-ea1094106b"></a>
 
-## README
+## Git Conflict Resolution Scripts
 
-Fonte `git/conflict_resolution/README.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "README"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "README"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Git Conflict Resolution Scripts
+Fonte `git/conflict_resolution/README.md` · stato draft
 
 Questa cartella contiene script specializzati per la risoluzione automatica dei conflitti Git.
 
-## Script Disponibili
+#### Script Disponibili
 
-### 🆕 resolve_conflicts_current_change.sh (V5.0) - **CONSIGLIATO**
+##### 🆕 resolve_conflicts_current_change.sh (V5.0) - **CONSIGLIATO**
 
 Script principale ottimizzato per risolvere automaticamente tutti i conflitti Git scegliendo sempre la "current change" (il contenuto tra `=======` e `>>>>>>>`).
 
@@ -2161,50 +1358,50 @@ Lo script genera automaticamente:
 - Backup dei file modificati in `bashscripts/backups/` con timestamp
 - Riepilogo dettagliato con statistiche
 
-### Script Legacy
+##### Script Legacy
 
-#### auto_resolve_head_conflicts.sh
+###### auto_resolve_head_conflicts.sh
 Script più vecchio con funzionalità di base per la risoluzione automatica.
 
-#### resolve_head_conflicts_advanced.sh
+###### resolve_head_conflicts_advanced.sh
 Versione avanzata del vecchio script con più opzioni.
 
-#### resolve_head_conflicts.sh
+###### resolve_head_conflicts.sh
 Script semplice per risoluzione basic.
 
-## Best Practices
+#### Best Practices
 
-### 1. **SEMPRE usare dry-run prima**
+##### 1. **SEMPRE usare dry-run prima**
 ```bash
 ./resolve_conflicts_current_change.sh --dry-run --verbose
 ```
 Questo ti permette di vedere esattamente cosa farà lo script senza modificare nulla.
 
-### 2. **Verifica i risultati**
+##### 2. **Verifica i risultati**
 Dopo l'esecuzione, controlla sempre:
 - I file di log generati
 - I backup creati
 - Che non ci siano conflitti rimanenti
 
-### 3. **Test il codice**
+##### 3. **Test il codice**
 Dopo la risoluzione automatica:
 - Esegui i test della tua applicazione
 - Verifica che tutto funzioni come aspettato
 - Controlla con `git status` e `git diff`
 
-### 4. **Backup aggiuntivi**
+##### 4. **Backup aggiuntivi**
 Per progetti critici, considera un backup completo del repository prima dell'esecuzione.
 
-## Quando NON usare questi script
+#### Quando NON usare questi script
 
 - ❌ Conflitti complessi che richiedono merge manuale intelligente
 - ❌ Quando la "current change" potrebbe non essere sempre la scelta corretta
 - ❌ File di configurazione critica dove entrambe le versioni potrebbero essere necessarie
 - ❌ Quando non sei sicuro di quale versione mantenere
 
-## Troubleshooting
+#### Troubleshooting
 
-### Script non trova conflitti
+##### Script non trova conflitti
 ```bash
 # Verifica manualmente
 find . -name "*.php" -o -name "*.md" | xargs grep -l "<<<<<<< "
@@ -2213,12 +1410,12 @@ find . -name "*.php" -o -name "*.md" | xargs grep -l "<<<<<<< "
 git status --porcelain | grep "^UU"
 ```
 
-### Conflitti rimanenti dopo l'esecuzione
+##### Conflitti rimanenti dopo l'esecuzione
 1. Controlla il file di log per errori specifici
 2. Esegui di nuovo il dry-run per vedere cosa manca
 3. Risolvi manualmente i conflitti rimanenti
 
-### Problemi di permessi
+##### Problemi di permessi
 ```bash
 # Rendi lo script eseguibile
 chmod +x resolve_conflicts_current_change.sh
@@ -2227,7 +1424,7 @@ chmod +x resolve_conflicts_current_change.sh
 ls -la
 ```
 
-## Struttura dei File Generati
+#### Struttura dei File Generati
 
 ```
 bashscripts/
@@ -2243,18 +1440,18 @@ bashscripts/
         └── resolve_conflicts_current_change.sh
 ```
 
-## Supporto
+#### Supporto
 
 Per problemi o miglioramenti, controlla:
 1. I file di log generati automaticamente
 2. La documentazione generale in `bashscripts/docs/`
 3. Gli script legacy per confronti
 
-## Collegamenti Utili
+#### Collegamenti Utili
 
-- [Documentazione Git Conflicts](../docs/git_conflicts_resolution.md)
-- [Script Documentation](../docs/fix_all_git_conflicts.md)
-- [Best Practices Git](../docs/git_scripts.md)
+- [Documentazione Git Conflicts](../../integrazioni/git/docs/git_conflicts_resolution.md)
+- [Script Documentation](../../integrazioni/git/docs/fix_all_git_conflicts.md)
+- [Best Practices Git](raccolta-strumenti.md#git-scripts-fa73c7fa7f)
 
 
 <a id="google-maps-service-provider-error-0f383c5a7a"></a>
@@ -2262,22 +1459,6 @@ Per problemi o miglioramenti, controlla:
 ## google maps service provider error
 
 Fonte `google-maps-service-provider-error.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "google maps service provider error"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "google maps service provider error"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Errore FilamentGoogleMapsServiceProvider - Risoluzione
 
@@ -2367,22 +1548,6 @@ Il ServiceProvider deve essere registrato nel `composer.json` del modulo:
 ## helper text normalization fix
 
 Fonte `helper-text-normalization-fix-.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "helper text normalization fix "
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "helper text normalization fix "
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Helper Text Normalization Fix - Modulo Geo
 
@@ -2533,160 +1698,7 @@ Assicurarsi che tutti i membri del team conoscano e applichino questa regola cri
 
 Fonte `helper-text-normalization-fix-modulo-geo.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Helper Text Normalization Fix - Modulo Geo"
-type: note
-status: draft
-updated: 2026-10-22
-tags: [docs, geo]
-qmd: "helper text normalization fix - modulo geo geo"
-~~~
-
-</details>
-
-# Helper Text Normalization Fix - Modulo Geo
-
-## Data Intervento
-8 Agosto 2025
-
-## Problema Identificato
-Nel file `/Modules/Geo/lang/en/address.php` sono stati trovati campi con `helper_text` uguale alla chiave del campo padre, violando la regola critica di normalizzazione.
-
-## Regola Applicata
-**Se il valore di `helper_text` è uguale alla chiave del campo padre, DEVE essere impostato a stringa vuota (`''`).**
-
-## Correzioni Implementate
-
-### File: `/Modules/Geo/lang/en/address.php`
-
-#### Campo `province` (Linea ~190)
-```php
-// ❌ PRIMA
-'province' => [
-    'description' => 'province',
-    'helper_text' => 'province', // ERRATO - uguale alla chiave padre
-    'placeholder' => 'province',
-    'label' => 'province',
-],
-
-// ✅ DOPO
-'province' => [
-    'description' => 'province',
-    'helper_text' => '', // CORRETTO - stringa vuota
-    'placeholder' => 'province',
-    'label' => 'province',
-],
-```
-
-#### Campo `region` (Linea ~196)
-```php
-// ❌ PRIMA
-'region' => [
-    'label' => 'region',
-    'placeholder' => 'region',
-    'helper_text' => 'region', // ERRATO - uguale alla chiave padre
-    'description' => 'region',
-],
-
-// ✅ DOPO
-'region' => [
-    'label' => 'region',
-    'placeholder' => 'region',
-    'helper_text' => '', // CORRETTO - stringa vuota
-    'description' => 'region',
-],
-```
-
-## Motivazione della Regola
-
-### Principi DRY (Don't Repeat Yourself)
-- Evita ridondanza inutile nell'interfaccia utente
-- Riduce la duplicazione di informazioni identiche
-- Mantiene il codice pulito e leggibile
-
-### Principi KISS (Keep It Simple, Stupid)
-- Semplifica la struttura delle traduzioni
-- Riduce la complessità cognitiva per gli sviluppatori
-- Migliora l'esperienza utente finale
-
-### Benefici UX
-- Evita testi ripetitivi che confondono l'utente
-- Mantiene l'interfaccia pulita e professionale
-- Migliora la leggibilità dei form
-
-## Audit Sistematico Completato
-
-È stato eseguito un audit automatico su tutti i file di traduzione del progetto per identificare violazioni di questa regola:
-
-```bash
-cd /var/www/html/_bases/<directory progetto>/laravel
-php docs/helper-text-audit-script.php
-```
-
-**Risultato**: ✅ Nessun problema residuo trovato
-
-## Documentazione Aggiornata
-
-### Regole e Memorie
-- ✅ Memoria critica creata per la regola helper_text
-- ✅ Documentazione centrale aggiornata in `/docs/translation-field-structure-complete.md`
-- ✅ Script di audit automatico creato per controlli futuri
-
-### Collegamenti Bidirezionali
-- [Documentazione Centrale Traduzioni](../../../docs/translation-field-structure-complete.md)
-- [Script Audit Helper Text](../../../docs/helper-text-audit-script.php)
-- [Memoria Regola Critica](../../../docs/translation-refactor-complete-summary-completo-file-traduzione-riepilogo.md)
-
-## Validazione
-
-### ✅ Controlli Tecnici
-- Sintassi PHP corretta mantenuta
-- Struttura array preservata
-- Nessun errore di parsing
-
-### ✅ Controlli Funzionali
-- Regola applicata correttamente
-- Valori normalizzati secondo standard
-- Coerenza mantenuta con altri moduli
-
-### ✅ Controlli di Qualità
-- Principi DRY e KISS rispettati
-- Documentazione completa e aggiornata
-- Script di audit per controlli futuri
-
-## Processo di Implementazione
-
-1. **Identificazione**: Problema segnalato dall'utente
-2. **Analisi**: Verifica del file specifico
-3. **Regola**: Creazione memoria e documentazione della regola critica
-4. **Correzione**: Applicazione immediata della normalizzazione
-5. **Audit**: Controllo sistematico di tutti i file del progetto
-6. **Validazione**: Conferma che non esistono altri casi
-7. **Documentazione**: Creazione documentazione completa
-
-## Prevenzione Futura
-
-### Script di Controllo
-Lo script `/docs/helper-text-audit-script.php` può essere eseguito periodicamente per verificare la conformità:
-
-```bash
-php docs/helper-text-audit-script.php
-```
-
-### Regola nei Workflow
-Integrare il controllo nei workflow di CI/CD per prevenire regressioni future.
-
-### Formazione Team
-Assicurarsi che tutti i membri del team conoscano e applichino questa regola critica.
-
----
-
-**Status**: ✅ COMPLETATO
-**Validazione**: ✅ SUPERATA
-**Conformità**: ✅ REGOLA APPLICATA
-**Documentazione**: ✅ AGGIORNATA
+Testo uguale o quasi a [helper text normalization fix](#helper-text-normalization-fix-46f6a29e9e). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-diagnostica.md`.
 
 
 <a id="troubleshooting-28c857f4f0"></a>
@@ -2695,30 +1707,12 @@ Assicurarsi che tutti i membri del team conoscano e applichino questa regola cri
 
 Fonte `includes/troubleshooting.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "troubleshooting"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "troubleshooting"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-
-
 
 <a id="issue-144-cap-comune-resolver-decision-bcbffda759"></a>
 
 ## Issue #144 — Decisione: resolver CAP/indirizzo → Comune
 
-Fonte `issue-144-cap-comune-resolver-decision.md`
+Fonte `issue-144-cap-comune-resolver-decision.md` · stato accepted
 
 <details><summary>Metadati della fonte</summary>
 
@@ -2734,13 +1728,11 @@ related_story: docs/stories/0041-issue-144-cap-comune-resolver.story.md
 
 </details>
 
-# Issue #144 — Decisione: resolver CAP/indirizzo → Comune
-
 REQ-11 ammette due strade per associare il Comune della fornitura: dato dai sistemi del
 gestore, oppure «regole di classificazione configurate nella piattaforma». La seconda serve
 quando il gestore manda un CAP o un indirizzo e non un codice comune.
 
-## Stato verificato
+#### Stato verificato
 
 - Nessuna regola CAP/indirizzo → comune esiste in nessuna forma.
 - Materiale presente: tabella `geonames_cap` (0 righe in fixture) e modello `GeoNamesCap`;
@@ -2748,7 +1740,7 @@ quando il gestore manda un CAP o un indirizzo e non un codice comune.
 - La geocodifica esterna (Google/Nominatim/OSM/Photon) restituisce coordinate, mai un codice
   ISTAT. Un solo punto risale dall'indirizzo al codice (`Address` → `Comune::where('codice', ...)`).
 
-## Decisioni richieste
+#### Decisioni richieste
 
 1. **Fonte della corrispondenza**: popolare `geonames_cap` da una fonte dichiarata, oppure
    eliminarla e derivare tutto da `Locality.postal_code`. Raccomandata la seconda: una fonte
@@ -2761,13 +1753,13 @@ quando il gestore manda un CAP o un indirizzo e non un codice comune.
 4. **Nessuna chiamata esterna** per un dato che il catalogo locale contiene già; privacy: il
    resolver non espone indirizzi a servizi terzi.
 
-## Condizione di completamento
+#### Condizione di completamento
 
 Fonte e politica di ambiguità approvate → Action di risoluzione su `Locality` (pura, nessun
 HTTP), esiti tassonomizzati registrati. Test Pest: CAP univoco → codice atteso; CAP
 multi-comune → `ambiguous`; CAP ignoto → `not_found`; nessun servizio esterno invocato.
 
-## Decisione presa (2026-12-15)
+#### Decisione presa (2026-12-15)
 
 - **Fonte**: catalogo locale `Comune` (`comuni-istat.json`), la stessa fonte della gerarchia
   territoriale di Quaeris (#141): una sola verità per i codici ISTAT. `Locality` resta per i
@@ -2781,15 +1773,14 @@ multi-comune → `ambiguous`; CAP ignoto → `not_found`; nessun servizio estern
   Resta fuori scope il wiring nell'import contatti (nessun CAP grezzo arriva oggi al resolver
   da un punto unico) e la risoluzione manuale degli `ambiguous`, che è un flusso operatore.
 
-## Aggiornamento 2026-12-16 (swarm-144)
+#### Aggiornamento 2026-12-16 (swarm-144)
 
 Wiring e tracciamento implementati come sopra nella story 0041: campo
 `cap` su tutti gli ingressi, colonne `istat_code_source`/
 `istat_code_outcome`, ambiguo/ignoto senza assegnazione ma con esito.
 Resta fuori la risoluzione manuale degli ambigui.
 
-
-## Aggiornamento 2026-12-16, secondo giro (swarm-144b)
+#### Aggiornamento 2026-12-16, secondo giro (swarm-144b)
 
 Decisione (b) del commento del 16/12 attuata: CAP ambiguo ristretto dal
 nome del comune dichiarato o dal nome candidato nell'indirizzo testuale,
@@ -2829,7 +1820,7 @@ gerarchie (Sushi/JSON e tabelle) e tre classi per lo stesso valore di posizione.
 
 - `Datas/LocationData` (Spatie `Data`, 66 righe) è importata da ~15 file di produzione;
   `DataTransferObjects/LocationDTO` e `Datas/LocationDTO` sono referenziate solo dai rispettivi
-  test e da un file docs/wip in `docs/parcheggio/`. I campi non coincidono: un valore che passa
+  test e da un file docs/wip in `docs/raw/parcheggio/`. I campi non coincidono: un valore che passa
   da un'Action all'altra perde dati a seconda della copia incontrata.
 - Due punti decidono il catalogo comuni: `GetItalianMunicipalitiesPathAction` (Region,
   Province, Locality) e `Comune::getJsonFile()` (verificato:
@@ -2992,22 +1983,6 @@ Address/ComuneJson con lettori solo-Geo.
 
 Fonte `laragon/error-curl.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "error curl"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "error curl"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 Download the latest cacert.pem file from
 https://curl.se/docs/caextract.html
 
@@ -3060,22 +2035,6 @@ composer config --global capath PATH/TO/DIRECTORY/WHERE cacert.pem is placed
 ## merge conflicts resolution
 
 Fonte `merge-conflicts/merge-conflicts-resolution.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "merge conflicts resolution"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "merge conflicts resolution"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Risoluzione Conflitti di Merge - Modulo Geo
 
@@ -3190,9 +2149,9 @@ Strategia: DRY, KISS, analisi contestuale
 
 <a id="merge-conflicts-resolution-ccbf7ca84c"></a>
 
-## merge conflicts resolution (superseded alias)
+## Risoluzione Conflitti di Merge - Modulo Geo
 
-Fonte `merge-conflicts/merge_conflicts_resolution.md`
+Fonte `merge-conflicts/merge_conflicts_resolution.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -3245,131 +2204,26 @@ See canonical documentation: ../../../Themes/docs/shared-components/merge-confli
 
 <a id="merge-conflicts-resolution-87057dd772"></a>
 
-## merge conflicts resolution
+## Risoluzione Conflitti di Merge - Modulo Geo
 
-Fonte `merge-conflicts-resolution.md`
+Fonte `merge-conflicts-resolution.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [merge conflicts resolution](#merge-conflicts-resolution-824ca5a035). Originale: `git cat-file -p 66d822a2d58794a3775ea8c341c6a84757da10a8`.
 
-~~~yaml
-title: "merge conflicts resolution"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "merge conflicts resolution"
-issues: []
-discussions: []
-status: draft
-~~~
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
 
-</details>
-
-# Risoluzione Conflitti di Merge - Modulo Geo
-
-## Panoramica
-Data: [DATE]
-Conflitti identificati: 34 file
-Strategia: DRY, KISS, analisi contestuale
-
-## Lista File con Conflitti
-
-### Modelli (8 file)
-- `app/Models/Address.php`
-- `app/Models/County.php`
-- `app/Models/GeoNamesCap.php`
-- `app/Models/Location.php`
-- `app/Models/Place.php`
-- `app/Models/PlaceType.php`
-- `app/Models/State.php`
-- `app/Models/Traits/GeographicalScopes.php`
-
-### Actions (12 file)
-- `app/Actions/Bing/GetAddressFromBingMapsAction.php`
-- `app/Actions/CalculateDistanceAction.php`
-- `app/Actions/ClusterLocationsAction.php`
-- `app/Actions/Elevation/GetElevationAction.php`
-- `app/Actions/FilterCoordinatesAction.php`
-- `app/Actions/FilterCoordinatesInRadiusAction.php`
-- `app/Actions/GetAddressDataFromFullAddressAction.php`
-- `app/Actions/GoogleMaps/CalculateDistanceMatrixAction.php`
-- `app/Actions/GoogleMaps/GetAddressFromGoogleMapsAction.php`
-- `app/Actions/Mapbox/GetAddressFromMapboxAction.php`
-- `app/Actions/Mapbox/GetAddressFromMapboxLatLngAction.php`
-- `app/Actions/OptimizeRouteAction.php`
-
-### Filament (4 file)
-- `app/Filament/Resources/LocationResource.php`
-- `app/Filament/Resources/Pages/ListLocations.php`
-- `app/Filament/Resources/Pages/ViewLocation.php`
-- `app/Filament/Widgets/LocationMapWidget.php`
-- `app/Filament/Widgets/OSMMapWidget.php`
-
-### Data Objects (2 file)
-- `app/Datas/CoordinatesData.php`
-- `app/Datas/RouteData.php`
-
+~~~~~~text
 ### Services (2 file) — ELIMINATI — No-Services
 - `app/Services/BaseGeoService.php` ❌ (rimosso, sostituito da Actions: `GetCoordinatesByAddressAction`, `GetAddressFromNominatimAction`, `CalculateDistanceAction` etc.)
 - `app/Services/GoogleMapsService.php` ❌ (rimosso, sostituito da `Actions/GoogleMaps/*`)
 - **Nota**: `app/Services/` non esiste più in Geo. Zero chiamanti in produzione (verificato con `grep -rn`).
-
-### Configurazione e Risorse (6 file)
-- `README.md`
-- `docs/module-geo.md`
-- `lang/en/geo.php`
-- `resources/views/maps/farmshops/dist/js/app.js`
-- `resources/views/maps/farmshops/resources/css/style.default.css`
-
-## Strategia di Risoluzione
-
-### Priorità
-1. **Modelli**: Base dell'architettura, risoluzione critica
-2. **Actions**: Logica business, mantenere coerenza Spatie
-3. **Filament**: UI/UX, seguire convenzioni XotBase
-4. **Configurazione**: Traduzioni e setup
-
-### Principi
-- **DRY**: Eliminare duplicazioni
-- **KISS**: Mantenere semplicità
-- **Analisi contestuale**: Studiare entrambe le versioni
-- **Coerenza architetturale**: Rispettare pattern Laraxot
-
-## Status Risoluzione
-- [ ] Modelli (3/8) - ✅ Address.php, County.php, GeographicalScopes.php risolti
-- [ ] Actions (0/12)
-- [ ] Filament (0/5)
-- [ ] Data Objects (0/2)
 - [x] Services (2/2) — ELIMINATI (No-Services, non ricreati)
-- [ ] Configurazione (0/5)
-
-## Risoluzioni Completate
-
-### Address.php ✅
-- **Conflitto**: Versione semplice vs versione completa con PHPDoc
-- **Risoluzione**: Mantenuta versione completa con:
-  - PHPDoc completo per tutte le proprietà
-  - Relazioni morfiche (addressable)
-  - Metodi per geolocalizzazione
-  - Scope per ricerche geografiche
-  - Implementazione Schema.org PostalAddress
-- **Motivazione**: Versione avanzata segue best practice Laraxot
-
 ### GeographicalScopes.php ✅ (ELIMINATO — No-Services)
 - **Conflitto**: Non applicabile; il file `app/Models/Traits/GeographicalScopes.php` è stato rimosso (zero chiamanti in produzione, sostituito da `GeoTrait::scopeWithDistance`).
 - **Stato attuale**: Il trait non esiste. Le scope di distanza vivono in `GeoTrait.php`. Vedi [decision-log](raccolta-conoscenza.md#decision-log-bb8b5a454e) 2026-10-20.
+~~~~~~
 
-## Note Tecniche
-- Tutti i conflitti sembrano essere nel modulo Geo
-- Probabile merge tra branch con refactoring significativo
-- Necessaria analisi approfondita per ogni file
-- Aggiornamento documentazione dopo ogni risoluzione
-
-## Collegamenti
-- [Geo Module Architecture](raccolta-architettura.md#architecture-4e03c430fc)
-- [Geo Models Documentation](../../models)
-- [Geo Actions Documentation](../../../app/Actions)
-- [Merge Conflict Best Practices](../../Xot/project_docs/conflicts/)
+</details>
 
 
 <a id="merge-conflicts-resolution-782412d983"></a>
@@ -3378,156 +2232,14 @@ Strategia: DRY, KISS, analisi contestuale
 
 Fonte `merge_conflicts_resolution.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "merge conflicts resolution"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "merge conflicts resolution"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Risoluzione Conflitti di Merge - Modulo Geo
-
-## Panoramica
-Conflitti identificati: 34 file
-Strategia: DRY, KISS, analisi contestuale
-
-## Lista File con Conflitti
-
-### Modelli (8 file)
-- `app/Models/Address.php`
-- `app/Models/County.php`
-- `app/Models/GeoNamesCap.php`
-- `app/Models/Location.php`
-- `app/Models/Place.php`
-- `app/Models/PlaceType.php`
-- `app/Models/State.php`
-- `app/Models/Traits/GeographicalScopes.php`
-
-### Actions (12 file)
-- `app/Actions/Bing/GetAddressFromBingMapsAction.php`
-- `app/Actions/CalculateDistanceAction.php`
-- `app/Actions/ClusterLocationsAction.php`
-- `app/Actions/Elevation/GetElevationAction.php`
-- `app/Actions/FilterCoordinatesAction.php`
-- `app/Actions/FilterCoordinatesInRadiusAction.php`
-- `app/Actions/GetAddressDataFromFullAddressAction.php`
-- `app/Actions/GoogleMaps/CalculateDistanceMatrixAction.php`
-- `app/Actions/GoogleMaps/GetAddressFromGoogleMapsAction.php`
-- `app/Actions/Mapbox/GetAddressFromMapboxAction.php`
-- `app/Actions/Mapbox/GetAddressFromMapboxLatLngAction.php`
-- `app/Actions/OptimizeRouteAction.php`
-
-### Filament (4 file)
-- `app/Filament/Resources/LocationResource.php`
-- `app/Filament/Resources/Pages/ListLocations.php`
-- `app/Filament/Resources/Pages/ViewLocation.php`
-- `app/Filament/Widgets/LocationMapWidget.php`
-- `app/Filament/Widgets/OSMMapWidget.php`
-
-### Data Objects (2 file)
-- `app/Datas/CoordinatesData.php`
-- `app/Datas/RouteData.php`
-
-### Services (2 file)
-- `app/Services/BaseGeoService.php`
-- `app/Services/GoogleMapsService.php`
-
-### Configurazione e Risorse (6 file)
-- `README.md`
-- `docs/module-geo.md`
-- `lang/en/geo.php`
-- `resources/views/maps/farmshops/dist/js/app.js`
-- `resources/views/maps/farmshops/resources/css/style.default.css`
-
-## Strategia di Risoluzione
-
-### Priorità
-1. **Modelli**: Base dell'architettura, risoluzione critica
-2. **Actions**: Logica business, mantenere coerenza Spatie
-3. **Filament**: UI/UX, seguire convenzioni XotBase
-4. **Configurazione**: Traduzioni e setup
-
-### Principi
-- **DRY**: Eliminare duplicazioni
-- **KISS**: Mantenere semplicità
-- **Analisi contestuale**: Studiare entrambe le versioni
-- **Coerenza architetturale**: Rispettare pattern Laraxot
-
-## Status Risoluzione
-- [ ] Modelli (3/8) - ✅ Address.php, County.php, GeographicalScopes.php risolti
-- [ ] Actions (0/12)
-- [ ] Filament (0/5)
-- [ ] Data Objects (0/2)
-- [ ] Services (0/2)
-- [ ] Configurazione (0/5)
-
-## Risoluzioni Completate
-
-### Address.php ✅
-- **Conflitto**: Versione semplice vs versione completa con PHPDoc
-- **Risoluzione**: Mantenuta versione completa con:
-  - PHPDoc completo per tutte le proprietà
-  - Relazioni morfiche (addressable)
-  - Metodi per geolocalizzazione
-  - Scope per ricerche geografiche
-  - Implementazione Schema.org PostalAddress
-- **Motivazione**: Versione avanzata segue best practice Laraxot
-
-### GeographicalScopes.php ✅
-- **Conflitto**: Già risolto correttamente
-- **Stato**: Utilizza correttamente `GetDistanceExpressionAction` centralizzata
-- **Implementazione**:
-  - Scope `scopeWithDistance` per calcolo distanza
-  - Scope `scopeOrderByDistance` per ordinamento geografico
-  - Metodo `getDistanceExpression` che delega all'action
-- **Motivazione**: Segue principi DRY e KISS, action centralizzata
-
-## Note Tecniche
-- Tutti i conflitti sembrano essere nel modulo Geo
-- Probabile merge tra branch con refactoring significativo
-- Necessaria analisi approfondita per ogni file
-- Aggiornamento documentazione dopo ogni risoluzione
-
-## Collegamenti
-- [Geo Module Architecture](raccolta-architettura.md#architecture-4e03c430fc)
-- [Geo Models Documentation](../../models)
-- [Geo Actions Documentation](../../../app/Actions)
-- [Merge Conflict Best Practices](../../Xot/project_docs/conflicts/)
+Testo uguale o quasi a [merge conflicts resolution](#merge-conflicts-resolution-824ca5a035). Originale: `git cat-file -p 8d94dca6acc111e495558d448811ef35394d251d`.
 
 
 <a id="merges-resolution-e6893d493a"></a>
 
 ## merges resolution
 
-Fonte `merges-resolution.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "merges resolution"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "merges resolution"
-issues: []
-discussions: []
-module: theme
-topic: merges-resolution
-canonical: ../../../Themes/docs/shared-components/merge-conflicts-resolution.md
-status: stub
-~~~
-
-</details>
+Fonte `merges-resolution.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/merge-conflicts-resolution.md
 
@@ -3537,22 +2249,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/merge-confli
 ## errors
 
 Fonte `quick-reference/errors.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "errors"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "errors"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # 📋 Quick Reference - Errori Critici e Soluzioni
 
@@ -3688,13 +2384,13 @@ PTVX/
 
 ### Prima di chiedere:
 1. Leggi [Errori Comuni](raccolta-funzionalita.md#common-pitfalls-6375144603)
-2. Cerca in [Troubleshooting](../../troubleshooting)
+2. Cerca in [Troubleshooting](raccolta-diagnostica.md)
 3. Verifica con [Quick Reference](raccolta-diagnostica.md)
 
 ### Documentazione Collegata:
 - **[Regole Fondamentali](../claude/core.md)** - Leggi per prime
 - **[Architettura](raccolta-architettura.md#architecture-rules-ac19b1d122)** - Come è strutturato
-- **[Best Practices](../../best-practices)** - Guide approfondite
+- **[Best Practices](raccolta-conoscenza.md)** - Guide approfondite
 
 ---
 
@@ -3709,21 +2405,6 @@ PTVX/
 
 Fonte `raw/errors/common-errors.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "common errors"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "common errors"
-issues: []
-discussions: []
-~~~
-
-</details>
-
 # Errori Comuni e Soluzioni
 
 ## Introduzione
@@ -3734,11 +2415,11 @@ La documentazione di questi errori ha lo scopo di fornire una guida rapida per l
 
 ## Indice degli Errori
 
-1. [Errore: Colonna non trovata nella tabella](#errore-colonna-non-trovata-nella-tabella)
-2. [Errore: Compatibilità della firma del metodo](#errore-compatibilità-della-firma-del-metodo)
-3. [Errore: Classe Model non istanziabile](#errore-classe-model-non-istanziabile)
-4. [Errore: Namespace non trovato](#errore-namespace-non-trovato)
-5. [Errore: Modello non trovato](#errore-modello-non-trovato)
+1. [Errore: Colonna non trovata nella tabella](#common-errors-6306130e2a-errore-colonna-non-trovata-nella-tabella)
+2. [Errore: Compatibilità della firma del metodo](#common-errors-6306130e2a-errore-compatibilit%C3%A0-della-firma-del-metodo)
+3. [Errore: Classe Model non istanziabile](#common-errors-6306130e2a-errore-classe-model-non-istanziabile)
+4. [Errore: Namespace non trovato](#common-errors-6306130e2a-errore-namespace-non-trovato)
+5. [Errore: Modello non trovato](#common-errors-6306130e2a-errore-modello-non-trovato)
 
 ---
 
@@ -3750,7 +2431,7 @@ updated: 2026-09-26
 qmd: "common errors"
 issues: []
 discussions: []
-## Errore: Colonna non trovata nella tabella
+## <a id="common-errors-6306130e2a-errore-colonna-non-trovata-nella-tabella"></a>Errore: Colonna non trovata nella tabella
 
 ### Descrizione
 Si verifica quando si fa riferimento a una colonna che non esiste nella tabella del database.
@@ -3783,7 +2464,7 @@ Forms\Components\TextInput::make('nazione_id')
 
 ---
 
-## Errore: Compatibilità della firma del metodo
+## <a id="common-errors-6306130e2a-errore-compatibilità-della-firma-del-metodo"></a>Errore: Compatibilità della firma del metodo
 
 ### Descrizione
 Si verifica quando la firma di un metodo in una classe figlio non è compatibile con la firma del metodo nella classe genitore.
@@ -3821,7 +2502,7 @@ public function mount(): void
 
 ---
 
-## Errore: Classe Model non istanziabile
+## <a id="common-errors-6306130e2a-errore-classe-model-non-istanziabile"></a>Errore: Classe Model non istanziabile
 
 ### Descrizione
 Si verifica quando si tenta di istanziare direttamente una classe astratta come `Illuminate\Database\Eloquent\Model`.
@@ -3858,7 +2539,7 @@ $record = $this->getRecord();
 
 ---
 
-## Errore: Namespace non trovato
+## <a id="common-errors-6306130e2a-errore-namespace-non-trovato"></a>Errore: Namespace non trovato
 
 ### Descrizione
 Si verifica quando si fa riferimento a un namespace che non esiste o non è accessibile.
@@ -3880,7 +2561,7 @@ Class "Modules\Brain\app\Models\Socio" not found
 
 ---
 
-## Errore: Modello non trovato
+## <a id="common-errors-6306130e2a-errore-modello-non-trovato"></a>Errore: Modello non trovato
 
 ### Descrizione
 Si verifica quando si tenta di accedere a un modello che non esiste o non è nella posizione prevista.
@@ -3925,24 +2606,6 @@ Class "App\Models\NomeModello" not found
 
 Fonte `raw/errors/page-expired.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "page expired"
-issues: []
-discussions: []
-title: Page Expired 419
-description: Page Expired 419
-extends: _layouts.documentation
-section: content
-~~~
-
-</details>
-
 # Page Expired 419 {#page-expired-419}
 
 Nel caso si presenti questo errore, magari durante il login,
@@ -3958,54 +2621,7 @@ deve essere uguale a mioprogetto.local
 
 Fonte `raw/errors/url-not-found.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "url not found"
-issues: []
-discussions: []
-title: Url Not Found
-description: Url Not Found
-extends: _layouts.documentation
-section: content
-~~~
-
-</details>
-
-# Url Not Found {#url-not-found}
-
-###  Errore
-
-#### Not Found
-The requested URL was not found on this server.
-Apache/2.4.54 (Ubuntu) Server at virtualhost.local Port 80
-
-
-###  Soluzione
-
-Abilitare **rewrite** nei Modulo della configurazione globale di Apache Webserver su Webmin
-
-### Altra possibile soluzione
-
-Se si verifica in locale, dopo aver creato la giunzione, è possibile che la giunzione punti alla cartella public e non a public_html
-
-La soluzione è andare nella cartella dove è si trovano tutte le configurazioni delle giunzioni di laragon
-
-"laragon\etc\apache2\sites-enabled"
-
-aprire il file .conf relativo alla giunzione non funzionante e modificare la riga che definisce la ROOT, facendola puntare a public_html
-
-esempio:
-da
-define ROOT "C:/var/www/nome_giunzione/public"
-a
-define ROOT "C:/var/www/nome_giunzione/public_html"
-
-**NB**: dopo aver fatto questa modifica, riavviare laragon
+Testo uguale o quasi a [Url Not Found](raccolta-funzionalita.md#url-not-found-21e3da3108). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-diagnostica.md`.
 
 
 <a id="common-errors-8d4b074aba"></a>
@@ -4014,46 +2630,12 @@ define ROOT "C:/var/www/nome_giunzione/public_html"
 
 Fonte `troubleshooting/common-errors.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "common errors"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "common errors"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-
-
 
 <a id="common-issues-a020a1c483"></a>
 
 ## common issues
 
 Fonte `troubleshooting/common-issues.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "common issues"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "common issues"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Problemi Comuni e Soluzioni
 
@@ -4214,22 +2796,6 @@ Log::channel('daily')->error('Errore specifico', [
 ## debugging
 
 Fonte `troubleshooting/debugging.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "debugging"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "debugging"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Debugging Guide
 
@@ -4442,22 +3008,6 @@ ray()->measure();
 ## env changes not applied
 
 Fonte `troubleshooting/env-changes-not-applied.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "env changes not applied"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "env changes not applied"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # .env Changes Not Applied - Troubleshooting
 
@@ -4717,164 +3267,39 @@ When you change .env:
 
 Fonte `utils/conflict-resolution-bash.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [conflict resolution bash](#conflict-resolution-bash-e477743e4d). Originale: `git cat-file -p 7d68a218c149f8ba6024dcddd9a8c6337fb390ee`. Pagina prima della riduzione: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-diagnostica.md`.
 
-~~~yaml
-title: "conflict resolution bash"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "conflict resolution bash"
-issues: []
-discussions: []
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Risoluzione Manuale dei Conflitti negli Script Bash
+**Risoluzione Manuale dei Conflitti negli Script Bash**
 
 > **Nota**: Per informazioni aggiuntive sui conflitti nei moduli, consulta anche [Conflitti Git nei Moduli](../../docs/conflitti_git_moduli.md)
 
-## Perché è cruciale
-
-La risoluzione manuale dei conflitti negli script bash è particolarmente delicata per le seguenti ragioni:
-
-- **Esecuzione critica**: Gli script bash spesso eseguono operazioni critiche sul sistema (file system, git, deployment).
-- **Effetti collaterali**: Errori nella risoluzione possono causare perdita di dati o comportamenti distruttivi.
-- **Principio DRY**: La duplicazione di funzioni è particolarmente dannosa negli script bash.
-- **Coerenza funzionale**: Le funzioni devono mantenere comportamenti coerenti in tutto il sistema.
-- **Gestione errori**: Le strategie di gestione degli errori devono essere uniformi.
-
-## Cosa fare
-
-### Processo di analisi e risoluzione
+**Processo di analisi e risoluzione**
 
 1. **Comprendere il contesto**
-   - Identificare lo scopo dello script e delle funzioni coinvolte.
-   - Verificare se lo script importa librerie con `source`.
-   - Controllare quali funzioni sono già definite nelle librerie importate.
-
 2. **Analizzare le versioni in conflitto**
-   - Confrontare le implementazioni per identificare le differenze sostanziali.
-   - Valutare quale versione offre:
-     - Migliore gestione degli errori
-     - Maggiore robustezza
-     - Migliore documentazione
-     - Compatibilità con il resto del sistema
 
-3. **Risoluzione consapevole**
-   - Scegliere la versione più completa e robusta.
-   - Se entrambe le versioni hanno vantaggi, integrarle in modo coerente.
-   - Assicurarsi che la funzione mantenga la stessa firma e comportamento atteso.
-   - Verificare che non ci siano duplicazioni con funzioni già esistenti nelle librerie.
-
-4. **Verifica e test**
-   - Testare lo script dopo la risoluzione.
-   - Verificare che tutte le dipendenze funzionino correttamente.
-   - Controllare che la gestione degli errori sia appropriata.
-
-## Esempi pratici
-
-### Funzione di logging robusta
+**Funzione di logging robusta**
 
 Spesso i conflitti riguardano funzioni duplicate o con logiche diverse. Ecco una versione integrata e migliorata della funzione di log, che supporta sia il formato semplice che quello con livelli:
-
-```bash
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+```text
 # Funzione di log avanzata: accetta sia log "message" che log "level" "message"
-log() {
-    if [ $# -eq 2 ]; then
-        # Formato avanzato: log "level" "message"
-        local level="$1"
-        local message="$2"
-        local timestamp=$(date '+%Y-%m-%d %H:%M:%S')
-        case "$level" in
-            "error") echo -e "❌ [$timestamp] $message" | tee -a "$LOG_FILE" ;;
-            "success") echo -e "✅ [$timestamp] $message" | tee -a "$LOG_FILE" ;;
-            "warning") echo -e "⚠️ [$timestamp] $message" | tee -a "$LOG_FILE" ;;
-            "info") echo -e "ℹ️ [$timestamp] $message" | tee -a "$LOG_FILE" ;;
-            *) echo -e "[$timestamp] $message" | tee -a "$LOG_FILE" ;;
-        esac
-    else
-        # Formato semplice: log "message"
-        local message="$1"
-        local timestamp=$(date '+%Y-%m-%d %H:%M:%S')
-        echo "📆 $timestamp - $message" | tee -a "$LOG_FILE"
-    fi
-}
 ```
-
 **Suggerimento:**
 - Utilizza sempre la funzione di log integrata per ogni operazione critica o errore.
 - Personalizza i livelli di log secondo le esigenze del tuo progetto.
 
-### Gestione parametri negli script
+**Gestione parametri negli script**
 
 Quando si risolvono conflitti tra versioni che richiedono un numero diverso di parametri, preferire la soluzione più flessibile e documentata:
-
-```bash
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+```text
 # Gestione robusta dei parametri: supporta 2 o 3 parametri, con branch opzionale
-if [ $# -lt 2 ] || [ $# -gt 3 ]; then
-    echo "Usage: $0 <path> <remote_repo> [branch]"
-    exit 1
-fi
-
-LOCAL_PATH="$1"
-REMOTE_REPO="$2"
-BRANCH="${3:-main}"  # Usa il terzo parametro se fornito, altrimenti "main"
 ```
-
 **Suggerimento:**
 - Documenta sempre chiaramente i parametri richiesti e opzionali.
 - Fornisci esempi di utilizzo nei commenti degli script.
-
-## Collegamenti utili
-
-- [Risoluzione Manuale dei Conflitti](raccolta-diagnostica.md#conflict-resolution-494c63cde7) - Principi generali per la risoluzione dei conflitti
-- [Principio DRY negli Script Bash](raccolta-storie-e-requisiti-parte-a.md#no-duplicate-functions-in-sourced-scripts-e85edbb37a) - Linee guida per evitare la duplicazione di codice
-- [Filosofia della Documentazione](../../docs/DOCUMENTATION_PHILOSOPHY.md) - Principi fondamentali di documentazione
-
----
-> **NOTA IMPORTANTE**: La risoluzione dei conflitti negli script bash deve sempre privilegiare la robustezza, la gestione degli errori e il rispetto del principio DRY. Ogni conflitto risolto deve essere accompagnato da un aggiornamento della documentazione.
 
 
 <a id="conflict-resolution-bash-e477743e4d"></a>
@@ -4882,22 +3307,6 @@ BRANCH="${3:-main}"  # Usa il terzo parametro se fornito, altrimenti "main"
 ## conflict resolution bash
 
 Fonte `utils/conflict_resolution_bash.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "conflict resolution bash"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "conflict resolution bash"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Risoluzione Manuale dei Conflitti negli Script Bash
 
@@ -5134,28 +3543,6 @@ BRANCH="${3:-main}"  # Usa il terzo parametro se fornito, altrimenti "main"
 ## push error prevention
 
 Fonte `wiki/git/push-error-prevention.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "push error prevention"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "push error prevention"
-issues: []
-discussions: []
-name: git_push_error_prevention
-description: Prevenzione errori git push — LFS, merge conflicts, branch divergence
-metadata:
-  type: operational
-  verified_date: 2026-07-08
-  version: 1.0
-status: draft
-~~~
-
-</details>
 
 # Git Push Error Prevention
 

@@ -94,9 +94,8 @@ test('ogni chiave geo.* letta dal modulo esiste nella configurazione registrata'
     expect($mancanti)->toBe([], "Chiavi lette e mai dichiarate.\nIl file del modulo si registra sotto `geo.config.*` (e `geo.sushi.*`), non sotto `geo.*`: una lettura senza `config` torna `null` in silenzio.\n".implode("\n", $mancanti));
 });
 
-test('le quattro chiavi che prima non esistevano sotto nessun prefisso ora sono dichiarate', function (): void {
-    // Erano lette come `geo.google_maps.{api_key,language,region}` e `geo.markers.types.default`:
-    // nessun file le definiva. La chiave API non si duplica e resta in `api_keys.google_maps`;
+test('le tre chiavi che prima non esistevano sotto nessun prefisso ora sono dichiarate', function (): void {
+    // Erano lette come `geo.google_maps.{api_key,language,region}`: nessun file le definiva. La chiave API non si duplica e resta in `api_keys.google_maps`;
     // lingua e regione sono state dichiarate sotto `google_maps`, cioe' sotto lo stesso nome che
     // l'Action gia' leggeva, cosi' la correzione e' una sola riga di configurazione e non un
     // rinominare chiavi in giro per il modulo.
@@ -104,7 +103,6 @@ test('le quattro chiavi che prima non esistevano sotto nessun prefisso ora sono 
         'geo.config.api_keys.google_maps',
         'geo.config.google_maps.language',
         'geo.config.google_maps.region',
-        'geo.config.markers.types.default',
     ];
 
     $mancanti = array_values(array_filter($attese, static fn (string $key): bool => ! Config::has($key)));

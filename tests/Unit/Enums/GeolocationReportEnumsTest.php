@@ -14,7 +14,7 @@ use PHPUnit\Framework\Assert;
 uses(LightTestCase::class);
 
 /*
- * Gli elenchi ammessi dall'esito anonimo di geolocalizzazione (docs/contracts/record-geolocation-report-action.md) sono
+ * Gli elenchi ammessi dall'esito anonimo di geolocalizzazione (docs/contracts/operazioni-generali.md) sono
  * backed enum (ADR Xot 0053): i valori restano quelli scritti nel log, ogni caso ha l'etichetta in ogni lingua del modulo.
  */
 

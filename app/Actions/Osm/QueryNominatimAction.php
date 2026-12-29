@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Modules\Geo\Actions\Osm;
 
-use Illuminate\Http\Client\ConnectionException;
+use Illuminate\Http\Client\HttpClientException;
 use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\Log;
@@ -21,9 +21,9 @@ use function Safe\preg_match;
  * possible», servizio spegnibile senza aggiornare il software (`geo.config.osm_proxy.nominatim.enabled`). Solo i
  * parametri ammessi passano; il formato e' sempre `json`, come lo leggono le mappe.
  *
- * @see docs/contracts/query-nominatim-action.md
+ * @see docs/contracts/osm.md
  *
- * @contract docs/contracts/query-nominatim-action.md
+ * @contract docs/contracts/osm.md
  * Contratto di comportamento (sei sezioni: input, output, invarianti, effetti
  * collaterali, errori, non fa).
  */
@@ -37,7 +37,9 @@ final class QueryNominatimAction
         'reverse' => ['lat', 'lon', 'zoom', 'addressdetails'],
     ];
 
-    public function __construct(private readonly BuildOsmUserAgentAction $userAgent) {}
+    public function __construct(private readonly BuildOsmUserAgentAction $userAgent)
+    {
+    }
 
     /**
      * @param  'search'|'reverse'  $endpoint
@@ -76,7 +78,7 @@ final class QueryNominatimAction
             $response = Http::withHeaders(['User-Agent' => $this->userAgent->execute()])
                 ->timeout($this->timeout())
                 ->get($this->upstream().'/'.$endpoint, $params);
-        } catch (ConnectionException $exception) {
+        } catch (HttpClientException $exception) {
             Log::warning('Nominatim upstream unreachable', ['endpoint' => $endpoint, 'error' => $exception->getMessage()]);
 
             return ['status' => 502, 'data' => ['error' => 'upstream unreachable']];

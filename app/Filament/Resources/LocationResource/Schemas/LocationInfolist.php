@@ -4,8 +4,10 @@ declare(strict_types=1);
 
 namespace Modules\Geo\Filament\Resources\LocationResource\Schemas;
 
+use Filament\Infolists\Components\IconEntry;
 use Filament\Infolists\Components\TextEntry;
 use Filament\Schemas\Components\Component;
+use Filament\Schemas\Components\Section;
 use Modules\Xot\Filament\Resources\Schemas\XotBaseResourceInfolist;
 
 class LocationInfolist extends XotBaseResourceInfolist
@@ -16,16 +18,22 @@ class LocationInfolist extends XotBaseResourceInfolist
     public function getInfolistSchema(): array
     {
         return [
-            'name' => TextEntry::make('name'),
-            'lat' => TextEntry::make('lat'),
-            'lng' => TextEntry::make('lng'),
-            'street' => TextEntry::make('street'),
-            'city' => TextEntry::make('city'),
-            'state' => TextEntry::make('state'),
-            'zip' => TextEntry::make('zip'),
-            'formatted_address' => TextEntry::make('formatted_address'),
-            'processed' => TextEntry::make('processed')->badge(),
-            'description' => TextEntry::make('description'),
+            'main' => Section::make('main')->schema([
+                'name' => TextEntry::make('name'),
+                'description' => TextEntry::make('description')->placeholder('—'),
+            ])->columns(2)->columnSpanFull(),
+            'address' => Section::make('address')->schema([
+                'street' => TextEntry::make('street')->placeholder('—'),
+                'city' => TextEntry::make('city')->placeholder('—'),
+                'state' => TextEntry::make('state')->placeholder('—'),
+                'zip' => TextEntry::make('zip')->placeholder('—'),
+                'formatted_address' => TextEntry::make('formatted_address')->placeholder('—')->columnSpanFull(),
+            ])->columns(2)->columnSpanFull(),
+            'position' => Section::make('position')->schema([
+                'lat' => TextEntry::make('lat'),
+                'lng' => TextEntry::make('lng'),
+                'processed' => IconEntry::make('processed')->boolean(),
+            ])->columns(3)->columnSpanFull(),
         ];
     }
 }

@@ -29,7 +29,7 @@ class GetAddressFromLocationIQAction
      */
     public function execute(string $address): ?AddressData
     {
-        $apiKey = config('services.locationiq.key');
+        $apiKey = config('geo.config.api_keys.locationiq');
 
         if (empty($apiKey)) {
             throw new \Exception('LocationIQ API key not configured');
@@ -69,7 +69,7 @@ class GetAddressFromLocationIQAction
             'country' => $address['country'] ?? 'Italia',
             'city' => $address['city'] ?? $address['town'] ?? $address['village'] ?? '',
             'country_code' => $address['country_code'] ?? 'IT',
-            'postal_code' => (int) ($address['postcode'] ?? 0),
+            'postal_code' => $address['postcode'] ?? null,
             'locality' => $address['suburb'] ?? '',
             'county' => $address['county'] ?? '',
             'street' => $address['road'] ?? '',

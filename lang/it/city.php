@@ -106,13 +106,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea City',
+            'label' => 'Crea city',
         ],
         'edit' => [
-            'label' => 'Modifica City',
+            'label' => 'Modifica city',
         ],
         'delete' => [
-            'label' => 'Elimina City',
+            'label' => 'Elimina city',
         ],
     ],
 ];

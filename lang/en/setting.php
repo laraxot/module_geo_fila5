@@ -7,7 +7,7 @@ return [
         'name' => 'Geo Settings',
         'plural' => 'Geo Settings',
         'group' => [
-            'name' => 'Geo',
+            'name' => 'Configuration',
             'description' => 'Geographic module configuration',
         ],
         'label' => 'Settings',
@@ -48,6 +48,9 @@ return [
             'helper_text' => '',
             'description' => '',
         ],
+        'enabled' => [
+            'label' => 'Enabled',
+        ],
     ],
     'providers' => [
         'google' => 'Google Maps',
@@ -59,6 +62,7 @@ return [
         'metric' => 'Metrico',
         'imperial' => 'Imperiale',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'setting',
+    'plural_label' => 'Settings',
+    'title' => 'Settings',
 ];

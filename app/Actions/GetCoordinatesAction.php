@@ -17,9 +17,9 @@ use function Safe\json_decode;
 /**
  * Action per ottenere le coordinate geografiche da un indirizzo usando Google Maps Geocoding API.
  *
- * @see docs/contracts/get-coordinates-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/get-coordinates-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class GetCoordinatesAction
 {

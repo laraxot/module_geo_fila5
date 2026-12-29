@@ -22,7 +22,7 @@ return [
             'description' => '',
         ],
         'type' => [
-            'label' => 'Tipo Mappa',
+            'label' => 'Tipo mappa',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -90,7 +90,7 @@ return [
         'layers' => 'Livelli',
     ],
     'actions' => [
-        'add_marker' => 'Aggiungi Marcatore',
+        'add_marker' => 'Aggiungi marcatore',
         'draw_polygon' => 'Disegna Poligono',
         'measure_distance' => 'Misura Distanza',
         'export' => 'Esporta',

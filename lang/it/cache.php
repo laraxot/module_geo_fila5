@@ -163,13 +163,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Cache',
+            'label' => 'Crea cache',
         ],
         'edit' => [
-            'label' => 'Modifica Cache',
+            'label' => 'Modifica cache',
         ],
         'delete' => [
-            'label' => 'Elimina Cache',
+            'label' => 'Elimina cache',
         ],
     ],
 ];

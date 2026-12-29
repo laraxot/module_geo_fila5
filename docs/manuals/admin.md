@@ -1,27 +1,40 @@
+---
+title: "Geo — manuale admin"
+type: user-manual
+status: active
+module: Geo
+updated: 2026-12-28
+issues: [1337]
+---
+
 # Geo — manuale admin
 
-Scopo: tenere indirizzi e luoghi puliti perché mappe, distanze e
-ricerche degli altri moduli siano affidabili.
+Scopo: tenere indirizzi e luoghi puliti perché mappe, distanze e ricerche
+degli altri moduli siano affidabili.
 
-Accesso: pannello Filament della base, sezione Geo.
+Accesso: pannello `/geo/admin`. Servono i permessi
+granulari (`address.*`, `location.*` e analoghi per modello) oppure il ruolo
+`geo::admin` / `super-admin` che bypassa le policy Geo
+(`app/Models/Policies/GeoBasePolicy.php`).
 
-Operazioni (risorse e pagine reali):
-1. Indirizzi (AddressResource): cerca, apri e correggi indirizzo,
-   comune, CAP e coordinate; ricontrolla dopo ogni correzione.
-2. Luoghi (LocationResource): luoghi nominati con posizione.
-3. Pagine mappa: LocationMap, LocationMapTable, OSMMap, DotswanMap,
-   WebbingbrasilMap e LatLng per verificare coordinate e resa.
-4. Widget GeoMapWidget/LocationMapWidget in dashboard se attivi.
-5. Impostazioni (SettingPage): opzioni del modulo esposte in UI;
-   provider e chiavi stanno in configurazione server, non qui.
+Operazioni (risorse reali, `app/Filament/Resources/`):
+1. Indirizzi (`AddressResource`): cerca, apri e correggi indirizzo, comune,
+   CAP e coordinate. Il form a cascata regione → provincia → località
+   azzera i campi dipendenti a ogni cambio: ricontrolla CAP e comune dopo
+   ogni correzione.
+2. Località (`LocationResource`): luoghi nominati con coordinate; elenco,
+   creazione, vista e modifica.
+3. Impostazioni (`SettingPage`, slug `setting`): solo super-admin
+   (`SuperAdminOnlyTrait`); provider e chiavi stanno in configurazione
+   server, non in questa pagina.
 
-Cosa non puoi fare: assegnare ruoli, modificare i dati geografici
-di riferimento (comuni/province/regioni sono dati, non anagrafiche
-da editare a mano senza procedura).
+Cosa non puoi fare: assegnare ruoli (modulo User), modificare a mano i dati
+geografici di riferimento (comuni/province/regioni sono catalogo, si
+aggiornano con procedura e fonte dichiarata).
 
-Errori frequenti: coordinate invertite lat/lng; duplicati dello
-stesso indirizzo con CAP diversi.
+Errori frequenti: coordinate invertite lat/lng; duplicati dello stesso
+indirizzo con CAP diversi; comune omonimo in un'altra provincia.
 
-Screenshot da catturare: elenco AddressResource (admin, 3 indirizzi
-sintetici), scheda indirizzo con mappa, LocationMap con segnaposti,
-SettingPage. Nessuno screenshot Geo reale presente in repo.
+Schermate: nel [manuale utente](manuale-utente.md). Mai fotografare chiavi o dati reali.
+
+— Enigmista, corsia manuals gruppo A

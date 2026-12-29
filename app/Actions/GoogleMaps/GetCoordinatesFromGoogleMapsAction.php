@@ -28,7 +28,8 @@ class GetCoordinatesFromGoogleMapsAction
 
     public function __construct(
         private readonly Client $client,
-    ) {}
+    ) {
+    }
 
     /**
      * Ottiene le coordinate da un indirizzo.

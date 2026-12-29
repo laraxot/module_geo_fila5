@@ -12,7 +12,8 @@ class CheckPointInPolygonJsonAction
 
     public function __construct(
         private readonly IsPointInPolygonAction $isPointInPolygonAction = new IsPointInPolygonAction,
-    ) {}
+    ) {
+    }
 
     public function execute(float $lat, float $lng, ?string $polygon): bool
     {

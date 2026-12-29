@@ -130,13 +130,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Coordinates',
+            'label' => 'Crea coordinates',
         ],
         'edit' => [
-            'label' => 'Modifica Coordinates',
+            'label' => 'Modifica coordinates',
         ],
         'delete' => [
-            'label' => 'Elimina Coordinates',
+            'label' => 'Elimina coordinates',
         ],
     ],
     'address_form' => [
@@ -152,7 +152,7 @@ return [
         'map' => [
             'heading' => 'Mappa della posizione',
             'aria_label' => 'Mappa della posizione',
-            'google_maps' => 'Apri in Google Maps',
+            'google_maps' => 'Apri in Google maps',
             'viamichelin' => 'Apri in ViaMichelin',
             'missing' => 'Coordinate non disponibili. Completa l\'indirizzo e usa "Aggiorna da indirizzo" nella sezione Coordinate.',
         ],

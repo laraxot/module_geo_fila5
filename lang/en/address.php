@@ -34,7 +34,7 @@ return [
     ],
     'navigation' => [
         'label' => 'Addresses',
-        'group' => 'Geo',
+        'group' => 'Territory',
         'icon' => 'heroicon-o-map',
     ],
     'label' => 'Address',

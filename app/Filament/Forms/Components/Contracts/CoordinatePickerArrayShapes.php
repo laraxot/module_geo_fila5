@@ -11,8 +11,7 @@ use Modules\Geo\Filament\Forms\Components\Traits\HasCoordinatePicker;
  * sui metodi del trait {@see HasCoordinatePicker}
  * quando li analizza «in context of class». L'interfaccia li ridichiara sul consumatore.
  *
- * @see ../../../../docs/coordinate-picker-purpose.md
- * @see ../../../../docs/geo-sync-marker-repair.md
+ * @see Modules/Geo/docs/coordinate-picker-purpose.md
  */
 interface CoordinatePickerArrayShapes
 {

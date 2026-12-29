@@ -1,4 +1,6 @@
 ---
+created: 2026-11-23
+updated: 2026-12-28
 title: "Geo — manuale d'uso per attori"
 type: manual
 ---

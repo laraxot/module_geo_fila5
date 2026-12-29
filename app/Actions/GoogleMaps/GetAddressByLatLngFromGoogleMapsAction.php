@@ -28,7 +28,8 @@ class GetAddressByLatLngFromGoogleMapsAction
 
     public function __construct(
         private readonly Client $client,
-    ) {}
+    ) {
+    }
 
     /**
      * Ottiene l'indirizzo dalle coordinate.

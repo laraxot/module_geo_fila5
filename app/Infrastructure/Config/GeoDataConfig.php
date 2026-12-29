@@ -54,6 +54,6 @@ final class GeoDataConfig
             $stamp = 'missing';
         }
 
-        return md5($path.'|'.$stamp);
+        return hash('sha256', $path.'|'.$stamp);
     }
 }

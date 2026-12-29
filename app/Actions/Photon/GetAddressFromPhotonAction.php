@@ -10,7 +10,6 @@ use Illuminate\Support\Facades\Log;
 use Modules\Geo\Datas\Geocoding\AddressData;
 use Modules\Geo\Datas\Photon\PhotonAddressData;
 use Modules\Xot\Actions\Cast\SafeFloatCastAction;
-use Modules\Xot\Actions\Cast\SafeIntCastAction;
 use Spatie\QueueableAction\QueueableAction;
 use Webmozart\Assert\Assert;
 
@@ -30,7 +29,8 @@ class GetAddressFromPhotonAction
 
     public function __construct(
         private readonly Client $client,
-    ) {}
+    ) {
+    }
 
     /**
      * Ottiene i dettagli dell'indirizzo utilizzando Photon.
@@ -58,7 +58,7 @@ class GetAddressFromPhotonAction
                 longitude: SafeFloatCastAction::cast($longitude),
                 country: $photonData->country,
                 city: $photonData->city,
-                postal_code: SafeIntCastAction::cast($photonData->postcode ?: 0),
+                postal_code: $photonData->postcode ?: null,
                 street: $photonData->street,
                 street_number: $photonData->housenumber,
             );

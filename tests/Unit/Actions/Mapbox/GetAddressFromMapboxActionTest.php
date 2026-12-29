@@ -24,7 +24,7 @@ it('throws exception when api key is not configured', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new GetAddressFromMapboxAction($client);
 
-    config(['services.mapbox.access_token' => null]);
+    config(['geo.config.api_keys.mapbox' => null]);
 
     try {
         $action->execute('Milano, Italia');
@@ -41,7 +41,7 @@ it('throws exception for empty address', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new GetAddressFromMapboxAction($client);
 
-    config(['services.mapbox.access_token' => 'test_key']);
+    config(['geo.config.api_keys.mapbox' => 'test_key']);
 
     try {
         $action->execute('');
@@ -58,7 +58,7 @@ it('throws exception for too long address', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new GetAddressFromMapboxAction($client);
 
-    config(['services.mapbox.access_token' => 'test_key']);
+    config(['geo.config.api_keys.mapbox' => 'test_key']);
 
     $longAddress = str_repeat('a', 1001);
 
@@ -77,7 +77,7 @@ it('throws exception for guzzle exception', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new GetAddressFromMapboxAction($client);
 
-    config(['services.mapbox.access_token' => 'test_key']);
+    config(['geo.config.api_keys.mapbox' => 'test_key']);
 
     $mockHandler->append(new RequestException('Error', new Request('GET', 'http://test')));
 
@@ -92,7 +92,7 @@ it('returns null when no features in response', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new GetAddressFromMapboxAction($client);
 
-    config(['services.mapbox.access_token' => 'test_key']);
+    config(['geo.config.api_keys.mapbox' => 'test_key']);
 
     $mockHandler->append(new Response(200, [], json_encode([
         'features' => [],
@@ -109,7 +109,7 @@ it('returns address data for valid response', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new GetAddressFromMapboxAction($client);
 
-    config(['services.mapbox.access_token' => 'test_key']);
+    config(['geo.config.api_keys.mapbox' => 'test_key']);
 
     $mockHandler->append(new Response(200, [], json_encode([
         'features' => [[
@@ -137,7 +137,7 @@ it('returns address data for valid response', function (): void {
 
     Assert::assertSame('Milano', $result->city);
 
-    Assert::assertSame(20100, $result->postal_code);
+    Assert::assertSame('20100', $result->postal_code);
 
     Assert::assertSame('Via Roma', $result->street);
 
@@ -152,7 +152,7 @@ it('handles address without house number', function (): void {
     $client = new Client(['handler' => $handlerStack]);
     $action = new GetAddressFromMapboxAction($client);
 
-    config(['services.mapbox.access_token' => 'test_key']);
+    config(['geo.config.api_keys.mapbox' => 'test_key']);
 
     $mockHandler->append(new Response(200, [], json_encode([
         'features' => [[

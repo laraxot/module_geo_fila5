@@ -15,9 +15,9 @@ use Spatie\QueueableAction\QueueableAction;
 /**
  * Coordinate di un indirizzo provando in cascata Google, Bing, OpenCage, Nominatim e Open-Meteo.
  *
- * @see docs/contracts/get-coordinates-by-address-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/get-coordinates-by-address-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class GetCoordinatesByAddressAction
 {
@@ -39,7 +39,7 @@ class GetCoordinatesByAddressAction
 
         if (! $coordinates) {
             Notification::make()
-                ->title('Error')
+                ->title(__('geo::hardcoded_ui.error'))
                 ->body('Failed to fetch coordinates from all providers.')
                 ->danger()
                 ->persistent()
@@ -225,7 +225,7 @@ class GetCoordinatesByAddressAction
 
     private function getFromOpenCage(string $address): ?CoordinatesData
     {
-        $apiKey = config('services.opencage.api_key');
+        $apiKey = config('geo.config.api_keys.opencage');
         if (! is_string($apiKey) || $apiKey === '') {
             return null;
         }

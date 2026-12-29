@@ -19,7 +19,7 @@ test('AddressData getFormattedAddress joins street city and country', function (
         street: 'Via Roma',
         street_number: '1',
         state: 'MI',
-        postal_code: 20100,
+        postal_code: '20100',
     );
 
     $formatted = $dto->getFormattedAddress();

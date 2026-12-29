@@ -236,13 +236,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Webhook',
+            'label' => 'Crea webhook',
         ],
         'edit' => [
-            'label' => 'Modifica Webhook',
+            'label' => 'Modifica webhook',
         ],
         'delete' => [
-            'label' => 'Elimina Webhook',
+            'label' => 'Elimina webhook',
         ],
     ],
 ];

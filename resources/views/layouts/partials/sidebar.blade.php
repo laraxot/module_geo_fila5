@@ -104,7 +104,7 @@ declare(strict_types=1);
                         target="_blank" rel="noopener">einem Script</a> manuell in regelmäßigen Abständen&#8482; abgeglichen. Ein automatischer Abgleich ist
                     geplant.
                     <p>
-                        <script>
+                        <script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
                             document.write(lastUpdate);
                         </script>
                     </p>

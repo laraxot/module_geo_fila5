@@ -19,9 +19,9 @@ use Spatie\QueueableAction\QueueableAction;
 /**
  * Gestisce le richieste e l'elaborazione delle risposte dell'API di geocodifica di Google Maps.
  *
- * @see docs/contracts/get-address-from-google-maps-action.md
+ * @see docs/contracts/google-maps.md
  *
- * @contract docs/contracts/get-address-from-google-maps-action.md
+ * @contract docs/contracts/google-maps.md
  */
 final class GetAddressFromGoogleMapsAction
 {
@@ -108,7 +108,7 @@ final class GetAddressFromGoogleMapsAction
             'country' => $this->getComponent($result->address_components, ['country']),
             'city' => $this->getComponent($result->address_components, ['administrative_area_level_3']),
             'country_code' => $this->getComponent($result->address_components, ['country'], true),
-            'postal_code' => (int) $this->getComponent($result->address_components, ['postal_code']),
+            'postal_code' => $this->getComponent($result->address_components, ['postal_code']),
             'locality' => $this->getComponent($result->address_components, ['locality']) ?? '',
             'county' => $this->getComponent($result->address_components, ['administrative_area_level_2']),
             'street' => $this->getComponent($result->address_components, ['route']) ?? '',

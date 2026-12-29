@@ -3,7 +3,8 @@ title: "Geo · Sicurezza"
 type: reference
 qmd: "Geo Sicurezza indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Geo · Sicurezza
@@ -12,9 +13,9 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 
 - [documentation policy](#documentation-policy-5401b3b060) · `claude/documentation-policy.md`
 - [dependabot security policy](#dependabot-security-policy-d4201725d3) · `dependabot-security-policy.md`
-- [auth](#auth-82d2527dd5) · `install/auth.md`
+- [auth](#auth-82d2527dd5) · `install/auth.md` · stato draft
 - [permission](#permission-d475a5559b) · `install/permission.md`
-- [auth](#auth-1e403d887e) · `it/config/auth.md`
+- [auth](#auth-1e403d887e) · `it/config/auth.md` · stato draft
 - [permission](#permission-e960849cb9) · `it/config/permission.md`
 - [github](#github-d4f5d5b0f4) · `oauth/OAuth/github.md`
 - [github](#github-5c77283058) · `oauth/github.md`
@@ -32,22 +33,6 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 ## documentation policy
 
 Fonte `claude/documentation-policy.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "documentation policy"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "documentation policy"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Documentation Policy
 
@@ -76,9 +61,9 @@ status: draft
 All links should be relative to maintain portability:
 
 ```markdown
-[Architecture Rules](architecture-rules.md)
-[Module Structure](module-structure.md)
-[Development Tasks](development-tasks.md)
+[Architecture Rules](../../claude/architecture-rules.md)
+[Module Structure](raccolta-funzionalita.md#module-structure-a4929f00ef)
+[Development Tasks](raccolta-funzionalita.md#development-tasks-0ec1ab1ed5)
 ```
 
 ## 📚 Centralized Documentation Structure
@@ -88,8 +73,8 @@ All links should be relative to maintain portability:
 2. **[architecture-rules.md](raccolta-architettura.md#architecture-rules-ac19b1d122)** - Critical architecture rules
 3. **[module-structure.md](raccolta-funzionalita.md#module-structure-a4929f00ef)** - Module structure and conventions
 4. **[development-tasks.md](raccolta-funzionalita.md#development-tasks-0ec1ab1ed5)** - Common development tasks
-5. **[conventions.md](raccolta-funzionalita-parte-a.md#conventions-1ebc7643b4)** - Code conventions and best practices
-6. **[code-quality.md](raccolta-verifiche.md#code-quality-bb2130d510)** - PHPStan, PHPMD, PHP Insights, Rector
+5. **[conventions.md](raccolta-funzionalita.md#conventions-1ebc7643b4)** - Code conventions and best practices
+6. **[code-quality.md](raccolta-verifiche-parte-b.md#code-quality-bb2130d510)** - PHPStan, PHPMD, PHP Insights, Rector
 7. **[common-pitfalls.md](raccolta-funzionalita.md#common-pitfalls-6375144603)** - Common mistakes to avoid
 8. **[documentation-policy.md](raccolta-sicurezza.md#documentation-policy-5401b3b060)** - Documentation policies
 9. **[framework-specifics.md](raccolta-funzionalita.md#framework-specifics-25f07c0768)** - Laravel Boost, Filament 4, etc.
@@ -138,22 +123,6 @@ Each module should maintain its own detailed documentation in its `docs/` direct
 ## dependabot security policy
 
 Fonte `dependabot-security-policy.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "dependabot security policy"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "dependabot security policy"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Dependabot & Security Policy
 
@@ -312,30 +281,12 @@ jobs:
 
 ## auth
 
-Fonte `install/auth.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "auth"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "auth"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
+Fonte `install/auth.md` · stato draft
 
 ~~~ php
 <?php
 
 declare(strict_types=1);
-
-
 
 return [
     /*
@@ -441,7 +392,6 @@ return [
     ],
 ];
 
-
 ~~~
 
 
@@ -450,22 +400,6 @@ return [
 ## permission
 
 Fonte `install/permission.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "permission"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "permission"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 ~~~ php
 <?php
@@ -640,133 +574,9 @@ return [
 
 ## auth
 
-Fonte `it/config/auth.md`
+Fonte `it/config/auth.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "auth"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "auth"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-<?php
-
-declare(strict_types=1);
-
-
-
-return [
-    /*
-    |--------------------------------------------------------------------------
-    | Authentication Defaults
-    |--------------------------------------------------------------------------
-    |
-    | This option controls the default authentication "guard" and password
-    | reset options for your application. You may change these defaults
-    | as required, but they're a perfect start for most applications.
-    |
-    */
-
-    'defaults' => [
-        'guard' => 'web',
-        'passwords' => 'users',
-    ],
-
-    /*
-    |--------------------------------------------------------------------------
-    | Authentication Guards
-    |--------------------------------------------------------------------------
-    |
-    | Next, you may define every authentication guard for your application.
-    | Of course, a great default configuration has been defined for you
-    | here which uses session storage and the Eloquent user provider.
-    |
-    | All authentication drivers have a user provider. This defines how the
-    | users are actually retrieved out of your database or other storage
-    | mechanisms used by this application to persist your user's data.
-    |
-    | Supported: "session", "token"
-    |
-    */
-
-    'guards' => [
-        'web' => [
-            'driver' => 'session',
-            'provider' => 'users',
-        ],
-
-        'api' => [
-            // 'driver' => 'token',
-            'driver' => 'passport',
-            'provider' => 'users',
-            'hash' => false,
-        ],
-    ],
-
-    /*
-    |--------------------------------------------------------------------------
-    | User Providers
-    |--------------------------------------------------------------------------
-    |
-    | All authentication drivers have a user provider. This defines how the
-    | users are actually retrieved out of your database or other storage
-    | mechanisms used by this application to persist your user's data.
-    |
-    | If you have multiple user tables or models you may configure multiple
-    | sources which represent each model / table. These sources may then
-    | be assigned to any extra authentication guards you have defined.
-    |
-    | Supported: "database", "eloquent"
-    |
-    */
-
-    'providers' => [
-        'users' => [
-            'driver' => 'eloquent',
-            // 'model' => App\\Modules\Xot\Datas\XotData::make()->getUserClass(),
-            'model' => \Modules\Xot\Datas\XotData::make()->getUserClass(),
-        ],
-
-        // 'users' => [
-        //     'driver' => 'database',
-        //     'table' => 'users',
-        // ],
-    ],
-
-    /*
-    |--------------------------------------------------------------------------
-    | Resetting Passwords
-    |--------------------------------------------------------------------------
-    |
-    | You may specify multiple password reset configurations if you have more
-    | than one user table or model in the application and you want to have
-    | separate password reset settings based on the specific user types.
-    |
-    | The expire time is the number of minutes that the reset token should be
-    | considered valid. This security feature keeps tokens short-lived so
-    | they have less time to be guessed. You may change this as needed.
-    |
-    */
-
-    'passwords' => [
-        'users' => [
-            'provider' => 'users',
-            'table' => 'password_resets',
-            'expire' => 60,
-            'email' => 'lu::auth.emails.password',
-            'connection' => 'liveuser_general',
-        ],
-    ],
-];
+Testo uguale o quasi a [auth](#auth-82d2527dd5). Originale: `git cat-file -p e7c081a76b8e061b4d98239713c7ad06312f0ac7`.
 
 
 <a id="permission-e960849cb9"></a>
@@ -775,187 +585,7 @@ return [
 
 Fonte `it/config/permission.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "permission"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "permission"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-<?php
-
-declare(strict_types=1);
-
-use Modules\User\Models\Permission;
-use Modules\User\Models\Role;
-
-return [
-    'models' => [
-        /*
-         * When using the "HasPermissions" trait from this package, we need to know which
-         * Eloquent model should be used to retrieve your permissions. Of course, it
-         * is often just the "Permission" model but you may use whatever you like.
-         *
-         * The model you want to use as a Permission model needs to implement the
-         * `Spatie\Permission\Contracts\Permission` contract.
-         */
-
-        // 'permission' => Spatie\Permission\Models\Permission::class,
-        'permission' => Permission::class,
-
-        /*
-         * When using the "HasRoles" trait from this package, we need to know which
-         * Eloquent model should be used to retrieve your roles. Of course, it
-         * is often just the "Role" model but you may use whatever you like.
-         *
-         * The model you want to use as a Role model needs to implement the
-         * `Spatie\Permission\Contracts\Role` contract.
-         */
-
-        // 'role' => Spatie\Permission\Models\Role::class,
-        'role' => Role::class,
-    ],
-
-    'table_names' => [
-        /*
-         * When using the "HasRoles" trait from this package, we need to know which
-         * table should be used to retrieve your roles. We have chosen a basic
-         * default value but you may easily change it to any table you like.
-         */
-
-        'roles' => 'roles',
-
-        /*
-         * When using the "HasPermissions" trait from this package, we need to know which
-         * table should be used to retrieve your permissions. We have chosen a basic
-         * default value but you may easily change it to any table you like.
-         */
-
-        'permissions' => 'permissions',
-
-        /*
-         * When using the "HasPermissions" trait from this package, we need to know which
-         * table should be used to retrieve your models permissions. We have chosen a
-         * basic default value but you may easily change it to any table you like.
-         */
-
-        // 'model_has_permissions' => 'model_has_permissions',
-        'model_has_permissions' => 'model_has_permission',
-
-        /*
-         * When using the "HasRoles" trait from this package, we need to know which
-         * table should be used to retrieve your models roles. We have chosen a
-         * basic default value but you may easily change it to any table you like.
-         */
-
-        'model_has_roles' => 'model_has_role',
-
-        /*
-         * When using the "HasRoles" trait from this package, we need to know which
-         * table should be used to retrieve your roles permissions. We have chosen a
-         * basic default value but you may easily change it to any table you like.
-         */
-
-        // 'role_has_permissions' => 'role_has_permissions',
-        'role_has_permissions' => 'role_has_permission',
-    ],
-
-    'column_names' => [
-        /*
-         * Change this if you want to name the related pivots other than defaults
-         */
-        'role_pivot_key' => null, // default 'role_id',
-        'permission_pivot_key' => null, // default 'permission_id',
-
-        /*
-         * Change this if you want to name the related model primary key other than
-         * `model_id`.
-         *
-         * For example, this would be nice if your primary keys are all UUIDs. In
-         * that case, name this `model_uuid`.
-         */
-
-        'model_morph_key' => 'model_id',
-
-        /*
-         * Change this if you want to use the teams feature and your related model's
-         * foreign key is other than `team_id`.
-         */
-
-        'team_foreign_key' => 'team_id',
-    ],
-
-    /*
-     * When set to true, the method for checking permissions will be registered on the gate.
-     * Set this to false, if you want to implement custom logic for checking permissions.
-     */
-
-    'register_permission_check_method' => true,
-
-    /*
-     * When set to true the package implements teams using the 'team_foreign_key'. If you want
-     * the migrations to register the 'team_foreign_key', you must set this to true
-     * before doing the migration. If you already did the migration then you must make a new
-     * migration to also add 'team_foreign_key' to 'roles', 'model_has_roles', and
-     * 'model_has_permissions'(view the latest version of package's migration file)
-     */
-
-    'teams' => true,
-
-    /*
-     * When set to true, the required permission names are added to the exception
-     * message. This could be considered an information leak in some contexts, so
-     * the default setting is false here for optimum safety.
-     */
-
-    'display_permission_in_exception' => false,
-
-    /*
-     * When set to true, the required role names are added to the exception
-     * message. This could be considered an information leak in some contexts, so
-     * the default setting is false here for optimum safety.
-     */
-
-    'display_role_in_exception' => false,
-
-    /*
-     * By default wildcard permission lookups are disabled.
-     */
-
-    'enable_wildcard_permission' => false,
-
-    'cache' => [
-        /*
-         * By default all permissions are cached for 24 hours to speed up performance.
-         * When permissions or roles are updated the cache is flushed automatically.
-         */
-
-        'expiration_time' => DateInterval::createFromDateString('24 hours'),
-
-        /*
-         * The cache key used to store all permissions.
-         */
-
-        'key' => 'spatie.permission.cache',
-
-        /*
-         * You may optionally indicate a specific cache driver to use for permission and
-         * role caching using any of the `store` drivers listed in the cache.php config
-         * file. Using 'default' here means to use the `default` set in cache.php.
-         */
-
-        'store' => 'default',
-    ],
-];
+Testo uguale o quasi a [permission](#permission-d475a5559b). Originale: `git cat-file -p 3db6372c01352dcddd135a9d03d08d8be0957b5e`.
 
 
 <a id="github-d4f5d5b0f4"></a>
@@ -994,22 +624,6 @@ Authorization callback URL: http://your-app-url.com/callback/github.
 ## github
 
 Fonte `oauth/github.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "github"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "github"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 Go to GitHub Developer Settings.(https://github.com/settings/developers)
 Click on "New OAuth App".
@@ -1056,37 +670,7 @@ Authorization callback URL: http://your-app-url.com/callback/github.
 
 Fonte `raw/root-import/agents-policy-1.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "agents policy 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "agents policy 1"
-issues: []
-discussions: []
-~~~
-
-</details>
-
-AGENTS POLICY: gestione issue per agenti AI
-
-Scopo: prevenire omissioni nel tracciamento del lavoro — ogni modifica significativa deve essere collegata a una issue GitHub.
-
-Regole obbligatorie per tutti gli agenti AI e automazioni:
-- Prima di aprire una PR, creare o collegare una issue che descriva lo scopo del lavoro.
-- Includere nella descrizione della PR `Closes #<numero>` o `Refs #<numero>`.
-- Se l'agente modifica file .md (documentazione, ADR, STANDARD), deve aggiornare la issue con lo stato e i riferimenti.
-- Le actions CI (.github/workflows) verificheranno che PR e commit referenzino issue; altrimenti la CI creerà automaticamente una issue e segnalerà la PR.
-
-Esempio flusso agente:
-1. Agente identifica lavoro -> crea issue con template `linked_issue`.
-2. Agente committa cambiamenti locali e apre PR includendo `Closes #<n>`.
-3. CI verifica e approva; merge chiude la issue automaticamente.
-
-Responsabilità umana: i maintainer devono rivedere le issue create automaticamente e assegnare le label appropriate.
+Testo uguale o quasi a [agents-policy](../argomenti/sicurezza-e-privacy.md#agents-policy-5652d9e6f2). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-sicurezza.md`.
 
 
 <a id="agents-policy-937743ba2c"></a>
@@ -1095,37 +679,7 @@ Responsabilità umana: i maintainer devono rivedere le issue create automaticame
 
 Fonte `raw/root-import/agents-policy.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "agents policy"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "agents policy"
-issues: []
-discussions: []
-~~~
-
-</details>
-
-AGENTS POLICY: gestione issue per agenti AI
-
-Scopo: prevenire omissioni nel tracciamento del lavoro — ogni modifica significativa deve essere collegata a una issue GitHub.
-
-Regole obbligatorie per tutti gli agenti AI e automazioni:
-- Prima di aprire una PR, creare o collegare una issue che descriva lo scopo del lavoro.
-- Includere nella descrizione della PR `Closes #<numero>` o `Refs #<numero>`.
-- Se l'agente modifica file .md (documentazione, ADR, STANDARD), deve aggiornare la issue con lo stato e i riferimenti.
-- Le actions CI (.github/workflows) verificheranno che PR e commit referenzino issue; altrimenti la CI creerà automaticamente una issue e segnalerà la PR.
-
-Esempio flusso agente:
-1. Agente identifica lavoro -> crea issue con template `linked_issue`.
-2. Agente committa cambiamenti locali e apre PR includendo `Closes #<n>`.
-3. CI verifica e approva; merge chiude la issue automaticamente.
-
-Responsabilità umana: i maintainer devono rivedere le issue create automaticamente e assegnare le label appropriate.
+Testo uguale o quasi a [agents-policy](../argomenti/sicurezza-e-privacy.md#agents-policy-5652d9e6f2). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-sicurezza.md`.
 
 
 <a id="security-1-854580ca3a"></a>
@@ -1134,109 +688,15 @@ Responsabilità umana: i maintainer devono rivedere le issue create automaticame
 
 Fonte `raw/root-import/security-1.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Security Policy](../argomenti/materiale-altri-progetti.md#security-4bc1309a2f), [Product Launch Plan Template](../argomenti/modelli-documento.md#product-launch-plan-template-f18a1dd8a0). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-sicurezza.md`.
 
-~~~yaml
-title: "security 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "security 1"
-issues: []
-discussions: []
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Security Policy
-
-## Reporting Security Vulnerabilities
-
-Se scopri una vulnerabilità di sicurezza, **non** creare un issue pubblico. Invece:
-
-📧 **Email:** marco.sottana@gmail.com
-🔒 **GitHub Security Advisory:** https://github.com/provtv/base_ptv_fila5_mono/security/advisories/new
-
-Fornisci:
-- Descrizione della vulnerabilità
-- Versione interessata
-- Steps per riprodurla
-- Impatto stimato
-
-Risponderemo entro **48 ore**.
-
----
+**Reporting Security Vulnerabilities**
 
 title: "security 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
 qmd: "security 1"
-issues: []
-discussions: []
-## Dependabot & Automated Updates
-
-- ✅ Monitoraggio continuo via Dependabot
-- ✅ Patch (1.2.3 → 1.2.4) auto-mergiate
-- ✅ Minor (1.2.0 → 1.3.0) revisionati prima di merge
-- ✅ Major (1.0.0 → 2.0.0) richiedono revisione manuale
-
-Vedi [dependabot-security-policy.md](./docs/dependabot-security-policy.md) per dettagli.
-
----
-
-## Vulnerabilità Conosciute
-
-Nessuna vulnerabilità critica nota al 2026-05-26.
-
-Se una vulnerabilità è riportata, sarà documentata qui con:
-- CVE/CVSS score
-- Pacchetto interessato
-- Versioni interessate
-- Rimedio applicato
-
----
-
-## Best Practices
-
-### Per Sviluppatori
-
-- ✅ Usa versioni stabili di dipendenze
-- ✅ Aggiorna regolarmente (almeno mensile)
-- ✅ Rivisa release notes prima di major upgrades
-- ✅ Test completo prima di rilasciare
-
-### Per Maintainer
-
-- ✅ Monitora GitHub Security tab settimanalmente
-- ✅ Mergia patch updates automaticamente
-- ✅ Revisa minor updates prima di merge
-- ✅ Comunica major updates ai team
-
----
-
-## Infrastruttura di Sicurezza
-
-- GitHub Dependabot alerts: **ABILITATO**
-- Code scanning (CodeQL): **ABILITATO**
-- Branch protection (main/develop): **ABILITATO**
-- Require PR review: **SÌ (1 reviewer)**
-- Dismiss stale PR approvals: **SÌ**
-
----
-
-## Changelog Vulnerabilità
-
-### 2026-05-26
-- Implementato Dependabot security policy
-- Configurato auto-merge per patch updates
-- Aggiunto .github/dependabot.yml
-
----
-
-**Ultimo aggiornamento:** 2026-05-26
 
 
 <a id="security-73ac473bbe"></a>
@@ -1245,109 +705,15 @@ Se una vulnerabilità è riportata, sarà documentata qui con:
 
 Fonte `raw/root-import/security.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Security Policy](../argomenti/materiale-altri-progetti.md#security-4bc1309a2f), [Product Launch Plan Template](../argomenti/modelli-documento.md#product-launch-plan-template-f18a1dd8a0). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-sicurezza.md`.
 
-~~~yaml
-title: "security"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "security"
-issues: []
-discussions: []
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Security Policy
-
-## Reporting Security Vulnerabilities
-
-Se scopri una vulnerabilità di sicurezza, **non** creare un issue pubblico. Invece:
-
-📧 **Email:** marco.sottana@gmail.com
-🔒 **GitHub Security Advisory:** https://github.com/provtv/base_ptv_fila5_mono/security/advisories/new
-
-Fornisci:
-- Descrizione della vulnerabilità
-- Versione interessata
-- Steps per riprodurla
-- Impatto stimato
-
-Risponderemo entro **48 ore**.
-
----
+**Reporting Security Vulnerabilities**
 
 title: "security"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
 qmd: "security"
-issues: []
-discussions: []
-## Dependabot & Automated Updates
-
-- ✅ Monitoraggio continuo via Dependabot
-- ✅ Patch (1.2.3 → 1.2.4) auto-mergiate
-- ✅ Minor (1.2.0 → 1.3.0) revisionati prima di merge
-- ✅ Major (1.0.0 → 2.0.0) richiedono revisione manuale
-
-Vedi [dependabot-security-policy.md](./docs/dependabot-security-policy.md) per dettagli.
-
----
-
-## Vulnerabilità Conosciute
-
-Nessuna vulnerabilità critica nota al 2026-05-26.
-
-Se una vulnerabilità è riportata, sarà documentata qui con:
-- CVE/CVSS score
-- Pacchetto interessato
-- Versioni interessate
-- Rimedio applicato
-
----
-
-## Best Practices
-
-### Per Sviluppatori
-
-- ✅ Usa versioni stabili di dipendenze
-- ✅ Aggiorna regolarmente (almeno mensile)
-- ✅ Rivisa release notes prima di major upgrades
-- ✅ Test completo prima di rilasciare
-
-### Per Maintainer
-
-- ✅ Monitora GitHub Security tab settimanalmente
-- ✅ Mergia patch updates automaticamente
-- ✅ Revisa minor updates prima di merge
-- ✅ Comunica major updates ai team
-
----
-
-## Infrastruttura di Sicurezza
-
-- GitHub Dependabot alerts: **ABILITATO**
-- Code scanning (CodeQL): **ABILITATO**
-- Branch protection (main/develop): **ABILITATO**
-- Require PR review: **SÌ (1 reviewer)**
-- Dismiss stale PR approvals: **SÌ**
-
----
-
-## Changelog Vulnerabilità
-
-### 2026-05-26
-- Implementato Dependabot security policy
-- Configurato auto-merge per patch updates
-- Aggiunto .github/dependabot.yml
-
----
-
-**Ultimo aggiornamento:** 2026-05-26
 
 
 <a id="security-120955abed"></a>
@@ -1356,86 +722,14 @@ Se una vulnerabilità è riportata, sarà documentata qui con:
 
 Fonte `root-md-files/security.md`
 
-# Security Policy
+Testo uguale o quasi a [Security Policy](../argomenti/materiale-altri-progetti.md#security-4bc1309a2f). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-sicurezza.md`.
 
-## Reporting Security Vulnerabilities
+Righe presenti solo qui:
 
-Se scopri una vulnerabilità di sicurezza, **non** creare un issue pubblico. Invece:
+
+**Reporting Security Vulnerabilities**
 
 📧 **Email:** marco.sottana@gmail.com
-🔒 **GitHub Security Advisory:** https://github.com/provtv/base_ptv_fila5_mono/security/advisories/new
-
-Fornisci:
-- Descrizione della vulnerabilità
-- Versione interessata
-- Steps per riprodurla
-- Impatto stimato
-
-Risponderemo entro **48 ore**.
-
----
-
-## Dependabot & Automated Updates
-
-- ✅ Monitoraggio continuo via Dependabot
-- ✅ Patch (1.2.3 → 1.2.4) auto-mergiate
-- ✅ Minor (1.2.0 → 1.3.0) revisionati prima di merge
-- ✅ Major (1.0.0 → 2.0.0) richiedono revisione manuale
-
-Vedi [dependabot-security-policy.md](raccolta-sicurezza.md#dependabot-security-policy-d4201725d3) per dettagli.
-
----
-
-## Vulnerabilità Conosciute
-
-Nessuna vulnerabilità critica nota al 2026-05-26.
-
-Se una vulnerabilità è riportata, sarà documentata qui con:
-- CVE/CVSS score
-- Pacchetto interessato
-- Versioni interessate
-- Rimedio applicato
-
----
-
-## Best Practices
-
-### Per Sviluppatori
-
-- ✅ Usa versioni stabili di dipendenze
-- ✅ Aggiorna regolarmente (almeno mensile)
-- ✅ Rivisa release notes prima di major upgrades
-- ✅ Test completo prima di rilasciare
-
-### Per Maintainer
-
-- ✅ Monitora GitHub Security tab settimanalmente
-- ✅ Mergia patch updates automaticamente
-- ✅ Revisa minor updates prima di merge
-- ✅ Comunica major updates ai team
-
----
-
-## Infrastruttura di Sicurezza
-
-- GitHub Dependabot alerts: **ABILITATO**
-- Code scanning (CodeQL): **ABILITATO**
-- Branch protection (main/develop): **ABILITATO**
-- Require PR review: **SÌ (1 reviewer)**
-- Dismiss stale PR approvals: **SÌ**
-
----
-
-## Changelog Vulnerabilità
-
-### 2026-05-26
-- Implementato Dependabot security policy
-- Configurato auto-merge per patch updates
-- Aggiunto .github/dependabot.yml
-
----
-
-**Ultimo aggiornamento:** 2026-05-26
 
 
 <a id="has-authentication-log-fd7e72c94f"></a>
@@ -1444,46 +738,12 @@ Se una vulnerabilità è riportata, sarà documentata qui con:
 
 Fonte `traits/has-authentication-log.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "has authentication log"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "has authentication log"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-
-
 
 <a id="has-authentication-log-03c1f2381c"></a>
 
 ## has authentication log
 
 Fonte `traits/has_authentication_log.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "has authentication log"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "has authentication log"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Trait HasAuthenticationLogTrait
 

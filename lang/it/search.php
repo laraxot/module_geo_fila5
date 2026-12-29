@@ -177,13 +177,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Search',
+            'label' => 'Crea search',
         ],
         'edit' => [
-            'label' => 'Modifica Search',
+            'label' => 'Modifica search',
         ],
         'delete' => [
-            'label' => 'Elimina Search',
+            'label' => 'Elimina search',
         ],
     ],
 ];

@@ -56,7 +56,6 @@ test('solo GetItalianMunicipalitiesPathAction nomina il catalogo completo', func
 
 test('i riferimenti al vecchio campione comuni.json possono solo scendere', function () use ($catalogLiteralsByFile): void {
     $legacy = [
-        'Console/Commands/SushiCommand.php',
         'Models/Traits/SushiToJsons.php',
     ];
 

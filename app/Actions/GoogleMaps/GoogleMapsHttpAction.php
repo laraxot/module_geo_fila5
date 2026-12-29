@@ -16,9 +16,9 @@ use Spatie\QueueableAction\QueueableAction;
 /**
  * Client HTTP Google Maps (geocoding, distance matrix, elevation).
  *
- * @see docs/contracts/google-maps-http-action.md
+ * @see docs/contracts/google-maps.md
  *
- * @contract docs/contracts/google-maps-http-action.md
+ * @contract docs/contracts/google-maps.md
  */
 class GoogleMapsHttpAction
 {

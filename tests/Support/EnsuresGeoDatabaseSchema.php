@@ -90,7 +90,9 @@ trait EnsuresGeoDatabaseSchema
                     $table->text('description')->nullable();
                 }
                 if (! $schema->hasColumn('places', 'place_type_id')) {
-                    $table->foreignId('place_type_id')->nullable()->constrained('place_types')->nullOnDelete();
+                    // La migrazione vera crea `place_types.id` con increments(): la chiave esterna deve avere lo stesso tipo.
+                    $table->unsignedInteger('place_type_id')->nullable();
+                    $table->foreign('place_type_id')->references('id')->on('place_types')->nullOnDelete();
                 }
             });
         }

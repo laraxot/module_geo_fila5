@@ -227,13 +227,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Statistics',
+            'label' => 'Crea statistics',
         ],
         'edit' => [
-            'label' => 'Modifica Statistics',
+            'label' => 'Modifica statistics',
         ],
         'delete' => [
-            'label' => 'Elimina Statistics',
+            'label' => 'Elimina statistics',
         ],
     ],
 ];

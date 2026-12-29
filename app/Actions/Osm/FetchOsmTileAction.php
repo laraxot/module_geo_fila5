@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Modules\Geo\Actions\Osm;
 
-use Illuminate\Http\Client\ConnectionException;
+use Illuminate\Http\Client\HttpClientException;
 use Illuminate\Http\Client\Response;
 use Illuminate\Support\Carbon;
 use Illuminate\Support\Facades\Http;
@@ -29,15 +29,17 @@ use function Safe\strtotime;
  *
  * Il chiamante valida z/x/y (OsmTileController); qui si assume un tile esistente.
  *
- * @see docs/contracts/fetch-osm-tile-action.md
+ * @see docs/contracts/osm.md
  *
- * @contract docs/contracts/fetch-osm-tile-action.md
+ * @contract docs/contracts/osm.md
  * Contratto di comportamento (sei sezioni: input, output, invarianti, effetti
  * collaterali, errori, non fa).
  */
 final class FetchOsmTileAction
 {
-    public function __construct(private readonly BuildOsmUserAgentAction $userAgent) {}
+    public function __construct(private readonly BuildOsmUserAgentAction $userAgent)
+    {
+    }
 
     /**
      * @return array{body: string, etag: ?string, last_modified: ?string}|null null se il tile non e' disponibile
@@ -71,7 +73,7 @@ final class FetchOsmTileAction
 
         try {
             $response = Http::withHeaders($headers)->timeout($this->timeout())->get($url);
-        } catch (ConnectionException $exception) {
+        } catch (HttpClientException $exception) {
             Log::warning('OSM tile upstream unreachable', ['tile' => "{$z}/{$x}/{$y}", 'error' => $exception->getMessage()]);
 
             return $this->stale($cached, $meta);

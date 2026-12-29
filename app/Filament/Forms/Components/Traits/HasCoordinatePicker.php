@@ -24,8 +24,6 @@ use Modules\Geo\Filament\Forms\Components\CoordinatePickerHelpers;
  *
  * Rule: no "Default" prefixes for configuration methods.
  * Rule: unified state `{latitude, longitude}`.
- *
- * @see Modules/Geo/docs/geo-sync-marker-repair.md
  */
 trait HasCoordinatePicker
 {
@@ -55,7 +53,7 @@ trait HasCoordinatePicker
     /**
      * Hydrates the composite latitude/longitude state from the bound model.
      *
-     * @see ../../../../../docs/coordinate-picker-purpose.md
+     * @see ../Modules/Geo/docs/coordinate-picker-purpose.md
      */
     protected function setUpCoordinatePicker(): void
     {
@@ -111,7 +109,7 @@ trait HasCoordinatePicker
      *
      * @param  float|array{latitude?: float|int|string, lat?: float|int|string, longitude?: float|int|string, lng?: float|int|string}  $latitude
      *
-     * @see ../../../../../docs/coordinate-picker-purpose.md
+     * @see ../Modules/Geo/docs/coordinate-picker-purpose.md
      */
     public function center(float|array $latitude, ?float $longitude = null): static
     {
@@ -201,7 +199,7 @@ trait HasCoordinatePicker
      *
      * @return array{lat: float, lng: float, zoom: int}
      *
-     * @see ../../../../../docs/coordinate-picker-purpose.md
+     * @see ../Modules/Geo/docs/coordinate-picker-purpose.md
      * @see CoordinatePickerArrayShapes::getMapDefaultView()
      */
     public function getMapDefaultView(): array
@@ -244,7 +242,7 @@ trait HasCoordinatePicker
     /**
      * Reads and normalizes the latitude from the composite picker state.
      *
-     * @see ../../../../../docs/coordinate-picker-purpose.md
+     * @see ../Modules/Geo/docs/coordinate-picker-purpose.md
      */
     public function getLatitude(): ?float
     {
@@ -260,7 +258,7 @@ trait HasCoordinatePicker
     /**
      * Reads and normalizes the longitude from the composite picker state.
      *
-     * @see ../../../../../docs/coordinate-picker-purpose.md
+     * @see ../Modules/Geo/docs/coordinate-picker-purpose.md
      */
     public function getLongitude(): ?float
     {
@@ -279,7 +277,7 @@ trait HasCoordinatePicker
      *
      * @return list<array<string, mixed>>
      *
-     * @see ../../../../../docs/coordinate-picker-purpose.md
+     * @see ../Modules/Geo/docs/coordinate-picker-purpose.md
      */
     #[Exposed]
     #[Renderless]
@@ -293,7 +291,7 @@ trait HasCoordinatePicker
      *
      * @return array<string, mixed>|null
      *
-     * @see ../../../../../docs/coordinate-picker-purpose.md
+     * @see ../Modules/Geo/docs/coordinate-picker-purpose.md
      */
     #[Exposed]
     #[Renderless]
@@ -306,7 +304,7 @@ trait HasCoordinatePicker
      * @param  array<string, mixed>  $data
      * @return array<string, mixed>
      *
-     * @see ../../../../../docs/coordinate-picker-purpose.md
+     * @see ../Modules/Geo/docs/coordinate-picker-purpose.md
      */
     public static function extractCoordinates(array $data, string $field = 'coordinates', string $latColumn = 'latitude', string $lngColumn = 'longitude'): array
     {

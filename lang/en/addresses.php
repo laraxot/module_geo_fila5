@@ -65,4 +65,16 @@ return [
     ],
     'label' => 'Missing Label',
     'plural_label' => 'Missing Plural label',
+    'table' => [
+        'empty_heading' => 'No addresses',
+        'empty_description' => 'There are no addresses to show: create the first address or clear the active filters.',
+    ],
+    'filters' => [
+        'type' => [
+            'label' => 'Type',
+        ],
+        'is_primary' => [
+            'label' => 'Primary',
+        ],
+    ],
 ];

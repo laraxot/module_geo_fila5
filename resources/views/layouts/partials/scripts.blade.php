@@ -16,7 +16,7 @@ declare(strict_types=1);
     <script src="js/popupcontent.js"></script>
     <script src="js/direktvermarkter.js"></script>
 --}}
-<script>
+<script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
     var base_url='{{ asset('/') }}';
     var lang='{{ app()->getLocale() }}';
     var base_url_lang='{{ asset(app()->getLocale()) }}';

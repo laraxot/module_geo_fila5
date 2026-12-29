@@ -13,9 +13,9 @@ use Spatie\QueueableAction\QueueableAction;
 /**
  * Action to update coordinates for multiple addresses based on their full addresses.
  *
- * @see docs/contracts/update-client-coordinates-bulk-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/update-client-coordinates-bulk-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class UpdateClientCoordinatesBulkAction
 {
@@ -31,11 +31,13 @@ class UpdateClientCoordinatesBulkAction
     {
         $successCount = 0;
         $errorMessages = [];
+        // `getErrors()` e' stato dell'istanza: si legge su quella che ha eseguito.
+        $geocoder = app(GetAddressDataFromFullAddressAction::class);
 
-        DB::transaction(function () use ($addresses, &$successCount, &$errorMessages) {
+        DB::transaction(function () use ($addresses, $geocoder, &$successCount, &$errorMessages) {
             foreach ($addresses as $address) {
                 $fullAddress = is_string($address->full_address) ? $address->full_address : '';
-                $addressData = app(GetAddressDataFromFullAddressAction::class)->execute($fullAddress);
+                $addressData = $geocoder->execute($fullAddress);
 
                 if ($addressData !== null) {
                     $toArray = $addressData->toArray();
@@ -50,7 +52,7 @@ class UpdateClientCoordinatesBulkAction
 
                 // PHPStan L10: $address->name è già string|null, non serve is_string()
                 $addressName = $address->name ?? 'Unknown';
-                $errors = app(GetAddressDataFromFullAddressAction::class)->getErrors();
+                $errors = $geocoder->getErrors();
                 // PHPStan L10: Collection::implode() restituisce string, non serve ?:
                 $errorMsg = $errors->implode(', ');
                 if ($errorMsg === '') {

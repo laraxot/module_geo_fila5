@@ -83,7 +83,7 @@ return [
             'tooltip' => '',
         ],
         'country' => [
-            'label' => 'Codice Nazione',
+            'label' => 'Codice nazione',
             'placeholder' => 'Inserisci il codice ISO della nazione (es. IT]',
             'help' => 'Codice ISO della nazione (es. IT, US].',
             'helper_text' => '',
@@ -149,7 +149,7 @@ return [
         'pec' => [
             'label' => 'PEC',
             'placeholder' => 'Inserisci l\'indirizzo PEC',
-            'help' => 'Indirizzo di Posta Elettronica Certificata.',
+            'help' => 'Indirizzo di posta elettronica certificata.',
             'helper_text' => '',
             'description' => 'Indirizzo PEC utilizzato per comunicazioni ufficiali.',
             'tooltip' => '',
@@ -194,13 +194,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Address Item',
+            'label' => 'Crea address item',
         ],
         'edit' => [
-            'label' => 'Modifica Address Item',
+            'label' => 'Modifica address item',
         ],
         'delete' => [
-            'label' => 'Elimina Address Item',
+            'label' => 'Elimina address item',
         ],
     ],
     'sections' => [

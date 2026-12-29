@@ -18,7 +18,8 @@ final class CalculateDistanceMatrixQueueStub extends CalculateDistanceMatrixActi
      */
     public function __construct(
         private array $responses = [],
-    ) {}
+    ) {
+    }
 
     private int $callIndex = 0;
 

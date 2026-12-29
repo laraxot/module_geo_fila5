@@ -219,13 +219,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Filters',
+            'label' => 'Crea filters',
         ],
         'edit' => [
-            'label' => 'Modifica Filters',
+            'label' => 'Modifica filters',
         ],
         'delete' => [
-            'label' => 'Elimina Filters',
+            'label' => 'Elimina filters',
         ],
     ],
 ];

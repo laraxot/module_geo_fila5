@@ -3,7 +3,8 @@ title: "Geo · Interfaccia"
 type: reference
 qmd: "Geo Interfaccia indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Geo · Interfaccia
@@ -26,7 +27,7 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [handoff table layout toggle not working](#handoff-table-layout-toggle-not-working-08d4c92eb7) · `chat/handoff-table-layout-toggle-not-working.md`
 - [manifest issue moduli temi batch 2026-05-26](#module-theme-github-issues-manifest-ff6536a703) · `chat/module-theme-github-issues-manifest.md`
 - [PHPCheckstyle](#phpcheckstyle-96ef51b068) · `ci/PHPCheckstyle.md`
-- [phpcheckstyle](#phpcheckstyle-0f88832fb8) · `ci/phpcheckstyle.md`
+- [Phpcheckstyle](#phpcheckstyle-0f88832fb8) · `ci/phpcheckstyle.md` · stato draft
 - [filament v4 actions migration](#filament-v4-actions-migration-bbc25386e5) · `claude/actions/filament-v4-actions-migration.md`
 - [filament rules](#filament-rules-1e7459fef8) · `claude/architecture/filament-rules.md`
 - [critical filament rules](#critical-filament-rules-8f4d2ab042) · `claude/architecture/rules/critical-filament-rules.md`
@@ -49,7 +50,7 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [performance module](#performance-module-c894d6a8b7) · `development/performance-module.md`
 - [forms](#forms-65b8e0a7da) · `features/forms.md`
 - [livewire](#livewire-81f68339bb) · `features/livewire.md`
-- [performance](#performance-e45277ed21) · `features/performance.md`
+- [Performance Optimization](#performance-e45277ed21) · `features/performance.md` · stato draft
 - [attach](#attach-7a5020ef81) · `filament/actions/attach.md`
 - [Filament Action PDF](#pdf-d4a10a0805) · `filament/actions/pdf.md`
 - [update coordinates bulk action](#update-coordinates-bulk-action-d40b385c5a) · `filament/actions/update-coordinates-bulk-action.md`
@@ -57,24 +58,23 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [components guide](#components-guide-cffe38b668) · `filament/components-guide.md`
 - [infolist schema guidelines](#infolist-schema-guidelines-21303ecb9e) · `filament/infolist-schema-guidelines.md`
 - [infolist schema guidelines](#infolist-schema-guidelines-a494ec46d6) · `filament/infolist_schema_guidelines.md`
-- [Installazione Filament](#installation-cb46bdc2c6) · `filament/installation.md`
+- [Installazione Filament {#installazione-filament}](#installation-cb46bdc2c6) · `filament/installation.md` · stato draft
 - [listrecords](#listrecords-778d634fa8) · `filament/listrecords.md`
 - [Moduli Filament](#modules-0cf79f52c5) · `filament/modules.md`
 - [Nested Resource](#nested-resource-b988e60a17) · `filament/nested-resource.md`
 - [pulse](#pulse-99fb0596e9) · `filament/pulse.md`
 - [relation manager guidelines](#relation-manager-guidelines-10565337ee) · `filament/relation-manager-guidelines.md`
 - [relation managers](#relation-managers-edbdd95e45) · `filament/relation-managers.md`
-- [relation manager guidelines](#relation-manager-guidelines-10565337ee) · `filament/relation_manager_guidelines.md`
 - [Creazione di una Resource](#resource-471fbda4f1) · `filament/resource.md`
-- [theme](#theme-31d3df5a6f) · `filament/theme.md`
+- [theme](#theme-31d3df5a6f) · `filament/theme.md` · stato draft
 - [Ripristinare cartella vendor](#vendor-bee6c2df1c) · `filament/vendor.md`
 - [xotbasecluster](#xotbasecluster-1e390a2def) · `filament/xotbasecluster.md`
 - [filament 4x compatibility](#filament-4x-compatibility-535cd21325) · `filament-4x-compatibility.md`
 - [filament 5x compatibility](#filament-5x-compatibility-cacb8a85f4) · `filament-5x-compatibility.md`
-- [filament extension rules](#filament-extension-rules-4a4be3b973) · `filament-extension-rules.md`
+- [Filament Class Extension Rules](#filament-extension-rules-4a4be3b973) · `filament-extension-rules.md` · stato draft
 - [filament forms components](#filament-forms-components-421e593ffe) · `filament-forms-components.md`
 - [filament geo pickers philosophy](#filament-geo-pickers-philosophy-f916c382fd) · `filament-geo-pickers-philosophy.md`
-- [filament integration](#filament-integration-565a2b0d77) · `filament-integration.md`
+- [Integrazione con Filament](#filament-integration-565a2b0d77) · `filament-integration.md` · stato draft
 - [filament v4 upgrade notes](#filament-v4-upgrade-notes-ac6182b6ac) · `filament-v4-upgrade-notes.md`
 - [filament view record implementation](#filament-view-record-implementation-e079747dff) · `filament-view-record-implementation.md`
 - [filament](#filament-d8de7d19cd) · `filament.md`
@@ -88,23 +88,23 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [homepage architecture overview](#homepage-architecture-overview-b6fcc2afc4) · `homepage-architecture-overview.md`
 - [icon design](#icon-design-6f17e44aaa) · `icon-design.md`
 - [overview](#overview-d6822b9bb8) · `introduction/overview.md`
-- [filament integration](#filament-integration-386ac67919) · `laraxot/filament-integration.md`
-- [logging performance](#logging-performance-976f8f3e58) · `logging-performance.md`
+- [Filament Integration in Laraxot](#filament-integration-386ac67919) · `laraxot/filament-integration.md` · stato draft
+- [Logging Performance Optimization](#logging-performance-976f8f3e58) · `logging-performance.md` · stato draft
 - [mcp overview](#mcp-overview-42cf2edec7) · `mcp/mcp-overview.md`
-- [README](#readme-6a7c4ea50b) · `modules/performance/README.md`
+- [📊 Modulo Performance - Documentazione DRY + KISS](#readme-6a7c4ea50b) · `modules/performance/README.md` · stato draft
 - [Architectural Rules & Guidelines](#architecture-rules-70e5fdf640) · `performance/Performance/docs/architecture-rules.md`
 - [Html2Pdf - Panoramica e Installazione](#index-ef52a71614) · `performance/Performance/docs/html2pdf/index.md`
-- [bottlenecks](#bottlenecks-47e430327f) · `performance/bottlenecks.md`
+- [Lang Module Performance Bottlenecks](#bottlenecks-47e430327f) · `performance/bottlenecks.md` · stato draft
 - [lang optimizations](#lang-optimizations-61ecfcab83) · `performance/lang-optimizations.md`
-- [media optimizations](#media-optimizations-76ddfcc996) · `performance/media-optimizations.md`
-- [Architectural Rules & Guidelines](#architecture-rules-083ed3dd0c) · `performance/performance/docs/architecture-rules.md`
+- [Ottimizzazioni Performance Modulo Media](#media-optimizations-76ddfcc996) · `performance/media-optimizations.md` · stato draft
+- [Architectural Rules & Guidelines](#architecture-rules-083ed3dd0c) · `performance/performance`
 - [Funzionalità Avanzate](#advanced-92df21cb12) · `performance/performance/docs/html2pdf/advanced.md`
-- [Html2Pdf - Panoramica e Installazione](#index-e162b89f3f) · `performance/performance/docs/html2pdf/index.md`
+- [Html2Pdf - Panoramica e Installazione](#index-e162b89f3f) · `performance/performance`
 - [Integrazione con Laravel e Best Practices](#laravel-078e46d124) · `performance/performance/docs/html2pdf/laravel.md`
-- [Configurazione della Sicurezza](#security-0f89c509ea) · `performance/performance/docs/html2pdf/security.md`
+- [Configurazione della Sicurezza](#security-0f89c509ea) · `performance/performance`
 - [Guida agli Stili, Tabelle e Immagini](#styling-841665efcb) · `performance/performance/docs/html2pdf/styling.md`
 - [Utilizzo Base e Layout](#usage-c69d9ce682) · `performance/performance/docs/html2pdf/usage.md`
-- [Performance Optimization — Module Geo](#performance-optimization-8c37e64ed5) · `performance-optimization.md`
+- [Performance Optimization — Module **Geo**](#performance-optimization-8c37e64ed5) · `performance-optimization.md` · stato draft
 - [filament class](#filament-class-83fa7836a8) · `prompts/filament_class.md`
 - [geo map widget](#geo-map-widget-ed40f2f9c7) · `prompts/geo-map-widget.md`
 - [gsd style 1](#gsd-style-1-f17e3f9de3) · `raw/root-import/gsd-style-1.md`
@@ -115,18 +115,18 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [filament version](#filament-version-74bdfdc247) · `templates/filament-version.md`
 - [theme docs template](#theme-docs-template-854791e29e) · `templates/theme-docs-template.md`
 - [full calendar](#full-calendar-f06f648609) · `ui_components/full-calendar.md`
-- [vite build configuration](#vite-build-configuration-81243c5640) · `vite-build-configuration.md`
+- [Geo Module Vite Build Configuration](#vite-build-configuration-81243c5640) · `vite-build-configuration.md`
 - [geo map widget](#geo-map-widget-3fa2379827) · `widgets/geo-map-widget.md`
-- [coordinate picker filament5 save pattern](#coordinate-picker-filament5-save-pattern-9b19c72c26) · `wiki/coordinate-picker-filament5-save-pattern.md`
+- [CoordinatePicker Multi-Column Save Pattern (Filament 5)](#coordinate-picker-filament5-save-pattern-9b19c72c26) · `wiki/coordinate-picker-filament5-save-pattern.md` · stato draft
 - [Wiki Overview](#overview-a7c4ded483) · `wiki/overview.md`
 - [README](#readme-7f53a9bffa) · `wiki/overviews/README.md`
-- [geo module](#geo-module-6309083e7b) · `wiki/overviews/geo-module.md`
+- [Geo Module — Overview](#geo-module-6309083e7b) · `wiki/overviews/geo-module.md` · stato draft
 
 <a id="coordinate-picker-filament5-save-pattern-5abc11b92d"></a>
 
 ## coordinate picker filament5 save pattern
 
-Fonte `CONCEPTS/coordinate-picker-filament5-save-pattern.md`
+Fonte `CONCEPTS/coordinate-picker-filament5-save-pattern.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -145,71 +145,7 @@ superseded_by: ../concepts/coordinate-picker-filament5-save-pattern.md
 
 </details>
 
-# Coordinate Picker Multi-Column Save Pattern (FILAMENT 5)
-
-## TL;DR
-
-**Two-level solution**: `dehydrateStateUsing()` in the trait + `Attribute::make(get:, set:)` in the model.
-
-## Problem
-
-`dehydrated(false)` blocks the composite coordinate state from reaching the model.
-The Eloquent mutator is never called because no field data exits the form.
-
-## Solution — Level 1 (Trait)
-
-```php
-// HasCoordinatePicker.php
-$this->dehydrateStateUsing(static function (self $component, mixed $state): ?array {
-    if (! \is_array($state)) {
-        return null;
-    }
-
-    return [
-        'latitude'  => isset($state['latitude']) && \is_numeric($state['latitude'])
-            ? (string) $state['latitude']
-            : null,
-        'longitude' => isset($state['longitude']) && \is_numeric($state['longitude'])
-            ? (string) $state['longitude']
-            : null,
-    ];
-});
-```
-
-## Solution — Level 2 (Model)
-
-```php
-// Ticket.php (or any model with separate lat/lng columns)
-protected function location(): Attribute
-{
-    return Attribute::make(
-        get: fn (mixed $value, array $attributes) => [
-            'latitude'  => $attributes['latitude']  ?? null,
-            'longitude' => $attributes['longitude'] ?? null,
-        ],
-        set: fn (mixed $value) => [
-            'latitude'  => isset($value['latitude'])  && \is_numeric($value['latitude'])
-                ? (string) $value['latitude']
-                : null,
-            'longitude' => isset($value['longitude']) && \is_numeric($value['longitude'])
-                ? (string) $value['longitude']
-                : null,
-        ],
-    );
-}
-```
-
-## Must NOT Do
-
-- ❌ `dehydrated(false)` — kills the entire composite payload
-- ❌ `'location' => 'array'` cast — contradicts the mutator, column `location` doesn't exist
-- ❌ Duplicating logic in `mutateFormDataBeforeCreate` AND `mutateFormDataBeforeSave`
-
-## References
-
-- Story: 8-65
-- Wiki: `laravel/Modules/Geo/docs/wiki/concepts/coordinate-picker-filament5-save-pattern.md`
-- Related rule: `bashscripts/ai/.claude/rules/coordinatepicker-multi-column-save.md`
+Testo uguale o quasi a [coordinate picker filament5 save pattern](#coordinate-picker-filament5-save-pattern-2bd6ceae88). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="filament-01dfcca7d5"></a>
@@ -217,22 +153,6 @@ protected function location(): Attribute
 ## filament
 
 Fonte `_integration/filament.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filament"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # filament
 
@@ -312,22 +232,6 @@ https://github.com/geocoder-php/GeocoderLaravel
 ## address field component
 
 Fonte `address-field-component.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "address field component"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "address field component"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Geo Module — AddressInput Component
 
@@ -413,22 +317,6 @@ Namespace: `geo::address.*`
 ## address input component
 
 Fonte `address-input-component.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "address input component"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "address input component"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # AddressInput Component — Filament Field con Geolocalizzazione
 
@@ -809,128 +697,7 @@ AddressInput::make('address');  // Geo gestisce tutto
 
 Fonte `address-resource-risorsa-filament.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "address resource 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "address resource 1"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Risorsa Filament per il Modello Address
-
-## Panoramica
-
-La risorsa `AddressResource` fornisce un'interfaccia amministrativa per la gestione degli indirizzi nel sistema <main module>. Questa risorsa rispetta le convenzioni architetturali del progetto e implementa le funzionalità CRUD complete per il modello `Address`.
-
-## Struttura
-
-### File Principali
-
-1. **AddressResource.php**
-   - Classe principale che estende `XotBaseResource`
-   - Definisce gli schemi di form, tabelle e filtri
-   - Implementa relazioni e operazioni sui dati
-
-2. **Pages/ListAddresses.php**
-   - Estende `XotBaseListRecords`
-   - Visualizza elenco paginato degli indirizzi
-   - Implementa filtri e azioni in batch
-
-3. **Pages/CreateAddress.php**
-   - Estende `XotBaseCreateRecord`
-   - Form per la creazione di nuovi indirizzi
-
-4. **Pages/EditAddress.php**
-   - Estende `XotBaseEditRecord`
-   - Form per la modifica degli indirizzi esistenti
-
-5. **Pages/ViewAddress.php**
-   - Estende `XotBaseViewRecord`
-   - Visualizzazione dettagliata di un indirizzo
-
-## Convenzioni Rispettate
-
-### Namespace
-
-```php
-namespace Modules\Geo\Filament\Resources;
-```
-
-### Estensioni di Classi
-
-- Risorse estendono `Modules\Xot\Filament\Resources\XotBaseResource`
-- Pagine estendono le classi base corrispondenti nel namespace `Modules\Xot\Filament\Resources\Pages`
-
-### Traduzioni
-
-- Tutte le etichette e i messaggi utilizzano i file di traduzione
-- Nessun uso di `->label()` diretto
-- Struttura delle chiavi di traduzione: `address-resource.fields.nome_campo`
-
-### Schema dei Form e delle Tabelle
-
-- Array associativi con chiavi stringhe
-- Tipo restituito documentato correttamente
-- Validazione dei dati tramite regole Laravel
-
-## Funzionalità Specifiche
-
-1. **Integrazione con Google Maps**
-   - Visualizzazione degli indirizzi su mappa
-   - Geocoding per la conversione degli indirizzi in coordinate
-   - Autocompletamento degli indirizzi durante l'inserimento
-
-2. **Gestione Relazioni Polimorfiche**
-   - Visualizzazione dell'entità correlata (modello a cui appartiene l'indirizzo)
-   - Filtro per tipo di entità
-
-3. **Visualizzazione Gerarchica**
-   - Raggruppamento per regione, provincia, comune
-   - Filtri gerarchici (es. selezionare prima la regione, poi la provincia)
-
-4. **Validazione Specializzata**
-   - Controllo formato CAP italiano
-   - Verifica esistenza comuni e province
-
-## Considerazioni Filosofiche
-
-La progettazione di questa risorsa riflette principi fondamentali:
-
-1. **Coesione Semantica**: Tutte le funzionalità relative agli indirizzi sono centralizzate
-2. **Singola Responsabilità**: Ogni componente ha uno scopo chiaro e definito
-3. **Estensibilità**: L'architettura permette future espansioni senza modificare il core
-4. **Consistenza**: L'interfaccia è coerente con le altre risorse del sistema
-
-## Riuso nei moduli consumer
-
-Quando un altro modulo (es. StudioResource) deve gestire indirizzi, è best practice riutilizzare lo schema del form di AddressResource:
-
-```php
-'addresses' => Forms\Components\Repeater::make('addresses')
-    ->relationship('addresses')
-    ->schema(Modules\Geo\Filament\Resources\AddressResource::getFormSchema())
-```
-
-### Motivazione
-- DRY: nessuna duplicazione di logica
-- Coerenza UI tra tutti i moduli
-- Manutenzione centralizzata
-
-## Riferimenti
-
-- [../app/Models/Address.php](../../../app/Models/Address.php)
-- [../../Xot/app/Filament/Resources/XotBaseResource.php](../../../../Xot/app/Filament/Resources/XotBaseResource.php)
-- [filament.md](raccolta-interfaccia.md#filament-d8de7d19cd)
-- [models/address.md](raccolta-architettura-parte-a.md#address-e9885ff4f1)
+Testo uguale o quasi a [address resource](raccolta-funzionalita.md#address-resource-e6540504d1). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="overview-10ea0dacae"></a>
@@ -938,22 +705,6 @@ Quando un altro modulo (es. StudioResource) deve gestire indirizzi, è best prac
 ## overview
 
 Fonte `architecture/overview.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "overview"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "overview"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Architettura del Sistema
 
@@ -1158,22 +909,6 @@ ModuleName/
 ## performance module
 
 Fonte `architecture/performance-module.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "performance module"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "performance module"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Architettura del Modulo Performance
 
@@ -1535,46 +1270,12 @@ return [
 
 Fonte `best-practices/filament-guide.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filament guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament guide"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-
-
 
 <a id="business-logic-overview-08162978a7"></a>
 
 ## business logic overview
 
 Fonte `business-logic-overview.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "business logic overview"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "business logic overview"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Geo Module - Business Logic Overview
 
@@ -1745,22 +1446,6 @@ discussions: []
 ## charts complete guide
 
 Fonte `charts/charts-complete-guide.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "charts complete guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "charts complete guide"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # 📊 Charts & Visualizzazioni - Guida PTVX
 
@@ -2475,22 +2160,6 @@ public function debugExport(string $chartId): array
 ## filament charts complete guide
 
 Fonte `charts/filament-charts-complete-guide.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filament charts complete guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament charts complete guide"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # 📊 Filament Charts & Chart.js - Guida Completa PTVX
 
@@ -3243,22 +2912,6 @@ public function loadChart(): void
 
 Fonte `chat/github-discussion-table-layout-toggle-body.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "github discussion table layout toggle body"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "github discussion table layout toggle body"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 ## Contesto
 
 Il bottone **Cambia layout** è UX-only: stessi record, presentazione lista o griglia. È iniettato da `HasXotTable` su tutte le `XotBaseListRecords` (Progressioni, Xot, ecc.).
@@ -3292,22 +2945,6 @@ Due fonti di verità:
 ## github issue table layout toggle body
 
 Fonte `chat/github-issue-table-layout-toggle-body.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "github issue table layout toggle body"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "github issue table layout toggle body"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 ## Summary
 
@@ -3347,22 +2984,6 @@ Il bottone **Cambia layout** (`TableLayoutToggleTableAction`) sulle liste Filame
 ## handoff table layout toggle not working
 
 Fonte `chat/handoff-table-layout-toggle-not-working.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "handoff table layout toggle not working"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "handoff table layout toggle not working"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Handoff: Cambia layout non funziona
 
@@ -3434,22 +3055,6 @@ gh api repos/laraxot/module_ui_fila5 --jq '.has_discussions'
 ## manifest issue moduli temi batch 2026-05-26
 
 Fonte `chat/module-theme-github-issues-manifest.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-created: 2026-09-26
-qmd: "module theme github issues manifest"
-issues: []
-discussions: []
-title: manifest issue moduli temi batch 2026-05-26
-type: chat
-tags: [github, modules, themes, manifest]
-updated: 2026-05-26
-status: draft
-~~~
-
-</details>
 
 # Manifest issue — moduli e temi
 
@@ -3532,45 +3137,14 @@ done
 
 Fonte `ci/PHPCheckstyle.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "PHPCheckstyle"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "PHPCheckstyle"
-issues: []
-discussions: []
-~~~
-
-</details>
-
 https://github.com/PHPCheckstyle/phpcheckstyle
 
 
 <a id="phpcheckstyle-0f88832fb8"></a>
 
-## phpcheckstyle
+## Phpcheckstyle
 
-Fonte `ci/phpcheckstyle.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "phpcheckstyle"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: phpcheckstyle
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
+Fonte `ci/phpcheckstyle.md` · stato draft
 
 https://github.com/PHPCheckstyle/phpcheckstyle
 
@@ -3580,22 +3154,6 @@ https://github.com/PHPCheckstyle/phpcheckstyle
 ## filament v4 actions migration
 
 Fonte `claude/actions/filament-v4-actions-migration.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filament v4 actions migration"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament v4 actions migration"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Filament v4 Actions Migration Guide
 
@@ -3889,22 +3447,6 @@ test('bulk actions work correctly', function () {
 
 Fonte `claude/architecture/filament-rules.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filament rules"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament rules"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Regole Fondamentali PTVX - Estensioni Filament
 
 ## 1. Regole di Estensione Classi
@@ -4050,22 +3592,6 @@ Questo pattern si applica a:
 ## critical filament rules
 
 Fonte `claude/architecture/rules/critical-filament-rules.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "critical filament rules"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "critical filament rules"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # CRITICAL FILAMENT EXTENSION RULES
 
@@ -4311,22 +3837,6 @@ If you find violations in existing code:
 ## filament v4 upgrade guide
 
 Fonte `claude/development/filament-v4-upgrade-guide.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filament v4 upgrade guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament v4 upgrade guide"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Guida Upgrade Filament v4 - Laraxot PTVX
 
@@ -4683,22 +4193,6 @@ Per problemi specifici dell'upgrade Filament v4 in Laraxot PTVX:
 
 Fonte `claude/forms/filament-v4-forms-migration.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filament v4 forms migration"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament v4 forms migration"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Filament v4 Forms Migration Guide
 
 ## Breaking Changes
@@ -4978,22 +4472,6 @@ test('dependent fields work correctly', function () {
 
 Fonte `claude/infolists/filament-v4-infolists-migration.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filament v4 infolists migration"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament v4 infolists migration"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Filament v4 Infolists Migration Guide
 
 ## Breaking Changes
@@ -5244,22 +4722,6 @@ test('displays user avatar correctly', function () {
 
 Fonte `claude/overview.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "overview"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "overview"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Overview e Technology Stack
 
 This documentation provides guidance when working with code in this repository.
@@ -5277,7 +4739,7 @@ This documentation is organized in separate files to:
 1. Read [Architecture Rules](raccolta-architettura.md#architecture-rules-ac19b1d122) - **CRITICAL**
 2. Study [Module Structure](raccolta-funzionalita.md#module-structure-a4929f00ef) - Understand the modular architecture
 3. Consult [Development Tasks](raccolta-funzionalita.md#development-tasks-0ec1ab1ed5) for common tasks
-4. Follow [Conventions](raccolta-funzionalita-parte-a.md#conventions-1ebc7643b4) for code consistency
+4. Follow [Conventions](raccolta-funzionalita.md#conventions-1ebc7643b4) for code consistency
 
 ## 🏗️ Technology Stack
 
@@ -5303,7 +4765,7 @@ Modules/{ModuleName}/
 
 - **For New Developers**: Start with [Architecture Rules](raccolta-architettura.md#architecture-rules-ac19b1d122) for critical rules
 - **For Filament**: Read [Framework Specifics](raccolta-funzionalita.md#framework-specifics-25f07c0768) for all Filament rules
-- **For Quality**: Consult [Code Quality](raccolta-verifiche.md#code-quality-bb2130d510) for testing and PHPStan
+- **For Quality**: Consult [Code Quality](raccolta-verifiche-parte-b.md#code-quality-bb2130d510) for testing and PHPStan
 
 ---
 
@@ -5316,22 +4778,6 @@ Modules/{ModuleName}/
 ## filament v4 tables migration
 
 Fonte `claude/tables/filament-v4-tables-migration.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filament v4 tables migration"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament v4 tables migration"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Filament v4 Tables Migration Guide
 
@@ -5592,22 +5038,6 @@ test('table actions are visible based on permissions', function () {
 
 Fonte `claude/themes/filament-v4-theme-upgrade.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filament v4 theme upgrade"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament v4 theme upgrade"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Filament v4 Theme Upgrade Guide
 
 ## Tailwind CSS v4 Migration
@@ -5727,22 +5157,6 @@ php artisan filament:upgrade-directory-structure-to-v4
 ## addresses field
 
 Fonte `components/addresses-field.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "addresses field"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "addresses field"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # AddressesField Component
 
@@ -6237,30 +5651,12 @@ discussions: []
 
 Fonte `components/calendar-components.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "calendar components"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "calendar components"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-
-
 
 <a id="coordinate-picker-filament5-save-pattern-9afdbe8ad8"></a>
 
 ## coordinate picker filament5 save pattern
 
-Fonte `concepts/concepts/coordinate-picker-filament5-save-pattern.md`
+Fonte `concepts/concepts/coordinate-picker-filament5-save-pattern.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -6279,71 +5675,7 @@ superseded_by: ../coordinate-picker-filament5-save-pattern.md
 
 </details>
 
-# Coordinate Picker Multi-Column Save Pattern (FILAMENT 5)
-
-## TL;DR
-
-**Two-level solution**: `dehydrateStateUsing()` in the trait + `Attribute::make(get:, set:)` in the model.
-
-## Problem
-
-`dehydrated(false)` blocks the composite coordinate state from reaching the model.
-The Eloquent mutator is never called because no field data exits the form.
-
-## Solution — Level 1 (Trait)
-
-```php
-// HasCoordinatePicker.php
-$this->dehydrateStateUsing(static function (self $component, mixed $state): ?array {
-    if (! \is_array($state)) {
-        return null;
-    }
-
-    return [
-        'latitude'  => isset($state['latitude']) && \is_numeric($state['latitude'])
-            ? (string) $state['latitude']
-            : null,
-        'longitude' => isset($state['longitude']) && \is_numeric($state['longitude'])
-            ? (string) $state['longitude']
-            : null,
-    ];
-});
-```
-
-## Solution — Level 2 (Model)
-
-```php
-// Ticket.php (or any model with separate lat/lng columns)
-protected function location(): Attribute
-{
-    return Attribute::make(
-        get: fn (mixed $value, array $attributes) => [
-            'latitude'  => $attributes['latitude']  ?? null,
-            'longitude' => $attributes['longitude'] ?? null,
-        ],
-        set: fn (mixed $value) => [
-            'latitude'  => isset($value['latitude'])  && \is_numeric($value['latitude'])
-                ? (string) $value['latitude']
-                : null,
-            'longitude' => isset($value['longitude']) && \is_numeric($value['longitude'])
-                ? (string) $value['longitude']
-                : null,
-        ],
-    );
-}
-```
-
-## Must NOT Do
-
-- ❌ `dehydrated(false)` — kills the entire composite payload
-- ❌ `'location' => 'array'` cast — contradicts the mutator, column `location` doesn't exist
-- ❌ Duplicating logic in `mutateFormDataBeforeCreate` AND `mutateFormDataBeforeSave`
-
-## References
-
-- Story: 8-65
-- Wiki: `laravel/Modules/Geo/docs/wiki/concepts/coordinate-picker-filament5-save-pattern.md`
-- Related rule: `bashscripts/ai/.claude/rules/coordinatepicker-multi-column-save.md`
+Testo uguale o quasi a [coordinate picker filament5 save pattern](#coordinate-picker-filament5-save-pattern-2bd6ceae88). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="coordinate-picker-filament5-save-pattern-2bd6ceae88"></a>
@@ -6351,22 +5683,6 @@ protected function location(): Attribute
 ## coordinate picker filament5 save pattern
 
 Fonte `concepts/coordinate-picker-filament5-save-pattern.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "coordinate picker filament5 save pattern"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "coordinate picker filament5 save pattern"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Coordinate Picker Multi-Column Save Pattern (FILAMENT 5)
 
@@ -6441,27 +5757,6 @@ protected function location(): Attribute
 
 Fonte `concepts/xotbase-never-extend-filament.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-issues: []
-discussions: []
-title: "Geo — mai Filament*, sempre XotBase*"
-type: concept
-module: Geo
-tags: [geo, filament, xotbase, architecture]
-created: 2026-07-16
-updated: 2026-07-16
-qmd: "Geo filament never extend Filament class XotBase mirror path"
-related:
-  - ../../../../../docs/wiki/rules/xotbase-critical-rules.md
-  - ../../../../../docs/wiki/rules/xot-base-filament-widgets.md
-  - ../../../../../docs/wiki/memories/xotbase-never-extend-filament.md
-status: draft
-~~~
-
-</details>
-
 # Mai `Filament\*` — sempre `Modules\Xot\Filament\...\XotBase*`
 
 Bridge on-demand. Contenuto canonico: [docs/wiki/rules/xotbase-critical-rules.md](../../../../../docs/wiki/rules/xotbase-critical-rules.md).
@@ -6482,22 +5777,6 @@ Non pre-caricare questo file: leggi la fonte canonica solo quando il task lo ric
 ## performance module
 
 Fonte `conventions/performance-module.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "performance module"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "performance module"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Convenzioni di Codifica del Modulo Performance
 
@@ -6718,22 +5997,6 @@ try {
 
 Fonte `coordinate-picker-blade-fix.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "coordinate picker blade fix"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "coordinate picker blade fix"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Coordinate Picker Blade Template Fix
 
 ## Issue
@@ -6790,22 +6053,6 @@ Verified that:
 
 Fonte `deprecated-form-method-upgrade.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "deprecated form method upgrade"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "deprecated form method upgrade"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Deprecated Form Method Upgrade
 
 ## Overview
@@ -6843,22 +6090,6 @@ This document records the upgrade from deprecated `->form()` method to `->schema
 ## filament forms
 
 Fonte `development/filament-forms.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filament forms"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament forms"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Filament Forms
 
@@ -7151,46 +6382,12 @@ public static function getFormSchema(): array
 
 Fonte `development/form-schema-checker.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "form schema checker"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "form schema checker"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-
-
 
 <a id="performance-module-c894d6a8b7"></a>
 
 ## performance module
 
 Fonte `development/performance-module.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "performance module"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "performance module"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Modulo Performance
 
@@ -7341,22 +6538,6 @@ enum WorkerType: string
 
 Fonte `features/forms.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "forms"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "forms"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Forms and Input Handling
 
 ## Basic Forms
@@ -7391,22 +6572,6 @@ ${cat /mnt/f/var/www/healthcare_app/laravel/Modules/Xot/_docs/custom_errors.txt}
 
 Fonte `features/livewire.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "livewire"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "livewire"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Livewire Integration
 
 ## Basic Components
@@ -7428,44 +6593,26 @@ ${cat /mnt/f/var/www/healthcare_app/laravel/Modules/Xot/_docs/theme_livewire.txt
 
 <a id="performance-e45277ed21"></a>
 
-## performance
+## Performance Optimization
 
-Fonte `features/performance.md`
+Fonte `features/performance.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "performance"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "performance"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Performance Optimization
-
-## Caching
+#### Caching
 ```txt
 ${cat /mnt/f/var/www/healthcare_app/laravel/Modules/Xot/_docs/cache.txt}
 ```
 
-## Speed Optimization
+#### Speed Optimization
 ```txt
 ${cat /mnt/f/var/www/healthcare_app/laravel/Modules/Xot/_docs/speed_up.txt}
 ```
 
-## Lazy Loading
+#### Lazy Loading
 ```txt
 ${cat /mnt/f/var/www/healthcare_app/laravel/Modules/Xot/_docs/_lazy.txt}
 ```
 
-## Performance Tips
+#### Performance Tips
 ```txt
 ${cat /mnt/f/var/www/healthcare_app/laravel/Modules/Xot/_docs/_performance.txt}
 ```
@@ -7476,22 +6623,6 @@ ${cat /mnt/f/var/www/healthcare_app/laravel/Modules/Xot/_docs/_performance.txt}
 ## attach
 
 Fonte `filament/actions/attach.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "attach"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "attach"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 ```php
 AttachAction::make()->modifyRecordSelectUsing(
@@ -7510,25 +6641,6 @@ AttachAction::make()
 ## Filament Action PDF
 
 Fonte `filament/actions/pdf.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "pdf"
-issues: []
-discussions: []
-title: Filament Action PDF
-description: Azioni Filament per creare PDF
-extends: _layouts.documentation
-section: content
-status: draft
-~~~
-
-</details>
 
 # Metodo 1
 
@@ -7642,22 +6754,6 @@ class PdfController extends Controller
 
 Fonte `filament/actions/update-coordinates-bulk-action.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "update coordinates bulk action"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "update coordinates bulk action"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # `UpdateCoordinatesBulkAction` (Filament Bulk Action)
 
 This document describes the `UpdateCoordinatesBulkAction`, a reusable Filament Bulk Action designed to update the geographic coordinates (latitude/longitude) of multiple Eloquent models simultaneously. It leverages the `UpdateCoordinatesAction` (a Spatie Queueable Action) for its core business logic, adhering to the principle of separating UI concerns from business logic.
@@ -7728,22 +6824,6 @@ The `UpdateCoordinatesBulkAction` serves as the UI layer, initiating the `Update
 ## address resource
 
 Fonte `filament/address-resource.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "address resource"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "address resource"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # AddressResource
 
@@ -8005,7 +7085,7 @@ return [
 ## Riferimenti
 
 - [Modello Address](raccolta-architettura-parte-a.md#address-e9885ff4f1)
-- [Trait HasAddress](raccolta-funzionalita-parte-c.md#hasaddress-implementation-de0bd79524)
+- [Trait HasAddress](raccolta-funzionalita-parte-b.md#hasaddress-implementation-de0bd79524)
 - [XotBaseResource](../../xot/docs/filament/xotbase-resource.md)
 - [Documentazione Filament](https://filamentphp.com/docs/3.x/panels/resources/getting-started)
 
@@ -8015,22 +7095,6 @@ return [
 ## components guide
 
 Fonte `filament/components-guide.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "components guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "components guide"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Filament Components Guide - PTVX
 
@@ -8315,22 +7379,6 @@ public function schema(): array
 
 Fonte `filament/infolist-schema-guidelines.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "infolist schema guidelines"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "infolist schema guidelines"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Linee Guida per l'Implementazione di getInfolistSchema
 
 ## Requisiti Fondamentali
@@ -8563,7 +7611,7 @@ Infatti, il servizio `AutoLabelAction` intercetta la creazione dei componenti e 
 
 ## infolist schema guidelines
 
-Fonte `filament/infolist_schema_guidelines.md`
+Fonte `filament/infolist_schema_guidelines.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -8582,260 +7630,14 @@ superseded_by: infolist-schema-guidelines.md
 
 </details>
 
-# Linee Guida per l'Implementazione di getInfolistSchema
-
-## Requisiti Fondamentali
-
-La funzione `getInfolistSchema()` deve **sempre** restituire un array con chiavi di tipo stringa. Questo documento fornisce le linee guida per garantire un'implementazione corretta e coerente in tutto il progetto.
-
-## Implementazione Corretta
-
-### Struttura Base
-
-L'unico approccio corretto per implementare `getInfolistSchema()` è utilizzare array associativi con chiavi di tipo stringa:
-
-```php
-/**
- * Restituisce lo schema dell'infolist per la visualizzazione dei dettagli del record.
- *
- * @return array<string, \Filament\Infolists\Components\Component>
- */
-protected function getInfolistSchema(): array
-{
-    return [
-        'id' => TextEntry::make('id'),
-        'nome' => TextEntry::make('nome'),
-        'email' => TextEntry::make('email'),
-        // Altri componenti...
-    ];
-}
-```
-
-### Documentazione PHPDoc Corretta
-
-Per PHPStan livello 9 e superiore, è fondamentale documentare correttamente il tipo di array restituito:
-
-```php
-/**
- * Restituisce lo schema dell'infolist per la visualizzazione dei dettagli del record.
- *
- * @return array<string, \Filament\Infolists\Components\Component>
- */
-protected function getInfolistSchema(): array
-```
-
-## Esempi Pratici
-
-### Struttura con Sezioni e Griglie
-
-```php
-/**
- * Restituisce lo schema dell'infolist per la visualizzazione dei dettagli del record.
- *
- * @return array<string, \Filament\Infolists\Components\Component>
- */
-protected function getInfolistSchema(): array
-{
-    return [
-        'informazioni_personali' => Section::make('Informazioni Personali')
-            ->schema([
-                'grid0'=>Grid::make(['default' => 2])
-                    ->schema([
-                        'nome'=>TextEntry::make('nome')
-                            ,
-                        'cognome'=>TextEntry::make('cognome')
-                            ,
-                        'email'=>TextEntry::make('email')
-                            ,
-                        'telefono'=>TextEntry::make('telefono')
-                            ,
-                    ]),
-            ]),
-
-        'dettagli_account' => Section::make('Dettagli Account')
-            ->schema([
-                // Altri componenti...
-            ]),
-    ];
-}
-```
-
-### Struttura con Componenti Personalizzati
-
-```php
-/**
- * Restituisce lo schema dell'infolist per la visualizzazione dei dettagli del record.
- *
- * @return array<string, \Filament\Infolists\Components\Component>
- */
-protected function getInfolistSchema(): array
-{
-    return [
-        'info_personali' => Section::make('Informazioni Personali')
-            ->schema([
-                // Componenti per informazioni personali...
-            ]),
-        'dettagli_account' => Section::make('Dettagli Account')
-            ->schema([
-                // Componenti per dettagli account...
-            ]),
-        'preferenze' => Section::make('Preferenze')
-            ->schema([
-                // Componenti per preferenze...
-            ]),
-    ];
-}
-```
-
-## Vantaggi dell'Uso di Chiavi di Tipo Stringa
-
-1. **Accesso Diretto ai Componenti**: Le chiavi di tipo stringa consentono di accedere direttamente ai componenti dell'array
-2. **Maggiore Leggibilità**: Il codice è più chiaro e facile da comprendere
-3. **Prevenzione di Errori**: Evita problemi quando si accede ai componenti tramite chiave
-4. **Compatibilità con PHPStan**: Aiuta a superare le verifiche di PHPStan di livello 9 e 10
-
-## Casi Speciali
-
-### Combinazione di Components e Layouts
-
-Quando si utilizzano sia componenti di visualizzazione che componenti di layout (Section, Grid, etc.), è importante mantenere sempre chiavi di tipo stringa:
-
-```php
-/**
- * Restituisce lo schema dell'infolist per la visualizzazione dei dettagli del record.
- *
- * @return array<string, \Filament\Infolists\Components\Component>
- */
-protected function getInfolistSchema(): array
-{
-    return [
-        'identificativo' => TextEntry::make('id'),
-        'informazioni' => Section::make('Informazioni')
-            ->schema([
-                // Componenti all'interno della sezione...
-            ]),
-    ];
-}
-```
-
-### Array con Sezioni Generate Dinamicamente
-
-Quando si generano sezioni dinamicamente, è importante assegnare chiavi stringa significative:
-
-```php
-/**
- * Restituisce lo schema dell'infolist per la visualizzazione dei dettagli del record.
- *
- * @return array<string, \Filament\Infolists\Components\Component>
- */
-public function getInfolistSchema(): array
-{
-    $sections = [];
-
-    // Aggiungiamo dinamicamente le sezioni con chiavi stringa
-    $sections['informazioni_base'] = Section::make('Informazioni Base')
-        ->schema([
-            // Componenti...
-        ]);
-
-    if ($this->record->hasDocuments()) {
-        $sections['documenti'] = Section::make('Documenti')
-            ->schema([
-                // Componenti per documenti...
-            ]);
-    }
-
-    return $sections;
-}
-```
-
-## Migrando da Array Numerici ad Array Associativi
-
-Se hai implementazioni esistenti che utilizzano array numerici, segui questi passaggi per correggerle:
-
-1. Identifica tutti i componenti nell'array
-2. Assegna a ciascun componente una chiave stringa significativa
-3. Aggiorna il PHPDoc per specificare `@return array<string, \Filament\Infolists\Components\Component>`
-4. Testa la vista per assicurarti che funzioni correttamente
-
-### Prima:
-```php
-return [
-    TextEntry::make('id'),
-    TextEntry::make('nome'),
-];
-```
-
-### Dopo:
-```php
-return [
-    'id_entry' => TextEntry::make('id'),
-    'nome_entry' => TextEntry::make('nome'),
-];
-```
-
-## Migliori Pratiche
-
-1. **Usa SEMPRE Chiavi di Tipo Stringa**: Non utilizzare mai array sequenziali con indici numerici impliciti
-2. **Documentazione PHPDoc Accurata**: Specifica sempre `@return array<string, \Filament\Infolists\Components\Component>`
-3. **Nomi Significativi per le Chiavi**: Scegli nomi di chiave che riflettano il contenuto o lo scopo del componente
-4. **Rispetta la Struttura di Filament**: Segui le convenzioni di Filament per la struttura dei componenti
-
-## Conclusione
-
-Seguendo queste linee guida, garantirai un'implementazione corretta e coerente del metodo `getInfolistSchema()`, facilitando la manutenzione del codice e prevenendo errori di tipo rilevati da PHPStan. Ricorda: usa **sempre** chiavi di tipo stringa per gli array restituiti.
-
-## Non Utilizzare il Metodo ->label()
-
-In nessuna circostanza si deve utilizzare il metodo `->label()` nei componenti restituiti da `getInfolistSchema()`. Questo perché le etichette vengono gestite automaticamente dal `LangServiceProvider` del sistema.
-
-### Implementazione Errata:
-```php
-return [
-    'id' => TextEntry::make('id')->label('Identificativo'),
-    'nome' => TextEntry::make('nome')->label('Nome Utente'),
-];
-```
-
-### Implementazione Corretta:
-```php
-return [
-    'id' => TextEntry::make('id'),
-    'nome' => TextEntry::make('nome'),
-];
-```
-
-Il `LangServiceProvider` gestisce automaticamente le traduzioni delle label basandosi sulla struttura dei file di traduzione. Aggiungere manualmente le label compromette questo meccanismo automatico e crea incoerenze nel sistema.
-
-Infatti, il servizio `AutoLabelAction` intercetta la creazione dei componenti e applica automaticamente le traduzioni corrette, rendendo superfluo (e dannoso) l'uso esplicito del metodo `->label()`.
+Testo uguale o quasi a [infolist schema guidelines](#infolist-schema-guidelines-21303ecb9e). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="installation-cb46bdc2c6"></a>
 
-## Installazione Filament
+## Installazione Filament {#installazione-filament}
 
-Fonte `filament/installation.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "installation"
-issues: []
-discussions: []
-title: Installazione Filament
-description: Installazione Filament
-extends: _layouts.documentation
-section: content
-status: draft
-~~~
-
-</details>
-
-# Installazione Filament {#installazione-filament}
+Fonte `filament/installation.md` · stato draft
 
 - composer require filament/filament
 
@@ -8855,7 +7657,7 @@ status: draft
 
 - php artisan vendor:publish --tag="filament-jet-views"
 
-- mettere in composer
+- mettere in composer 
 
 ```bash
 "repositories": [
@@ -8882,7 +7684,7 @@ status: draft
 - composer require savannabits/filament-modules versione 1.1
 
 - php artisan module:use Modulo
--
+- 
 - php artisan module:make-filament-context Filament
 
 - php artisan make:filament-user per creare utente
@@ -8893,22 +7695,6 @@ status: draft
 ## listrecords
 
 Fonte `filament/listrecords.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "listrecords"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: listrecords
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # List Records in Filament
 
@@ -9144,25 +7930,6 @@ class ListXXX extends XotBaseListRecords
 
 Fonte `filament/modules.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "modules"
-issues: []
-discussions: []
-title: Moduli Filament
-description: Moduli Filament
-extends: _layouts.documentation
-section: content
-status: draft
-~~~
-
-</details>
-
 # Moduli Filament {#moduli-filament}
 
 Url di riferimento https://github.com/savannabits/filament-modules
@@ -9204,25 +7971,6 @@ class AdminPanelProvider extends XotBasePanelProvider
 ## Nested Resource
 
 Fonte `filament/nested-resource.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "nested resource"
-issues: []
-discussions: []
-title: Nested Resource
-description: Nested Resource
-extends: _layouts.documentation
-section: content
-status: draft
-~~~
-
-</details>
 
 # Nested Resource {#nested-resource}
 
@@ -9405,22 +8153,6 @@ https://filamentphp.com/docs/2.x/admin/resources/getting-started#customizing-the
 
 Fonte `filament/pulse.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "pulse"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "pulse"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 https://bitbucket.org/modcreative/wayble-pulse/src/main/filament/Widgets/Charts/SignalHitsByCategory.php
 
 
@@ -9430,24 +8162,6 @@ https://bitbucket.org/modcreative/wayble-pulse/src/main/filament/Widgets/Charts/
 
 Fonte `filament/relation-manager-guidelines.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "relation manager guidelines"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "relation manager guidelines"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-
-
 
 <a id="relation-managers-edbdd95e45"></a>
 
@@ -9455,49 +8169,12 @@ status: draft
 
 Fonte `filament/relation-managers.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "relation managers"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "relation managers"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-
-
 
 <a id="resource-471fbda4f1"></a>
 
 ## Creazione di una Resource
 
 Fonte `filament/resource.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "resource"
-issues: []
-discussions: []
-title: Creazione di una Resource
-description: Creazione di una Resource
-extends: _layouts.documentation
-section: content
-status: draft
-~~~
-
-</details>
 
 # Creazione di una Resource {#creazione-resource}
 
@@ -9537,23 +8214,7 @@ class UserResource extends \Modules\Xot\Filament\Resources\XotBaseResource
 
 ## theme
 
-Fonte `filament/theme.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "theme"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "theme"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
+Fonte `filament/theme.md` · stato draft
 
 https://fly.io/laravel-bytes/filamentphp-adding-some-style/
 
@@ -9563,25 +8224,6 @@ https://fly.io/laravel-bytes/filamentphp-adding-some-style/
 ## Ripristinare cartella vendor
 
 Fonte `filament/vendor.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "vendor"
-issues: []
-discussions: []
-title: Ripristinare cartella vendor
-description: Ripristinare cartella vendor
-extends: _layouts.documentation
-section: content
-status: draft
-~~~
-
-</details>
 
 # Ripristinare la cartella vendor
 
@@ -9600,22 +8242,6 @@ NB: La cartella non la sovrascrive perciò bisogna prima spostarla
 ## xotbasecluster
 
 Fonte `filament/xotbasecluster.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "xotbasecluster"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: xotbasecluster
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # XotBaseCluster
 
@@ -9797,22 +8423,6 @@ L'implementazione di `XotBaseCluster` garantisce che tutti i cluster nel progett
 
 Fonte `filament-4x-compatibility.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filament 4x compatibility"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament 4x compatibility"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Compatibilità Filament 4.x - Modulo Geo
 
 **Data**: 2025-01-27
@@ -9928,22 +8538,6 @@ TextInput::make('lng')
 
 Fonte `filament-5x-compatibility.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filament 5x compatibility"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament 5x compatibility"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Filament 5.x compatibility - modulo Geo
 
 **Versione Filament:** v5.2.1
@@ -10000,39 +8594,21 @@ Questo evita errori di `ComponentNotFoundException` nelle architetture modulari.
 
 <a id="filament-extension-rules-4a4be3b973"></a>
 
-## filament extension rules
+## Filament Class Extension Rules
 
-Fonte `filament-extension-rules.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filament extension rules"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament extension rules"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Filament Class Extension Rules
+Fonte `filament-extension-rules.md` · stato draft
 
 **Fundamental Principle**: Never extend Filament classes directly - always use XotBase classes.
 
-## 🚨 Absolute Rule
+#### 🚨 Absolute Rule
 
 **NEVER extend Filament classes directly.**
 
 Always extend abstract classes with the `XotBase` prefix that respect the old path.
 
-## 📋 Filament -> XotBase Class Mapping
+#### 📋 Filament -> XotBase Class Mapping
 
-### Resources Pages
+##### Resources Pages
 
 | ❌ WRONG | ✅ CORRECT |
 |---|---|
@@ -10042,27 +8618,27 @@ Always extend abstract classes with the `XotBase` prefix that respect the old pa
 | `Filament\Resources\Pages\Page` | `Modules\Xot\Filament\Resources\Pages\XotBasePage` |
 | `Filament\Actions\BulkAction` | `Modules\Xot\Filament\Actions\XotBaseBulkAction` |
 
-### Resources
+##### Resources
 
 | ❌ WRONG | ✅ CORRECT |
 |---|---|
 | `Filament\Resources\Resource` | `Modules\Xot\Filament\Resources\XotBaseResource` |
 
-### Standalone Pages
+##### Standalone Pages
 
 | ❌ WRONG | ✅ CORRECT |
 |---|---|
 | `Filament\Pages\Page` | `Modules\Xot\Filament\Pages\XotBasePage` |
 
-### Service Providers
+##### Service Providers
 
 | ❌ WRONG | ✅ CORRECT |
 |---|---|
 | `Illuminate\Support\ServiceProvider` | `Modules\Xot\Providers\XotBaseServiceProvider` |
 
-## ⚠️ Specific Rules for XotBaseResource
+#### ⚠️ Specific Rules for XotBaseResource
 
-### getTableColumns Method NOT Required
+##### getTableColumns Method NOT Required
 
 Extensions of `XotBaseResource` **MUST NOT have** the `getTableColumns()` method.
 
@@ -10083,7 +8659,7 @@ class UserResource extends XotBaseResource
 }
 ```
 
-### Methods NOT Required
+##### Methods NOT Required
 
 Do not implement these methods if they return standard values:
 
@@ -10092,9 +8668,9 @@ Do not implement these methods if they return standard values:
 - `getTableActions()` - if it contains only standard actions
 - `getTableBulkActions()` - if it contains only standard actions
 
-## ⚠️ Specific Rules for XotBasePage
+#### ⚠️ Specific Rules for XotBasePage
 
-### Properties NOT Allowed
+##### Properties NOT Allowed
 
 Extensions of `Modules\Xot\Filament\Pages\XotBasePage` **MUST NOT have**:
 
@@ -10114,9 +8690,9 @@ class MyPage extends XotBasePage
 }
 ```
 
-## 🔧 Model Patterns
+#### 🔧 Model Patterns
 
-### Extending BaseModel
+##### Extending BaseModel
 
 ```php
 // ❌ WRONG
@@ -10126,7 +8702,7 @@ class Team extends Model implements TeamContract
 class Team extends BaseTeam
 ```
 
-### Extending Third-Party Models
+##### Extending Third-Party Models
 
 ```php
 // ❌ WRONG - laravel/Modules/User/app/Models/Permission.php
@@ -10138,7 +8714,7 @@ use Spatie\Permission\Models\Permission as SpatiePermission;
 class Permission extends SpatiePermission
 ```
 
-### Do Not Replicate Methods
+##### Do Not Replicate Methods
 
 **Rule**: Do not replicate extended class methods if there are no differences.
 
@@ -10159,9 +8735,9 @@ class MyModel extends BaseModel
 }
 ```
 
-## 🚫 Deprecations
+#### 🚫 Deprecations
 
-### BadgeColumn Deprecated
+##### BadgeColumn Deprecated
 
 ```php
 // ❌ DEPRECATED
@@ -10175,7 +8751,7 @@ use Filament\Tables\Columns\TextColumn;
 TextColumn::make('status')->badge()
 ```
 
-### protected $casts Deprecated (Laravel 11+)
+##### protected $casts Deprecated (Laravel 11+)
 
 ```php
 // ❌ DEPRECATED - Laravel 10 and earlier
@@ -10207,9 +8783,9 @@ class User extends Model
 
 **IMPORTANT**: If a model has BOTH `protected $casts` AND `casts()`, remove `protected $casts` (it is deprecated and ignored).
 
-## 🌐 Translation Management
+#### 🌐 Translation Management
 
-### Do NOT Use Direct Methods
+##### Do NOT Use Direct Methods
 
 ```php
 // ❌ WRONG
@@ -10223,9 +8799,9 @@ TextInput::make('name')
 // Translations are handled automatically by LangServiceProvider
 ```
 
-## 🔄 Actions instead of Services
+#### 🔄 Actions instead of Services
 
-### Use Spatie Queueable Actions
+##### Use Spatie Queueable Actions
 
 ```php
 // ❌ WRONG - Traditional Service
@@ -10256,6 +8832,14 @@ app(CreateUserAction::class)->execute($data);
 
 ---
 
+title: "filament extension rules"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "filament extension rules"
+issues: []
+discussions: []
 **Philosophy**: DRY + KISS - Do not duplicate, do not complicate, always use base classes.
 
 
@@ -10264,22 +8848,6 @@ app(CreateUserAction::class)->execute($data);
 ## filament forms components
 
 Fonte `filament-forms-components.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filament forms components"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament forms components"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Geo Module — Filament Forms Components
 
@@ -10744,22 +9312,6 @@ Ogni componente deve avere:
 
 Fonte `filament-geo-pickers-philosophy.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filament geo pickers philosophy"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament geo pickers philosophy"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Geo Filament Pickers - Filosofia, Visione e Regole
 
 ## Il Cuore (Core Philosophy)
@@ -10881,7 +9433,7 @@ GeopointPicker        → geopoint-picker.blade.php         → geopoint-picker-
 ### Regole di Integrazione
 
 - **NO entangle**: usa `$wire.$set` con debounce
-- **NO client-side geocoding**: usa server-side via `#[Exposed]` (Filament >= 5.11; `ExposedLivewireMethod` e' il vecchio nome deprecato). I picker Lit oggi geocodificano dal browser: vedi [geo-exposed-attribute-filament-511](raccolta-storie-e-requisiti-parte-i.md#geo-exposed-attribute-filament-511-story-9177ef48b6)
+- **NO client-side geocoding**: usa server-side via `#[Exposed]` (Filament >= 5.11; `ExposedLivewireMethod` e' il vecchio nome deprecato). I picker Lit oggi geocodificano dal browser: vedi [geo-exposed-attribute-filament-511](raccolta-storie-e-requisiti-parte-f.md#geo-exposed-attribute-filament-511-story-9177ef48b6)
 - **NO global IDs**: usa classi locali e Shadow DOM
 
 ---
@@ -10924,41 +9476,23 @@ GeopointPicker        → geopoint-picker.blade.php         → geopoint-picker-
 
 <a id="filament-integration-565a2b0d77"></a>
 
-## filament integration
+## Integrazione con Filament
 
-Fonte `filament-integration.md`
+Fonte `filament-integration.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filament integration"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament integration"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Integrazione con Filament
-
-## Descrizione
+#### Descrizione
 Questo documento descrive come integrare i componenti geografici del modulo Geo con Filament, seguendo le best practices del progetto.
 
-## Componenti
+#### Componenti
 
-### 1. LocationForm
+##### 1. LocationForm
 Form per la selezione della località che fornisce una selezione a cascata per:
 - Regione
 - Provincia
 - Città
 - CAP
 
-#### Utilizzo
+###### Utilizzo
 ```php
 use Modules\Geo\App\Filament\Forms\LocationForm;
 
@@ -10974,17 +9508,17 @@ class MyForm extends XotBaseForm
 }
 ```
 
-#### Caratteristiche
+###### Caratteristiche
 - Selezione a cascata
 - Ricerca nei campi
 - Validazione automatica
 - Cache gestita automaticamente
 - Traduzioni integrate
 
-### 2. LocationWidget
+##### 2. LocationWidget
 Widget Filament che fornisce un'interfaccia per la selezione della località.
 
-#### Utilizzo
+###### Utilizzo
 ```php
 use Modules\Geo\App\Filament\Widgets\LocationWidget;
 
@@ -10999,15 +9533,15 @@ class MyPage extends XotBasePage
 }
 ```
 
-#### Caratteristiche
+###### Caratteristiche
 - Form integrato
 - Eventi Livewire
 - Notifiche automatiche
 - Traduzioni integrate
 
-## Eventi
+#### Eventi
 
-### 1. location-selected
+##### 1. location-selected
 Emitte quando viene selezionata una località:
 ```php
 $this->dispatch('location-selected', [
@@ -11018,7 +9552,7 @@ $this->dispatch('location-selected', [
 ]);
 ```
 
-### 2. Gestione Eventi
+##### 2. Gestione Eventi
 ```php
 class MyComponent extends Component
 {
@@ -11030,9 +9564,9 @@ class MyComponent extends Component
 }
 ```
 
-## Traduzioni
+#### Traduzioni
 
-### 1. Campi
+##### 1. Campi
 ```php
 // lang/it/fields.php
 return [
@@ -11045,7 +9579,7 @@ return [
 ];
 ```
 
-### 2. Widget
+##### 2. Widget
 ```php
 // lang/it/widgets.php
 return [
@@ -11060,28 +9594,28 @@ return [
 ];
 ```
 
-## Best Practices
+#### Best Practices
 
-### 1. Form
+##### 1. Form
 - Utilizzare sempre `LocationForm`
 - Non creare form personalizzati
 - Seguire le traduzioni fornite
 - Gestire gli eventi correttamente
 
-### 2. Widget
+##### 2. Widget
 - Utilizzare sempre `LocationWidget`
 - Non creare widget personalizzati
 - Gestire gli eventi correttamente
 - Seguire le traduzioni fornite
 
-### 3. Cache
+##### 3. Cache
 - Lasciare che il servizio gestisca la cache
 - Non accedere direttamente al file JSON
 - Pulire la cache quando necessario
 
-## Esempi
+#### Esempi
 
-### 1. Form Completo
+##### 1. Form Completo
 ```php
 use Modules\Geo\App\Filament\Forms\LocationForm;
 
@@ -11102,7 +9636,7 @@ class AddressForm extends XotBaseForm
 }
 ```
 
-### 2. Widget con Eventi
+##### 2. Widget con Eventi
 ```php
 use Modules\Geo\App\Filament\Widgets\LocationWidget;
 
@@ -11128,11 +9662,11 @@ class AddressPage extends XotBasePage
 }
 ```
 
-## Collegamenti
+#### Collegamenti
 - [README del Modulo](../../../README.md)
 - [Documentazione JSON Database](raccolta-architettura-parte-a.md#json-database-62fe610d4f)
-- [Best Practices Filament](../../../../docs/project/filament-best-practices.md)
-- [Clean Code](../../../../docs/project/clean-code.md)
+- [Best Practices Filament](../../../../../../docs/progetto/project/filament-best-practices.md)
+- [Clean Code](../../../../../../docs/progetto/project/clean-code.md)
 
 
 <a id="filament-v4-upgrade-notes-ac6182b6ac"></a>
@@ -11140,22 +9674,6 @@ class AddressPage extends XotBasePage
 ## filament v4 upgrade notes
 
 Fonte `filament-v4-upgrade-notes.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filament v4 upgrade notes"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament v4 upgrade notes"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Geo Module - Filament v4 Upgrade Notes
 
@@ -11239,22 +9757,6 @@ By adhering to these principles, the `Geo` module remains maintainable and align
 ## filament view record implementation
 
 Fonte `filament-view-record-implementation.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filament view record implementation"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament view record implementation"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Filament ViewRecord Implementation - Geo Module
 
@@ -11556,88 +10058,7 @@ protected function getInfolistSchema()
 
 Fonte `filament.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filament"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
------------------------------------------------------------------------------------
-https://github.com/cheesegrits/filament-google-maps
-star:204
-updated:4 months ago
-----------------------------------------------------------------------------------
-https://github.com/Traineratwot/filament-openstreetmap
-star:14
-updated: 2 weeks ago
-----------------------------------------------------------------------------------
-https://github.com/humaidem/filament-map-picker
-star:32
-updated: 8 months ago
-----------------------------------------------------------------------------------
-https://github.com/webbingbrasil/filament-maps
-star:53
-updated: 3 months ago
-----------------------------------------------------------------------------------
-https://github.com/dotswan/filament-map-picker
-star:28
-updated: 2 days ago
-----------------------------------------------------------------------------------
-https://github.com/arbermustafa/filament-locationpickr-field
-star: 11
-updated: 7 months ago
-----------------------------------------------------------------------------------
-
-
-https://packagist.org/packages/tanthammar/filament-extras
-
-https://github.com/tanthammar/filament-extras/blob/main/src/Forms/AddressFields.php
-
-
-https://github.com/Lecturize/Laravel-Addresses/blob/master/src/Models/Address.php
-
-
-https://laraveldaily.com/code-examples/example/laravel-filament-filamentadmin-com/map
-
-https://laraveldaily.com/post/laravel-get-latitude-longitude-from-address-geocoder
-
-
-https://dev.to/bradisrad83/browser-location-with-laravel-livewire-54bd
-
-
-
-<script>
- function getLocation() {
-   if (navigator.geolocation) {
-     navigator.geolocation.getCurrentPosition(showPosition);
-   } else {
-     console.log("Geolocation is not supported by this browser.");
-   }
- }
-
-function showPosition(position) {
-  var Latitude = position.coords.latitude;
-  var Longitude = position.coords.longitude;
-}
-</script>
-
-
-
-
-
-https://polodev.github.io/tuts/2018/11/05/nearby-location-using-latitude-and-longitude-in-laravel-application-mysql-query-plus-vue-implementation/
-
-https://github.com/geocoder-php/GeocoderLaravel
+Testo uguale o quasi a [filament](#filament-01dfcca7d5). Originale: `git cat-file -p 3dd4a2da8521da2944418a8280fe6b83a02013a7`.
 
 
 <a id="filament-4x-compatibility-38a0b13578"></a>
@@ -11646,154 +10067,14 @@ https://github.com/geocoder-php/GeocoderLaravel
 
 Fonte `filament_4x_compatibility.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filament 4x compatibility"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament 4x compatibility"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Compatibilità Filament 4.x - Modulo Geo
-
-**Status**: ✅ COMPLETATO
-**Versione Filament**: 4.0.17
-
-## 🔧 Correzioni Implementate
-
-### 1. Widget Google Maps Disabilitati
-**Problema**: Dipendenze da pacchetti non compatibili con Filament 4.x
-**Soluzione**: Disabilitazione temporanea dei widget
-
-**File disabilitati**:
-- `LocationMapTableWidget.php.disabled`
-- `LocationMapWidget.php.disabled`
-- `WebbingbrasilMap.php.disabled`
-- `OSMMapWidget.php.disabled`
-- `DotswanMap.php.disabled`
-
-### 2. LocationResource
-**Problema**: Uso di componenti Map da pacchetti non installati
-**Soluzione**: Commentato temporaneamente il componente Map
-
-```php
-// Temporaneamente commentato per compatibilità Filament 4.x
-// Map::make('location')
-//     ->reactive()
-//     ->afterStateUpdated(function (array $state, callable $set, callable $_get) {
-//         $set('lat', $state['lat']);
-//         $set('lng', $state['lng']);
-//     })
-//     ->drawingControl()
-//     ->defaultLocation([39.526610, -107.727261])
-//     ->mapControls([
-//         'zoomControl' => true,
-//     ])
-//     ->debug()
-//     ->clickable()
-//     ->autocomplete('formatted_address')
-//     ->autocompleteReverse()
-//     ->reverseGeocode([
-//         'city' => '%L',
-//         'zip' => '%z',
-//         'state' => '%A1',
-//         'street' => '%n %S',
-//     ])
-//     ->geolocate()
-//     ->columnSpan(2),
-```
-
-## 📦 Pacchetti Coinvolti
-
-### Pacchetti Non Compatibili (Temporaneamente)
-- `cheesegrits/filament-google-maps`
-- `webbingbrasil/filament-maps`
-- `dotswan/map-picker`
-
-### Stato Compatibilità
-- ❌ **Google Maps**: In attesa di aggiornamento pacchetto
-- ❌ **Webbingbrasil Maps**: In attesa di aggiornamento pacchetto
-- ❌ **OSM Maps**: In attesa di aggiornamento pacchetto
-- ❌ **Dotswan MapPicker**: In attesa di aggiornamento pacchetto
-
-## 🔄 Piano di Riattivazione
-
-### Fase 1: Monitoraggio Pacchetti
-- [ ] Verificare aggiornamenti `cheesegrits/filament-google-maps`
-- [ ] Verificare aggiornamenti `webbingbrasil/filament-maps`
-- [ ] Verificare aggiornamenti `dotswan/map-picker`
-
-### Fase 2: Test di Compatibilità
-- [ ] Testare ogni pacchetto con Filament 4.x
-- [ ] Verificare funzionalità base (marker, drawing, geocoding)
-- [ ] Testare performance e stabilità
-
-### Fase 3: Riattivazione Graduale
-- [ ] Riattivare widget uno per uno
-- [ ] Aggiornare codice per nuove API
-- [ ] Testare integrazione completa
-
-## 🚀 Funzionalità Alternative
-
-### Soluzioni Temporanee
-1. **Input Manuale**: Campi lat/lng per coordinate
-2. **Integrazione Esterna**: Embed di mappe esterne
-3. **API Custom**: Implementazione personalizzata
-
-### Esempio Input Manuale
-```php
-TextInput::make('lat')
-    ->label('Latitudine')
-    ->numeric()
-    ->step(0.000001),
-
-TextInput::make('lng')
-    ->label('Longitudine')
-    ->numeric()
-    ->step(0.000001),
-```
-
-## 🔗 Collegamenti
-
-- [Rapporto Aggiornamento Filament 4.x](../../../docs/filament_4x_upgrade_report.md)
-- [Guida Ufficiale Filament 4.x](https://filamentphp.com/docs/4.x/upgrade-guide)
-- [Pacchetto Google Maps](https://github.com/cheesegrits/filament-google-maps)
-
-*Ultimo aggiornamento: 2025-01-27*
+Testo uguale o quasi a [filament 4x compatibility](#filament-4x-compatibility-535cd21325). Originale: `git cat-file -p f259184c722bb6f32240f5b6691dce04d23dea95`.
 
 
 <a id="filament-extension-rules-7839f03c51"></a>
 
 ## filament extension rules
 
-Fonte `filament_extension_rules.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filament extension rules"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament extension rules"
-issues: []
-discussions: []
-module: theme
-topic: filament_extension_rules
-canonical: ../../../Themes/docs/shared-components/filament-extension-rules.md
-status: stub
-~~~
-
-</details>
+Fonte `filament_extension_rules.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/filament-extension-rules.md
 
@@ -11802,7 +10083,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/filament-ext
 
 ## filament integration
 
-Fonte `filament_integration.md`
+Fonte `filament_integration.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -11821,195 +10102,7 @@ superseded_by: filament-integration.md
 
 </details>
 
-# Integrazione con Filament
-
-## Descrizione
-Questo documento descrive come integrare i componenti geografici del modulo Geo con Filament, seguendo le best practices del progetto.
-
-## Componenti
-
-### 1. LocationForm
-Form per la selezione della località che fornisce una selezione a cascata per:
-- Regione
-- Provincia
-- Città
-- CAP
-
-#### Utilizzo
-```php
-use Modules\Geo\App\Filament\Forms\LocationForm;
-
-class MyForm extends XotBaseForm
-{
-    public function getSchema(): array
-    {
-        return [
-            ...LocationForm::getSchema(),
-            // Altri campi del form
-        ];
-    }
-}
-```
-
-#### Caratteristiche
-- Selezione a cascata
-- Ricerca nei campi
-- Validazione automatica
-- Cache gestita automaticamente
-- Traduzioni integrate
-
-### 2. LocationWidget
-Widget Filament che fornisce un'interfaccia per la selezione della località.
-
-#### Utilizzo
-```php
-use Modules\Geo\App\Filament\Widgets\LocationWidget;
-
-class MyPage extends XotBasePage
-{
-    protected function getHeaderWidgets(): array
-    {
-        return [
-            LocationWidget::class,
-        ];
-    }
-}
-```
-
-#### Caratteristiche
-- Form integrato
-- Eventi Livewire
-- Notifiche automatiche
-- Traduzioni integrate
-
-## Eventi
-
-### 1. location-selected
-Emitte quando viene selezionata una località:
-```php
-$this->dispatch('location-selected', [
-    'region' => 'LO',
-    'province' => 'MI',
-    'city' => 'F205',
-    'cap' => '20100'
-]);
-```
-
-### 2. Gestione Eventi
-```php
-class MyComponent extends Component
-{
-    #[On('location-selected')]
-    public function handleLocationSelected(array $data): void
-    {
-        // Gestione della selezione
-    }
-}
-```
-
-## Traduzioni
-
-### 1. Campi
-```php
-// lang/it/fields.php
-return [
-    'region' => [
-        'label' => 'Regione',
-        'placeholder' => 'Seleziona una regione',
-        'tooltip' => 'Seleziona la regione di appartenenza',
-    ],
-    // ...
-];
-```
-
-### 2. Widget
-```php
-// lang/it/widgets.php
-return [
-    'location' => [
-        'title' => 'Selezione Località',
-        'submit' => 'Seleziona',
-        'messages' => [
-            'success' => 'Località selezionata con successo',
-            'error' => 'Errore durante la selezione della località',
-        ],
-    ],
-];
-```
-
-## Best Practices
-
-### 1. Form
-- Utilizzare sempre `LocationForm`
-- Non creare form personalizzati
-- Seguire le traduzioni fornite
-- Gestire gli eventi correttamente
-
-### 2. Widget
-- Utilizzare sempre `LocationWidget`
-- Non creare widget personalizzati
-- Gestire gli eventi correttamente
-- Seguire le traduzioni fornite
-
-### 3. Cache
-- Lasciare che il servizio gestisca la cache
-- Non accedere direttamente al file JSON
-- Pulire la cache quando necessario
-
-## Esempi
-
-### 1. Form Completo
-```php
-use Modules\Geo\App\Filament\Forms\LocationForm;
-
-class AddressForm extends XotBaseForm
-{
-    public function getSchema(): array
-    {
-        return [
-            ...LocationForm::getSchema(),
-            TextInput::make('street')
-                ->label('Indirizzo')
-                ->required(),
-            TextInput::make('number')
-                ->label('Numero')
-                ->required(),
-        ];
-    }
-}
-```
-
-### 2. Widget con Eventi
-```php
-use Modules\Geo\App\Filament\Widgets\LocationWidget;
-
-class AddressPage extends XotBasePage
-{
-    protected function getHeaderWidgets(): array
-    {
-        return [
-            LocationWidget::class,
-        ];
-    }
-
-    #[On('location-selected')]
-    public function handleLocationSelected(array $data): void
-    {
-        $this->form->fill([
-            'region' => $data['region'],
-            'province' => $data['province'],
-            'city' => $data['city'],
-            'cap' => $data['cap'],
-        ]);
-    }
-}
-```
-
-## Collegamenti
-- [README del Modulo](../../../README.md)
-- [Documentazione JSON Database](raccolta-architettura-parte-a.md#json-database-62fe610d4f)
-- [Best Practices Filament](../../../../docs/project/filament-best-practices.md)
-- [Clean Code](../../../../docs/project/clean-code.md)
+Testo uguale o quasi a [Integrazione con Filament](#filament-integration-565a2b0d77), [Integrazione con Squire per dati geografici](../argomenti/integrazioni.md#squire-integration-1-7781b70298). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="form-schema-reuse-378ee7bc94"></a>
@@ -12017,22 +10110,6 @@ class AddressPage extends XotBasePage
 ## form schema reuse
 
 Fonte `form-schema-reuse.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "form schema reuse"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "form schema reuse"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Riutilizzo degli Schemi Form tra Moduli
 
@@ -12137,7 +10214,7 @@ $addressSchema['locality'] = Forms\Components\TextInput::make('locality')
 
 ## form schema reuse
 
-Fonte `form_schema_reuse.md`
+Fonte `form_schema_reuse.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -12156,103 +10233,7 @@ superseded_by: form-schema-reuse.md
 
 </details>
 
-# Riutilizzo degli Schemi Form tra Moduli
-
-## Principio DRY nella Definizione dei Form
-
-Uno dei principi fondamentali nella progettazione di <main module> è l'applicazione rigorosa del principio DRY (Don't Repeat Yourself). Questo si applica anche alla definizione degli schemi dei form Filament, in particolare per entità che condividono strutture comuni come gli indirizzi.
-
-## Pattern di Condivisione degli Schemi Form
-
-### Contesto del Problema
-
-Quando più modelli hanno bisogno di gestire entità simili (es. indirizzi), tradizionalmente si verificano due approcci problematici:
-
-1. **Duplicazione del codice**: Ogni risorsa definisce il proprio schema form completo
-2. **Accoppiamento eccessivo**: Dipendenze dirette tra moduli che violano la separazione delle responsabilità
-
-### Soluzione Architettonica
-
-Il pattern di condivisione degli schemi form risolve questi problemi attraverso:
-
-1. **Definizione centralizzata**: Lo schema completo è definito nella risorsa principale (es. `AddressResource`)
-2. **Riutilizzo attraverso i moduli**: Altri moduli richiamano lo schema attraverso metodi statici
-3. **Personalizzazione contestuale**: Adattamenti locali dove necessario
-
-## Implementazione in <main module>
-
-### Definizione dello Schema in AddressResource
-
-```php
-// In Modules\Geo\Filament\Resources\AddressResource
-public static function getFormSchema(): array
-{
-    return [
-        'route' => Forms\Components\TextInput::make('route')->required(),
-        'locality' => Forms\Components\TextInput::make('locality')->required(),
-        // Altri campi dell'indirizzo
-    ];
-}
-```
-
-### Riutilizzo in StudioResource
-
-```php
-// In Modules\<main module>\Filament\Resources\StudioResource
-public static function getFormSchema(): array
-{
-    return [
-        // Altri campi specifici dello Studio
-
-        'addresses' => Forms\Components\Repeater::make('addresses')
-            ->relationship('addresses')
-            ->schema(AddressResource::getFormSchema()),
-    ];
-}
-```
-
-## Vantaggi Filosofici
-
-1. **Coesione semantica**: Ogni modulo mantiene la responsabilità per i propri concetti
-2. **Accoppiamento ridotto**: Le dipendenze sono esplicite e dirette a interfacce stabili
-3. **Principio aperto-chiuso**: Estensioni senza modificare il codice esistente
-4. **Singola fonte di verità**: Modifiche alle definizioni dei campi in un solo punto
-
-## Considerazioni Implementative
-
-### Gestione delle Traduzioni
-
-Le etichette dei campi devono seguire la convenzione di traduzione appropriata:
-
-```php
-// Errato
-'route' => Forms\Components\TextInput::make('route')
-    ->label('Indirizzo'),
-
-// Corretto
-'route' => Forms\Components\TextInput::make('route')
-    ->label('address-resource.fields.route'),
-```
-
-### Personalizzazioni Contestuali
-
-In alcuni casi, potrebbe essere necessario personalizzare alcuni aspetti dello schema:
-
-```php
-// Personalizzazione parziale
-$addressSchema = AddressResource::getFormSchema();
-$addressSchema['locality'] = Forms\Components\TextInput::make('locality')
-    ->label('studio-resource.fields.city')
-    ->required()
-    ->columnSpan(2);
-```
-
-## Riferimenti
-
-- [address-resource.md](raccolta-funzionalita.md#address-resource-e6540504d1)
-- [pattern-filament-pages.md](../project_docs/pattern-filament-pages.md)
-- [AddressResource](../../../app/Filament/Resources/AddressResource.php)
-- [StudioResource](../../<main module>/app/Filament/Resources/StudioResource.php)
+Testo uguale o quasi a [form schema reuse](#form-schema-reuse-378ee7bc94). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="overview-d7c4101e6e"></a>
@@ -12260,22 +10241,6 @@ $addressSchema['locality'] = Forms\Components\TextInput::make('locality')
 ## overview
 
 Fonte `fundamentals/overview.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "overview"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "overview"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Overview and Technology Stack
 
@@ -12350,9 +10315,9 @@ ptvx/
 ## 🔗 Related Documentation
 
 - [Architecture Rules](raccolta-architettura-parte-a.md#architecture-rules-1f866b2969) - Critical rules to follow
-- [Module Structure](raccolta-funzionalita-parte-a.md#module-structure-c23e2dbf37) - How modules are organized
-- [Code Conventions](raccolta-funzionalita-parte-a.md#conventions-1ebc7643b4) - Coding standards
-- [Development Tasks](raccolta-funzionalita-parte-a.md#tasks-bc587281b5) - Common operations
+- [Module Structure](raccolta-funzionalita.md#module-structure-c23e2dbf37) - How modules are organized
+- [Code Conventions](raccolta-funzionalita.md#conventions-1ebc7643b4) - Coding standards
+- [Development Tasks](raccolta-funzionalita.md#tasks-bc587281b5) - Common operations
 
 
 <a id="geo-map-widget-b3c8fe9a61"></a>
@@ -12360,22 +10325,6 @@ ptvx/
 ## geo map widget
 
 Fonte `geo-map-widget.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "geo map widget"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "geo map widget"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # GeoMapWidget
 
@@ -12419,22 +10368,6 @@ status: draft
 ## homepage architecture overview
 
 Fonte `homepage-architecture-overview.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "homepage architecture overview"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "homepage architecture overview"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Architettura Homepage - Panoramica Sistema
 
@@ -12611,22 +10544,6 @@ GET / → Folio → index.blade.php
 
 Fonte `icon-design.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "icon design"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "icon design"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Geo Module - Icon Design
 
 ## Concetto Design
@@ -12681,22 +10598,6 @@ FilamentIcon::register([
 ## overview
 
 Fonte `introduction/overview.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "overview"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "overview"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Panoramica del Progetto PTVX
 
@@ -12816,7 +10717,7 @@ Per istruzioni dettagliate, vedere [Getting Started](development/getting-started
 
 ## Roadmap
 
-Per la roadmap dettagliata, vedere [Project Roadmap](raccolta-storie-e-requisiti-parte-g.md#project-roadmap-fef9445cdc).
+Per la roadmap dettagliata, vedere [Project Roadmap](raccolta-storie-e-requisiti-parte-a.md#project-roadmap-fef9445cdc).
 
 ## Contribuire
 
@@ -12833,36 +10734,18 @@ PTVX è un software proprietario. Tutti i diritti riservati.
 
 <a id="filament-integration-386ac67919"></a>
 
-## filament integration
+## Filament Integration in Laraxot
 
-Fonte `laraxot/filament-integration.md`
+Fonte `laraxot/filament-integration.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+#### Resource Implementation
 
-~~~yaml
-title: "filament integration"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament integration"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Filament Integration in Laraxot
-
-## Resource Implementation
-
-### Base Structure
+##### Base Structure
 - Estendere `XotBaseResource` per tutte le risorse Filament
 - Implementare solo i metodi necessari, lasciando il resto alla classe base
 - Utilizzare il sistema di traduzione automatico
 
-### Form Schema
+##### Form Schema
 ```php
 public static function getFormSchema(): array
 {
@@ -12871,11 +10754,11 @@ public static function getFormSchema(): array
         TextInput::make('name')
             ->required()
             ->maxLength(255),
-
+            
         // Relazioni
         Select::make('type')
             ->relationship('type', 'name'),
-
+            
         // File e Media
         FileUpload::make('avatar')
             ->image()
@@ -12884,36 +10767,36 @@ public static function getFormSchema(): array
 }
 ```
 
-### Navigation
+##### Navigation
 - La navigazione è gestita automaticamente da XotBaseResource
 - Non sovrascrivere le proprietà di navigazione a meno che non sia strettamente necessario
 - Utilizzare il sistema di traduzione per le etichette di navigazione
 
-## Componenti Personalizzati
+#### Componenti Personalizzati
 
-### Forms
+##### Forms
 - Utilizzare i componenti Filament standard quando possibile
 - Creare componenti personalizzati solo quando necessario
 - Mantenere la coerenza con lo stile Filament
 
-### Tables
+##### Tables
 - Implementare colonne personalizzate quando necessario
 - Utilizzare le funzionalità di ordinamento e filtro integrate
 - Mantenere le prestazioni con la lazy loading
 
-## Best Practices
+#### Best Practices
 
-### Validazione
+##### Validazione
 - Utilizzare Form Request per la validazione complessa
 - Implementare regole di validazione nei modelli quando appropriato
 - Utilizzare le funzionalità di validazione di Filament per casi semplici
 
-### Autorizzazioni
+##### Autorizzazioni
 - Implementare le policies per ogni modello
 - Utilizzare il sistema di autorizzazione di Filament
 - Definire chiaramente i ruoli e le permissioni
 
-### Performance
+##### Performance
 - Utilizzare il lazy loading per le relazioni
 - Implementare il caching dove appropriato
 - Ottimizzare le query del database
@@ -12921,39 +10804,21 @@ public static function getFormSchema(): array
 
 <a id="logging-performance-976f8f3e58"></a>
 
-## logging performance
+## Logging Performance Optimization
 
-Fonte `logging-performance.md`
+Fonte `logging-performance.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+#### Rule: NEVER USE Log::info()
 
-~~~yaml
-title: "logging performance"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "logging performance"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Logging Performance Optimization
-
-## Rule: NEVER USE Log::info()
-
-### Impact
+##### Impact
 - Slows down requests by 30-50%
 - Wastes disk space with useless information
 - Makes debugging harder with noise
 - Each call blocks execution with disk I/O
 
-### Correct Usage
+##### Correct Usage
 
-#### For Errors Only
+###### For Errors Only
 ```php
 Log::error('Geocoding failed', [
     'address' => $address,
@@ -12961,14 +10826,14 @@ Log::error('Geocoding failed', [
 ]);
 ```
 
-#### For Warnings Only
+###### For Warnings Only
 ```php
 Log::warning('Cache stale', [
     'comune_id' => $id,
 ]);
 ```
 
-#### For Audit Trails (NOT logs)
+###### For Audit Trails (NOT logs)
 ```php
 activity()
     ->causedBy(auth()->user())
@@ -12976,14 +10841,14 @@ activity()
     ->log('Address updated');
 ```
 
-### WRONG Usage (NEVER do this)
+##### WRONG Usage (NEVER do this)
 ```php
 Log::info('Address geocoded', ['id' => $id]);
 Log::info('Region loaded', ['code' => $code]);
 Log::info('Cache refreshed', ['key' => $key]);
 ```
 
-### CORRECT Usage (DO this instead)
+##### CORRECT Usage (DO this instead)
 ```php
 // Only log when something goes wrong
 Log::error('Geocoding failed', ['error' => $e->getMessage()]);
@@ -13001,22 +10866,6 @@ Metrics::increment('geo.geocoding.requests');
 ## mcp overview
 
 Fonte `mcp/mcp-overview.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "mcp overview"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "mcp overview"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Model Context Protocol (MCP) – Panoramica e Guida Rapida
 
@@ -13093,13 +10942,14 @@ Entrambi i file usano lo stesso schema JSON, vedi esempio sopra.
 
 <a id="readme-6a7c4ea50b"></a>
 
-## README
+## 📊 Modulo Performance - Documentazione DRY + KISS
 
-Fonte `modules/performance/README.md`
+Fonte `modules/performance/README.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+> **MODULO PERFORMANCE**: Sistema di valutazione prestazioni per PTVX con architettura scalabile e manutenibile.
 
-~~~yaml
+---
+
 title: "README"
 type: note
 tags: [documentation]
@@ -13108,27 +10958,16 @@ updated: 2026-09-26
 qmd: "README"
 issues: []
 discussions: []
-status: draft
-~~~
+#### 🎯 **Scopo e Business Logic**
 
-</details>
-
-# 📊 Modulo Performance - Documentazione DRY + KISS
-
-> **MODULO PERFORMANCE**: Sistema di valutazione prestazioni per PTVX con architettura scalabile e manutenibile.
-
----
-
-## 🎯 **Scopo e Business Logic**
-
-### Sistema di Valutazione
+##### Sistema di Valutazione
 - ✅ **Valutazioni individuali** dipendenti pubblici
 - ✅ **Valutazioni organizzative** strutture/unità
 - ✅ **Report prestazioni** con metriche quantitative
 - ✅ **Audit trail completo** modifiche valutazioni
 - ✅ **Workflow approvazione** multi-livello
 
-### Integrazione PTVX
+##### Integrazione PTVX
 - ✅ **Repository Pattern** per accesso dati
 - ✅ **Service Layer** per logica business complessa
 - ✅ **Event-driven** per notifiche e audit
@@ -13136,16 +10975,16 @@ status: draft
 
 ---
 
-## 🏗️ **Architettura Tecnica**
+#### 🏗️ **Architettura Tecnica**
 
-### 📋 **Modelli Principali**
+##### 📋 **Modelli Principali**
 | Modello | Responsabilità | Relazioni |
 |---------|---------------|-----------|
 | **PerformanceIndividuale** | Valutazioni singoli dipendenti | User (valutatore/valutato) |
 | **PerformanceOrganizzativa** | Valutazioni strutture | Team, User |
 | **Valutatore** | Gestione valutatori autorizzati | User, Role |
 
-### 🔧 **Pattern Implementati**
+##### 🔧 **Pattern Implementati**
 - **Repository Pattern**: `PerformanceRepositoryInterface`
 - **Service Layer**: `PerformanceService` per logica complessa
 - **Data Transfer Objects**: `PerformanceData`, `ValutazioneData`
@@ -13153,7 +10992,7 @@ status: draft
 
 ---
 
-## 📁 **Struttura Organizzata**
+#### 📁 **Struttura Organizzata**
 
 ```
 Modules/Performance/
@@ -13174,9 +11013,9 @@ Modules/Performance/
 
 ---
 
-## 🔄 **Workflow Valutazioni**
+#### 🔄 **Workflow Valutazioni**
 
-### 1. **Creazione Valutazione**
+##### 1. **Creazione Valutazione**
 ```php
 // Repository pattern
 $performance = app(PerformanceRepositoryInterface::class)
@@ -13186,7 +11025,7 @@ $performance = app(PerformanceRepositoryInterface::class)
 PerformanceCreated::dispatch($performance);
 ```
 
-### 2. **Processo Approvazione**
+##### 2. **Processo Approvazione**
 ```php
 // Service layer per logica complessa
 $result = app(PerformanceService::class)
@@ -13196,7 +11035,7 @@ $result = app(PerformanceService::class)
 $performance->update(['status' => 'pending_approval']);
 ```
 
-### 3. **Generazione Report**
+##### 3. **Generazione Report**
 ```php
 // PDF generation integrata
 $pdfContent = app(GetPdfContentByRecordAction::class)
@@ -13208,21 +11047,21 @@ app(SendMailByRecord::class)->execute($performance);
 
 ---
 
-## 📊 **Funzionalità Core**
+#### 📊 **Funzionalità Core**
 
-### 📈 **Valutazioni Individuali**
+##### 📈 **Valutazioni Individuali**
 - Form strutturato con criteri valutazione
 - Calcolo automatico punteggi pesati
 - Confronto obiettivi vs risultati
 - Note qualitative valutatore
 
-### 🏢 **Valutazioni Organizzative**
+##### 🏢 **Valutazioni Organizzative**
 - KPI struttura/organizzazione
 - Metriche produttività collettiva
 - Analisi trend prestazioni
 - Report direzionali
 
-### 📋 **Report e Analytics**
+##### 📋 **Report e Analytics**
 - Dashboard performance individuali
 - Report aggregati per struttura
 - Trend analisi temporali
@@ -13230,28 +11069,28 @@ app(SendMailByRecord::class)->execute($performance);
 
 ---
 
-## 🔗 **Documentazione Organizzata**
+#### 🔗 **Documentazione Organizzata**
 
-### 📖 **Guide Principali**
-- **[Architettura](../performance-architecture.md)** - Design sistema
-- **[API Usage](../performance-api-usage.md)** - Come utilizzare
-- **[PDF Generation](../performance-pdf-generation.md)** - Template PDF
+##### 📖 **Guide Principali**
+- **[Architettura](../../modules/performance-architecture.md)** - Design sistema
+- **[API Usage](../../modules/performance-api-usage.md)** - Come utilizzare
+- **[PDF Generation](../../modules/performance-pdf-generation.md)** - Template PDF
 
-### 🛠️ **Sviluppo**
-- **[Database Schema](../performance-database-schema.md)** - Struttura tabelle
-- **[Testing](../performance-testing.md)** - Test suite
-- **[Migrations](../performance-migrations.md)** - Aggiornamenti DB
+##### 🛠️ **Sviluppo**
+- **[Database Schema](../../modules/performance-database-schema.md)** - Struttura tabelle
+- **[Testing](../../modules/performance-testing.md)** - Test suite
+- **[Migrations](../../modules/performance-migrations.md)** - Aggiornamenti DB
 
-### 🚨 **Troubleshooting**
-- **[Common Issues](../performance-troubleshooting.md)** - Problemi frequenti
-- **[Debug Guide](../performance-debug.md)** - Tecniche debug
-- **[Performance Issues](raccolta-interfaccia.md#performance-optimization-8c37e64ed5)** - Ottimizzazioni
+##### 🚨 **Troubleshooting**
+- **[Common Issues](../../modules/performance-troubleshooting.md)** - Problemi frequenti
+- **[Debug Guide](../../modules/performance-debug.md)** - Tecniche debug
+- **[Performance Issues](#performance-optimization-8c37e64ed5)** - Ottimizzazioni
 
 ---
 
-## ⚡ **Quick Reference**
+#### ⚡ **Quick Reference**
 
-### Comandi Utili
+##### Comandi Utili
 ```bash
 # Test modulo specifico
 php artisan test --filter=Performance
@@ -13263,7 +11102,7 @@ php artisan db:seed --class=PerformanceSeeder
 php artisan performance:validate-pdf
 ```
 
-### API Patterns
+##### API Patterns
 ```php
 // Repository usage
 $performance = app(PerformanceRepositoryInterface::class)
@@ -13279,15 +11118,15 @@ PerformanceUpdated::dispatch($performance);
 
 ---
 
-## 📈 **Metriche Qualità**
+#### 📈 **Metriche Qualità**
 
-### Code Quality
+##### Code Quality
 - **PHPStan Level**: 10/10 ✅
 - **Test Coverage**: 80%+ 📈
 - **Duplications**: <5% 📉
 - **Cyclomatic Complexity**: <8 🔧
 
-### Architecture Compliance
+##### Architecture Compliance
 - **SOLID**: 100% ✅
 - **DRY**: 95% ✅
 - **KISS**: 90% ✅
@@ -13295,7 +11134,7 @@ PerformanceUpdated::dispatch($performance);
 
 ---
 
-## 🚨 **Checklist Pre-Commit**
+#### 🚨 **Checklist Pre-Commit**
 
 **Prima di ogni commit:**
 
@@ -13308,23 +11147,23 @@ PerformanceUpdated::dispatch($performance);
 
 ---
 
-## 🔗 **Integrazioni Sistema**
+#### 🔗 **Integrazioni Sistema**
 
-### Moduli Core
+##### Moduli Core
 - **[User](../../../../User/docs)** - Valutatori e valutati
 - **[Xot](../../../../Xot/docs)** - Framework base
 - **[Lang](../../../../Lang/docs)** - Traduzioni
 
-### Moduli Business
-- **[Ptv](../Ptv/docs/)** - Sistema PTV integrato
+##### Moduli Business
+- **[Ptv](../../modules/Ptv/docs/)** - Sistema PTV integrato
 - **[Notify](../../../../Notify/docs)** - Sistema notifiche
 - **[Activity](../../../../Activity/docs)** - Audit trail
 
 ---
 
-## 🎯 **Best Practices**
+#### 🎯 **Best Practices**
 
-### 1. **Always Use Repository Pattern**
+##### 1. **Always Use Repository Pattern**
 ```php
 // ✅ CORRECT
 $performance = app(PerformanceRepositoryInterface::class)->findById($id);
@@ -13333,7 +11172,7 @@ $performance = app(PerformanceRepositoryInterface::class)->findById($id);
 $performance = PerformanceIndividuale::find($id);
 ```
 
-### 2. **Service Layer for Complex Logic**
+##### 2. **Service Layer for Complex Logic**
 ```php
 // ✅ CORRECT
 $result = app(PerformanceService::class)->processEvaluation($data);
@@ -13342,7 +11181,7 @@ $result = app(PerformanceService::class)->processEvaluation($data);
 // Complex calculations and validations...
 ```
 
-### 3. **Event-Driven Updates**
+##### 3. **Event-Driven Updates**
 ```php
 // ✅ CORRECT
 PerformanceUpdated::dispatch($performance);
@@ -13351,7 +11190,7 @@ PerformanceUpdated::dispatch($performance);
 $user->notify(new PerformanceNotification());
 ```
 
-### 4. **PDF Generation Centralized**
+##### 4. **PDF Generation Centralized**
 ```php
 // ✅ CORRECT
 $pdf = app(GetPdfContentByRecordAction::class)->execute($performance);
@@ -13362,24 +11201,24 @@ $pdf = app(GetPdfContentByRecordAction::class)->execute($performance);
 
 ---
 
-## 📞 **Supporto & Troubleshooting**
+#### 📞 **Supporto & Troubleshooting**
 
-### Quando Hai Problemi
+##### Quando Hai Problemi
 1. **Controlla checklist** - Segui best practices
 2. **Verifica repository** - Usa sempre repository pattern
 3. **Test PDF generation** - Valida template PDF
 4. **Check events** - Audit trail attivo
 
-### Risorse Utili
-- **[Troubleshooting](../performance-troubleshooting.md)** - Problemi comuni
-- **[API Examples](../performance-api-examples.md)** - Esempi implementazione
-- **[Migration Guide](../performance-migration-guide.md)** - Aggiornamenti
+##### Risorse Utili
+- **[Troubleshooting](../../modules/performance-troubleshooting.md)** - Problemi comuni
+- **[API Examples](../../modules/performance-api-examples.md)** - Esempi implementazione
+- **[Migration Guide](../../modules/performance-migration-guide.md)** - Aggiornamenti
 
 ---
 
 **🎯 Modulo Performance: Valutazioni scalabili, codice pulito, documentazione completa!**
 
-**🚀 Pronto a valutare? Inizia da [Getting Started](raccolta-funzionalita-parte-b.md#getting-started-8bb78c8546)!**
+**🚀 Pronto a valutare? Inizia da [Getting Started](raccolta-funzionalita-parte-a.md#getting-started-8bb78c8546)!**
 
 ---
 
@@ -13392,21 +11231,12 @@ $pdf = app(GetPdfContentByRecordAction::class)->execute($performance);
 
 Fonte `performance/Performance/docs/architecture-rules.md`
 
-# Architectural Rules & Guidelines
+Testo uguale o quasi a [Architectural Rules & Guidelines](../argomenti/sicurezza-e-privacy.md#architecture-rules-e70c08395c). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-interfaccia.md`.
 
-This module adheres to the **Laraxot Architecture** and **Super Cow Methodology**.
+Righe presenti solo qui:
 
-For strict coding standards, Filament extension rules, and PHPStan guidelines, please refer to the central documentation in the **Xot Module**:
 
--   [Super Cow Methodology](../../Xot/docs/super_cow_methodology.md)
--   [PHP Quality Guide](../../Xot/docs/php_quality_guide.md)
--   [Filament Extension Rules](raccolta-interfaccia.md#filament-extension-rules-7839f03c51)
-
-**Key Principles:**
-1.  **DRY & KISS**: Don't repeat yourself, keep it simple.
-2.  **Zero Errors**: PHPStan Level 10 compliance is mandatory.
-3.  **XotBase**: Always extend `XotBase` classes, never Filament classes directly.
-4.  **Translations**: Use `LangServiceProvider` for automatic label resolution.
+**Architectural Rules & Guidelines**
 
 
 <a id="index-ef52a71614"></a>
@@ -13415,135 +11245,18 @@ For strict coding standards, Filament extension rules, and PHPStan guidelines, p
 
 Fonte `performance/Performance/docs/html2pdf/index.md`
 
-# Html2Pdf - Panoramica e Installazione
-
-Questa sezione fornisce una panoramica generale della libreria Html2Pdf, le novità dell'ultima versione, le istruzioni per l'installazione e l'architettura di integrazione nel progetto.
-
-**Menu di Navigazione:**
-*   [Utilizzo Base e Layout](../../gdpr/docs/html2pdf/usage.md)
-*   [Guida agli Stili](../../gdpr/docs/html2pdf/styling.md)
-*   [Funzionalità Avanzate](../../gdpr/docs/html2pdf/advanced.md)
-*   [Integrazione con Laravel e Best Practices](../../gdpr/docs/html2pdf/laravel.md)
-*   [Configurazione della Sicurezza](../../gdpr/docs/html2pdf/security.md)
-
----
-
-## 📋 Panoramica
-
-**Html2Pdf** è una libreria PHP per convertire HTML in PDF, utilizzata in Laraxot/PTVX per generare documenti PDF da template Blade. Basata su TCPDF, supporta PHP 7.2-8.4.
-
-**Repository:** https://github.com/spipu/html2pdf
-**Versione utilizzata:** ^5.2 → **Aggiornato a 5.3.3** (Giugno 2025)
-**Licenza:** OSL-3.0
-
----
-
-## 🆕 **Novità Versione 5.3.x (2025)**
-
-### 🔒 **Security Service Avanzato**
-Html2Pdf 5.3+ include un [servizio di sicurezza](../../gdpr/docs/html2pdf/security.md) configurabile per proteggere da accessi non autorizzati.
-
-### 📝 **Supporto Readonly Attributes**
-Nuovo supporto per attributi `readonly` negli elementi input e textarea.
-
-### 📄 **Classe html2pdf-same-page**
-Previene la divisione di tabelle tra pagine multiple.
-
-### 🎨 **CSS con Variabili di Pagina**
-Utilizzo di `[[page_cu]]` nei nomi delle classi CSS.
-
-### 🏷️ **Nuovi Tag HTML Supportati**
-- `<strike>` - Testo barrato
-- `<figure>` - Contenitori di figure
-
-### 🔧 **Miglioramenti Tecnici**
-- **PHP 8.4 Full Support**
-- **TCPDF Updated**
-- **Performance e Memory Usage migliorati**
-
----
-
-## 🚀 Installazione e Configurazione
-
-### Composer Installation
-```bash
-composer require spipu/html2pdf
-```
-
-### Dipendenze Richieste
-```json
-{
-    "require": {
-        "php": ">=7.2",
-        "spipu/html2pdf": "^5.2",
-        "tecnickcom/tcpdf": "^6.6"
-    }
-}
-```
-
-### Estensioni PHP Necessarie
-```ini
-extension=gd
-extension=mbstring
-```
-
----
-
-## 🏗️ Architettura nel Progetto
-
-### Struttura di Integrazione
-```
-Modules/Xot/
-├── app/
-│   ├── Actions/
-│   │   ├── Pdf/
-│   │   │   ├── GetPdfContentByRecordAction.php    # PDF da record
-│   │   │   ├── ContentPdfAction.php               # PDF da HTML/view
-│   │   │   ├── StreamDownloadPdfAction.php        # Download diretto
-│   │   │   └── Engine/
-│   │   │       ├── SpipuPdfByHtmlAction.php       # Engine spipu
-│   │   │       └── SpatiePdfByHtmlAction.php      # Engine spatie
-│   └── Datas/
-│       └── PdfData.php                            # DTO PDF
-```
-
-### Engine Supportati
-```php
-enum PdfEngineEnum
-{
-    case SPIPU;    // spipu/html2pdf (default)
-    case SPATIE;   // spatie/laravel-pdf (alternative)
-}
-```
+Testo uguale o quasi a [Html2Pdf - Panoramica e Installazione](../argomenti/documentazione-e-agenti.md#index-974903b146). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="bottlenecks-47e430327f"></a>
 
-## bottlenecks
+## Lang Module Performance Bottlenecks
 
-Fonte `performance/bottlenecks.md`
+Fonte `performance/bottlenecks.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+#### Translation Management
 
-~~~yaml
-title: "bottlenecks"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "bottlenecks"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Lang Module Performance Bottlenecks
-
-## Translation Management
-
-### 1. AutoLabelAction
+##### 1. AutoLabelAction
 File: `app/Actions/Filament/AutoLabelAction.php`
 
 **Bottlenecks:**
@@ -13557,7 +11270,7 @@ File: `app/Actions/Filament/AutoLabelAction.php`
 public function execute($object_class) {
     $cacheKey = "translation_key_".md5($object_class);
     return Cache::tags(['translations'])
-        ->remember($cacheKey, now()->addDay(),
+        ->remember($cacheKey, now()->addDay(), 
             fn() => $this->generateTransKey($object_class)
         );
 }
@@ -13566,13 +11279,13 @@ public function execute($object_class) {
 protected function findTranslation($key) {
     return LazyCollection::make(function() {
         yield from $this->getTranslationFiles();
-    })->first(fn($file) =>
+    })->first(fn($file) => 
         isset($file[$key])
     );
 }
 ```
 
-### 2. Translation Loading
+##### 2. Translation Loading
 File: `app/Services/TranslationLoaderService.php`
 
 **Bottlenecks:**
@@ -13592,15 +11305,15 @@ public function loadTranslations($locale) {
 // 2. Cache file traduzioni
 protected function getTranslationFile($locale, $group) {
     $cacheKey = "trans_{$locale}_{$group}";
-    return Cache::remember($cacheKey, now()->addHour(),
+    return Cache::remember($cacheKey, now()->addHour(), 
         fn() => $this->loadTranslationFile($locale, $group)
     );
 }
 ```
 
-## Filament Integration
+#### Filament Integration
 
-### 1. Label Generation
+##### 1. Label Generation
 File: `app/Services/FilamentLabelService.php`
 
 **Bottlenecks:**
@@ -13614,7 +11327,7 @@ File: `app/Services/FilamentLabelService.php`
 public function generateLabel($field, $resource) {
     $cacheKey = "label_{$resource}_{$field}";
     return Cache::tags(['filament_labels'])
-        ->remember($cacheKey, now()->addHour(),
+        ->remember($cacheKey, now()->addHour(), 
             fn() => $this->buildLabel($field, $resource)
         );
 }
@@ -13629,9 +11342,9 @@ public function generateLabels($fields, $resource) {
 }
 ```
 
-## Translation File Management
+#### Translation File Management
 
-### 1. File Operations
+##### 1. File Operations
 File: `app/Services/TranslationFileService.php`
 
 **Bottlenecks:**
@@ -13660,9 +11373,9 @@ protected function parseTranslationFile($content) {
 }
 ```
 
-## Memory Management
+#### Memory Management
 
-### 1. Translation Registry
+##### 1. Translation Registry
 File: `app/Services/TranslationRegistryService.php`
 
 **Bottlenecks:**
@@ -13676,7 +11389,7 @@ File: `app/Services/TranslationRegistryService.php`
 public function registerTranslations() {
     return LazyCollection::make(function() {
         yield from $this->getTranslationPaths();
-    })->each(fn($path) =>
+    })->each(fn($path) => 
         $this->registerPath($path)
     );
 }
@@ -13693,7 +11406,7 @@ protected function loadTranslations($path) {
 }
 ```
 
-### 2. Image Processing
+##### 2. Image Processing
 File: `app/Services/ImageProcessingService.php`
 
 **Bottlenecks:**
@@ -13725,9 +11438,9 @@ protected function optimizeImage($image) {
 }
 ```
 
-## Storage Management
+#### Storage Management
 
-### 1. File Storage
+##### 1. File Storage
 File: `app/Services/StorageService.php`
 
 **Bottlenecks:**
@@ -13759,9 +11472,9 @@ public function serveFile($path) {
 }
 ```
 
-## Media Library Management
+#### Media Library Management
 
-### 1. Media Collections
+##### 1. Media Collections
 File: `app/Services/MediaLibraryService.php`
 
 **Bottlenecks:**
@@ -13777,7 +11490,7 @@ public function getMediaCollection($model) {
         ->select(['id', 'file_name', 'size'])
         ->lazyById(1000)
         ->remember()
-        ->each(fn($media) =>
+        ->each(fn($media) => 
             $this->processMedia($media)
         );
 }
@@ -13785,16 +11498,16 @@ public function getMediaCollection($model) {
 // 2. Cache metadati
 protected function getMediaMetadata($media) {
     return Cache::tags(['media_metadata'])
-        ->remember("metadata_{$media->id}",
+        ->remember("metadata_{$media->id}", 
             now()->addHour(),
             fn() => $this->generateMetadata($media)
         );
 }
 ```
 
-## Conversions and Transformations
+#### Conversions and Transformations
 
-### 1. Media Conversions
+##### 1. Media Conversions
 File: `app/Services/ConversionService.php`
 
 **Bottlenecks:**
@@ -13823,37 +11536,37 @@ protected function handleConversion($media) {
 }
 ```
 
-## Monitoring Recommendations
+#### Monitoring Recommendations
 
-### 1. Performance Metrics
+##### 1. Performance Metrics
 Monitorare:
 - Queue length
 - Processing time
 - Failure rate
 - Memory usage
 
-### 2. Alerting
+##### 2. Alerting
 Alert per:
 - Queue backup
 - High failure rate
 - Memory issues
 - Stuck jobs
 
-### 3. Logging
+##### 3. Logging
 Implementare:
 - Job logging
 - Error tracking
 - Performance profiling
 - Queue monitoring
 
-## Immediate Actions
+#### Immediate Actions
 
 1. **Implementare Caching:**
    ```php
    // Cache per job status
    public function getJobStatus($id) {
        return Cache::tags(['jobs'])
-           ->remember("status_{$id}",
+           ->remember("status_{$id}", 
                now()->addMinutes(5),
                fn() => $this->fetchStatus($id)
            );
@@ -13865,7 +11578,7 @@ Implementare:
    // Code ottimizzate
    public function optimizeQueues() {
        return $this->queues
-           ->each(fn($queue) =>
+           ->each(fn($queue) => 
                $this->balanceQueue($queue)
            );
    }
@@ -13878,7 +11591,7 @@ Implementare:
        return LazyCollection::make(function () {
            yield from $this->getPendingJobs();
        })->chunk(100)
-         ->each(fn($chunk) =>
+         ->each(fn($chunk) => 
              $this->processChunk($chunk)
          );
    }
@@ -13890,22 +11603,6 @@ Implementare:
 ## lang optimizations
 
 Fonte `performance/lang-optimizations.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "lang optimizations"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "lang optimizations"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Ottimizzazioni Performance Modulo Lang
 
@@ -14300,33 +11997,15 @@ final class SaveTransAction
 
 <a id="media-optimizations-76ddfcc996"></a>
 
-## media optimizations
+## Ottimizzazioni Performance Modulo Media
 
-Fonte `performance/media-optimizations.md`
+Fonte `performance/media-optimizations.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "media optimizations"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "media optimizations"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Ottimizzazioni Performance Modulo Media
-
-## 1. Ottimizzazione Conversione Video
+#### 1. Ottimizzazione Conversione Video
 **File**: `laravel/Modules/Media/app/Actions/Video/ConvertVideoByMediaConvertAction.php`
 **Linee**: 1-100
 
-**Problema**:
+**Problema**: 
 - Nessun caching dei parametri di conversione
 - Notifiche inviate ad ogni progresso
 - Aggiornamenti DB frequenti durante la conversione
@@ -14378,7 +12057,7 @@ final class ConvertVideoByMediaConvertAction
                         'remaining' => $remaining,
                         'rate' => $rate,
                     ];
-
+                    
                     // Notifica solo ogni NOTIFICATION_THRESHOLD%
                     if (($percentage - $lastNotificationPercentage) >= self::NOTIFICATION_THRESHOLD) {
                         $msg = sprintf(
@@ -14387,15 +12066,15 @@ final class ConvertVideoByMediaConvertAction
                             $remaining,
                             $rate
                         );
-
+                        
                         Notification::make()
                             ->title($msg)
                             ->success()
                             ->send();
-
+                            
                         $lastNotificationPercentage = $percentage;
                     }
-
+                    
                     // Aggiorna solo ogni 5 secondi
                     if (!Cache::has("convert_update_{$record->id}")) {
                         $record->update($updates);
@@ -14424,7 +12103,7 @@ final class ConvertVideoByMediaConvertAction
 - Miglioramento tempo conversione: 20%
 - Cache hit ratio: 95%
 
-## 2. Ottimizzazione Frame Extraction
+#### 2. Ottimizzazione Frame Extraction
 **File**: `laravel/Modules/Media/app/Actions/Video/GetVideoFrameContentAction.php`
 **Linee**: 1-100
 
@@ -14459,7 +12138,7 @@ final class GetVideoFrameContentAction
     /**
      * @return string|null
      */
-    public function execute(string $disk_mp4, string $file_mp4, int $time): ?string
+    public function execute(string $disk_mp4, string $file_mp4, int $time): ?string 
     {
         Assert::stringNotEmpty($disk_mp4);
         Assert::stringNotEmpty($file_mp4);
@@ -14470,7 +12149,7 @@ final class GetVideoFrameContentAction
         }
 
         $cacheKey = $this->getCacheKey($disk_mp4, $file_mp4, $time);
-
+        
         return Cache::tags(['video_frames'])
             ->remember($cacheKey, self::CACHE_TTL, function() use ($disk_mp4, $file_mp4, $time) {
                 return $this->extractFrame($disk_mp4, $file_mp4, $time);
@@ -14483,11 +12162,11 @@ final class GetVideoFrameContentAction
     public function extractFrameBatch(string $disk_mp4, string $file_mp4, array $times): void
     {
         Assert::allGreaterThanEq($times, 0);
-
+        
         foreach (array_chunk($times, self::BATCH_SIZE) as $batch) {
             foreach ($batch as $time) {
                 $cacheKey = $this->getCacheKey($disk_mp4, $file_mp4, $time);
-
+                
                 if (!Cache::tags(['video_frames'])->has($cacheKey)) {
                     Cache::tags(['video_frames'])->put(
                         $cacheKey,
@@ -14521,7 +12200,7 @@ final class GetVideoFrameContentAction
     private function getFallbackImage(): string
     {
         $fallbackPath = config('media.video.fallback_image', self::DEFAULT_FALLBACK);
-
+        
         return Cache::remember('video_fallback_image', self::CACHE_TTL, function() use ($fallbackPath) {
             return Storage::disk('public_html')->get($fallbackPath);
         });
@@ -14535,7 +12214,7 @@ final class GetVideoFrameContentAction
 - Cache hit ratio: 90%
 - Riduzione uso memoria: 40%
 
-## 3. Ottimizzazione Upload Temporanei
+#### 3. Ottimizzazione Upload Temporanei
 **File**: `laravel/Modules/Media/app/Support/TemporaryUploadPathGenerator.php`
 
 **Problema**:
@@ -14565,7 +12244,7 @@ final class TemporaryUploadPathGenerator implements PathGenerator
     public function getPath(Media $media): string
     {
         Assert::lessThanEq($media->size, self::MAX_SIZE, 'File troppo grande');
-
+        
         return Cache::remember(
             "temp_path_{$media->id}",
             self::CACHE_TTL,
@@ -14588,7 +12267,7 @@ final class TemporaryUploadPathGenerator implements PathGenerator
         $base = config('media.temp_path', 'temp');
         $date = now()->format('Y/m/d');
         $hash = Str::random(40);
-
+        
         return "{$base}/{$date}/{$hash}";
     }
 
@@ -14611,7 +12290,7 @@ final class TemporaryUploadPathGenerator implements PathGenerator
 - Cache hit ratio: 95%
 - Cleanup automatico
 
-## Piano di Implementazione
+#### Piano di Implementazione
 
 1. **Fase 1** - Alta Priorità (2 giorni)
    - Implementare ottimizzazioni conversione video
@@ -14634,7 +12313,7 @@ final class TemporaryUploadPathGenerator implements PathGenerator
    - Rischio: Basso
    - Impatto: Medio
 
-## Note Importanti
+#### Note Importanti
 - Tutte le classi sono final per prevenire estensioni non volute
 - Strict type checking ovunque
 - Uso di Assert per validazioni runtime
@@ -14647,23 +12326,9 @@ final class TemporaryUploadPathGenerator implements PathGenerator
 
 ## Architectural Rules & Guidelines
 
-Fonte `performance/performance/docs/architecture-rules.md`
+Fonte `performance/performance`
 
-# Architectural Rules & Guidelines
-
-This module adheres to the **Laraxot Architecture** and **Super Cow Methodology**.
-
-For strict coding standards, Filament extension rules, and PHPStan guidelines, please refer to the central documentation in the **Xot Module**:
-
--   [Super Cow Methodology](../../Xot/docs/super_cow_methodology.md)
--   [PHP Quality Guide](../../Xot/docs/php_quality_guide.md)
--   [Filament Extension Rules](../../Xot/docs/filament_extension_rules.md)
-
-**Key Principles:**
-1.  **DRY & KISS**: Don't repeat yourself, keep it simple.
-2.  **Zero Errors**: PHPStan Level 10 compliance is mandatory.
-3.  **XotBase**: Always extend `XotBase` classes, never Filament classes directly.
-4.  **Translations**: Use `LangServiceProvider` for automatic label resolution.
+Testo uguale o quasi a [Architectural Rules & Guidelines](../argomenti/sicurezza-e-privacy.md#architecture-rules-e70c08395c). Originale: `git cat-file -p f4081729f29a51aa9417680adb1b4296f761d313`.
 
 
 <a id="advanced-92df21cb12"></a>
@@ -14672,230 +12337,16 @@ For strict coding standards, Filament extension rules, and PHPStan guidelines, p
 
 Fonte `performance/performance/docs/html2pdf/advanced.md`
 
-# Funzionalità Avanzate
-
-Questa sezione copre funzionalità avanzate come la generazione di codici a barre, QR code, la creazione di segnalibri (bookmark), indici e altri metodi utili della libreria.
-
-**Menu di Navigazione:**
-*   [Panoramica e Installazione](raccolta-interfaccia.md#index-e162b89f3f)
-*   [Utilizzo Base e Layout](raccolta-interfaccia.md#usage-c69d9ce682)
-*   [Guida agli Stili](raccolta-interfaccia.md#styling-841665efcb)
-*   [Integrazione con Laravel e Best Practices](raccolta-interfaccia.md#laravel-078e46d124)
-*   [Configurazione della Sicurezza](raccolta-interfaccia.md#security-0f89c509ea)
-
----
-
-## 📋 Codici a Barre e QR Code
-
-### Barcode
-Html2Pdf può generare diversi tipi di codici a barre direttamente nel PDF.
-
-```html
-<barcode type="C39" value="HTML2PDF" style="width: 40mm; height: 10mm; color: #000;"></barcode>
-```
-
-#### Tipi di Barcode Supportati
-| Tipo | Descrizione |
-|---|---|
-| C39 | Code 39 |
-| C128 | Code 128 |
-| EAN13 | EAN-13 (richiede 12 cifre) |
-| UPC-A | UPC-A (richiede 11 cifre) |
-| ... e altri | (Vedi documentazione TCPDF) |
-
-### QR Code
-È possibile generare QR code per URL, testi o altri dati.
-
-```html
-<qrcode value="https://html2pdf.fr/" ec="H" style="width: 20mm; border: none;"></qrcode>
-```
-
-#### Attributi `qrcode`
-- `value`: Il contenuto da codificare.
-- `ec`: Livello di correzione d'errore (L, M, Q, H). `H` è il più alto.
-- `style`: Per definire dimensioni, bordi, etc.
-
----
-
-## 🔖 Segnalibri e Indice
-
-### Creare Segnalibri (Bookmark)
-I segnalibri creano un sommario navigabile nel lettore PDF.
-
-```html
-<bookmark title="Capitolo 1" level="0"></bookmark>
-<h1>Capitolo 1</h1>
-<p>Contenuto del capitolo 1...</p>
-
-<bookmark title="Sezione 1.1" level="1"></bookmark>
-<h2>Sezione 1.1</h2>
-<p>Contenuto della sezione 1.1...</p>
-```
-L'attributo `level` definisce il livello di annidamento nell'indice.
-
-### Generazione Automatica di un Indice
-È possibile inserire un indice generato automaticamente basato sui segnalibri creati.
-
-```html
-<!-- Inserisci questo tag dove vuoi che appaia l'indice -->
-<bookmarkcreate title="Indice Documento" />
-
-<!-- I segnalibri successivi verranno aggiunti all'indice -->
-<bookmark title="Introduzione" level="0"></bookmark>
-<h1>Introduzione</h1>
-```
-
----
-
-## ⚙️ Metodi Utili della Classe `Html2Pdf`
-
-### Modalità Debug
-Attiva una modalità che mostra gli errori di parsing HTML in modo dettagliato.
-```php
-$html2pdf = new Html2Pdf();
-$html2pdf->setModeDebug();
-```
-
-### Gestione delle Immagini
-```php
-// Disabilita il controllo sull'esistenza delle immagini (utile per test)
-$html2pdf->setTestIsImage(false);
-
-// Imposta un'immagine di fallback se un'immagine non viene trovata
-$html2pdf->setFallbackImage('/path/to/fallback.png');
-```
-
-### Controllo Contenuto Tabelle
-Per impostazione predefinita, Html2Pdf verifica che il contenuto di una cella `<td>` non superi una pagina. Questo può essere disabilitato, ma con cautela.
-```php
-// Disabilita il controllo (può causare problemi di layout)
-$html2pdf->setTestTdInOnePage(false);
-```
-
-### Aggiungere Font Personalizzati
-È possibile aggiungere e utilizzare font TrueType (.ttf) personalizzati.
-```php
-// Aggiunge un nuovo font
-$html2pdf->addFont('MyCustomFont', '', '/path/to/myfont.ttf');
-
-// Imposta il font come predefinito per il documento
-$html2pdf->setDefaultFont('MyCustomFont');
-```
-Ora puoi usare `font-family: MyCustomFont;` nel tuo CSS inline.
-
-### Impostare il Titolo del Documento
-Imposta il titolo visibile nelle proprietà del file PDF.
-```php
-$html2pdf->pdf->SetTitle('Il Mio Bel Documento');
-```
+Testo uguale o quasi a [Funzionalità Avanzate](../argomenti/integrazioni.md#advanced-80d8589d27). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="index-e162b89f3f"></a>
 
 ## Html2Pdf - Panoramica e Installazione
 
-Fonte `performance/performance/docs/html2pdf/index.md`
+Fonte `performance/performance`
 
-# Html2Pdf - Panoramica e Installazione
-
-Questa sezione fornisce una panoramica generale della libreria Html2Pdf, le novità dell'ultima versione, le istruzioni per l'installazione e l'architettura di integrazione nel progetto.
-
-**Menu di Navigazione:**
-*   [Utilizzo Base e Layout](raccolta-interfaccia.md#usage-c69d9ce682)
-*   [Guida agli Stili](raccolta-interfaccia.md#styling-841665efcb)
-*   [Funzionalità Avanzate](raccolta-interfaccia.md#advanced-92df21cb12)
-*   [Integrazione con Laravel e Best Practices](raccolta-interfaccia.md#laravel-078e46d124)
-*   [Configurazione della Sicurezza](raccolta-interfaccia.md#security-0f89c509ea)
-
----
-
-## 📋 Panoramica
-
-**Html2Pdf** è una libreria PHP per convertire HTML in PDF, utilizzata in Laraxot/PTVX per generare documenti PDF da template Blade. Basata su TCPDF, supporta PHP 7.2-8.4.
-
-**Repository:** https://github.com/spipu/html2pdf
-**Versione utilizzata:** ^5.2 → **Aggiornato a 5.3.3** (Giugno 2025)
-**Licenza:** OSL-3.0
-
----
-
-## 🆕 **Novità Versione 5.3.x (2025)**
-
-### 🔒 **Security Service Avanzato**
-Html2Pdf 5.3+ include un [servizio di sicurezza](raccolta-interfaccia.md#security-0f89c509ea) configurabile per proteggere da accessi non autorizzati.
-
-### 📝 **Supporto Readonly Attributes**
-Nuovo supporto per attributi `readonly` negli elementi input e textarea.
-
-### 📄 **Classe html2pdf-same-page**
-Previene la divisione di tabelle tra pagine multiple.
-
-### 🎨 **CSS con Variabili di Pagina**
-Utilizzo di `[[page_cu]]` nei nomi delle classi CSS.
-
-### 🏷️ **Nuovi Tag HTML Supportati**
-- `<strike>` - Testo barrato
-- `<figure>` - Contenitori di figure
-
-### 🔧 **Miglioramenti Tecnici**
-- **PHP 8.4 Full Support**
-- **TCPDF Updated**
-- **Performance e Memory Usage migliorati**
-
----
-
-## 🚀 Installazione e Configurazione
-
-### Composer Installation
-```bash
-composer require spipu/html2pdf
-```
-
-### Dipendenze Richieste
-```json
-{
-    "require": {
-        "php": ">=7.2",
-        "spipu/html2pdf": "^5.2",
-        "tecnickcom/tcpdf": "^6.6"
-    }
-}
-```
-
-### Estensioni PHP Necessarie
-```ini
-extension=gd
-extension=mbstring
-```
-
----
-
-## 🏗️ Architettura nel Progetto
-
-### Struttura di Integrazione
-```
-Modules/Xot/
-├── app/
-│   ├── Actions/
-│   │   ├── Pdf/
-│   │   │   ├── GetPdfContentByRecordAction.php    # PDF da record
-│   │   │   ├── ContentPdfAction.php               # PDF da HTML/view
-│   │   │   ├── StreamDownloadPdfAction.php        # Download diretto
-│   │   │   └── Engine/
-│   │   │       ├── SpipuPdfByHtmlAction.php       # Engine spipu
-│   │   │       └── SpatiePdfByHtmlAction.php      # Engine spatie
-│   └── Datas/
-│       └── PdfData.php                            # DTO PDF
-```
-
-### Engine Supportati
-```php
-enum PdfEngineEnum
-{
-    case SPIPU;    // spipu/html2pdf (default)
-    case SPATIE;   // spatie/laravel-pdf (alternative)
-}
-```
+Testo uguale o quasi a [Html2Pdf - Panoramica e Installazione](../argomenti/documentazione-e-agenti.md#index-974903b146). Originale: `git cat-file -p 547ffeee3bb8e36019e2c35ead8ded2f99f81cac`.
 
 
 <a id="laravel-078e46d124"></a>
@@ -14904,318 +12355,16 @@ enum PdfEngineEnum
 
 Fonte `performance/performance/docs/html2pdf/laravel.md`
 
-# Integrazione con Laravel e Best Practices
-
-Questa guida si concentra su come integrare e utilizzare `Html2Pdf` in un'applicazione Laravel, seguendo le best practice specifiche del progetto Laraxot.
-
-**Menu di Navigazione:**
-*   [Panoramica e Installazione](raccolta-interfaccia.md#index-e162b89f3f)
-*   [Utilizzo Base e Layout](raccolta-interfaccia.md#usage-c69d9ce682)
-*   [Guida agli Stili](raccolta-interfaccia.md#styling-841665efcb)
-*   [Funzionalità Avanzate](raccolta-interfaccia.md#advanced-92df21cb12)
-*   [Configurazione della Sicurezza](raccolta-interfaccia.md#security-0f89c509ea)
-
----
-
-## 🔗 Integrazione con Laravel
-
-### Service Provider
-È consigliabile registrare `Html2Pdf` nel container di servizi di Laravel per una facile dependency injection.
-
-```php
-// In un ServiceProvider, ad esempio PdfServiceProvider.php
-public function register()
-{
-    $this->app->bind(Html2Pdf::class, function () {
-        // Imposta qui la configurazione di default per tutto il progetto
-        return new Html2Pdf('P', 'A4', 'it', true, 'UTF-8', [10, 15, 10, 15]);
-    });
-}
-```
-
-### Facade (Opzionale)
-Se preferisci un accesso statico, puoi creare una Facade.
-
-```php
-// 1. Crea la classe Facade
-// app/Facades/Pdf.php
-namespace App\Facades;
-use Illuminate\Support\Facades\Facade;
-use Spipu\Html2Pdf\Html2Pdf;
-
-class Pdf extends Facade
-{
-    protected static function getFacadeAccessor() { return Html2Pdf::class; }
-}
-
-// 2. Registra l'alias in config/app.php
-'aliases' => Facade::defaultAliases()->merge([
-    'Pdf' => App\Facades\Pdf::class,
-])->toArray(),
-```
-
----
-
-## 🎯 Best Practices in Laraxot
-
-### 1. Template Blade Puliti e Riusabili
-Crea template Blade specifici per i PDF, separando la logica dalla presentazione.
-
-```blade
-{{-- resources/views/pdf/documento.blade.php --}}
-<page backtop="15mm" backbottom="15mm" backleft="20mm" backright="20mm">
-    <page_header>
-        @include('pdf.partials.header')
-    </page_header>
-    <page_footer>
-        @include('pdf.partials.footer')
-    </page_footer>
-
-    <h1 style="font-size: 18pt; text-align: center;">{{ $title }}</h1>
-
-    <div style="margin: 10mm 0;">
-        {!! $content !!}
-    </div>
-</page>
-```
-
-### 2. Gestione delle Immagini
-Converti sempre le immagini in Base64 prima di passarle alla view per evitare problemi di path e permessi.
-
-```php
-// In un Controller o Action
-public function generatePdf()
-{
-    $logoPath = public_path('images/logo.png');
-    $logoBase64 = file_exists($logoPath)
-        ? 'data:image/png;base64,' . base64_encode(file_get_contents($logoPath))
-        : null;
-
-    $view = view('pdf.report', compact('logoBase64'))->render();
-    // ... genera PDF
-}
-```
-
-### 3. Test di Generazione PDF
-Includi test automatici per verificare che i PDF vengano generati correttamente.
-
-```php
-/** @test */
-public function it_generates_a_valid_pdf_document()
-{
-    // Prepara i dati per la view
-    $data = ['title' => 'Test Report', 'content' => '<p>Test content</p>'];
-
-    // Usa l'Action di progetto per generare il contenuto del PDF
-    $pdfContent = app(ContentPdfAction::class)->execute(
-        view: 'pdf.documento',
-        data: $data
-    );
-
-    // Asserzioni base
-    $this->assertIsString($pdfContent);
-    $this->assertStringStartsWith('%PDF', $pdfContent); // Controlla l'header del file PDF
-    $this->assertGreaterThan(1000, strlen($pdfContent)); // Controlla che il file non sia vuoto
-}
-```
-
-### 4. Gestione dell'Output
-Utilizza i diversi metodi di output in base al contesto.
-
-```php
-// Per il download diretto
-$html2pdf->output('documento.pdf', 'D');
-
-// Per salvare il file sul server
-$html2pdf->output(storage_path('app/pdfs/documento.pdf'), 'F');
-
-// Per allegarlo a una email
-$pdfContent = $html2pdf->output(null, 'S');
-Mail::to('user@example.com')->send(new ReportMail($pdfContent));
-```
-
----
-
-## 🚨 Troubleshooting Comune
-
-### Errore: "Too many tag closures found for [style]"
-**Causa:** Presenza di tag `<style>` nel codice HTML.
-**Soluzione:** Rimuovi tutti i tag `<style>` e utilizza solo CSS inline (`style="..."`).
-
-### Errore: Immagine non trovata o non visualizzata
-**Causa:** Path errato o problemi di permessi del server web.
-**Soluzione:** Usa immagini in formato Base64 embedded nell'HTML.
-
-### Errore: HTML Parsing Exception / Tag non bilanciati
-**Causa:** HTML malformato (es. `<div>` non chiuso, `<table>` senza `</table>`).
-**Soluzione:** Assicurati che l'HTML sia valido e ben formato. Strumenti come `tidy` possono aiutare a identificare gli errori prima di passarlo a Html2Pdf.
-
-### Problema: Il testo o una tabella vengono spezzati male tra le pagine
-**Causa:** Contenuto troppo grande per rimanere in una singola pagina.
-**Soluzione:** Usa il tag `<nobreak>` per forzare un blocco di contenuto a rimanere unito, oppure rivedi la struttura per renderla più flessibile.
+Testo uguale o quasi a [Integrazione con Laravel e Best Practices](../argomenti/integrazioni.md#laravel-aca1afaf68). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="security-0f89c509ea"></a>
 
 ## Configurazione della Sicurezza
 
-Fonte `performance/performance/docs/html2pdf/security.md`
+Fonte `performance/performance`
 
-# Configurazione della Sicurezza
-
-A partire dalla versione 5.3, `Html2Pdf` ha introdotto un `Security Service` per controllare l'accesso a risorse esterne (immagini, fogli di stile, etc.) e prevenire vulnerabilità.
-
-**Menu di Navigazione:**
-*   [Panoramica e Installazione](raccolta-interfaccia.md#index-e162b89f3f)
-*   [Utilizzo Base e Layout](raccolta-interfaccia.md#usage-c69d9ce682)
-*   [Guida agli Stili](raccolta-interfaccia.md#styling-841665efcb)
-*   [Funzionalità Avanzate](raccolta-interfaccia.md#advanced-92df21cb12)
-*   [Integrazione con Laravel e Best Practices](raccolta-interfaccia.md#laravel-078e46d124)
-
----
-
-## 🛡️ Security Service
-
-Il servizio di sicurezza permette di definire policy per validare gli URI delle risorse esterne.
-
-### Implementazione di una Policy di Sicurezza Personalizzata
-È possibile creare una classe che implementa `Spipu\Html2Pdf\Security\SecurityInterface` per definire la propria logica di validazione.
-
-```php
-<?php
-use Spipu\Html2Pdf\Security\SecurityInterface;
-
-class LaraxotSecurityService implements SecurityInterface
-{
-    private array $allowedHosts = [];
-
-    public function __construct()
-    {
-        // Definisci qui gli host considerati sicuri per il progetto
-        $this->allowedHosts = [
-            'cdn.laraxot.com',
-            'images.ptvx.local',
-            'fonts.googleapis.com',
-        ];
-    }
-
-    public function isUriValid(string $uri): bool
-    {
-        $parsedUrl = parse_url($uri);
-        if (!$parsedUrl) {
-            return false;
-        }
-
-        // Permetti sempre gli URI di tipo 'data' (per immagini Base64)
-        if (($parsedUrl['scheme'] ?? '') === 'data') {
-            return true;
-        }
-
-        // Controlla che lo schema sia http o https
-        if (!in_array($parsedUrl['scheme'] ?? '', ['http', 'https'])) {
-            return false;
-        }
-
-        // Controlla che l'host sia nella whitelist
-        $host = $parsedUrl['host'] ?? '';
-        return $this->isHostAllowed($host);
-    }
-
-    public function isHostAllowed(string $host): bool
-    {
-        foreach ($this->allowedHosts as $allowedHost) {
-            // Usa str_contains per permettere anche sottodomini se necessario
-            if (str_contains($host, $allowedHost)) {
-                return true;
-            }
-        }
-        return false;
-    }
-
-    public function addAllowedHost(string $host): void
-    {
-        if (!in_array($host, $this->allowedHosts)) {
-            $this->allowedHosts[] = $host;
-        }
-    }
-}
-```
-
-### Applicare il Servizio di Sicurezza
-Una volta creata la classe, puoi associarla all'istanza di `Html2Pdf`.
-
-```php
-// In un Service Provider o dove istanzi Html2Pdf
-use Spipu\Html2Pdf\Html2Pdf;
-
-$html2pdf = new Html2Pdf('P', 'A4', 'it');
-
-// Applica il servizio di sicurezza personalizzato
-$securityService = new LaraxotSecurityService();
-$html2pdf->setSecurityService($securityService);
-```
-
-### Metodi del Security Service
-
-#### Aggiungere un Host alla Whitelist
-```php
-// Aggiunge un host specifico dinamicamente
-$html2pdf->getSecurityService()->addAllowedHost('special.trusted-site.com');
-```
-
-#### Disabilitare il Controllo (Sconsigliato)
-Usare questa opzione solo se strettamente necessario e se si ha pieno controllo dell'HTML, poiché espone a rischi.
-```php
-// DISABILITA il controllo degli host (USA CON ESTREMA CAUTELA)
-$html2pdf->getSecurityService()->disableCheckAllowedHosts();
-```
-
----
-
-## 🎯 Best Practices di Sicurezza
-
-#### 1. Usa Whitelist Selettive
-Sii il più specifico possibile con gli host consentiti. Evita wildcard ampie.
-```php
-// ✅ SICURO
-$security->addAllowedHost('cdn.trusted-domain.com');
-
-// ❌ RISCHIOSO
-// Non c'è un supporto diretto per i wildcard, ma una logica permissiva
-// in `isHostAllowed` potrebbe essere pericolosa.
-```
-
-#### 2. Privilegia Immagini in Base64
-Il metodo più sicuro per includere immagini è tramite URI `data` (Base64), perché non richiede accessi a risorse esterne e viene validato automaticamente come sicuro.
-```html
-<!-- ✅ RACCOMANDATO -->
-<img src="data:image/png;base64,{{ base64_encode($imageData) }}" />
-```
-
-#### 3. Sanitizza sempre l'HTML
-Se l'HTML proviene da input dell'utente, è **obbligatorio** sanitizzarlo prima di passarlo a `Html2Pdf` per prevenire attacchi XSS o rotture del layout.
-```php
-// Esempio con una libreria di sanitizzazione
-$sanitizedHtml = HtmlSanitizer::sanitize($userInput);
-
-$html2pdf->writeHTML($sanitizedHtml);
-```
-
-#### 4. Logging dei Tentativi Falliti
-È utile registrare i tentativi di accesso a URI non validi per monitorare potenziali abusi.
-```php
-// All'interno del metodo isUriValid
-public function isUriValid(string $uri): bool
-{
-    // ... logica di validazione ...
-
-    if (!$isValid) {
-        Log::warning('Tentativo di accesso a URI non valido in Html2Pdf', ['uri' => $uri]);
-        return false;
-    }
-    return true;
-}
-```
+Testo uguale o quasi a [Configurazione della Sicurezza](../argomenti/integrazioni.md#security-1dfdf0fcf8). Originale: `git cat-file -p 753d19140b6c2ba3911206ed447c60966b65d20e`.
 
 
 <a id="styling-841665efcb"></a>
@@ -15224,145 +12373,12 @@ public function isUriValid(string $uri): bool
 
 Fonte `performance/performance/docs/html2pdf/styling.md`
 
-# Guida agli Stili, Tabelle e Immagini
+Testo uguale o quasi a [Guida agli Stili, Tabelle e Immagini](../argomenti/integrazioni.md#styling-9d12df43de). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-interfaccia.md`.
 
-Questa guida illustra come applicare stili CSS, creare layout con tabelle e gestire le immagini nei PDF generati con Html2Pdf.
+Righe presenti solo qui:
 
-**Menu di Navigazione:**
-*   [Panoramica e Installazione](raccolta-interfaccia.md#index-e162b89f3f)
-*   [Utilizzo Base e Layout](raccolta-interfaccia.md#usage-c69d9ce682)
-*   [Funzionalità Avanzate](raccolta-interfaccia.md#advanced-92df21cb12)
-*   [Integrazione con Laravel e Best Practices](raccolta-interfaccia.md#laravel-078e46d124)
-*   [Configurazione della Sicurezza](raccolta-interfaccia.md#security-0f89c509ea)
 
----
-
-## 🎨 Stili e CSS
-
-Html2Pdf ha un supporto limitato per i CSS. La regola fondamentale è utilizzare **esclusivamente CSS inline** tramite l'attributo `style`. Tag `<style>` e fogli di stile esterni (`<link>`) non sono supportati.
-
-#### ✅ CSS Inline Corretto
-```html
-<div style="font-family: Arial; font-size: 12pt; color: #333;">
-    <h1 style="font-size: 18pt; text-align: center;">Titolo</h1>
-    <p style="margin: 10pt 0;">Paragrafo con <strong style="font-weight: bold;">testo grassetto</strong></p>
-</div>
-```
-
-#### ❌ Esempi di CSS Non Supportato
-```html
-<!-- NON FUNZIONA -->
-<style>
-    .title { font-size: 18pt; }
-</style>
-<link rel="stylesheet" href="styles.css">
-```
-
-### Proprietà CSS Principali
-
-#### Testo e Font
-```html
-<p style="font-family: Arial; font-size: 12pt; font-weight: bold; font-style: italic; color: #FF0000; text-decoration: underline;">
-    Testo formattato
-</p>
-```
-
-#### Bordi e Sfondo
-```html
-<div style="border: 1px solid #000; background-color: #F0F0F0; padding: 5mm;">
-    Contenuto con bordo e sfondo
-</div>
-```
-
-#### Dimensioni e Allineamento
-```html
-<div style="width: 50%; text-align: right; margin: auto;">
-    Contenuto allineato a destra, largo al 50%.
-</div>
-```
-
----
-
-## 📊 Tabelle e Layout
-
-Le tabelle HTML sono il metodo più affidabile per creare layout complessi e multi-colonna.
-
-### Layout a Colonne con Tabelle
-```html
-<table style="width: 100%; border-collapse: collapse;">
-    <thead>
-        <tr style="background-color: #E0E0E0;">
-            <th style="border: 1px solid #000; padding: 5pt; text-align: left;">Colonna 1</th>
-            <th style="border: 1px solid #000; padding: 5pt; text-align: left;">Colonna 2</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td style="border: 1px solid #000; padding: 5pt;">Dato 1</td>
-            <td style="border: 1px solid #000; padding: 5pt;">Dato 2</td>
-        </tr>
-    </tbody>
-</table>
-```
-
-### Tabelle Nidificate per Layout Complessi
-```html
-<table style="width: 100%;">
-    <tr>
-        <td style="width: 50%; vertical-align: top;">
-            <table style="width: 100%; border: 1px solid #000;">
-                <tr><td>Tabella interna 1</td></tr>
-            </table>
-        </td>
-        <td style="width: 50%; vertical-align: top;">
-            <table style="width: 100%; border: 1px solid #000;">
-                <tr><td>Tabella interna 2</td></tr>
-            </table>
-        </td>
-    </tr>
-</table>
-```
-
----
-
-## 🖼️ Immagini
-
-### Formati Supportati
-- **JPEG/JPG**
-- **PNG** (con trasparenza)
-- **GIF**
-- **SVG** (supporto limitato, la conversione in Base64 è consigliata)
-
-### Metodi di Inclusione
-
-#### 1. Path Relativo al Filesystem
-```html
-<img src="./images/logo.png" style="width: 50mm;" />
-```
-
-#### 2. URL Assoluta (più lenta e richiede configurazione di sicurezza)
-```html
-<img src="https://example.com/logo.png" style="width: 50mm;" />
-```
-
-#### 3. Base64 Embedded (Raccomandato per performance e portabilità)
-Questo metodo include l'immagine direttamente nel codice HTML, evitando richieste esterne.
-```html
-<img src="data:image/png;base64,iVBORw0KGgoAAAANS..." style="width: 50mm;" />
-```
-
-### Generazione Base64 da Laravel
-È buona pratica convertire le immagini in Base64 prima di passarle alla view.
-
-```php
-// In un Controller o Action
-$imagePath = public_path('images/logo.png');
-$imageData = base64_encode(file_get_contents($imagePath));
-$src = 'data:image/png;base64,' . $imageData;
-
-// Passa la stringa $src alla view
-return view('pdf.template', compact('src'));
-```
+**Guida agli Stili, Tabelle e Immagini**
 
 
 <a id="usage-c69d9ce682"></a>
@@ -15371,158 +12387,18 @@ return view('pdf.template', compact('src'));
 
 Fonte `performance/performance/docs/html2pdf/usage.md`
 
-# Utilizzo Base e Layout
-
-Questa sezione descrive l'utilizzo di base della libreria, come istanziare la classe `Html2Pdf` e come gestire il layout delle pagine con i tag speciali.
-
-**Menu di Navigazione:**
-*   [Panoramica e Installazione](raccolta-interfaccia.md#index-e162b89f3f)
-*   [Guida agli Stili](raccolta-interfaccia.md#styling-841665efcb)
-*   [Funzionalità Avanzate](raccolta-interfaccia.md#advanced-92df21cb12)
-*   [Integrazione con Laravel e Best Practices](raccolta-interfaccia.md#laravel-078e46d124)
-*   [Configurazione della Sicurezza](raccolta-interfaccia.md#security-0f89c509ea)
-
----
-
-## 🔧 Utilizzo Base
-
-### Istanza Html2Pdf
-```php
-use Spipu\Html2Pdf\Html2Pdf;
-
-$html2pdf = new Html2Pdf(
-    orientation: 'P',              // P=Portrait, L=Landscape
-    format: 'A4',                 // A4, Letter, Legal, A3, etc.
-    lang: 'it',                   // Lingua per traduzioni
-    unicode: true,                // Supporto Unicode
-    encoding: 'UTF-8',            // Encoding
-    margins: [10, 10, 10, 10]     // Margini [top, right, bottom, left] mm
-);
-```
-
-### Generazione PDF Semplice
-```php
-use Spipu\Html2Pdf\Exception\Html2PdfException;
-use Spipu\Html2Pdf\Exception\ExceptionFormatter;
-
-try {
-    $html2pdf = new Html2Pdf('P', 'A4', 'it');
-    $html2pdf->writeHTML('<h1>Hello World</h1><p>Contenuto PDF</p>');
-    $html2pdf->output('documento.pdf');
-} catch (Html2PdfException $e) {
-    $formatter = new ExceptionFormatter($e);
-    echo $formatter->getHtmlMessage();
-}
-```
-
----
-
-## 📄 Gestione Pagine e Layout
-
-### Tag Speciali Html2Pdf
-
-#### `<page>` - Controllo Pagina
-Il tag `<page>` è il contenitore principale per ogni pagina del documento e permette di definirne le proprietà.
-
-```html
-<page backtop="10mm" backbottom="10mm" backleft="15mm" backright="15mm"
-      orientation="P" format="A4">
-    <page_header>
-        <h1>Intestazione</h1>
-    </page_header>
-
-    <page_footer>
-        <p>Pagina [[page_cu]] di [[page_nb]]</p>
-    </page_footer>
-
-    <h1>Contenuto Principale</h1>
-    <p>Testo del documento...</p>
-</page>
-```
-
-#### Attributi `<page>`
-| Attributo | Default | Descrizione |
-|-----------|---------|-------------|
-| `backtop` | 0 | Margine superiore (mm, px, pt, %) |
-| `backbottom` | 0 | Margine inferiore |
-| `backleft` | 0 | Margine sinistro |
-| `backright` | 0 | Margine destro |
-| `orientation` | - | P=Portrait, L=Landscape |
-| `format` | - | A4, Letter, Legal, A3, etc. |
-| `pageset` | new | `old` riutilizza il layout della pagina precedente. |
-| `pagegroup` | old | `new` crea un nuovo gruppo di pagine. |
-
-#### `<page_header>` e `<page_footer>`
-Questi tag definiscono contenuti che verranno ripetuti in cima e in fondo a ogni pagina.
-
-```html
-<page backtop="20mm" backbottom="20mm">
-    <page_header>
-        <table style="width: 100%;">
-            <tr>
-                <td style="width: 50%;">Logo Azienda</td>
-                <td style="width: 50%; text-align: right;">Data: [[date_d/m/Y]]</td>
-            </tr>
-        </table>
-    </page_header>
-
-    <page_footer>
-        <table style="width: 100%;">
-            <tr>
-                <td style="width: 50%;">Documento Confidenziale</td>
-                <td style="width: 50%; text-align: right;">Pag. [[page_cu]]/[[page_nb]]</td>
-            </tr>
-        </table>
-    </page_footer>
-
-    <!-- Contenuto principale -->
-</page>
-```
-
-#### `<nobreak>` - Evita Interruzioni Pagina
-Il contenuto all'interno di questo tag non verrà spezzato tra due pagine.
-
-```html
-<nobreak>
-    <h2>Sezione Importante</h2>
-    <table>
-        <tr><td>Riga 1</td></tr>
-        <tr><td>Riga 2</td></tr>
-        <!-- Questa sezione rimarrà unita -->
-    </table>
-</nobreak>
-```
+Testo uguale o quasi a [Utilizzo Base e Layout](../argomenti/integrazioni.md#usage-551edd806e). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-interfaccia.md`.
 
 
 <a id="performance-optimization-8c37e64ed5"></a>
 
-## Performance Optimization — Module Geo
+## Performance Optimization — Module **Geo**
 
-Fonte `performance-optimization.md`
+Fonte `performance-optimization.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+#### Ottimizzazioni Applicate
 
-~~~yaml
-qmd: "performance optimization"
-issues: []
-discussions: []
-title: "Performance Optimization — Module Geo"
-type: documentation
-created: 2026-05-11
-updated: 2026-05-11
-tags: [performance, optimization, tokens, context]
-related:
-  - ../../../../docs/wiki/concepts/llm-wiki-operational-discipline.md
-status: draft
-~~~
-
-</details>
-
-# Performance Optimization — Module **Geo**
-
-## Ottimizzazioni Applicate
-
-### 1. On-Demand Loading (principale)
+##### 1. On-Demand Loading (principale)
 
 **Prima**: Bootstrap caricava tutte le rules (50K+ token)
 **Dopo**: Carico solo what's needed (~2K startup)
@@ -15532,7 +12408,7 @@ status: draft
 + 0 rules embeddate — tutte on-demand
 \`\`\`
 
-### 2. Cache Esterna al Repo
+##### 2. Cache Esterna al Repo
 
 \`\`\`diff
 - .cache/ (8KB nel repo)
@@ -15544,21 +12420,21 @@ status: draft
 - Git history pulito
 - Nessun rischio di commit cache
 
-### 3. Node Modules Puliti
+##### 3. Node Modules Puliti
 
 \`\`\`diff
 - bashscripts/ai/.agents/node_modules/ (58MB)
 + laravel/node_modules/ (singola installazione)
 \`\`\`
 
-### 4. Wiki Indici Locali
+##### 4. Wiki Indici Locali
 
 Ogni modulo ha i propri `rules/skills/commands/memories/index.md`:
 - Ricerca più rapida (scope limitato)
 - Context rilevante per il modulo
 - Non mischia contenuti eterogenei
 
-## Metriche Attuali
+#### Metriche Attuali
 
 | Metric | Before | After |
 |--------|--------|-------|
@@ -15568,62 +12444,62 @@ Ogni modulo ha i propri `rules/skills/commands/memories/index.md`:
 | **Repo size** | +58MB | -58MB |
 | **Cache in git** | 8KB tracked | 0KB |
 
-## Best Practice per Sviluppatori
+#### Best Practice per Sviluppatori
 
-### Caricamento Efficiente
+##### Caricamento Efficiente
 
 \`\`\`python
-# ❌ MAI fare così
+### ❌ MAI fare così
 Read all_rules = Read docs/wiki/rules/*.md  # TOO MANY TOKENS
 
-# ✅ SEMPRE fare così
+### ✅ SEMPRE fare così
 trigger = detect_task_trigger()
 if trigger in trigger_map:
     Read specific_rule = Read docs/wiki/rules/$trigger.md
 \`\`\`
 
-### Query QMD Efficienti
+##### Query QMD Efficienti
 
 \`\`\`bash
-# ❌ Troppo generico — risultati enormi
+### ❌ Troppo generico — risultati enormi
 qmd search "form"
 
-# ✅ Specifico — risultati precisi
+### ✅ Specifico — risultati precisi
 qmd search "filament form schema conventions"
 \`\`\`
 
-### Limitare lo Scope
+##### Limitare lo Scope
 
 \`\`\`bash
-# Cerca solo nel modulo corrente
+### Cerca solo nel modulo corrente
 qmd search "validation" -c geo
 
-# Cerca globalmente (solo se necessario)
+### Cerca globalmente (solo se necessario)
 qmd search "global validation rules"
 \`\`\`
 
-## Prossimi Miglioramenti (TODO)
+#### Prossimi Miglioramenti (TODO)
 
 1. **Auto-index rebuild** — Dopo 500 file changes, `qmd index rebuild`
 2. **Hooks pre-task** — Auto-memory sync
 3. **Context-mode batch** — Convertire script in batch exec
 4. **Permissions allowlist** — .claude/settings.json
 
-## Monitoring
+#### Monitoring
 
 Controlla performance attuali:
 
 \`\`\`bash
-# Dimensione cache
+### Dimensione cache
 du -sh ~/.cache/qmd-cache/
 
-# Token usage (se disponibile)
+### Token usage (se disponibile)
 context-mode ctx-stats
 \`\`\`
 
-## Riferimenti
+#### Riferimenti
 
-- [Global Performance Guide](../../docs/wiki/concepts/performance-optimization.md)
+- [Global Performance Guide](../../../../docs/wiki/concepts/performance-optimization.md)
 - [On-Demand Pattern](raccolta-architettura-parte-a.md#on-demand-pattern-1df90351a0)
 - [QMD Setup](raccolta-strumenti.md#qmd-setup-aae4857211)
 
@@ -15636,22 +12512,6 @@ context-mode ctx-stats
 ## filament class
 
 Fonte `prompts/filament_class.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filament class"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament class"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Filament Class
 
@@ -15682,22 +12542,6 @@ queste sono regole che devi seguire sempre , percio' aggiorna le tue rules , le 
 ## geo map widget
 
 Fonte `prompts/geo-map-widget.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "geo map widget"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "geo map widget"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Geo Map Widget
 
@@ -15771,75 +12615,15 @@ _loadGeoJson() {
 
 Fonte `raw/root-import/gsd-style-1.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [GSD-STYLE.md](#gsd-style-ab972c8b06), [Product Launch Plan Template](../argomenti/modelli-documento.md#product-launch-plan-template-f18a1dd8a0). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-interfaccia.md`.
 
-~~~yaml
+Righe presenti solo qui:
+
+
+**4. Quality Gates**
+
 title: "gsd style 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
 qmd: "gsd style 1"
-issues: []
-discussions: []
-~~~
-
-</details>
-
-# GSD-STYLE.md
-
-## 🚀 Get Shit Done (GSD) System Style Guide
-
-This document defines the behavioral and documentation standards for AI agents working on the PTVX project using the GSD framework.
-
-### 1. Context Engineering
-- **Fresh Context**: Every task execution MUST start with a fresh context. Do not accumulate irrelevant history.
-- **Artifacts over Memory**: Rely on `.planning/PROJECT.md`, `ROADMAP.md`, and `STATE.md` as the source of truth, not previous chat history.
-- **Granularity**: Keep plans atomic. One plan = One logical unit of work.
-
-### 2. XML Planning Convention
-All task plans MUST use the following XML structure for clarity and machine-readability:
-
-```xml
-<task type="auto">
-  <name>{Task Name}</name>
-  <files>
-    <file>{path/to/file1}</file>
-    <file>{path/to/file2}</file>
-  </files>
-  <action>
-    {Detailed technical instructions}
-  </action>
-  <verify>
-    {Commands or manual steps to verify results}
-  </verify>
-  <done>
-    {Definition of Done (DoD)}
-  </done>
-</task>
-```
-
-### 3. Wave-Based Execution
-- **Parallelization**: Tasks in the same wave run in parallel. Ensure no file overlaps.
-- **Dependencies**: Use sequential waves for dependent tasks (e.g., Model before Controller).
-- **Atomic Commits**: Every `<task>` MUST result in exactly one semantic git commit.
-
-### 4. Quality Gates
-- **PHPStan**: Level 10 compliance is non-negotiable.
-- **Doc-First**: Update `docs/` (specifically `prd.md`) BEFORE modifying code.
-- **No ddx()**: Never leave debugging code in the codebase.
-- **Translations**: Always provide `it` and `en` keys.
-
----
-title: "gsd style 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "gsd style 1"
-issues: []
-discussions: []
-*Last updated: 2026-03-18*
 
 
 <a id="gsd-style-85c11f74eb"></a>
@@ -15848,75 +12632,15 @@ discussions: []
 
 Fonte `raw/root-import/gsd-style.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [GSD-STYLE.md](#gsd-style-ab972c8b06), [Product Launch Plan Template](../argomenti/modelli-documento.md#product-launch-plan-template-f18a1dd8a0). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-interfaccia.md`.
 
-~~~yaml
+Righe presenti solo qui:
+
+
+**4. Quality Gates**
+
 title: "gsd style"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
 qmd: "gsd style"
-issues: []
-discussions: []
-~~~
-
-</details>
-
-# GSD-STYLE.md
-
-## 🚀 Get Shit Done (GSD) System Style Guide
-
-This document defines the behavioral and documentation standards for AI agents working on the PTVX project using the GSD framework.
-
-### 1. Context Engineering
-- **Fresh Context**: Every task execution MUST start with a fresh context. Do not accumulate irrelevant history.
-- **Artifacts over Memory**: Rely on `.planning/PROJECT.md`, `ROADMAP.md`, and `STATE.md` as the source of truth, not previous chat history.
-- **Granularity**: Keep plans atomic. One plan = One logical unit of work.
-
-### 2. XML Planning Convention
-All task plans MUST use the following XML structure for clarity and machine-readability:
-
-```xml
-<task type="auto">
-  <name>{Task Name}</name>
-  <files>
-    <file>{path/to/file1}</file>
-    <file>{path/to/file2}</file>
-  </files>
-  <action>
-    {Detailed technical instructions}
-  </action>
-  <verify>
-    {Commands or manual steps to verify results}
-  </verify>
-  <done>
-    {Definition of Done (DoD)}
-  </done>
-</task>
-```
-
-### 3. Wave-Based Execution
-- **Parallelization**: Tasks in the same wave run in parallel. Ensure no file overlaps.
-- **Dependencies**: Use sequential waves for dependent tasks (e.g., Model before Controller).
-- **Atomic Commits**: Every `<task>` MUST result in exactly one semantic git commit.
-
-### 4. Quality Gates
-- **PHPStan**: Level 10 compliance is non-negotiable.
-- **Doc-First**: Update `docs/` (specifically `prd.md`) BEFORE modifying code.
-- **No ddx()**: Never leave debugging code in the codebase.
-- **Translations**: Always provide `it` and `en` keys.
-
----
-title: "gsd style"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "gsd style"
-issues: []
-discussions: []
-*Last updated: 2026-03-18*
 
 
 <a id="reusable-components-philosophy-248147cc20"></a>
@@ -15924,22 +12648,6 @@ discussions: []
 ## reusable components philosophy
 
 Fonte `reusable-components-philosophy.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "reusable components philosophy"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "reusable components philosophy"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Filosofia dei Componenti Riutilizzabili
 
@@ -16109,22 +12817,6 @@ All task plans MUST use the following XML structure for clarity and machine-read
 ## filament class extension rules
 
 Fonte `rules/filament-class-extension-rules.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filament class extension rules"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament class extension rules"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Filament Class Extension Rules - Laraxot Framework
 
@@ -16760,39 +13452,12 @@ Quando finisci una modifica devi sempre controllare con:
 
 Fonte `templates/filament-version.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Filament Version Declaration — {ModuleOrThemeName}](../argomenti/modelli-documento.md#filament-version-6262eb5268). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-interfaccia.md`.
 
-~~~yaml
-title: "filament version"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filament version"
-issues: []
-discussions: []
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Filament Version Declaration — {ModuleOrThemeName}
-
-**Current Version**: Filament v5 (Livewire v4 + Schemas)
-
-This module/theme is developed against **Filament v5**.
-
-All resources, forms, tables, infolists, widgets and actions must follow the v5 + XotBase patterns documented in:
-
-- `docs/wiki/rules/filament-rules-summary.md`
-- `docs/wiki/memories/filament-version-policy.md`
-- `laravel/Modules/Xot/docs/filament-5-laraxot-rules.md`
-
-**Legacy v4 documents** in this folder (if any) are historical only and must not be used as current reference.
-
-**Last verified**: 2026-05-21
-
-**Firmato:** Cursor Agent (Composer) — template propagato ai package `docs/`
+**Filament Version Declaration — {ModuleOrThemeName}**
 
 
 <a id="theme-docs-template-854791e29e"></a>
@@ -16801,99 +13466,12 @@ All resources, forms, tables, infolists, widgets and actions must follow the v5 
 
 Fonte `templates/theme-docs-template.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [{ThemeName} Theme](../argomenti/modelli-documento.md#theme-docs-template-87708f8e86). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-interfaccia.md`.
 
-~~~yaml
-title: "theme docs template"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "theme docs template"
-issues: []
-discussions: []
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# {ThemeName} Theme
-
-> **Obsoleto: `npm run copy` non esiste piu' (2026-11-11).** Gli asset dei temi
-> arrivano nella document root con un symlink, non con una copia. Per il
-> procedimento valido vedi
-> [Xot/docs/theme-assets-workflow.md](/laravel/Modules/Xot/docs/theme-assets-workflow.md).
-> Le istruzioni di copia qui sotto sono lasciate come documentazione storica.
-
-> **Filament Version**: Admin panels and Filament resources in this theme target **Filament v5** (see Second Brain `docs/wiki/memories/filament-version-policy.md` and `docs/filament-version.md`).
-
-## Overview
-
-{Brief description of the theme's purpose and visual identity}
-
-## Architecture
-
-- **Views**: `Themes/{ThemeName}/resources/views/`
-- **Assets**: `Themes/{ThemeName}/resources/`
-- **Config**: `Themes/{ThemeName}/config/`
-
-## Components
-
-| Component | Path | Purpose |
-|-----------|------|---------|
-| {ComponentName} | `views/components/{name}.blade.php` | {purpose} |
-
-## Build Pipeline
-
-```bash
-cd laravel/Themes/{ThemeName}
-npm install
-npm run build
-# niente npm run copy: public_html/themes/<Tema> è un symlink a ../../laravel/Themes/<Tema>/public
-```
-
-## Dependencies
-
-- **CSS**: Tailwind CSS v4
-- **JS**: Alpine.js, Livewire
-- **PHP**: Filament v5, Laraxot UI module
-
-## Development Workflow
-
-### GSD (Get Shit Done)
-
-For theme development, use the GSD workflow:
-
-1. **Discuss**: `GSD discuss phase N` — Clarify UI/UX decisions
-2. **Plan**: `GSD plan phase N` — Create atomic task plans
-3. **Execute**: `GSD execute phase N` — Implement with atomic commits
-4. **Verify**: `GSD verify N` — Visual inspection + automated checks
-
-For quick fixes: `GSD quick "{ThemeName}: description"`
-
-### Quality Gates
-
-After every change:
-- [ ] `npm run build` succeeds
-- niente `npm run copy`: `public_html/themes/<Tema>` è un symlink a `../../laravel/Themes/<Tema>/public`
-- [ ] Vite pipeline completes without errors
-- [ ] Visual regression check (if applicable)
-- [ ] Responsive design verified
-- [ ] Accessibility standards met
-
-## Documentation
-
-- [GSD Methodology](raccolta-funzionalita-parte-b.md#gsd-methodology-bfd1aed362)
-- [UI Components](../../../../UI/docs/wiki/reference/raccolta-interfaccia-parte-b.md#components-000ec40866)
-- [AGENTS.md](../../../AGENTS.md)
-
-## Roadmap
-
-See `.planning/roadmap.md` for phases that affect this theme.
-
-## Changelog
-
-See git history: `git log --oneline laravel/Themes/{ThemeName}/`
+**{ThemeName} Theme**
 
 
 <a id="full-calendar-f06f648609"></a>
@@ -16902,49 +13480,14 @@ See git history: `git log --oneline laravel/Themes/{ThemeName}/`
 
 Fonte `ui_components/full-calendar.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "full calendar"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "full calendar"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-
-
 
 <a id="vite-build-configuration-81243c5640"></a>
 
-## vite build configuration
+## Geo Module Vite Build Configuration
 
 Fonte `vite-build-configuration.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "vite build configuration"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-12-08
-qmd: "vite build configuration npm ci npm run build manifest geo-map-widget coordinate-picker asset modulo"
-issues: [114]
-discussions: []
-~~~
-
-</details>
-
-# Geo Module Vite Build Configuration
-
-## Come si costruiscono oggi gli asset di Geo (valido dal 2026-12-08)
+#### Come si costruiscono oggi gli asset di Geo (valido dal 2026-12-08)
 
 1. `cd laravel/Modules/Geo && npm ci && npm run build` (dipendenze del modulo, non della root).
 2. L'output va in `Modules/Geo/public/` (`assets/*.js|css|png` + `manifest.json`) ed e' **versionato**:
@@ -16953,6 +13496,21 @@ discussions: []
 4. Il pannello Geo (`Providers/Filament/AdminPanelProvider`) registra con `FilamentAsset` ogni
    componente letto dal manifest (`Vite::asset(..., 'assets/geo')`): `coordinate-picker-lit.js` e
    `widgets/geo-map-widget.js` (mappa della dashboard).
+
+##### Correzioni del 2026-12-23 (#1284)
+
+- **Gli asset compilati non erano davvero versionati.** La regola `assets/` del `.gitignore` della
+  radice non era ancorata e ignorava anche `Modules/Geo/public/assets`: nel repository c'era solo
+  `manifest.json`, che puntava a file assenti. Ora la regola e' `/assets/` e i file compilati sono
+  committati insieme al manifest. Dopo ogni `npm run build` vanno committati entrambi.
+- **leaflet.markercluster 2.x.** L'aggiornamento di Dependabot ha portato un modulo ES che non
+  distribuisce piu' `dist/MarkerCluster.css` (la build si fermava li') e non aggiunge
+  `L.markerClusterGroup` a Leaflet. `widgets/geo-map-widget.js` importa `{ MarkerClusterGroup }` e
+  prende il CSS delle animazioni da `resources/css/MarkerCluster.css` (copia del modulo); l'alias
+  verso il file sparito e' stato tolto da `vite.config.js`. Gli altri file sotto
+  `resources/js/components/` che importano ancora `dist/MarkerCluster.css` non sono tra gli
+  `input` della build: se tornano in uso vanno aggiornati allo stesso modo.
+- Guardia: `tests/Unit/Build/GeoMapWidgetMarkerClusterTest.php`.
 
 Ogni componente JS usato da una vista va **sia** in `input` di `vite.config.js` **sia** registrato nel
 pannello: la mappa della dashboard mancava da entrambi e la pagina mostrava un riquadro vuoto (#114).
@@ -16968,7 +13526,15 @@ pannello: la mappa della dashboard mancava da entrambi e la pagina mostrava un r
 
 ---
 
-## Stato Attuale
+title: "vite build configuration"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "vite build configuration"
+issues: []
+discussions: []
+#### Stato Attuale
 
 ✅ **Build funzionante** - 2026-04-27
 
@@ -16985,9 +13551,9 @@ npm run build
 
 ---
 
-## File Configurazione
+#### File Configurazione
 
-### package.json
+##### package.json
 
 ```json
 {
@@ -17018,7 +13584,7 @@ npm run build
 
 ---
 
-### vite.config.js
+##### vite.config.js
 
 ```javascript
 import { defineConfig } from 'vite';
@@ -17065,7 +13631,7 @@ export default defineConfig({
 
 ---
 
-### AdminPanelProvider.php
+##### AdminPanelProvider.php
 
 ```php
 use Filament\Support\Facades\Filament;
@@ -17077,10 +13643,10 @@ public function panel(Panel $panel): Panel
     $panel = parent::panel($panel);
 
     FilamentAsset::register([
-        Js::make('coordinate-picker',
+        Js::make('coordinate-picker', 
             Vite::asset('resources/js/components/coordinate-picker-lit.js', 'assets/geo')
         )->module(),
-        Css::make('coordinate-picker',
+        Css::make('coordinate-picker', 
             Vite::asset('resources/css/app.css', 'assets/geo')
         ),
     ]);
@@ -17096,7 +13662,7 @@ public function panel(Panel $panel): Panel
 
 ---
 
-## Asset Generati
+#### Asset Generati
 
 ```
 public/assets/
@@ -17113,30 +13679,30 @@ public/assets/
 
 ---
 
-## Workflow Sviluppo
+#### Workflow Sviluppo
 
-### 1. Setup Iniziale
+##### 1. Setup Iniziale
 
 ```bash
 cd laravel/Modules/Geo
 npm install
 ```
 
-### 2. Development
+##### 2. Development
 
 ```bash
 npm run dev
 # Vite dev server + HMR
 ```
 
-### 3. Build Produzione
+##### 3. Build Produzione
 
 ```bash
 npm run build
 # Genera public/assets/ + manifest.json
 ```
 
-### 4. Copy to Public (opzionale)
+##### 4. Copy to Public (opzionale)
 
 ```bash
 # niente npm run copy: public_html/themes/<Tema> è un symlink a ../../laravel/Themes/<Tema>/public
@@ -17145,9 +13711,9 @@ npm run build
 
 ---
 
-## Pattern per Altri Moduli
+#### Pattern per Altri Moduli
 
-### Struttura Consigliata
+##### Struttura Consigliata
 
 ```
 Modules/{Nome}/
@@ -17157,10 +13723,10 @@ Modules/{Nome}/
 │   ├── js/
 │   │   └── components/
 │   └── css/
-└── public/          # Build output (gitignored)
+└── public/          # Build output (versionato: manifest + assets/, #1284)
 ```
 
-### Vite Config Template
+##### Vite Config Template
 
 ```javascript
 // vite.config.js
@@ -17185,22 +13751,22 @@ export default defineConfig({
 
 ---
 
-## Troubleshooting
+#### Troubleshooting
 
-### "Cannot find module 'laravel-vite-plugin'"
+##### "Cannot find module 'laravel-vite-plugin'"
 
 ```bash
 npm install -D laravel-vite-plugin
 ```
 
-### "manifest.json not found"
+##### "manifest.json not found"
 
 ```bash
 npm run build
 # Verifica che public/manifest.json esista
 ```
 
-### Asset 404 in browser
+##### Asset 404 in browser
 
 Verifica:
 1. Build eseguito: `npm run build`
@@ -17210,12 +13776,12 @@ Verifica:
 
 ---
 
-## Collegamenti
+#### Collegamenti
 
 - [Vite Docs](https://vitejs.dev/)
 - [Laravel Vite](https://laravel.com/docs/vite)
 - [Tailwind 4.x](https://tailwindcss.com/)
-- [Story 8-40](../../../.planning/stories/8-40-geo-module-vite-build-success.story.md)
+- [Story 8-40](../../../../../.planning/stories/8-40-geo-module-vite-build-success.story.md)
 
 ---
 
@@ -17223,28 +13789,21 @@ Verifica:
 **Modulo**: Geo
 **Stato**: ✅ Build funzionante
 
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# Geo Module Vite Build Configuration
+└── public/          # Build output (gitignored)
+~~~~~~
+
+</details>
+
 
 <a id="geo-map-widget-3fa2379827"></a>
 
 ## geo map widget
 
 Fonte `widgets/geo-map-widget.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "geo map widget"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "geo map widget"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # GeoMapWidget (Filament v5)
 
@@ -17296,29 +13855,11 @@ protected function getHeaderWidgets(): array
 
 <a id="coordinate-picker-filament5-save-pattern-9b19c72c26"></a>
 
-## coordinate picker filament5 save pattern
+## CoordinatePicker Multi-Column Save Pattern (Filament 5)
 
-Fonte `wiki/coordinate-picker-filament5-save-pattern.md`
+Fonte `wiki/coordinate-picker-filament5-save-pattern.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "coordinate picker filament5 save pattern"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "coordinate picker filament5 save pattern"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# CoordinatePicker Multi-Column Save Pattern (Filament 5)
-
-## Problem
+#### Problem
 
 When using `CoordinatePicker` component in back-office forms (e.g. `/fixcity/admin/tickets`), the location data is stored across two separate database columns (`latitude` / `longitude`) instead of a single `location` JSON column. This creates a data persistence problem:
 
@@ -17327,11 +13868,11 @@ When using `CoordinatePicker` component in back-office forms (e.g. `/fixcity/adm
 - No model mutator exists to split the array into separate columns
 - The `HasCoordinatePicker` trait handles state hydration but provides no save-side transformation
 
-## Solution: Eloquent Mutator
+#### Solution: Eloquent Mutator
 
 Create an Eloquent mutator named `location()` in your model. This mutator intercepts the array sent by Filament and maps it to the correct database columns.
 
-### Implementation
+##### Implementation
 
 ```php
 use Illuminate\Database\Eloquent\Casts\Attribute;
@@ -17352,31 +13893,39 @@ protected function location(): Attribute
 }
 ```
 
-### Key Points
+##### Key Points
 
 - **Mutator name**: Must be exactly `location()` (matches the `$fillable` / field name used in Forms)
 - **Return type**: Returns an **array** with keys `latitude` and `longitude`
 - **Casts configuration**: **Remove** `'location' => 'array'` from `$casts` — the mutator handles this, a redundant cast can cause confusion
 - **Works for both create and update**: The mutator is invoked on every `fill()` / `save()`
 
-## Why This Works
+#### Why This Works
 
 1. Filament calls `$model->fill(['location' => $state])` where `$state` is `{latitude, longitude, address}`
 2. The `location()` mutator intercepts this value
 3. The mutator returns an array with only `latitude` and `longitude` (as strings)
 4. Eloquent persists these values to the respective `latitude` / `longitude` columns
 
-## Files Involved
+#### Files Involved
 
 - `Ticket.php` (already has the mutator from story 8-64)
 - `CoordinatePicker.php` (uses `HasCoordinatePicker` trait)
 - `HasCoordinatePicker.php` (trait with `afterStateHydrated` and state management; no save-side logic needed)
 
-## Related
+#### Related
 
-- [CoordinatePicker Multi-Column Save Rule](../../../../../bashscripts/ai/wiki/rules/coordinatepicker-multi-column-save.md)
+- [CoordinatePicker Multi-Column Save Rule](../bashscripts/ai/.claude/rules/coordinatepicker-multi-column-save.md)
+- [Story 8-64: Implementation artifacts](../_bmad-output/implementation-artifacts/8-64-coordinatepicker-filament5-custom-field-save-fix-and-docs.md)
+- [Wiki: concepts/coordinate-picker-filament5-save-pattern.md]( ../(indexed))
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
 - Story 8-64: Implementation artifacts _(target mancante, verificato 2026-10-14: `_bmad-output/` non esiste nel repo)_
-- [Wiki: concepts/coordinate-picker-filament5-save-pattern.md]( (indexed))
+~~~~~~
+
+</details>
 
 
 <a id="overview-a7c4ded483"></a>
@@ -17384,23 +13933,6 @@ protected function location(): Attribute
 ## Wiki Overview
 
 Fonte `wiki/overview.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-tags: [documentation]
-issues: []
-discussions: []
-title: "Wiki Overview"
-module: "ptvx-project"
-type: overview
-created: "2026-04-15T08:28:53Z"
-updated: "2026-04-29T09:15:00Z"
-qmd: "wiki overview, getting started, wiki structure, Karpathy pattern, LLM wiki"
-status: draft
-~~~
-
-</details>
 
 # ptvx-project Wiki Overview
 
@@ -17468,62 +14000,18 @@ docs/
 
 Fonte `wiki/overviews/README.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "README"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "README"
-issues: []
-discussions: []
-module: theme
-topic: README
-canonical: ../../../../../Themes/docs/shared-components/README-Modules.md
-status: stub
-~~~
-
-</details>
-
 See canonical documentation: ../../../../../Themes/docs/shared-components/README-Modules.md
 
 
 <a id="geo-module-6309083e7b"></a>
 
-## geo module
+## Geo Module — Overview
 
-Fonte `wiki/overviews/geo-module.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "geo module"
-tags: [documentation]
-created: 2026-09-26
-qmd: "geo module"
-issues: []
-discussions: []
-type: overview
-module: Geo
-sources:
-  - ../../architecture.md
-  - ../../business-logic-overview.md
-  - ../../address-implementation.md
-  - ../../structure.md
-confidence: high
-updated: 2026-04-15
-status: draft
-~~~
-
-</details>
-
-# Geo Module — Overview
+Fonte `wiki/overviews/geo-module.md` · stato draft
 
 > **Ruolo**: Gestione dati geografici italiani — indirizzi, comuni, province, regioni, geocoding, Leaflet maps.
 
-## Responsabilità del Modulo
+#### Responsabilità del Modulo
 
 Il modulo Geo è il **sistema centralizzato di gestione geografica**:
 
@@ -17533,25 +14021,24 @@ Il modulo Geo è il **sistema centralizzato di gestione geografica**:
 - Schema.org/PostalAddress compliance per indirizzi
 - Connessione DB dedicata `geo` (multi-tenant ready, multi-db ready)
 
-## Modelli Core
+#### Modelli Core
 
 | Modello | Scopo | Note |
 |---------|-------|------|
 | `Address` | Indirizzo completo conforme schema.org | Polymorphic `nullableUuidMorphs('model')` |
 | `Region` | 20 regioni italiane | HasMany Province |
-| `Province` | 110 province | BelongsTo Region, HasMany Locality |
-| `Comune` | 8000+ comuni | nessuna relazione dichiarata (non esiste un modello `City`) |
-| `Locality` | localita' di una provincia | BelongsTo Province (verificare in `app/Models/Locality.php`) |
-| `GeoNamesCap` | CAP / codici postali GeoNames | nessuna relazione dichiarata (non esiste un modello `Cap`) |
+| `Province` | 110 province | BelongsTo Region, HasMany City |
+| `City` / `Comune` | 8000+ comuni | BelongsTo Province, HasMany Cap |
+| `Cap` | CAP / codici postali | BelongsTo City |
 | `Location` | Coordinate generiche | lat/lng per punto generico |
 | `Place` | Punti di interesse | Dati geografici + metadati |
 
-### BaseModel Geo — Regola Fondamentale
+##### BaseModel Geo — Regola Fondamentale
 
 Tutti i modelli Geo **devono** estendere `BaseModel` (NON `Model` o `XotBaseModel` generico):
 
 ```php
-class Place extends BaseModel implements HasGeolocation {  // Address estende BaseModel senza HasGeolocation
+class Address extends BaseModel implements HasGeolocation {
     // Connessione 'geo' automatica
     // Audit trail via Updater trait
     // nullableUuidMorphs per polimorfismo UUID-safe
@@ -17560,16 +14047,16 @@ class Place extends BaseModel implements HasGeolocation {  // Address estende Ba
 
 **Mai** `nullableMorphs('addressable')` — usare **sempre** `nullableUuidMorphs('model')` (UUID-safe, semanticamente neutro).
 
-## Schema Address (schema.org/PostalAddress)
+#### Schema Address (schema.org/PostalAddress)
 
 ```php
 // Campi standard Address
 $table->string('route')->nullable();                       // Via/Piazza
 $table->string('street_number')->nullable();               // Numero civico
-$table->string('locality')->nullable();                    // Località/Frazione
-$table->string('administrative_area_level_3')->nullable(); // Comune/Città
-$table->string('administrative_area_level_2')->nullable(); // Provincia
-$table->string('administrative_area_level_1')->nullable(); // Regione
+$table->string('locality')->nullable();                    // Comune/Città
+$table->string('administrative_area_level_3')->nullable(); // Provincia (sigla: MI)
+$table->string('administrative_area_level_2')->nullable(); // Regione (es. Lombardia)
+$table->string('administrative_area_level_1')->nullable(); // Stato/Paese
 $table->string('country', 2)->nullable();                  // IT
 $table->string('postal_code', 20)->nullable();             // CAP
 $table->decimal('latitude', 15, 10)->nullable();
@@ -17581,12 +14068,12 @@ $table->json('extra_data')->nullable();
 
 **Regola indirizzi italiani**: regione e provincia salvate sempre come campi **separati** (mai concatenati); provincia = sigla (MI), regione = nome completo (Lombardia).
 
-## Componente Filament — LeafletMarkerMapInput
+#### Componente Filament — LeafletMarkerMapInput
 
 Il componente principale esposto per altri moduli:
 
 ```php
-use Modules\Geo\Filament\Forms\Components\LeafletMarkerMapInput;
+use Modules\Geo\Filament\Components\LeafletMarkerMapInput;
 
 // Usato in Fixcity CreateTicketWizardWidget (Step 2 — Luogo)
 LeafletMarkerMapInput::make('geo_location')
@@ -17600,7 +14087,7 @@ Fornisce mappa Leaflet interattiva con:
 - Reverse geocoding → popolamento campi address
 - Pulsante "Usa la mia posizione" (geolocalizzazione browser)
 
-## Geocoding e Calcoli Geografici
+#### Geocoding e Calcoli Geografici
 
 ```php
 // Creazione address con geocoding
@@ -17609,9 +14096,8 @@ Address::create([
     'street_number' => '123',
     'locality'    => 'Milano',
     'postal_code' => '20121',
-    'administrative_area_level_3' => 'Milano',  // comune
-    'administrative_area_level_2' => 'MI',      // provincia
-    'administrative_area_level_1' => 'Lombardia', // regione
+    'province_id' => $province->id,
+    'comune_id'   => $comune->id,
     'country'     => 'IT',
     'latitude'    => 45.4642,
     'longitude'   => 9.1900,
@@ -17620,9 +14106,12 @@ Address::create([
 
 **Calcolo distanza**: formula di Haversine per precisione geografica.
 
-**Implementazione**: nessun pacchetto geocoder esterno (`geocoder-php`, `league/geotools`, `spatie/laravel-geocoder` non sono in `composer.json` ne' usati). Il geocoding e' fatto da Actions HTTP per provider in `app/Actions/<Provider>/` (Google, Bing, Nominatim, Photon, Here, Mapbox, OpenCage, LocationIQ), con dispatcher `GetAddressDataFromFullAddressAction` e `config('geo.driver')`; la distanza SQL usa `Actions/Distance/BuildHaversineSqlAction`.
+**Pacchetti esterni**:
+- `geocoder-php/geocoder` — integrazione geocoding
+- `league/geotools` — calcoli geografici
+- `spatie/laravel-geocoder` — Laravel wrapper
 
-## Gerarchia e Regole
+#### Gerarchia e Regole
 
 ```
 Region (20) → Province (110) → City/Comune (8000+) → Cap → Address
@@ -17633,7 +14122,7 @@ Region (20) → Province (110) → City/Comune (8000+) → Cap → Address
 - CAP (codici postali) unici all'interno dei confini geografici
 - Dati ISTAT + Poste Italiane come sorgenti ufficiali
 
-## Architettura
+#### Architettura
 
 - **Connessione DB dedicata**: `geo` — separata dal resto (policy backup/replica dedicate)
 - **Audit trail**: `updated_by`, `created_by` via `Updater` trait ereditato da BaseModel
@@ -17641,7 +14130,7 @@ Region (20) → Province (110) → City/Comune (8000+) → Cap → Address
 - **PHPStan Level 10** obbligatorio
 - **Polimorfismo UUID-safe**: `nullableUuidMorphs('model')` su tutte le tabelle con relazioni
 
-## Utilizzo Cross-Module
+#### Utilizzo Cross-Module
 
 | Modulo | Uso |
 |--------|-----|
@@ -17650,13 +14139,13 @@ Region (20) → Province (110) → City/Comune (8000+) → Cap → Address
 | `Tenant` | Sede organizzazione multi-tenant |
 | `Notify` | Notifiche basate su location |
 
-## Cross-References
+#### Cross-References
 
 - [[../../../../../../laravel/Modules/Fixcity/docs/wiki/overviews/fixcity-module|Fixcity Module]] — usa LeafletMarkerMapInput
 - [[../../../../../../laravel/Modules/Xot/docs/wiki/overviews/xot-module|Xot Module]] — XotBaseModel base
 - [[../../../../../../laravel/Modules/Tenant/docs/wiki/index|Tenant Module]] — multi-tenant scoping
 
-## Raw Sources Prioritari
+#### Raw Sources Prioritari
 
 - `architecture.md` — BaseModel philosophy, nullableUuidMorphs, connessione geo
 - `business-logic-overview.md` — gerarchia italiana, geocoding, calcoli distanza
@@ -17664,3 +14153,24 @@ Region (20) → Province (110) → City/Comune (8000+) → Cap → Address
 - `address-item-enum-guide.md` — enum per tipi address item
 - `place-address-schemaorg.md` — mapping schema.org
 - `filament-integration.md` — componenti Filament del modulo
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# Geo Module — Overview
+| `Province` | 110 province | BelongsTo Region, HasMany Locality |
+| `Comune` | 8000+ comuni | nessuna relazione dichiarata (non esiste un modello `City`) |
+| `Locality` | localita' di una provincia | BelongsTo Province (verificare in `app/Models/Locality.php`) |
+| `GeoNamesCap` | CAP / codici postali GeoNames | nessuna relazione dichiarata (non esiste un modello `Cap`) |
+class Place extends BaseModel implements HasGeolocation {  // Address estende BaseModel senza HasGeolocation
+$table->string('locality')->nullable();                    // Località/Frazione
+$table->string('administrative_area_level_3')->nullable(); // Comune/Città
+$table->string('administrative_area_level_2')->nullable(); // Provincia
+$table->string('administrative_area_level_1')->nullable(); // Regione
+    'administrative_area_level_3' => 'Milano',  // comune
+    'administrative_area_level_2' => 'MI',      // provincia
+    'administrative_area_level_1' => 'Lombardia', // regione
+**Implementazione**: nessun pacchetto geocoder esterno (`geocoder-php`, `league/geotools`, `spatie/laravel-geocoder` non sono in `composer.json` ne' usati). Il geocoding e' fatto da Actions HTTP per provider in `app/Actions/<Provider>/` (Google, Bing, Nominatim, Photon, Here, Mapbox, OpenCage, LocationIQ), con dispatcher `GetAddressDataFromFullAddressAction` e `config('geo.driver')`; la distanza SQL usa `Actions/Distance/BuildHaversineSqlAction`.
+~~~~~~
+
+</details>

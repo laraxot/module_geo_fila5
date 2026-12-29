@@ -13,14 +13,14 @@ use function Safe\preg_match;
 /*
  * laraxot/module_quaeris_fila5#142 e #145.
  *
- * Il 2026-12-15 `ResolvePerimeterAtDateAction` importava `Modules\Geo\Models\TerritorialLevel` e
+ * Il 2026-12-15 `GetPerimeterAtDateAction` importava `Modules\Geo\Models\TerritorialLevel` e
  * `TerritorialLevelMember`, e nessuna delle due classi esisteva nel repository: `find Modules -iname
  * '*TerritorialLevel*'` non trovava niente. L'Action era l'unico file del progetto a nominarle, quindi
  * chiamarla era un errore fatale e il perimetro ATO alla data — REQ-11 e REQ-12 — non poteva
  * funzionare in nessun caso.
  *
  * I test esistenti non se ne accorgevano, e **non se ne accorgono tuttora**: anche nella loro forma
- * attuale `ResolvePerimeterAtDateActionTest` costruisce righe sintetiche come array e non istanzia mai
+ * attuale `GetPerimeterAtDateActionTest` costruisce righe sintetiche come array e non istanzia mai
  * i model. Era quella la lacuna, e questo test copre solo quella: che le due classi si carichino e che
  * i loro `$fillable` combacino con le colonne che le migrazioni creano davvero.
  *
@@ -71,7 +71,7 @@ function territorialMigrationSource(string $table): string
     return $source;
 }
 
-test('i due model che ResolvePerimeterAtDateAction importa esistono davvero', function (): void {
+test('i due model che GetPerimeterAtDateAction importa esistono davvero', function (): void {
     expect(class_exists(TerritorialLevel::class))->toBeTrue()
         ->and(class_exists(TerritorialLevelMember::class))->toBeTrue()
         ->and((new TerritorialLevel)->getTable())->toBe('territorial_levels')

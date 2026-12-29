@@ -5,14 +5,19 @@ declare(strict_types=1);
 namespace Modules\Geo\Tests\Feature;
 
 use Carbon\CarbonInterval;
+use GuzzleHttp\Psr7\Response as PsrResponse;
 use Illuminate\Http\Client\Request;
+use Illuminate\Http\Client\RequestException;
+use Illuminate\Http\Client\Response;
 use Illuminate\Support\Carbon;
 use Illuminate\Support\Facades\Cache;
+use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Http;
 use Illuminate\Support\Facades\RateLimiter;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Sleep;
 use Modules\Geo\Actions\Osm\QueryNominatimAction;
+use Modules\Geo\Support\OsmTiles;
 use Modules\Geo\Tests\TestCase;
 
 uses(TestCase::class);
@@ -148,3 +153,27 @@ it('never sends Nominatim more than one request per second for the whole site', 
     Http::assertSentCount(1);
     Sleep::assertSlept(fn (CarbonInterval $duration): bool => $duration->totalSeconds === 1.0, 1);
 })->group('GEO-NOMINATIM-INV-1');
+
+it('answers 502 and not 500 when a proxy in between refuses the upstream', function (string $path): void {
+    Http::fake(static fn () => throw new RequestException(new Response(new PsrResponse(403))));
+
+    $this->getJson($path)->assertStatus(502);
+})->with([
+    'nominatim' => ['/api/geo/nominatim/reverse?lat=43.7&lon=11.2'],
+    'tile' => ['/api/geo/tiles/osm/6/33/22.png'],
+]);
+
+it('gives the maps the address of our proxy and never the one of OpenStreetMap', function (): void {
+    expect(OsmTiles::urlTemplate())->toBe('/api/geo/tiles/osm/{z}/{x}/{y}.png');
+
+    $files = [
+        module_path('Geo', 'public/assets/geo-map-widget.js'),
+        module_path('Geo', 'public/assets/coordinate-picker-lit.js'),
+        module_path('Geo', 'resources/views/filament/widgets/base-map.blade.php'),
+        module_path('Geo', 'resources/views/filament/forms/components/location-map.blade.php'),
+        module_path('UI', 'resources/views/livewire/components/map/interactive-map.blade.php'),
+    ];
+    foreach ($files as $file) {
+        expect(str_contains(File::get($file), 'tile.openstreetmap.org'))->toBeFalse($file);
+    }
+});

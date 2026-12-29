@@ -32,7 +32,6 @@ class AddressColumn extends XotBaseViewColumn
     /**
      * View Blade per il rendering della colonna.
      */
-
     protected function setUp(): void
     {
         parent::setUp();

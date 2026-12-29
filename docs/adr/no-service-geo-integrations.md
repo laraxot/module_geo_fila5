@@ -45,6 +45,4 @@ owner, ciascuna con il proprio contratto in `docs/contracts/`.
 
 - `Modules/Xot/tests/Arch/ArchitectureTest.php`, regola «a use case is an Action, not a Service»: nessuna classe nel namespace
   `Modules\Geo\Services` oltre a quelle elencate come debito nella chiave `services` di `Modules/Geo/tests/Arch/debt.php`.
-- Stato al 2026-11-24, violazione aperta: `Modules/Geo/app/Services/BaseGeoService.php` e le altre sette classi di `app/Services`
-  sono ancora sul disco (elencate in `Modules/Geo/tests/Arch/debt.php`); la rimozione descritta nella Decisione e nelle
-  Conseguenze non e' completata. Quando le cartelle spariscono, la chiave `services` del debito diventa `[]`.
+- Stato al 24 dicembre 2026: la cartella dei Service di Geo non esiste più; la violazione segnalata il 24 novembre è chiusa.

@@ -122,13 +122,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Municipality',
+            'label' => 'Crea municipality',
         ],
         'edit' => [
-            'label' => 'Modifica Municipality',
+            'label' => 'Modifica municipality',
         ],
         'delete' => [
-            'label' => 'Elimina Municipality',
+            'label' => 'Elimina municipality',
         ],
     ],
 ];

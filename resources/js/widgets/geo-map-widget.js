@@ -4,6 +4,7 @@ import L from 'leaflet';
 // la classe si importa per nome (#1284).
 import { MarkerClusterGroup } from 'leaflet.markercluster';
 import '../opening_hours+deps.min.js';
+import { osmTileUrl } from '../components/map/endpoints.js';
 import leafletCss from 'leaflet/dist/leaflet.css?inline';
 // La 2.x non distribuisce piu' `dist/MarkerCluster.css` (animazioni e linee dello spiderfy): si usa
 // la copia del modulo. Le icone dei gruppi sono disegnate da createClusterIcon(), quindi
@@ -246,7 +247,7 @@ class GeoMapWidgetElement extends LitElement {
         const canvas = this.querySelector('#map');
         const center = this.getInitialCenter();
 
-        this.streetLayer = L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        this.streetLayer = L.tileLayer(osmTileUrl(), {
             maxZoom: 19,
             attribution: '&copy; <a href="http://www.openstreetmap.org/copyright">OpenStreetMap</a>',
         });

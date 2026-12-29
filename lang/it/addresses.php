@@ -6,13 +6,13 @@ return [
     'field' => [
         'label' => 'Indirizzi',
         'help' => [
-            'title' => 'Gestione Indirizzi',
+            'title' => 'Gestione indirizzi',
             'description' => 'Puoi aggiungere più indirizzi. Con più indirizzi potrai specificare un nome identificativo e designare uno come principale.',
             'primary_note' => 'Solo un indirizzo può essere impostato come principale alla volta.',
         ],
         'actions' => [
-            'add' => 'Aggiungi Indirizzo',
-            'remove' => 'Rimuovi Indirizzo',
+            'add' => 'Aggiungi indirizzo',
+            'remove' => 'Rimuovi indirizzo',
             'move_up' => 'Sposta Su',
             'move_down' => 'Sposta Giù',
         ],
@@ -74,34 +74,46 @@ return [
         'primary_exclusivity' => 'Impostando questo come principale, tutti gli altri diventeranno secondari',
         'single_primary' => 'Con un solo indirizzo, questo è automaticamente il principale',
     ],
-    'label' => 'Addresses',
-    'plural_label' => 'Addresses (Plurale)',
+    'label' => 'Indirizzi',
+    'plural_label' => 'Indirizzi',
     'navigation' => [
-        'name' => 'Addresses',
-        'plural' => 'Addresses',
+        'name' => 'Indirizzi',
+        'plural' => 'Indirizzi',
         'group' => [
-            'name' => 'General',
-            'description' => 'General Settings',
+            'name' => 'Generale',
+            'description' => 'Impostazioni generali',
         ],
-        'label' => 'Addresses',
+        'label' => 'Indirizzi',
         'sort' => 1,
         'icon' => 'heroicon-o-collection',
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Addresses',
+            'label' => 'Crea indirizzi',
         ],
         'edit' => [
-            'label' => 'Modifica Addresses',
+            'label' => 'Modifica indirizzi',
         ],
         'delete' => [
-            'label' => 'Elimina Addresses',
+            'label' => 'Elimina indirizzi',
         ],
         'layout' => [
             'label' => 'Vista',
         ],
         'view' => [
             'label' => 'Vedi',
+        ],
+    ],
+    'table' => [
+        'empty_heading' => 'Nessun indirizzo',
+        'empty_description' => 'Non ci sono indirizzi da mostrare: crea il primo indirizzo o rimuovi i filtri attivi.',
+    ],
+    'filters' => [
+        'type' => [
+            'label' => 'Tipo',
+        ],
+        'is_primary' => [
+            'label' => 'Principale',
         ],
     ],
 ];

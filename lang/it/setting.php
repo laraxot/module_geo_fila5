@@ -4,10 +4,10 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
-        'name' => 'Impostazioni Geo',
-        'plural' => 'Impostazioni Geo',
+        'name' => 'Impostazioni geo',
+        'plural' => 'Impostazioni geo',
         'group' => [
-            'name' => 'Geo',
+            'name' => 'Configurazione',
             'description' => 'Configurazione del modulo geografico',
         ],
         'label' => 'Impostazioni',
@@ -41,7 +41,7 @@ return [
         ],
         'display_options' => [
             'units' => 'Unità di Misura',
-            'language' => 'Lingua Mappe',
+            'language' => 'Lingua mappe',
             'theme' => 'Tema Mappe',
             'label' => '',
             'tooltip' => '',
@@ -49,7 +49,7 @@ return [
             'description' => '',
         ],
         'enabled' => [
-            'label' => 'enabled',
+            'label' => 'Attivo',
         ],
     ],
     'providers' => [
@@ -62,21 +62,21 @@ return [
         'metric' => 'Metrico',
         'imperial' => 'Imperiale',
     ],
-    'label' => 'Setting',
-    'plural_label' => 'Setting (Plurale)',
+    'label' => 'impostazione',
+    'plural_label' => 'Impostazioni',
     'actions' => [
         'create' => [
-            'label' => 'Crea Setting',
+            'label' => 'Crea setting',
         ],
         'edit' => [
-            'label' => 'Modifica Setting',
+            'label' => 'Modifica setting',
         ],
         'delete' => [
-            'label' => 'Elimina Setting',
+            'label' => 'Elimina setting',
         ],
         'save' => [
-            'label' => 'save',
+            'label' => 'Salva',
         ],
     ],
-    'title' => 'setting',
+    'title' => 'Impostazioni',
 ];

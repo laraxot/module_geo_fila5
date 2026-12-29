@@ -114,13 +114,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Marker',
+            'label' => 'Crea marker',
         ],
         'edit' => [
-            'label' => 'Modifica Marker',
+            'label' => 'Modifica marker',
         ],
         'delete' => [
-            'label' => 'Elimina Marker',
+            'label' => 'Elimina marker',
         ],
     ],
 ];

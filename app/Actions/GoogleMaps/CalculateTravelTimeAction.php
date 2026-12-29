@@ -29,7 +29,8 @@ class CalculateTravelTimeAction
 
     public function __construct(
         private readonly Client $client,
-    ) {}
+    ) {
+    }
 
     /**
      * Calcola il tempo di percorrenza tra due punti.

@@ -7,6 +7,12 @@ return [
         'name' => [
             'label' => 'Nome',
         ],
+        'city' => [
+            'label' => 'Città',
+        ],
+        'formatted_address' => [
+            'label' => 'Indirizzo completo',
+        ],
         'created_at' => [
             'label' => 'Creata il',
         ],
@@ -30,5 +36,9 @@ return [
         'delete' => [
             'label' => 'Elimina',
         ],
+    ],
+    'table' => [
+        'empty_heading' => 'Nessuna località',
+        'empty_description' => 'Non ci sono località da mostrare: crea la prima o rimuovi i filtri attivi.',
     ],
 ];

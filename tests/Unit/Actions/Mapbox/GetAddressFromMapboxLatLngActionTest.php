@@ -62,7 +62,7 @@ it('throws exception for invalid longitude above 180', function (): void {
 it('throws exception when api key is not configured', function (): void {
     $action = new GetAddressFromMapboxLatLngAction;
 
-    config(['services.mapbox.api_key' => null]);
+    config(['geo.config.api_keys.mapbox' => null]);
 
     try {
         $action->execute(45.4642, 9.1900);
@@ -76,7 +76,7 @@ it('throws exception when api key is not configured', function (): void {
 it('throws exception when api response is not successful', function (): void {
     $action = new GetAddressFromMapboxLatLngAction;
 
-    config(['services.mapbox.api_key' => 'test_key']);
+    config(['geo.config.api_keys.mapbox' => 'test_key']);
 
     Http::fake([
         '*' => Http::response(['statusCode' => 500], 500),
@@ -94,7 +94,7 @@ it('throws exception when api response is not successful', function (): void {
 it('throws exception when response is not valid json', function (): void {
     $action = new GetAddressFromMapboxLatLngAction;
 
-    config(['services.mapbox.api_key' => 'test_key']);
+    config(['geo.config.api_keys.mapbox' => 'test_key']);
 
     Http::fake([
         '*' => Http::response('not valid json', 200),
@@ -112,7 +112,7 @@ it('throws exception when response is not valid json', function (): void {
 it('throws exception when no features in response', function (): void {
     $action = new GetAddressFromMapboxLatLngAction;
 
-    config(['services.mapbox.api_key' => 'test_key']);
+    config(['geo.config.api_keys.mapbox' => 'test_key']);
 
     Http::fake([
         '*' => Http::response([
@@ -132,7 +132,7 @@ it('throws exception when no features in response', function (): void {
 it('returns address data for valid coordinates', function (): void {
     $action = new GetAddressFromMapboxLatLngAction;
 
-    config(['services.mapbox.api_key' => 'test_key']);
+    config(['geo.config.api_keys.mapbox' => 'test_key']);
 
     Http::fake([
         '*' => Http::response([
@@ -163,7 +163,7 @@ it('returns address data for valid coordinates', function (): void {
 
     Assert::assertSame('Milano', $result->city);
 
-    Assert::assertSame(20100, $result->postal_code);
+    Assert::assertSame('20100', $result->postal_code);
 
     Assert::assertNull($result->locality);
 
@@ -181,7 +181,7 @@ it('returns address data for valid coordinates', function (): void {
 it('handles boundary coordinate values', function (): void {
     $action = new GetAddressFromMapboxLatLngAction;
 
-    config(['services.mapbox.api_key' => 'test_key']);
+    config(['geo.config.api_keys.mapbox' => 'test_key']);
 
     Http::fake([
         '*' => Http::response([
@@ -205,7 +205,7 @@ it('handles boundary coordinate values', function (): void {
 it('handles missing context items', function (): void {
     $action = new GetAddressFromMapboxLatLngAction;
 
-    config(['services.mapbox.api_key' => 'test_key']);
+    config(['geo.config.api_keys.mapbox' => 'test_key']);
 
     Http::fake([
         '*' => Http::response([

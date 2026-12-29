@@ -182,13 +182,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Log',
+            'label' => 'Crea log',
         ],
         'edit' => [
-            'label' => 'Modifica Log',
+            'label' => 'Modifica log',
         ],
         'delete' => [
-            'label' => 'Elimina Log',
+            'label' => 'Elimina log',
         ],
     ],
 ];

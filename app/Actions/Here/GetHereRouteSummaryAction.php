@@ -29,7 +29,7 @@ final class GetHereRouteSummaryAction
      */
     public function execute(float $lat1, float $lon1, float $lat2, float $lon2): ?array
     {
-        $apiKey = app(GetTenantConfigValueAction::class)->execute('services.here.api_key');
+        $apiKey = app(GetTenantConfigValueAction::class)->execute('geo.config.api_keys.here');
         if (! is_string($apiKey) || trim($apiKey) === '') {
             return null;
         }

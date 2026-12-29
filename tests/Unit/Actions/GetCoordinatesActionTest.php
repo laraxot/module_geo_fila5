@@ -297,7 +297,8 @@ it('handles very long addresses', function (): void {
     $action = new GetCoordinatesAction;
 
     // Arrange
-    $address = str_repeat('Via Roma 123, Milano, Italia - ', 50).'Ufficio 4° piano';
+    // Sotto i 1.000 caratteri accettati da LocationData (#146).
+    $address = str_repeat('Via Roma 123, Milano, Italia - ', 30).'Ufficio 4° piano';
     $expectedLatitude = 45.4642;
     $expectedLongitude = 9.1900;
 

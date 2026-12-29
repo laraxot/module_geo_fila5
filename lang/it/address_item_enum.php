@@ -29,7 +29,7 @@ return [
             'color' => 'success',
         ],
         'street_number' => [
-            'label' => 'Numero Civico',
+            'label' => 'Numero civico',
             'description' => 'Numero civico dell\'indirizzo',
             'icon' => 'heroicon-o-home',
             'color' => 'info',
@@ -71,7 +71,7 @@ return [
             'color' => 'warning',
         ],
         'formatted_address' => [
-            'label' => 'Indirizzo Formattato',
+            'label' => 'Indirizzo formattato',
             'description' => 'Indirizzo completo formattato',
             'icon' => 'heroicon-o-document-text',
             'color' => 'gray',
@@ -152,13 +152,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -166,13 +166,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Address Item Enum',
+            'label' => 'Crea address item enum',
         ],
         'edit' => [
-            'label' => 'Modifica Address Item Enum',
+            'label' => 'Modifica address item enum',
         ],
         'delete' => [
-            'label' => 'Elimina Address Item Enum',
+            'label' => 'Elimina address item enum',
         ],
     ],
 ];

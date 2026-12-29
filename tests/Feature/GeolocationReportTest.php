@@ -11,7 +11,7 @@ use Modules\Geo\Tests\TestCase;
 uses(TestCase::class);
 
 /*
- * Esito anonimo delle richieste di posizione (docs/contracts/record-geolocation-report-action.md, Geo ADR 0006):
+ * Esito anonimo delle richieste di posizione (docs/contracts/operazioni-generali.md, Geo ADR 0006):
  * nel log solo esito, codice, precisione arrotondata, durata, permesso e user agent; mai coordinate ne' IP.
  */
 

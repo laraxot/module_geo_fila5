@@ -193,7 +193,6 @@ $allowlist = [
     'Place' => [
         'Modules/Geo/app/Actions/Maps/BuildGeoMapWidgetPayloadAction.php',
         'Modules/Geo/app/Actions/UpdateCoordinatesAction.php',
-        'Modules/Geo/app/Filament/Pages/DotswanMap.php',
         'Modules/Geo/app/Filament/Widgets/LocationMapWidget.php',
         'Modules/Geo/app/Filament/Widgets/OSMMapWidget.php',
         'Modules/Geo/app/Models/Policies/PlacePolicy.php',

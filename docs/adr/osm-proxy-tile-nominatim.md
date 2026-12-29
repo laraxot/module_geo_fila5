@@ -13,8 +13,8 @@ related:
   - ../../../Gdpr/docs/stories/0019-dcp-454-terze-parti-prima-del-consenso-gravatar-e-openstreetmap.story.md
   - ../../app/Actions/Osm/FetchOsmTileAction.php
   - ../../app/Actions/Osm/QueryNominatimAction.php
-  - ../contracts/fetch-osm-tile-action.md
-  - ../contracts/query-nominatim-action.md
+  - ../contracts/osm.md
+  - ../contracts/osm.md
   - ../../tests/Feature/OsmProxyTest.php
 superseded_by: ./0003-osm-proxy-tile-nominatim.md
 ---
@@ -70,7 +70,7 @@ Superseded da [0003-osm-proxy-tile-nominatim.md](0003-osm-proxy-tile-nominatim.m
   senza cookie con User-Agent e Referer, cache di almeno 7 giorni con richiesta condizionale, copia scaduta se OSM è giù,
   404 fuori griglia senza chiamare OSM, Nominatim in JSON con parametri filtrati e cache, 422 senza chiamata, spegnimento
   da config (503), mai più di 1 richiesta al secondo. Le singole regole hanno un group: vedi le tabelle Invarianti di
-  [FetchOsmTileAction](../contracts/fetch-osm-tile-action.md) e [QueryNominatimAction](../contracts/query-nominatim-action.md).
+  [FetchOsmTileAction](../contracts/osm.md#fetch-osm-tile-action-ecaf1879a5) e [QueryNominatimAction](../contracts/osm.md#query-nominatim-action-5a4d79e088).
 - Solo revisione: che i layout che vogliono zero terze parti dichiarino `data-geo-tile-url` / `data-geo-nominatim-url` su
   `<html>` (lettura in `resources/js/components/map/endpoints.js`) e che nessun componente JS chiami Nominatim mentre si
   digita. Nessun test controlla oggi le richieste del browser.

@@ -19,7 +19,8 @@ class FilterCoordinatesInRadius implements ValidationRule
         private readonly float $centerLatitude,
         private readonly float $centerLongitude,
         private readonly int $radius,
-    ) {}
+    ) {
+    }
 
     public function validate(string $attribute, mixed $value, \Closure $fail): void
     {

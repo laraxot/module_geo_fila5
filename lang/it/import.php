@@ -151,13 +151,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Import',
+            'label' => 'Crea import',
         ],
         'edit' => [
-            'label' => 'Modifica Import',
+            'label' => 'Modifica import',
         ],
         'delete' => [
-            'label' => 'Elimina Import',
+            'label' => 'Elimina import',
         ],
     ],
 ];

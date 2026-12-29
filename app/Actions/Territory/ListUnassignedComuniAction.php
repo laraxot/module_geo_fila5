@@ -20,7 +20,9 @@ final class ListUnassignedComuniAction
 {
     use QueueableAction;
 
-    public function __construct(private readonly ResolvePerimeterAtDateAction $perimeter) {}
+    public function __construct(private readonly GetPerimeterAtDateAction $perimeter)
+    {
+    }
 
     /**
      * Il tipo chiesto, nella forma canonica dell'import (minuscolo senza
@@ -49,7 +51,7 @@ final class ListUnassignedComuniAction
     public function execute(string $type, string $date): array
     {
         $type = self::normalizeType($type);
-        $assigned = array_keys(ResolvePerimeterAtDateAction::levelsByComune($this->perimeter->execute($date, $type)));
+        $assigned = array_keys(GetPerimeterAtDateAction::levelsByComune($this->perimeter->execute($date, $type)));
 
         $catalog = [];
         foreach (Comune::query()->get() as $comune) {

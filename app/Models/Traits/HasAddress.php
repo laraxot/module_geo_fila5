@@ -159,7 +159,7 @@ trait HasAddress
     {
         $address = $this->primaryAddress();
 
-        return $address ? $address->administrative_area_level_3 : null;
+        return $address ? $address->administrative_area_level_2 : null;
     }
 
     /**
@@ -169,7 +169,7 @@ trait HasAddress
     {
         $address = $this->primaryAddress();
 
-        return $address ? $address->administrative_area_level_2 : null;
+        return $address ? $address->administrative_area_level_1 : null;
     }
 
     /**
@@ -274,7 +274,7 @@ trait HasAddress
     }
 
     /**
-     * Scope: modelli con almeno un indirizzo nella provincia (`administrative_area_level_3`).
+     * Scope: modelli con almeno un indirizzo nella provincia (`administrative_area_level_2`).
      *
      * @param  Builder<TModel>  $query
      * @return Builder<TModel>
@@ -287,13 +287,13 @@ trait HasAddress
              * @param  Builder<Address>  $q
              */
             function (Builder $q) use ($province): void {
-                $q->where('administrative_area_level_3', $province);
+                $q->where('administrative_area_level_2', $province);
             },
         );
     }
 
     /**
-     * Scope: modelli con almeno un indirizzo nella regione (`administrative_area_level_2`).
+     * Scope: modelli con almeno un indirizzo nella regione (`administrative_area_level_1`).
      *
      * @param  Builder<TModel>  $query
      * @return Builder<TModel>
@@ -306,7 +306,7 @@ trait HasAddress
              * @param  Builder<Address>  $q
              */
             function (Builder $q) use ($region): void {
-                $q->where('administrative_area_level_2', $region);
+                $q->where('administrative_area_level_1', $region);
             },
         );
     }

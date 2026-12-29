@@ -14,4 +14,15 @@ return [
         'street_number' => ['label' => 'Street number'],
         'is_primary' => ['label' => 'Primary address'],
     ],
+    'sections' => [
+        'main' => [
+            'heading' => 'Main details',
+        ],
+        'address' => [
+            'heading' => 'Address',
+        ],
+        'position' => [
+            'heading' => 'Position',
+        ],
+    ],
 ];

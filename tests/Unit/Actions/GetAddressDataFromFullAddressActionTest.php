@@ -42,9 +42,9 @@ it('executes without throwing error for basic call', function (): void {
         'geo.config.driver' => null,
         'geo.config.api_keys.google_maps' => 'test-key',
         'geo.config.api_keys.bing_maps' => 'test-key',
-        'services.here.key' => 'test-key',
-        'services.mapbox.access_token' => 'test-key',
-        'services.opencage.key' => 'test-key',
+        'geo.config.api_keys.here' => 'test-key',
+        'geo.config.api_keys.mapbox' => 'test-key',
+        'geo.config.api_keys.opencage' => 'test-key',
     ]);
 
     $action = new GetAddressDataFromFullAddressAction;
@@ -65,7 +65,9 @@ function geocodeProviderStub(?AddressData $result, ?string $failure = null): obj
         /** @var list<string> */
         public array $calls = [];
 
-        public function __construct(private readonly ?AddressData $result, private readonly ?string $failure) {}
+        public function __construct(private readonly ?AddressData $result, private readonly ?string $failure)
+        {
+        }
 
         public function execute(string $address): ?AddressData
         {

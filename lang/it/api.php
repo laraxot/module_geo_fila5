@@ -193,13 +193,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Api',
+            'label' => 'Crea API',
         ],
         'edit' => [
-            'label' => 'Modifica Api',
+            'label' => 'Modifica API',
         ],
         'delete' => [
-            'label' => 'Elimina Api',
+            'label' => 'Elimina API',
         ],
     ],
 ];

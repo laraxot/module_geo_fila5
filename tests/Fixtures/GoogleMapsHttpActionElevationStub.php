@@ -17,7 +17,8 @@ final class GoogleMapsHttpActionElevationStub extends GoogleMapsHttpAction
     public function __construct(
         private array $elevationResponse = [],
         private ?\Throwable $exception = null,
-    ) {}
+    ) {
+    }
 
     /**
      * @return array<string, mixed>

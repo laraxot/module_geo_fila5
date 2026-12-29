@@ -3,7 +3,8 @@ title: "Geo · Architettura parte a"
 type: reference
 qmd: "Geo Architettura parte a indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Geo · Architettura parte a
@@ -11,12 +12,12 @@ updated: 2026-12-23
 Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vanno confrontate con le decisioni e i contratti correnti.
 
 - [duplicate relationship methods](#duplicate-relationship-methods-48279d01f2) · `duplicate-relationship-methods.md`
-- [architecture rules](#architecture-rules-1f866b2969) · `fundamentals/architecture-rules.md`
+- [Critical Architecture Rules](#architecture-rules-1f866b2969) · `fundamentals/architecture-rules.md` · stato draft
 - [geo actions summary](#geo-actions-summary-a35947594c) · `geo-actions-summary.md`
-- [geo actions sumy](#geo-actions-sumy-4438a1f08a) · `geo-actions-sumy.md`
+- [Geo Actions Summary](#geo-actions-sumy-4438a1f08a) · `geo-actions-sumy.md` · stato draft
 - [geo actions](#geo-actions-1d674ce66a) · `geo-actions.md`
 - [geo json model 1](#geo-json-model-modello-geojsonmodel-101de09d5b) · `geo-json-model-modello-geojsonmodel.md`
-- [geo models domain analysis](#geo-models-domain-analysis-a6395a4cfd) · `geo-models-domain-analysis.md`
+- [Analisi dominio modelli Geo (app/Models)](#geo-models-domain-analysis-a6395a4cfd) · `geo-models-domain-analysis.md` · stato draft
 - [geo json model](#geo-json-model-54d3666945) · `geo_json_model.md`
 - [geographic data management compendium](#geographic-data-management-compendium-922400874b) · `geographic-data-management-compendium.md`
 - [geographic models consolidation](#geographic-models-consolidation-d2a155f34f) · `geographic-models-consolidation.md`
@@ -26,13 +27,13 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [github actions](#github-actions-432c1c3bf3) · `git/github-actions.md`
 - [github actions setup](#github-actions-setup-f07aa41ef1) · `github-actions-setup.md`
 - [github interaction log](#github-interaction-log-a6bf97d3c7) · `github-interaction-log.md`
-- [github interaction log](#github-interaction-log-8a5cfc43ad) · `github_interaction_log.md`
+- [GitHub Interaction Log — Module Geo](#github-interaction-log-8a5cfc43ad) · `github_interaction_log.md` · stato superseded
 - [database](#database-46d9b3d038) · `install/database.md`
 - [database](#database-a4761485ff) · `it/config/database.md`
-- [json database](#json-database-62fe610d4f) · `json-database.md`
+- [JSON come Database per Dati Geografici](#json-database-62fe610d4f) · `json-database.md` · stato draft
 - [laraxot architecture principles](#laraxot-architecture-principles-a6f56ef851) · `laraxot-architecture-principles.md`
 - [laraxot migration principles uuid polymorphism](#laraxot-migration-principles-uuid-polymorphism-8934424fc7) · `laraxot-migration-principles-uuid-polymorphism.md`
-- [migration guide](#migration-guide-aefb327874) · `migration-guide.md`
+- [Migration Guide: Moving from  to Geo Module](#migration-guide-aefb327874) · `migration-guide.md` · stato draft
 - [migration morphs strategy](#migration-morphs-strategy-cdc108bfc6) · `migration-morphs-strategy.md`
 - [migration naming pattern 1](#migration-naming-pattern-convenzione-gestione-2eee02545c) · `migration-naming-pattern-convenzione-gestione.md`
 - [migration naming pattern](#migration-naming-pattern-090b1404dc) · `migration-naming-pattern.md`
@@ -44,7 +45,7 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [Detach Action](#detach-feb1b1888e) · `model/action/detach.md`
 - [Filter Relations Action](#filter-relations-b97e791e80) · `model/action/filter-relations.md`
 - [Store Action](#store-20ed3f7f9f) · `model/action/store.md`
-- [Updaet Action](#update-7647261987) · `model/action/update.md`
+- [Update Action {#update-action}](#update-7647261987) · `model/action/update.md` · stato draft
 - [model analysis](#model-analysis-360c0026a5) · `model-analysis.md`
 - [model casting fix](#model-casting-fix-a8123f4a61) · `model-casting-fix.md`
 - [model classification](#model-classification-7fb745de86) · `model-classification.md`
@@ -55,14 +56,13 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [modelli factory seeder analisi](#modelli-factory-seeder-analisi-c46c4fa77f) · `modelli_factory_seeder_analisi.md`
 - [address italian structure](#address-italian-structure-0396199040) · `models/address-italian-structure.md`
 - [address revised](#address-revised-5d26fe6e5f) · `models/address-revised.md`
-- [address](#address-e9885ff4f1) · `models/address.md`
+- [Modello Address](#address-e9885ff4f1) · `models/address.md` · stato draft
 - [comune sushi](#comune-sushi-d5eb2d8e48) · `models/comune-sushi.md`
 - [model analysis](#model-analysis-bdc647b8fa) · `models/model-analysis.md`
 - [model casting fix](#model-casting-fix-51da02f8aa) · `models/model-casting-fix.md`
-- [model classification](#model-classification-065dcfcb57) · `models/model-classification.md`
-- [model inheritance pattern](#model-inheritance-pattern-337cc51ae5) · `models/model-inheritance-pattern.md`
+- [Geo Module - Model Classification](#model-classification-065dcfcb57) · `models/model-classification.md` · stato draft
+- [Principio di Ereditarietà nei Modelli](#model-inheritance-pattern-337cc51ae5) · `models/model-inheritance-pattern.md` · stato superseded
 - [model inheritance](#model-inheritance-7773f4493d) · `models/model-inheritance.md`
-- [model inheritance pattern](#model-inheritance-pattern-337cc51ae5) · `models/model_inheritance_pattern.md`
 - [models analysis](#models-analysis-dace61ba2c) · `models/models-analysis.md`
 - [models factory seeder analysis](#models-factory-seeder-analysis-87e0495db9) · `models/models-factory-seeder-analysis.md`
 - [models migrations status](#models-migrations-status-5e1a2031e8) · `models/models-migrations-status.md`
@@ -71,15 +71,15 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [models factory seeder analysis](#models-factory-seeder-analysis-54cbe33bc4) · `models-factory-seeder-analysis.md`
 - [models migrations status](#models-migrations-status-760e95a3c3) · `models-migrations-status.md`
 - [architecture](#architecture-84a2e8f83e) · `modules/IndennitaResponsabilita/architecture.md`
-- [architecture](#architecture-cee520277b) · `modules/indennitaresponsabilita/architecture.md`
+- [Architettura del modulo IndennitaResponsabilita](#architecture-cee520277b) · `modules/indennitaresponsabilita/architecture.md` · stato draft
 - [morphs relationship patterns](#morphs-relationship-patterns-0dee430a1a) · `morphs-relationship-patterns.md`
 - [morphs relationships](#morphs-relationships-2ee6e8ebbd) · `morphs-relationships.md`
 - [morphs relationship patterns](#morphs-relationship-patterns-e83e6cf5ae) · `morphs_relationship_patterns.md`
 - [nestedset migration best practices](#nestedset-migration-best-practices-fa92d045a3) · `nestedset-migration-best-practices.md`
-- [On-Demand Pattern — Module Geo](#on-demand-pattern-1df90351a0) · `on-demand-pattern.md`
-- [README](#readme-8cd6f10727) · `patterns/README.md`
+- [On-Demand Pattern — Module **Geo**](#on-demand-pattern-1df90351a0) · `on-demand-pattern.md` · stato draft
+- [🏗️ Design Patterns PTVX](#readme-8cd6f10727) · `patterns/README.md` · stato draft
 - [action](#action-58e52065b6) · `patterns/action.md`
-- [checklist](#checklist-60fd27eef1) · `patterns/checklist.md`
+- [📋 Checklist Pattern](#checklist-60fd27eef1) · `patterns/checklist.md` · stato draft
 - [database](#database-656b17d632) · `patterns/database.md`
 - [dto](#dto-5701dc3137) · `patterns/dto.md`
 - [laravel](#laravel-dae502a205) · `patterns/laravel.md`
@@ -103,7 +103,6 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [unified comune model](#unified-comune-model-52a951c941) · `unified-comune-model.md`
 - [unified comune model analysis](#unified-comune-model-analysis-eeecf377e3) · `unified_comune_model_analysis.md`
 - [update coordinates bulk action](#update-coordinates-bulk-action-9372586fdd) · `update-coordinates-bulk-action.md`
-- [standardized geo architecture](#standardized-geo-architecture-24ce81b854) · `wiki/decisions/standardized-geo-architecture.md`
 - [wizard location data flow](#wizard-location-data-flow-aff81c59a9) · `wizard-location-data-flow.md`
 
 <a id="duplicate-relationship-methods-48279d01f2"></a>
@@ -111,22 +110,6 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 ## duplicate relationship methods
 
 Fonte `duplicate-relationship-methods.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "duplicate relationship methods"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "duplicate relationship methods"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Censimento Metodi Relazione Duplicati
 
@@ -393,33 +376,15 @@ Cross-modulo: User, Tenant, Incentivi, Performance. Pattern standard Laravel, no
 
 <a id="architecture-rules-1f866b2969"></a>
 
-## architecture rules
+## Critical Architecture Rules
 
-Fonte `fundamentals/architecture-rules.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "architecture rules"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "architecture rules"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Critical Architecture Rules
+Fonte `fundamentals/architecture-rules.md` · stato draft
 
 > **⚠️ CRITICAL**: These are the most important rules that must always be followed.
 
-## 🚨 Never Break These Rules
+#### 🚨 Never Break These Rules
 
-### 1. NEVER Extend Filament Classes Directly
+##### 1. NEVER Extend Filament Classes Directly
 
 ```php
 // ❌ WRONG
@@ -431,7 +396,7 @@ class MyPage extends Modules\Xot\Filament\Pages\XotBasePage
 class MyResource extends Modules\Xot\Filament\Resources\XotBaseResource
 ```
 
-### 2. NEVER Use Hardcoded Labels
+##### 2. NEVER Use Hardcoded Labels
 
 ```php
 // ❌ WRONG
@@ -441,7 +406,7 @@ TextInput::make('name')->label('Nome')->placeholder('Inserisci nome')
 TextInput::make('name') // Translation handled automatically via lang files
 ```
 
-### 3. NEVER Use Services Directly - Always Use Actions
+##### 3. NEVER Use Services Directly - Always Use Actions
 
 ```php
 // ❌ WRONG
@@ -457,7 +422,7 @@ class CreateUserAction {
 }
 ```
 
-### 4. NEVER Use property_exists() with Eloquent Models
+##### 4. NEVER Use property_exists() with Eloquent Models
 
 ```php
 // ❌ WRONG
@@ -471,9 +436,9 @@ if (isset($model->email)) {
 }
 ```
 
-## 🏗️ Module Architecture Requirements
+#### 🏗️ Module Architecture Requirements
 
-### Namespace Structure
+##### Namespace Structure
 
 ```php
 // ✅ CORRECT - Clean module namespaces
@@ -484,7 +449,7 @@ namespace Modules\Ptv\Filament\Resources;
 namespace Modules\User\App\Models;
 ```
 
-### Required Base Classes
+##### Required Base Classes
 
 ```php
 // ✅ CORRECT - Always extend XotBase classes
@@ -503,7 +468,7 @@ class ProcessUserDataAction {
 }
 ```
 
-## 📋 Pre-Commit Critical Checklist
+#### 📋 Pre-Commit Critical Checklist
 
 **MANDATORY** - Check these before every commit:
 
@@ -515,16 +480,24 @@ class ProcessUserDataAction {
 - [ ] **Translation Structure**: Lang files follow proper hierarchical structure
 - [ ] **Actions not Services**: Business logic in Actions, not Services
 
-## 🔗 Related Documentation
+#### 🔗 Related Documentation
 
-- [Module Structure](raccolta-funzionalita-parte-a.md#module-structure-c23e2dbf37) - How modules should be organized
-- [Code Conventions](raccolta-funzionalita-parte-a.md#conventions-1ebc7643b4) - Detailed coding standards
-- [Common Pitfalls](../development/pitfalls.md) - Mistakes to avoid
+- [Module Structure](raccolta-funzionalita.md#module-structure-c23e2dbf37) - How modules should be organized
+- [Code Conventions](raccolta-funzionalita.md#conventions-1ebc7643b4) - Detailed coding standards
+- [Common Pitfalls](../../qualita/development/pitfalls.md) - Mistakes to avoid
 - [Eloquent Properties](raccolta-funzionalita.md#eloquent-properties-a3a4796276) - Model best practices
 
 ---
 
-**Priority**: 🔴 Critical (Read First)
+title: "architecture rules"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "architecture rules"
+issues: []
+discussions: []
+**Priority**: 🔴 Critical (Read First)  
 **Version**: 3.0 (DRY + KISS Refactor)
 
 
@@ -532,7 +505,7 @@ class ProcessUserDataAction {
 
 ## geo actions summary
 
-Fonte `geo-actions-summary.md`
+Fonte `geo-actions-summary.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -551,41 +524,53 @@ superseded_by: geo-actions-sumy.md
 
 </details>
 
-# Geo Actions Summary
+Testo uguale o quasi a [Geo Actions Summary](#geo-actions-sumy-4438a1f08a). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-architettura-parte-a.md`.
 
-## Overview
+Righe presenti solo qui:
+
+
+**Geo Actions Summary**
+
+
+<a id="geo-actions-sumy-4438a1f08a"></a>
+
+## Geo Actions Summary
+
+Fonte `geo-actions-sumy.md` · stato draft
+
+#### Overview
 
 The Geo module provides a comprehensive set of Actions for geocoding, distance calculation, elevation data, and location clustering. All actions have been cleaned and verified to be PHPStan compliant.
 
-## Available Actions
+#### Available Actions
 
-### Core Geocoding Actions
+##### Core Geocoding Actions
 
 1. **GetCoordinatesAction** - Converts addresses to coordinates using Google Maps API
 2. **BingMaps/GetAddressFromBingMapsAction** - Reverse geocoding using Bing Maps API
 
-### Distance and Calculation Actions
+##### Distance and Calculation Actions
 
 3. **CalculateDistanceAction** - Calculates distance between coordinates using Google Maps API
 4. **FilterCoordinatesAction** - Filters coordinates based on geographic criteria
 
-### Elevation Actions
+##### Elevation Actions
 
 5. **Elevation/FetchOpenElevationAction** - Gets elevation data from OpenElevation API
 6. **Elevation/GetElevationAction** - Gets elevation data using Google Maps Elevation API
 
-### Location Processing Actions
+##### Location Processing Actions
 
 7. **ClusterLocationsAction** - Groups nearby locations into clusters
 8. **UpdateCoordinatesAction** - Updates coordinates for a single place
 9. **UpdateCoordinatesBulkAction** - Bulk updates coordinates for multiple places
 
-## Filament Integration
+#### Filament Integration
 
-### Bulk Actions
+##### Bulk Actions
 - **UpdateCoordinatesBulkAction** - Filament bulk action for updating coordinates in admin interface
 
-## PHPStan Compliance
+#### PHPStan Compliance
 
 All actions in the Geo module are now PHPStan compliant:
 - ✅ Proper type hints and return types
@@ -593,7 +578,7 @@ All actions in the Geo module are now PHPStan compliant:
 - ✅ No duplicate imports or throws
 - ✅ Proper documentation with PHPDoc
 
-## Usage Examples
+#### Usage Examples
 
 ```php
 // Get coordinates for an address
@@ -611,7 +596,7 @@ $elevation = app(GetElevationAction::class)->execute($latitude, $longitude);
 $clusters = app(ClusterLocationsAction::class)->execute($locations, $radius);
 ```
 
-## Configuration
+#### Configuration
 
 All actions require proper API keys configured in `config/services.php`:
 
@@ -626,21 +611,21 @@ All actions require proper API keys configured in `config/services.php`:
 ],
 ```
 
-## Error Handling
+#### Error Handling
 
 Actions implement consistent error handling:
 - Return `null` for API failures
 - Throw specific exceptions for invalid input
 - Log errors for debugging purposes
 
-## Performance Considerations
+#### Performance Considerations
 
 - Actions implement caching where appropriate
 - Bulk operations use efficient batch processing
 - API calls include proper timeout handling
 - Rate limiting considerations for external APIs
 
-## Testing
+#### Testing
 
 All actions include comprehensive unit tests covering:
 - Successful API responses
@@ -648,137 +633,30 @@ All actions include comprehensive unit tests covering:
 - Edge cases (empty addresses, invalid coordinates)
 - Network failures
 
-## Documentation
+#### Documentation
 
 For detailed implementation guides and advanced usage, see:
 - `docs/actions/` directory for action-specific documentation
 - `docs/services/` for service layer documentation
 - Language files in `lang/it/actions.php` for UI translations
 
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
 
-<a id="geo-actions-sumy-4438a1f08a"></a>
-
-## geo actions sumy
-
-Fonte `geo-actions-sumy.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "geo actions sumy"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "geo actions sumy"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Geo Actions Summary
-
-## Overview
-
-The Geo module provides a comprehensive set of Actions for geocoding, distance calculation, elevation data, and location clustering. All actions have been cleaned and verified to be PHPStan compliant.
-
-## Available Actions
-
-### Core Geocoding Actions
-
-1. **GetCoordinatesAction** - Converts addresses to coordinates using Google Maps API
-2. **BingMaps/GetAddressFromBingMapsAction** - Reverse geocoding using Bing Maps API
-
-### Distance and Calculation Actions
-
-3. **CalculateDistanceAction** - Calculates distance between coordinates using Google Maps API
-4. **FilterCoordinatesAction** - Filters coordinates based on geographic criteria
-
-### Elevation Actions
-
-5. **Elevation/FetchOpenElevationAction** - Gets elevation data from OpenElevation API
-6. **Elevation/GetElevationAction** - Gets elevation data using Google Maps Elevation API
-
-### Location Processing Actions
-
-7. **ClusterLocationsAction** - Groups nearby locations into clusters
-8. **UpdateCoordinatesAction** - Updates coordinates for a single place
-9. **UpdateCoordinatesBulkAction** - Bulk updates coordinates for multiple places
-
-## Filament Integration
-
-### Bulk Actions
-- **UpdateCoordinatesBulkAction** - Filament bulk action for updating coordinates in admin interface
-
-## PHPStan Compliance
-
-All actions in the Geo module are now PHPStan compliant:
-- ✅ Proper type hints and return types
-- ✅ Correct exception handling
-- ✅ No duplicate imports or throws
-- ✅ Proper documentation with PHPDoc
-
-## Usage Examples
-
-```php
+~~~~~~text
 // Get coordinates for an address (?LocationData)
 $location = app(GetCoordinatesAction::class)->execute('Via Roma 1, Milano');
-
 // Calculate distance between two points (LocationData, LocationData): array
 $distance = app(CalculateDistanceAction::class)->execute($origin, $destination);
-
 // Get elevation for a point (LocationData): float
 $elevation = app(GetElevationAction::class)->execute($location);
-
-// Cluster locations
-$clusters = app(ClusterLocationsAction::class)->execute($locations, $radius);
-```
-
-## Configuration
-
-All actions require proper API keys configured in `config/services.php`:
-
-```php
-'google' => [
-    'maps' => [
         'key' => env('GOOGLE_MAPS_API_KEY'),   // letta da GetCoordinatesAction
-    ],
     'maps_api_key' => env('GOOGLE_MAPS_API_KEY'), // letta da GetAddressFromGoogleMapsAction, GetCoordinatesByAddressAction
-],
-'bing' => [
-    'maps_api_key' => env('BING_MAPS_API_KEY'),
-],
-```
-
-## Error Handling
-
-Actions implement consistent error handling:
 - `GetCoordinatesAction`: `RuntimeException` se manca la chiave API o l'HTTP fallisce; `null` se Google risponde con status diverso da `OK`
 - Le altre Actions variano: leggere il metodo `execute()` prima di assumere il contratto
-
-## Performance Considerations
-
-- Actions implement caching where appropriate
-- Bulk operations use efficient batch processing
-- API calls include proper timeout handling
-- Rate limiting considerations for external APIs
-
-## Testing
-
-All actions include comprehensive unit tests covering:
-- Successful API responses
-- Error conditions
-- Edge cases (empty addresses, invalid coordinates)
-- Network failures
-
-## Documentation
-
-For detailed implementation guides and advanced usage, see:
-- `docs/actions/` directory for action-specific documentation
 - `docs/services/geocoding.md` (storico: i Services sono ritirati, vale il layer Actions)
-- Language files in `lang/it/actions.php` for UI translations
+~~~~~~
+
+</details>
 
 
 <a id="geo-actions-1d674ce66a"></a>
@@ -786,22 +664,6 @@ For detailed implementation guides and advanced usage, see:
 ## geo actions
 
 Fonte `geo-actions.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "geo actions"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "geo actions"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Geo Actions Architecture
 
@@ -845,526 +707,51 @@ This document describes the reusable actions available in the Geo module.
 
 Fonte `geo-json-model-modello-geojsonmodel.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Modello GeoJsonModel (ispirato a Squire) per Laravel](../argomenti/dati.md#geo-json-model-1-aa537c7b86). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-architettura-parte-a.md`.
 
-~~~yaml
-title: "geo json model 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "geo json model 1"
-issues: []
-discussions: []
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Modello GeoJsonModel (ispirato a Squire) per Laravel
+**Modello GeoJsonModel (ispirato a Squire) per Laravel**
 
-## Filosofia e motivazione
 
-- **KISS**: Nessuna necessità di creare tabelle/migration per dati statici e condivisi come regioni, province, comuni, CAP. Il dato rimane "immutabile" e facilmente versionabile.
-- **DRY**: Una sola fonte di verità (il file JSON, es: `comuni.json`), facilmente aggiornabile e condivisa da tutto il sistema.
-- **Performance**: Per dataset di dimensioni ridotte/medie, la lettura da file + cache è più che sufficiente e non grava sul database.
-- **Zen**: Il dato "vive" fuori dal DB, è sempre coerente, trasparente e ispezionabile.
-- **Politica**: Separazione netta tra dominio applicativo e dati statici; niente coupling forzato con il DB.
+**5. Collegamenti utili**
 
-## Struttura proposta
-
-### 1. File dati
-
-- Tutti i dati geografici sono contenuti in `/Modules/Geo/resources/json/comuni.json`.
-- Il file contiene array di oggetti con chiavi come: `region`, `province`, `city`, `cap`, `istat`, ecc.
-- Esempio struttura:
-
-```json
-[
-  {
-    "region": "Lombardia",
-    "province": "Milano",
-    "city": "Milano",
-    "cap": "20100",
-    "istat": "015146"
-  },
-  ...
-]
-```
-
-### 2. GeoJsonModel base (readonly)
-
-- Una classe base `GeoJsonModel` che legge e cache-izza il contenuto del JSON.
-- Espone metodi simili a Eloquent/Collection: `all()`, `where()`, `find($id)`.
-- Le classi specifiche (Region, Province, City, Cap) estendono questa base e forniscono filtri/estrazioni dedicate.
-
-#### Esempio base:
-
-```php
-namespace Modules\Geo\Models;
-
-use Illuminate\Support\Collection;
-
-abstract class GeoJsonModel
-{
-    protected static string $jsonFile = '';
-
-    protected static function loadData(): Collection
-    {
-        $path = module_path('Geo', 'Resources/json/comuni.json');
-        $data = cache()->rememberForever('geo_comuni_json', fn() => json_decode(file_get_contents($path), true));
-        return collect($data);
-    }
-
-    public static function all(): Collection
-    {
-        return static::loadData();
-    }
-
-    public static function where($key, $value): Collection
-    {
-        return static::all()->where($key, $value);
-    }
-}
-```
-
-#### Esempi di estensione:
-
-```php
-class Region extends GeoJsonModel
-{
-    public static function all(): Collection
-    {
-        return static::loadData()->pluck('region')->unique()->values();
-    }
-}
-
-class Province extends GeoJsonModel
-{
-    public static function byRegion($region): Collection
-    {
-        return static::loadData()->where('region', $region)->pluck('province')->unique()->values();
-    }
-}
-
-class City extends GeoJsonModel
-{
-    public static function byProvince($province): Collection
-    {
-        return static::loadData()->where('province', $province)->pluck('city')->unique()->values();
-    }
-}
-
-class Cap extends GeoJsonModel
-{
-    public static function byCity($city): Collection
-    {
-        return static::loadData()->where('city', $city)->pluck('cap')->unique()->values();
-    }
-}
-```
-
-### 3. Utilizzo in Filament (Select dinamici)
-
-Esempio di implementazione di select dinamiche per regioni, province, città e cap:
-
-```php
-Select::make('region')
-    ->options(fn () => \Modules\Geo\Models\Region::all()->mapWithKeys(fn($item) => [$item => $item]))
-    ->live()
-    ->afterStateUpdated(fn ($set) => $set('province', null));
-
-Select::make('province')
-    ->options(fn ($get) => \Modules\Geo\Models\Province::byRegion($get('region'))->mapWithKeys(fn($item) => [$item => $item]))
-    ->live()
-    ->afterStateUpdated(fn ($set) => $set('city', null))
-    ->visible(fn ($get) => filled($get('region')));
-
-Select::make('city')
-    ->options(fn ($get) => \Modules\Geo\Models\City::byProvince($get('province'))->mapWithKeys(fn($item) => [$item => $item]))
-    ->live()
-    ->afterStateUpdated(fn ($set) => $set('cap', null))
-    ->visible(fn ($get) => filled($get('province')));
-
-Select::make('cap')
-    ->options(fn ($get) => \Modules\Geo\Models\Cap::byCity($get('city'))->mapWithKeys(fn($item) => [$item => $item]))
-    ->visible(fn ($get) => filled($get('city')));
-```
-
-### 4. Best practice e note operative
-
-- Versionare sempre il file json.
-- Documentare la struttura del json e mantenerla coerente.
-- Se il json cresce molto, valutare slicing o indicizzazione.
-- Per performance, sfruttare cache Laravel.
-- Se serve compatibilità Eloquent, usare macro/traits per Collection.
-- Collegare questa documentazione a Xot/project_docs/module-structure.md e a <main module>/project_docs/geo-integration.md.
-
-### 5. Collegamenti utili
-
-- [Squire PHP](https://github.com/squirephp/squire)
 - Geo/module_geo.md
-- Xot/module-structure.md
-- <main module>/project_docs/geo-integration.md
 
-## Confronto: GeoJsonModel vs Laravel Sushi
+**Esempio pratico: modello unico Comune**
 
-### 1. GeoJsonModel (JSON statico + Collection)
-- **Vantaggi**:
-  - 100% nessuna dipendenza esterna (solo Laravel base)
-  - 100% leggibile/versionabile (il file json è ispezionabile, diffabile, editabile)
-  - 95% performance ottima per dataset < 50.000 record (cache Laravel, nessun DB query)
-  - 100% compatibile con deploy su qualsiasi ambiente (nessun requisito SQLite)
-  - 100% DRY: una sola fonte di verità, nessuna duplicazione
-  - 100% KISS: nessuna migrazione, nessun seeder, nessun DB
-  - 90% facilità di aggiornamento (basta sostituire il file json)
-- **Svantaggi**:
-  - 60% non hai Eloquent completo (no relazioni, no query avanzate, no mutator/accessor)
-  - 80% non hai route model binding automatico
-  - 70% non hai validazione schema automatica (ma puoi aggiungerla)
-  - 60% non adatto a dataset > 100.000 record (ram/caching)
-  - 0% scrittura: solo readonly
+- Vedi anche [geo_entities.md](raccolta-funzionalita.md#geo-entities-401325d4f5) per motivazione e percentuali di adozione.
 
-### 2. Laravel Sushi
-- **Vantaggi**:
-  - 100% Eloquent API: puoi usare relazioni, query builder, accessors, mutators, route model binding
-  - 90% performance ottima per dataset < 20.000 record (cache su SQLite in RAM)
-  - 100% nessuna migrazione, nessun DB server richiesto (usa SQLite embedded)
-  - 100% DRY: puoi caricare dati da array, config, API, CSV, JSON
-  - 90% facilità di test (puoi mockare facilmente i dati)
-  - 100% compatibile con tutte le feature Eloquent (tranne scrittura)
-- **Svantaggi**:
-  - 80% dipendenza da package esterno (Sushi)
-  - 70% richiede estensione PHP SQLite abilitata (non sempre disponibile su hosting condivisi)
-  - 60% gestione cache: se cambi i dati, devi gestire cache busting
-  - 60% meno trasparente per chi non conosce Sushi
-  - 0% scrittura: solo readonly
+**Considerazioni finali**
 
-### 3. Percentuali di utilizzo e scenari
-- **GeoJsonModel**: consigliato per dati geografici statici, reference, lookup, configurazioni, dove serve massima trasparenza e semplicità (80% dei casi in progetti multi-tenant, multi-modulo, open-source)
-- **Sushi**: consigliato per dati statici che devono essere "Eloquent-like" (relazioni, query avanzate, route model binding), demo, test, prototipi, o quando vuoi sfruttare l'ecosistema Eloquent senza DB (20% dei casi, soprattutto in progetti Laravel puri, SaaS, package)
+- Vedi anche [geo_entities.md](raccolta-funzionalita.md#geo-entities-401325d4f5) per motivazione e percentuali di adozione.
 
-### 4. Considerazioni finali
-- **GeoJsonModel** è più trasparente, più semplice, più portabile, più adatto a progetti open-source, multi-modulo, e a team che vogliono massima leggibilità e versionamento dei dati.
-- **Sushi** è più potente se vuoi la sintassi Eloquent completa, relazioni, e route model binding, ma richiede SQLite e una dipendenza esterna.
-- **Entrambi** sono readonly e ideali per dati statici. Se serve scrittura, serve un DB vero.
-- **Performance**: per < 10.000 record sono equivalenti; tra 10.000 e 50.000 record GeoJsonModel vince per semplicità, sopra i 50.000 serve valutare DB o slicing.
+**Collegamenti**
 
-## Esempio di scelta
-- **Progetto multi-modulo, open-source, con dati geografici statici**: **GeoJsonModel** (90% dei casi)
-- **Prototipo, SaaS, demo, o vuoi Eloquent completo senza DB**: **Sushi** (10% dei casi)
+- [geo_entities.md](raccolta-funzionalita.md#geo-entities-401325d4f5)
 
-## Collegamenti
-- [Laravel Sushi](https://github.com/calebporzio/sushi)
-- [Squire PHP](https://github.com/squirephp/squire)
-- [GeoJsonModel: struttura e motivazione](../../geo-json-model.md)
-- [json-database.md](raccolta-architettura-parte-a.md#json-database-62fe610d4f)
-- [squire-integration.md](raccolta-funzionalita-parte-c.md#squire-integration-008faa47b6)
+**Esempio di implementazione completa per ComuneSushi**
 
-## Esempio pratico: modello unico Comune
+- Vedi anche [geo_entities.md](raccolta-funzionalita.md#geo-entities-401325d4f5) e [squire-integration.md](raccolta-funzionalita-parte-a.md#squire-integration-008faa47b6) per altri confronti e strategie.
 
-```php
-namespace Modules\Geo\Models;
+**Consigli operativi**
 
-use Illuminate\Support\Collection;
-
-class Comune extends GeoJsonModel
-{
-    public static function byRegion(string $regionCode): Collection { /* ... */ }
-    public static function byProvince(string $provinceCode): Collection { /* ... */ }
-    public static function byCity(string $cityName): Collection { /* ... */ }
-    public static function byCap(string $cap): Collection { /* ... */ }
-    public static function byIstat(string $istat): Collection { /* ... */ }
-    public static function allRegions(): Collection { /* ... */ }
-    public static function allProvinces(): Collection { /* ... */ }
-    public static function allCities(): Collection { /* ... */ }
-    public static function allCaps(): Collection { /* ... */ }
-}
-```
-
-- Tutti i filtri e le select dinamiche ora usano solo il modello Comune.
-- Vedi anche [geo_entities.md](raccolta-funzionalita-parte-a.md#geo-entities-401325d4f5) per motivazione e percentuali di adozione.
-
-## Analisi: Comune come modello Sushi
-
-### Motivazione
-- Sushi permette di usare Eloquent su dati statici senza DB, caricando i dati da array/config/json e usando SQLite in RAM.
-- Potremmo implementare Comune come modello Sushi per avere:
-  - Query Eloquent (where, order, relazioni, accessors, mutators)
-  - Route model binding
-  - Compatibilità con package che richiedono Eloquent
-  - API uniforme per chi lavora solo con Eloquent
-
-### Vantaggi (nel nostro contesto)
-- **90%**: Query Eloquent, relazioni, accessors, mutators, route model binding
-- **80%**: Facilità di test e mock (Sushi è molto usato nei test)
-- **80%**: Compatibilità con package Laravel che richiedono Eloquent
-- **70%**: Possibilità di aggiungere facilmente relazioni virtuali (es: region/province/city come belongsTo)
-- **70%**: API più uniforme per chi lavora solo con Eloquent
-
-### Svantaggi (nel nostro contesto)
-- **80%**: Dipendenza da package esterno (Sushi)
-- **70%**: Richiede estensione PHP SQLite abilitata (non sempre disponibile su hosting condivisi o ambienti dockerizzati minimal)
-- **60%**: Gestione cache meno trasparente rispetto a Laravel cache (Sushi usa SQLite in RAM, non la cache Laravel)
-- **60%**: Minor trasparenza per chi non conosce Sushi (debug, override, ecc.)
-- **50%**: Per dataset > 20.000 record, performance e RAM vanno testate
-- **0%**: Scrittura: sempre readonly
-
-### Esempio pratico di modello Sushi
-
-```php
-namespace Modules\Geo\Models;
-
-use Illuminate\Database\Eloquent\Model;
-use Sushi\Sushi;
-
-class ComuneSushi extends Model
-{
-    use Sushi;
-
-    public function getRows(): array
-    {
-        // Carica il json come array associativo
-        $json = file_get_contents(module_path('Geo', 'resources/json/comuni.json'));
-        return json_decode($json, true);
-    }
-
-    // Esempio di relazione virtuale
-    public function regione()
-    {
-        return $this->belongsTo(RegionSushi::class, 'regione.codice', 'codice');
-    }
-}
-```
-
-### Raccomandazioni per il nostro progetto
-- **Consigliato**:
-  - Se serve compatibilità Eloquent completa (relazioni, accessors, mutators, route model binding)
-  - Se si vuole integrare con package Laravel che richiedono Eloquent
-  - Se si lavora in ambienti dove SQLite è sempre disponibile
-- **Sconsigliato**:
-  - Se si vuole massima trasparenza, semplicità, portabilità e nessuna dipendenza esterna
-  - Se si lavora in ambienti dove SQLite non è garantito
-  - Se si vuole usare la cache Laravel per invalidazione e slicing avanzato
-
-### Considerazioni finali
-- **Comune Sushi** è una soluzione potente per chi vuole Eloquent completo su dati statici, ma introduce una dipendenza e un requisito tecnico (SQLite) che va valutato per ogni ambiente.
-- **Comune (GeoJsonModel)** rimane la soluzione più trasparente, portabile e "zen" per la maggior parte dei progetti multi-modulo, open-source, e per chi vuole massima leggibilità e controllo.
-- **Strategia consigliata**: mantenere Comune (GeoJsonModel) come default, ma documentare e testare una variante Sushi per chi ha bisogno di Eloquent puro.
-
----
-- Vedi anche [geo_entities.md](raccolta-funzionalita-parte-a.md#geo-entities-401325d4f5) per motivazione e percentuali di adozione.
-
-## Approfondimento: Sushi (calebporzio/sushi) per modelli geografici
-
-### Cos'è Sushi?
-- Sushi è un "array driver" per Eloquent: permette di creare modelli Eloquent da array, JSON, config, API, senza DB reale.
-- I dati vengono caricati in una tabella SQLite temporanea (in RAM o su disco), e puoi usare TUTTE le query Eloquent, relazioni, accessors, mutators, route model binding, validazione exists, ecc.
-- Perfetto per dati statici, reference, lookup, fixture, demo, test, blog, config, ruoli, geo, ecc.
-
-### Come funziona
-- Si usa il trait `Sushi` su un modello Eloquent.
-- Si fornisce un array statico (`$rows`) o si implementa `getRows()` per caricare i dati (anche da file json, csv, API, ecc).
-- Sushi crea una tabella SQLite e la popola con i dati forniti.
-- Puoi definire schema custom, relazioni, accessors, mutators, chunk size, cache reference path, ecc.
-
-### Esempio pratico: ComuneSushi
-
-```php
-namespace Modules\Geo\Models;
-
-use Illuminate\Database\Eloquent\Model;
-use Sushi\Sushi;
-
-class ComuneSushi extends Model
-{
-    use Sushi;
-
-    public function getRows(): array
-    {
-        $json = file_get_contents(module_path('Geo', 'resources/json/comuni.json'));
-        return json_decode($json, true);
-    }
-
-    // Relazione virtuale (esempio)
-    public function regione()
-    {
-        return $this->belongsTo(RegionSushi::class, 'regione.codice', 'codice');
-    }
-
-    // Se vuoi cache persistente tra richieste
-    protected function sushiShouldCache() { return true; }
-    protected function sushiCacheReferencePath() { return module_path('Geo', 'resources/json/comuni.json'); }
-}
-```
-
-### Vantaggi
-- **100%** API Eloquent completa: where, order, relazioni, accessors, mutators, route model binding, validazione exists, Scout, ecc.
-- **90%** Perfetto per test, fixture, demo, prototipi, dati reference, blog, config, geo, ruoli, ecc.
-- **80%** Puoi caricare dati da qualsiasi fonte (array, json, csv, API, config, ecc.)
-- **80%** Nessuna migrazione, nessun DB server, nessun seeder
-- **80%** Puoi definire schema custom, chunk size, cache reference path
-- **70%** Compatibile con Backpack, Filament, Nova, package Eloquent
-
-### Svantaggi e caveat
-- **80%** Dipendenza da package esterno (Sushi)
-- **80%** Richiede estensione PHP SQLite abilitata (non sempre disponibile su hosting condivisi o docker minimal)
-- **70%** Gestione cache: se il file json cambia, serve bustare la cache (usa sushiCacheReferencePath)
-- **60%** Dove serve massima trasparenza/portabilità, GeoJsonModel è più "zen"
-- **60%** Dove serve slicing avanzato/cache Laravel, GeoJsonModel è più flessibile
-- **50%** Per dataset > 20.000 record, testare RAM e performance
-- **30%** Alcuni metodi Eloquent (es. whereHas tra modelli Sushi diversi) non funzionano (perché ogni modello ha un DB SQLite separato)
-- **0%** Scrittura: sempre readonly
-
-### Percentuali e scenari
-- **ComuneSushi**: consigliato per chi vuole Eloquent puro, relazioni, validazione exists, route model binding, compatibilità package, test, demo, prototipi, blog, config, geo reference, ecc. (~20-30% dei casi in progetti Laravel puri, SaaS, package, admin panel avanzati)
-- **GeoJsonModel**: consigliato per massima trasparenza, portabilità, semplicità, multi-modulo, open-source, slicing/cache avanzato, ambienti senza SQLite, team che vogliono leggibilità e controllo. (~70-80% dei casi in progetti multi-modulo, open-source, multi-tenant, geo reference, ecc.)
-
-### Consigli operativi
-- Se vuoi Eloquent completo, relazioni, validazione exists, route model binding, compatibilità con package Laravel, **Sushi è la scelta migliore**.
-- Se vuoi massima trasparenza, portabilità, nessuna dipendenza, cache Laravel, slicing avanzato, **GeoJsonModel è la scelta migliore**.
-- Puoi mantenere entrambi: `Comune` (GeoJsonModel) come default, `ComuneSushi` come variante Eloquent per chi ne ha bisogno.
-- Documenta sempre la scelta e i caveat in docs.
-
-### Collegamenti
-- [Sito ufficiale Sushi](https://usesushi.dev/)
-- [GitHub Sushi](https://github.com/calebporzio/sushi)
-- [Esempi avanzati](https://jasonlbeggs.com/blog/laravel-sushi)
-- [geo_entities.md](raccolta-funzionalita-parte-a.md#geo-entities-401325d4f5)
-
----
-
-## Esempio di implementazione completa per ComuneSushi
-
-```php
-namespace Modules\Geo\Models;
-
-use Illuminate\Database\Eloquent\Model;
-use Sushi\Sushi;
-
-class ComuneSushi extends Model
-{
-    use Sushi;
-
-    public function getRows(): array
-    {
-        $json = file_get_contents(module_path('Geo', 'resources/json/comuni.json'));
-        return json_decode($json, true);
-    }
-
-    protected function sushiShouldCache() { return true; }
-    protected function sushiCacheReferencePath() { return module_path('Geo', 'resources/json/comuni.json'); }
-
-    // Esempio: relazioni virtuali
-    public function regione()
-    {
-        return $this->belongsTo(RegionSushi::class, 'regione.codice', 'codice');
-    }
-    public function provincia()
-    {
-        return $this->belongsTo(ProvinceSushi::class, 'provincia.codice', 'codice');
-    }
-}
-```
-
----
-
-- Vedi anche [geo_entities.md](raccolta-funzionalita-parte-a.md#geo-entities-401325d4f5) e [squire-integration.md](raccolta-funzionalita-parte-c.md#squire-integration-008faa47b6) per altri confronti e strategie.
-
-## Approccio avanzato: SushiToJsons (CRUD, multi-tenant, Eloquent + JSON)
-
-### Cos'è SushiToJsons?
-- Trait che unisce Sushi (Eloquent su array/JSON) e persistenza su file JSON (uno per record).
-- Permette di avere modelli Eloquent CRUD-abili senza DB, con dati salvati come file JSON (tipicamente uno per tenant o per record).
-- Usa la directory `database/content/<table>` per salvare i file, risolvendo il path tramite un servizio multi-tenant.
-- Implementa i metodi Eloquent `creating`, `updating`, `deleting` per scrivere/aggiornare/cancellare i file JSON.
-- Usa una proprietà `$schema` per sapere quali campi leggere/scrivere.
-
-### Vantaggi
-- **100%** API Eloquent completa (query, relazioni, accessors, mutators, validazione exists, route model binding, ecc.)
-- **100%** CRUD completo: puoi creare, aggiornare, cancellare record (i dati sono file JSON)
-- **100%** Multi-tenant: ogni tenant ha la sua directory di dati
-- **90%** Versionamento e trasparenza: i dati sono file JSON, facilmente versionabili, esportabili, ispezionabili
-- **80%** Nessun DB server: solo filesystem e SQLite in RAM per Sushi
-- **80%** Perfetto per dati configurabili dall'utente, reference custom, configurazioni, demo, test
-
-### Svantaggi e limiti
-- **80%** Performance: per grandi dataset (migliaia di file), la lettura/scrittura su filesystem può essere lenta rispetto a un DB vero
-- **70%** Consistenza: nessuna transazionalità tra file, rischio di inconsistenze in caso di crash durante operazioni multiple
-- **70%** Gestione schema: serve mantenere lo schema manualmente e assicurarsi che tutti i file siano coerenti
-- **60%** Dipendenza da Sushi, File, e da un servizio custom per path multi-tenant
-- **60%** Dipendenza dal filesystem: su storage lento o non persistente può essere problematico
-- **0%** Non adatto a dati reference statici nazionali (meglio GeoJsonModel)
-
-### Esempio pratico di trait SushiToJsons
-
-```php
-namespace Modules\Tenant\Models\Traits;
-
-use Illuminate\Support\Facades\File;
-use Modules\Tenant\Services\TenantService;
-use Sushi\Sushi;
-
-trait SushiToJsons
-{
-    use Sushi;
-
-    public function getSushiRows(): array
-    {
-        $tbl = $this->getTable();
-        $path = TenantService::filePath('database/content/'.$tbl);
-        $files = File::glob($path.'/*.json');
-        $rows = [];
-        foreach ($files as $file) {
-            $json = File::json($file);
-            $item = [];
-            foreach ($this->schema ?? [] as $name => $type) {
-                $value = $json[$name] ?? null;
-                $item[$name] = is_array($value) ? json_encode($value) : $value;
-            }
-            $rows[] = $item;
-        }
-        return $rows;
-    }
-
-    // Metodi per persistenza CRUD (creating, updating, deleting) vedi trait completo
-}
-```
-
-### Scenari d'uso consigliati
-- **Comune configurabile per tenant**: ogni tenant può avere comuni personalizzati, CRUD completo, dati versionabili
-- **Reference custom, configurazioni, dati utente**: dove serve CRUD, multi-tenant, versionamento
-- **Demo, test, prototipi**: dati facilmente ispezionabili e modificabili
-
-### Confronto con GeoJsonModel e Sushi puro
-- **GeoJsonModel**: solo readonly, unico file json, massima performance e semplicità, ideale per reference statici nazionali
-- **Sushi puro**: Eloquent su array/json, solo readonly, nessun CRUD, ideale per dati reference Eloquent-like
-- **SushiToJsons**: CRUD completo, multi-tenant, Eloquent API, persistenza su file, ideale per dati configurabili e reference custom
-
-### Percentuali e raccomandazioni
-- **Comune reference nazionale**: 90% GeoJsonModel (readonly, unico file, performance, semplicità)
-- **Comune configurabile per tenant**: 80% SushiToJsons (CRUD, multi-tenant, versionamento, Eloquent API)
-- **Comune Eloquent puro, solo readonly**: 20% Sushi semplice (carica da unico JSON, nessun CRUD)
-
-### Consigli operativi
-- Usa SushiToJsons solo se serve CRUD, multi-tenant, versionamento e API Eloquent completa.
-- Per dati reference statici, resta su GeoJsonModel.
-- Documenta sempre la scelta e i caveat in docs.
-
----
-
-- Vedi anche [geo_entities.md](raccolta-funzionalita-parte-a.md#geo-entities-401325d4f5) e [squire-integration.md](raccolta-funzionalita-parte-c.md#squire-integration-008faa47b6) per altri confronti e strategie.
+- Vedi anche [geo_entities.md](raccolta-funzionalita.md#geo-entities-401325d4f5) e [squire-integration.md](raccolta-funzionalita-parte-a.md#squire-integration-008faa47b6) per altri confronti e strategie.
 
 
 <a id="geo-models-domain-analysis-a6395a4cfd"></a>
 
-## geo models domain analysis
+## Analisi dominio modelli Geo (`app/Models`)
 
-Fonte `geo-models-domain-analysis.md`
+Fonte `geo-models-domain-analysis.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+**Scopo**: mappare responsabilità, sovrapposizioni e raccomandazioni operative senza duplicare guide già presenti su singoli modelli (es. vari file `comune-*.md` nella stessa cartella: vanno consolidati a livello di processo, non in questo documento).
 
-~~~yaml
+**Riferimento codice**: `laravel/Modules/Geo/app/Models/`.
+
+---
+
 title: "geo models domain analysis"
 type: note
 tags: [documentation]
@@ -1373,20 +760,7 @@ updated: 2026-09-26
 qmd: "geo models domain analysis"
 issues: []
 discussions: []
-status: draft
-~~~
-
-</details>
-
-# Analisi dominio modelli Geo (`app/Models`)
-
-**Scopo**: mappare responsabilità, sovrapposizioni e raccomandazioni operative senza duplicare guide già presenti su singoli modelli (es. vari file `comune-*.md` nella stessa cartella: vanno consolidati a livello di processo, non in questo documento).
-
-**Riferimento codice**: `laravel/Modules/Geo/app/Models/`.
-
----
-
-## 1. Panoramica rapida
+#### 1. Panoramica rapida
 
 | Modello | Natura | Ruolo dominante |
 |--------|--------|------------------|
@@ -1405,9 +779,9 @@ status: draft
 
 ---
 
-## 2. Gruppi “doppi” o sovrapposti
+#### 2. Gruppi “doppi” o sovrapposti
 
-### 2.1 `Address` vs `Location` vs `Place`
+##### 2.1 `Address` vs `Location` vs `Place`
 
 **Non sono tre modelli equivalenti.**
 
@@ -1421,7 +795,7 @@ status: draft
 - Usare **`Location`** solo dove serve esplicitamente il modello leggero (es. risorse già basate su `LocationResource` / widget mappa) o finché non si migra verso `Address`.
 - Usare **`Place`** per memorizzare dettaglio **geocoder** collegato a un evento di ricerca mappa, non come duplicato concettuale di `Address` senza motivo.
 
-### 2.2 `Comune` vs `ComuneJson`
+##### 2.2 `Comune` vs `ComuneJson`
 
 **Stesso dominio dati** (comuni italiani da JSON), **due accessi**:
 
@@ -1438,11 +812,11 @@ status: draft
 
 **Quale è “migliore”?** Per coerenza architetturale Laraxot/Eloquent: **`Comune`**. `ComuneJson` è secondario e va trattato come accessorio finché non viene assorbito o documentato come “solo legacy”.
 
-### 2.3 `Region` / `Province` / `Locality` vs `Comune`
+##### 2.3 `Region` / `Province` / `Locality` vs `Comune`
 
 Non sono duplicati: **derivano** i loro `getRows()` da `Comune` (aggregazione distinta). Servono gerarchia normalizzata per select (regione → provincia → comune).
 
-### 2.4 `State` / `County` vs `Region` / `Province`
+##### 2.4 `State` / `County` vs `Region` / `Province`
 
 **Ambiti geografici diversi.**
 
@@ -1453,37 +827,46 @@ Il nome inglese “State” può creare confusione con “stato nazione”: in c
 
 **Raccomandazione**: non unificare i modelli; documentare nei PHPDoc il contesto (IT vs US) quando si aggiunge codice condiviso.
 
-### 2.5 `GeoNamesCap`
+##### 2.5 `GeoNamesCap`
 
 Tabella dedicata ma classe **senza logica**: non è duplicato di `Comune`/`cap` nel JSON; è **estensione opzionale** (geonames). Valutare uso reale nel progetto prima di popolarla.
 
 ---
 
-## 3. Trait e basi
+#### 3. Trait e basi
 
-- `Traits/HasAddress`, `HasPlaceTrait`, `GeoTrait`: incapsulano comportamento condiviso; non sono “modelli doppi”. `GeographicalScopes`, `SushiToJsons` (copia di Geo) e `HasAddresses` erano doppioni morti di `GeoTrait`, di `Modules\Tenant\Models\Traits\SushiToJsons` e di `HasAddress`: tolti, vedi [decision-log](raccolta-conoscenza.md#decision-log-bb8b5a454e).
+- `Traits/HasAddress`, `HasPlaceTrait`, `GeoTrait`, `GeographicalScopes`, `SushiToJsons`: incapsulano comportamento condiviso; non sono “modelli doppi”.
 
 ---
 
-## 4. Conclusione (zen)
+#### 4. Conclusione (zen)
 
 - La molteplicità nasce da **evoluzione storica** (JSON statico vs Sushi vs indirizzo PostalAddress vs snapshot Places), non da tre copie dello stesso concetto senza ruolo.
 - Priorità di consolidamento futuro: **`Address` + `Comune`** per il dominio italiano; **`Place`** per traccia geocoder; **`Location`** da deprecare gradualmente solo dove duplica `Address` senza motivo; **`ComuneJson`** da ridurre come superficie pubblica a favore di **`Comune`**.
 
 ---
 
-## 5. Collegamenti
+#### 5. Collegamenti
 
 - [Indice modulo](../../00-index.md)
-- [Filosofia modulo](./module-philosophy.md)
+- [Filosofia modulo](../../module-philosophy.md)
 - Documentazione storica su comuni (molti file con nomi simili): preferire un **unico** documento canonico in un refactor successivo della cartella `docs/`.
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# Analisi dominio modelli Geo (`app/Models`)
+- `Traits/HasAddress`, `HasPlaceTrait`, `GeoTrait`: incapsulano comportamento condiviso; non sono “modelli doppi”. `GeographicalScopes`, `SushiToJsons` (copia di Geo) e `HasAddresses` erano doppioni morti di `GeoTrait`, di `Modules\Tenant\Models\Traits\SushiToJsons` e di `HasAddress`: tolti, vedi [decision-log](raccolta-conoscenza.md#decision-log-bb8b5a454e).
+~~~~~~
+
+</details>
 
 
 <a id="geo-json-model-54d3666945"></a>
 
 ## geo json model
 
-Fonte `geo_json_model.md`
+Fonte `geo_json_model.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -1502,506 +885,14 @@ superseded_by: geo-json-model-modello-geojsonmodel.md
 
 </details>
 
-# Modello GeoJsonModel (ispirato a Squire) per Laravel
-
-## Filosofia e motivazione
-
-- **KISS**: Nessuna necessità di creare tabelle/migration per dati statici e condivisi come regioni, province, comuni, CAP. Il dato rimane "immutabile" e facilmente versionabile.
-- **DRY**: Una sola fonte di verità (il file JSON, es: `comuni.json`), facilmente aggiornabile e condivisa da tutto il sistema.
-- **Performance**: Per dataset di dimensioni ridotte/medie, la lettura da file + cache è più che sufficiente e non grava sul database.
-- **Zen**: Il dato "vive" fuori dal DB, è sempre coerente, trasparente e ispezionabile.
-- **Politica**: Separazione netta tra dominio applicativo e dati statici; niente coupling forzato con il DB.
-
-## Struttura proposta
-
-### 1. File dati
-
-- Tutti i dati geografici sono contenuti in `/Modules/Geo/resources/json/comuni.json`.
-- Il file contiene array di oggetti con chiavi come: `region`, `province`, `city`, `cap`, `istat`, ecc.
-- Esempio struttura:
-
-```json
-[
-  {
-    "region": "Lombardia",
-    "province": "Milano",
-    "city": "Milano",
-    "cap": "20100",
-    "istat": "015146"
-  },
-  ...
-]
-```
-
-### 2. GeoJsonModel base (readonly)
-
-- Una classe base `GeoJsonModel` che legge e cache-izza il contenuto del JSON.
-- Espone metodi simili a Eloquent/Collection: `all()`, `where()`, `find($id)`.
-- Le classi specifiche (Region, Province, City, Cap) estendono questa base e forniscono filtri/estrazioni dedicate.
-
-#### Esempio base:
-
-```php
-namespace Modules\Geo\Models;
-
-use Illuminate\Support\Collection;
-
-abstract class GeoJsonModel
-{
-    protected static string $jsonFile = '';
-
-    protected static function loadData(): Collection
-    {
-        $path = module_path('Geo', 'Resources/json/comuni.json');
-        $data = cache()->rememberForever('geo_comuni_json', fn() => json_decode(file_get_contents($path), true));
-        return collect($data);
-    }
-
-    public static function all(): Collection
-    {
-        return static::loadData();
-    }
-
-    public static function where($key, $value): Collection
-    {
-        return static::all()->where($key, $value);
-    }
-}
-```
-
-#### Esempi di estensione:
-
-```php
-class Region extends GeoJsonModel
-{
-    public static function all(): Collection
-    {
-        return static::loadData()->pluck('region')->unique()->values();
-    }
-}
-
-class Province extends GeoJsonModel
-{
-    public static function byRegion($region): Collection
-    {
-        return static::loadData()->where('region', $region)->pluck('province')->unique()->values();
-    }
-}
-
-class City extends GeoJsonModel
-{
-    public static function byProvince($province): Collection
-    {
-        return static::loadData()->where('province', $province)->pluck('city')->unique()->values();
-    }
-}
-
-class Cap extends GeoJsonModel
-{
-    public static function byCity($city): Collection
-    {
-        return static::loadData()->where('city', $city)->pluck('cap')->unique()->values();
-    }
-}
-```
-
-### 3. Utilizzo in Filament (Select dinamici)
-
-Esempio di implementazione di select dinamiche per regioni, province, città e cap:
-
-```php
-Select::make('region')
-    ->options(fn () => \Modules\Geo\Models\Region::all()->mapWithKeys(fn($item) => [$item => $item]))
-    ->live()
-    ->afterStateUpdated(fn ($set) => $set('province', null));
-
-Select::make('province')
-    ->options(fn ($get) => \Modules\Geo\Models\Province::byRegion($get('region'))->mapWithKeys(fn($item) => [$item => $item]))
-    ->live()
-    ->afterStateUpdated(fn ($set) => $set('city', null))
-    ->visible(fn ($get) => filled($get('region')));
-
-Select::make('city')
-    ->options(fn ($get) => \Modules\Geo\Models\City::byProvince($get('province'))->mapWithKeys(fn($item) => [$item => $item]))
-    ->live()
-    ->afterStateUpdated(fn ($set) => $set('cap', null))
-    ->visible(fn ($get) => filled($get('province')));
-
-Select::make('cap')
-    ->options(fn ($get) => \Modules\Geo\Models\Cap::byCity($get('city'))->mapWithKeys(fn($item) => [$item => $item]))
-    ->visible(fn ($get) => filled($get('city')));
-```
-
-### 4. Best practice e note operative
-
-- Versionare sempre il file json.
-- Documentare la struttura del json e mantenerla coerente.
-- Se il json cresce molto, valutare slicing o indicizzazione.
-- Per performance, sfruttare cache Laravel.
-- Se serve compatibilità Eloquent, usare macro/traits per Collection.
-- Collegare questa documentazione a Xot/project_docs/module-structure.md e a <main module>/project_docs/geo-integration.md.
-
-### 5. Collegamenti utili
-
-- [Squire PHP](https://github.com/squirephp/squire)
-- Geo/module_geo.md
-- Xot/module-structure.md
-- <main module>/project_docs/geo-integration.md
-
-## Confronto: GeoJsonModel vs Laravel Sushi
-
-### 1. GeoJsonModel (JSON statico + Collection)
-- **Vantaggi**:
-  - 100% nessuna dipendenza esterna (solo Laravel base)
-  - 100% leggibile/versionabile (il file json è ispezionabile, diffabile, editabile)
-  - 95% performance ottima per dataset < 50.000 record (cache Laravel, nessun DB query)
-  - 100% compatibile con deploy su qualsiasi ambiente (nessun requisito SQLite)
-  - 100% DRY: una sola fonte di verità, nessuna duplicazione
-  - 100% KISS: nessuna migrazione, nessun seeder, nessun DB
-  - 90% facilità di aggiornamento (basta sostituire il file json)
-- **Svantaggi**:
-  - 60% non hai Eloquent completo (no relazioni, no query avanzate, no mutator/accessor)
-  - 80% non hai route model binding automatico
-  - 70% non hai validazione schema automatica (ma puoi aggiungerla)
-  - 60% non adatto a dataset > 100.000 record (ram/caching)
-  - 0% scrittura: solo readonly
-
-### 2. Laravel Sushi
-- **Vantaggi**:
-  - 100% Eloquent API: puoi usare relazioni, query builder, accessors, mutators, route model binding
-  - 90% performance ottima per dataset < 20.000 record (cache su SQLite in RAM)
-  - 100% nessuna migrazione, nessun DB server richiesto (usa SQLite embedded)
-  - 100% DRY: puoi caricare dati da array, config, API, CSV, JSON
-  - 90% facilità di test (puoi mockare facilmente i dati)
-  - 100% compatibile con tutte le feature Eloquent (tranne scrittura)
-- **Svantaggi**:
-  - 80% dipendenza da package esterno (Sushi)
-  - 70% richiede estensione PHP SQLite abilitata (non sempre disponibile su hosting condivisi)
-  - 60% gestione cache: se cambi i dati, devi gestire cache busting
-  - 60% meno trasparente per chi non conosce Sushi
-  - 0% scrittura: solo readonly
-
-### 3. Percentuali di utilizzo e scenari
-- **GeoJsonModel**: consigliato per dati geografici statici, reference, lookup, configurazioni, dove serve massima trasparenza e semplicità (80% dei casi in progetti multi-tenant, multi-modulo, open-source)
-- **Sushi**: consigliato per dati statici che devono essere "Eloquent-like" (relazioni, query avanzate, route model binding), demo, test, prototipi, o quando vuoi sfruttare l'ecosistema Eloquent senza DB (20% dei casi, soprattutto in progetti Laravel puri, SaaS, package)
-
-### 4. Considerazioni finali
-- **GeoJsonModel** è più trasparente, più semplice, più portabile, più adatto a progetti open-source, multi-modulo, e a team che vogliono massima leggibilità e versionamento dei dati.
-- **Sushi** è più potente se vuoi la sintassi Eloquent completa, relazioni, e route model binding, ma richiede SQLite e una dipendenza esterna.
-- **Entrambi** sono readonly e ideali per dati statici. Se serve scrittura, serve un DB vero.
-- **Performance**: per < 10.000 record sono equivalenti; tra 10.000 e 50.000 record GeoJsonModel vince per semplicità, sopra i 50.000 serve valutare DB o slicing.
-
-## Esempio di scelta
-- **Progetto multi-modulo, open-source, con dati geografici statici**: **GeoJsonModel** (90% dei casi)
-- **Prototipo, SaaS, demo, o vuoi Eloquent completo senza DB**: **Sushi** (10% dei casi)
-
-## Collegamenti
-- [Laravel Sushi](https://github.com/calebporzio/sushi)
-- [Squire PHP](https://github.com/squirephp/squire)
-- [GeoJsonModel: struttura e motivazione](../../geo-json-model.md)
-- [json-database.md](raccolta-architettura-parte-a.md#json-database-62fe610d4f)
-- [squire-integration.md](raccolta-funzionalita-parte-c.md#squire-integration-008faa47b6)
-
-## Esempio pratico: modello unico Comune
-
-```php
-namespace Modules\Geo\Models;
-
-use Illuminate\Support\Collection;
-
-class Comune extends GeoJsonModel
-{
-    public static function byRegion(string $regionCode): Collection { /* ... */ }
-    public static function byProvince(string $provinceCode): Collection { /* ... */ }
-    public static function byCity(string $cityName): Collection { /* ... */ }
-    public static function byCap(string $cap): Collection { /* ... */ }
-    public static function byIstat(string $istat): Collection { /* ... */ }
-    public static function allRegions(): Collection { /* ... */ }
-    public static function allProvinces(): Collection { /* ... */ }
-    public static function allCities(): Collection { /* ... */ }
-    public static function allCaps(): Collection { /* ... */ }
-}
-```
-
-- Tutti i filtri e le select dinamiche ora usano solo il modello Comune.
-- Vedi anche [geo_entities.md](raccolta-funzionalita-parte-a.md#geo-entities-401325d4f5) per motivazione e percentuali di adozione.
-
-## Analisi: Comune come modello Sushi
-
-### Motivazione
-- Sushi permette di usare Eloquent su dati statici senza DB, caricando i dati da array/config/json e usando SQLite in RAM.
-- Potremmo implementare Comune come modello Sushi per avere:
-  - Query Eloquent (where, order, relazioni, accessors, mutators)
-  - Route model binding
-  - Compatibilità con package che richiedono Eloquent
-  - API uniforme per chi lavora solo con Eloquent
-
-### Vantaggi (nel nostro contesto)
-- **90%**: Query Eloquent, relazioni, accessors, mutators, route model binding
-- **80%**: Facilità di test e mock (Sushi è molto usato nei test)
-- **80%**: Compatibilità con package Laravel che richiedono Eloquent
-- **70%**: Possibilità di aggiungere facilmente relazioni virtuali (es: region/province/city come belongsTo)
-- **70%**: API più uniforme per chi lavora solo con Eloquent
-
-### Svantaggi (nel nostro contesto)
-- **80%**: Dipendenza da package esterno (Sushi)
-- **70%**: Richiede estensione PHP SQLite abilitata (non sempre disponibile su hosting condivisi o ambienti dockerizzati minimal)
-- **60%**: Gestione cache meno trasparente rispetto a Laravel cache (Sushi usa SQLite in RAM, non la cache Laravel)
-- **60%**: Minor trasparenza per chi non conosce Sushi (debug, override, ecc.)
-- **50%**: Per dataset > 20.000 record, performance e RAM vanno testate
-- **0%**: Scrittura: sempre readonly
-
-### Esempio pratico di modello Sushi
-
-```php
-namespace Modules\Geo\Models;
-
-use Illuminate\Database\Eloquent\Model;
-use Sushi\Sushi;
-
-class ComuneSushi extends Model
-{
-    use Sushi;
-
-    public function getRows(): array
-    {
-        // Carica il json come array associativo
-        $json = file_get_contents(module_path('Geo', 'resources/json/comuni.json'));
-        return json_decode($json, true);
-    }
-
-    // Esempio di relazione virtuale
-    public function regione()
-    {
-        return $this->belongsTo(RegionSushi::class, 'regione.codice', 'codice');
-    }
-}
-```
-
-### Raccomandazioni per il nostro progetto
-- **Consigliato**:
-  - Se serve compatibilità Eloquent completa (relazioni, accessors, mutators, route model binding)
-  - Se si vuole integrare con package Laravel che richiedono Eloquent
-  - Se si lavora in ambienti dove SQLite è sempre disponibile
-- **Sconsigliato**:
-  - Se si vuole massima trasparenza, semplicità, portabilità e nessuna dipendenza esterna
-  - Se si lavora in ambienti dove SQLite non è garantito
-  - Se si vuole usare la cache Laravel per invalidazione e slicing avanzato
-
-### Considerazioni finali
-- **Comune Sushi** è una soluzione potente per chi vuole Eloquent completo su dati statici, ma introduce una dipendenza e un requisito tecnico (SQLite) che va valutato per ogni ambiente.
-- **Comune (GeoJsonModel)** rimane la soluzione più trasparente, portabile e "zen" per la maggior parte dei progetti multi-modulo, open-source, e per chi vuole massima leggibilità e controllo.
-- **Strategia consigliata**: mantenere Comune (GeoJsonModel) come default, ma documentare e testare una variante Sushi per chi ha bisogno di Eloquent puro.
-
----
-- Vedi anche [geo_entities.md](raccolta-funzionalita-parte-a.md#geo-entities-401325d4f5) per motivazione e percentuali di adozione.
-
-## Approfondimento: Sushi (calebporzio/sushi) per modelli geografici
-
-### Cos'è Sushi?
-- Sushi è un "array driver" per Eloquent: permette di creare modelli Eloquent da array, JSON, config, API, senza DB reale.
-- I dati vengono caricati in una tabella SQLite temporanea (in RAM o su disco), e puoi usare TUTTE le query Eloquent, relazioni, accessors, mutators, route model binding, validazione exists, ecc.
-- Perfetto per dati statici, reference, lookup, fixture, demo, test, blog, config, ruoli, geo, ecc.
-
-### Come funziona
-- Si usa il trait `Sushi` su un modello Eloquent.
-- Si fornisce un array statico (`$rows`) o si implementa `getRows()` per caricare i dati (anche da file json, csv, API, ecc).
-- Sushi crea una tabella SQLite e la popola con i dati forniti.
-- Puoi definire schema custom, relazioni, accessors, mutators, chunk size, cache reference path, ecc.
-
-### Esempio pratico: ComuneSushi
-
-```php
-namespace Modules\Geo\Models;
-
-use Illuminate\Database\Eloquent\Model;
-use Sushi\Sushi;
-
-class ComuneSushi extends Model
-{
-    use Sushi;
-
-    public function getRows(): array
-    {
-        $json = file_get_contents(module_path('Geo', 'resources/json/comuni.json'));
-        return json_decode($json, true);
-    }
-
-    // Relazione virtuale (esempio)
-    public function regione()
-    {
-        return $this->belongsTo(RegionSushi::class, 'regione.codice', 'codice');
-    }
-
-    // Se vuoi cache persistente tra richieste
-    protected function sushiShouldCache() { return true; }
-    protected function sushiCacheReferencePath() { return module_path('Geo', 'resources/json/comuni.json'); }
-}
-```
-
-### Vantaggi
-- **100%** API Eloquent completa: where, order, relazioni, accessors, mutators, route model binding, validazione exists, Scout, ecc.
-- **90%** Perfetto per test, fixture, demo, prototipi, dati reference, blog, config, geo, ruoli, ecc.
-- **80%** Puoi caricare dati da qualsiasi fonte (array, json, csv, API, config, ecc.)
-- **80%** Nessuna migrazione, nessun DB server, nessun seeder
-- **80%** Puoi definire schema custom, chunk size, cache reference path
-- **70%** Compatibile con Backpack, Filament, Nova, package Eloquent
-
-### Svantaggi e caveat
-- **80%** Dipendenza da package esterno (Sushi)
-- **80%** Richiede estensione PHP SQLite abilitata (non sempre disponibile su hosting condivisi o docker minimal)
-- **70%** Gestione cache: se il file json cambia, serve bustare la cache (usa sushiCacheReferencePath)
-- **60%** Dove serve massima trasparenza/portabilità, GeoJsonModel è più "zen"
-- **60%** Dove serve slicing avanzato/cache Laravel, GeoJsonModel è più flessibile
-- **50%** Per dataset > 20.000 record, testare RAM e performance
-- **30%** Alcuni metodi Eloquent (es. whereHas tra modelli Sushi diversi) non funzionano (perché ogni modello ha un DB SQLite separato)
-- **0%** Scrittura: sempre readonly
-
-### Percentuali e scenari
-- **ComuneSushi**: consigliato per chi vuole Eloquent puro, relazioni, validazione exists, route model binding, compatibilità package, test, demo, prototipi, blog, config, geo reference, ecc. (~20-30% dei casi in progetti Laravel puri, SaaS, package, admin panel avanzati)
-- **GeoJsonModel**: consigliato per massima trasparenza, portabilità, semplicità, multi-modulo, open-source, slicing/cache avanzato, ambienti senza SQLite, team che vogliono leggibilità e controllo. (~70-80% dei casi in progetti multi-modulo, open-source, multi-tenant, geo reference, ecc.)
-
-### Consigli operativi
-- Se vuoi Eloquent completo, relazioni, validazione exists, route model binding, compatibilità con package Laravel, **Sushi è la scelta migliore**.
-- Se vuoi massima trasparenza, portabilità, nessuna dipendenza, cache Laravel, slicing avanzato, **GeoJsonModel è la scelta migliore**.
-- Puoi mantenere entrambi: `Comune` (GeoJsonModel) come default, `ComuneSushi` come variante Eloquent per chi ne ha bisogno.
-- Documenta sempre la scelta e i caveat in docs.
-
-### Collegamenti
-- [Sito ufficiale Sushi](https://usesushi.dev/)
-- [GitHub Sushi](https://github.com/calebporzio/sushi)
-- [Esempi avanzati](https://jasonlbeggs.com/blog/laravel-sushi)
-- [geo_entities.md](raccolta-funzionalita-parte-a.md#geo-entities-401325d4f5)
-
----
-
-## Esempio di implementazione completa per ComuneSushi
-
-```php
-namespace Modules\Geo\Models;
-
-use Illuminate\Database\Eloquent\Model;
-use Sushi\Sushi;
-
-class ComuneSushi extends Model
-{
-    use Sushi;
-
-    public function getRows(): array
-    {
-        $json = file_get_contents(module_path('Geo', 'resources/json/comuni.json'));
-        return json_decode($json, true);
-    }
-
-    protected function sushiShouldCache() { return true; }
-    protected function sushiCacheReferencePath() { return module_path('Geo', 'resources/json/comuni.json'); }
-
-    // Esempio: relazioni virtuali
-    public function regione()
-    {
-        return $this->belongsTo(RegionSushi::class, 'regione.codice', 'codice');
-    }
-    public function provincia()
-    {
-        return $this->belongsTo(ProvinceSushi::class, 'provincia.codice', 'codice');
-    }
-}
-```
-
----
-
-- Vedi anche [geo_entities.md](raccolta-funzionalita-parte-a.md#geo-entities-401325d4f5) e [squire-integration.md](raccolta-funzionalita-parte-c.md#squire-integration-008faa47b6) per altri confronti e strategie.
-
-## Approccio avanzato: SushiToJsons (CRUD, multi-tenant, Eloquent + JSON)
-
-### Cos'è SushiToJsons?
-- Trait che unisce Sushi (Eloquent su array/JSON) e persistenza su file JSON (uno per record).
-- Permette di avere modelli Eloquent CRUD-abili senza DB, con dati salvati come file JSON (tipicamente uno per tenant o per record).
-- Usa la directory `database/content/<table>` per salvare i file, risolvendo il path tramite un servizio multi-tenant.
-- Implementa i metodi Eloquent `creating`, `updating`, `deleting` per scrivere/aggiornare/cancellare i file JSON.
-- Usa una proprietà `$schema` per sapere quali campi leggere/scrivere.
-
-### Vantaggi
-- **100%** API Eloquent completa (query, relazioni, accessors, mutators, validazione exists, route model binding, ecc.)
-- **100%** CRUD completo: puoi creare, aggiornare, cancellare record (i dati sono file JSON)
-- **100%** Multi-tenant: ogni tenant ha la sua directory di dati
-- **90%** Versionamento e trasparenza: i dati sono file JSON, facilmente versionabili, esportabili, ispezionabili
-- **80%** Nessun DB server: solo filesystem e SQLite in RAM per Sushi
-- **80%** Perfetto per dati configurabili dall'utente, reference custom, configurazioni, demo, test
-
-### Svantaggi e limiti
-- **80%** Performance: per grandi dataset (migliaia di file), la lettura/scrittura su filesystem può essere lenta rispetto a un DB vero
-- **70%** Consistenza: nessuna transazionalità tra file, rischio di inconsistenze in caso di crash durante operazioni multiple
-- **70%** Gestione schema: serve mantenere lo schema manualmente e assicurarsi che tutti i file siano coerenti
-- **60%** Dipendenza da Sushi, File, e da un servizio custom per path multi-tenant
-- **60%** Dipendenza dal filesystem: su storage lento o non persistente può essere problematico
-- **0%** Non adatto a dati reference statici nazionali (meglio GeoJsonModel)
-
-### Esempio pratico di trait SushiToJsons
-
-```php
-namespace Modules\Tenant\Models\Traits;
-
-use Illuminate\Support\Facades\File;
-use Modules\Tenant\Services\TenantService;
-use Sushi\Sushi;
-
-trait SushiToJsons
-{
-    use Sushi;
-
-    public function getSushiRows(): array
-    {
-        $tbl = $this->getTable();
-        $path = TenantService::filePath('database/content/'.$tbl);
-        $files = File::glob($path.'/*.json');
-        $rows = [];
-        foreach ($files as $file) {
-            $json = File::json($file);
-            $item = [];
-            foreach ($this->schema ?? [] as $name => $type) {
-                $value = $json[$name] ?? null;
-                $item[$name] = is_array($value) ? json_encode($value) : $value;
-            }
-            $rows[] = $item;
-        }
-        return $rows;
-    }
-
-    // Metodi per persistenza CRUD (creating, updating, deleting) vedi trait completo
-}
-```
-
-### Scenari d'uso consigliati
-- **Comune configurabile per tenant**: ogni tenant può avere comuni personalizzati, CRUD completo, dati versionabili
-- **Reference custom, configurazioni, dati utente**: dove serve CRUD, multi-tenant, versionamento
-- **Demo, test, prototipi**: dati facilmente ispezionabili e modificabili
-
-### Confronto con GeoJsonModel e Sushi puro
-- **GeoJsonModel**: solo readonly, unico file json, massima performance e semplicità, ideale per reference statici nazionali
-- **Sushi puro**: Eloquent su array/json, solo readonly, nessun CRUD, ideale per dati reference Eloquent-like
-- **SushiToJsons**: CRUD completo, multi-tenant, Eloquent API, persistenza su file, ideale per dati configurabili e reference custom
-
-### Percentuali e raccomandazioni
-- **Comune reference nazionale**: 90% GeoJsonModel (readonly, unico file, performance, semplicità)
-- **Comune configurabile per tenant**: 80% SushiToJsons (CRUD, multi-tenant, versionamento, Eloquent API)
-- **Comune Eloquent puro, solo readonly**: 20% Sushi semplice (carica da unico JSON, nessun CRUD)
-
-### Consigli operativi
-- Usa SushiToJsons solo se serve CRUD, multi-tenant, versionamento e API Eloquent completa.
-- Per dati reference statici, resta su GeoJsonModel.
-- Documenta sempre la scelta e i caveat in docs.
-
----
-
-- Vedi anche [geo_entities.md](raccolta-funzionalita-parte-a.md#geo-entities-401325d4f5) e [squire-integration.md](raccolta-funzionalita-parte-c.md#squire-integration-008faa47b6) per altri confronti e strategie.
+Testo uguale o quasi a [Modello GeoJsonModel (ispirato a Squire) per Laravel](../argomenti/dati.md#geo-json-model-1-aa537c7b86), [geo json model 1](#geo-json-model-modello-geojsonmodel-101de09d5b). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-architettura-parte-a.md`.
 
 
 <a id="geographic-data-management-compendium-922400874b"></a>
 
 ## geographic data management compendium
 
-Fonte `geographic-data-management-compendium.md`
+Fonte `geographic-data-management-compendium.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -2020,220 +911,19 @@ superseded_by: gestione-dati-geografici-compendio.md
 
 </details>
 
-# Compendio sulla Gestione dei Dati Geografici in <main module>
+<a id="geographic-data-management-compendium-922400874b-introduzione"></a>
+<a id="geographic-data-management-compendium-922400874b-strategie-implementative"></a>
+<a id="geographic-data-management-compendium-922400874b-geojsonmodel"></a>
+<a id="geographic-data-management-compendium-922400874b-laravel-sushi"></a>
+<a id="geographic-data-management-compendium-922400874b-sushitojsons"></a>
+<a id="geographic-data-management-compendium-922400874b-analisi-comparativa"></a>
+<a id="geographic-data-management-compendium-922400874b-implementazione-attuale"></a>
+<a id="geographic-data-management-compendium-922400874b-considerazioni-di-performance"></a>
+<a id="geographic-data-management-compendium-922400874b-guida-alla-scelta"></a>
+<a id="geographic-data-management-compendium-922400874b-best-practices"></a>
+<a id="geographic-data-management-compendium-922400874b-mappa-dei-documenti"></a>
 
-Questo documento fornisce una panoramica completa delle strategie implementative per la gestione dei dati geografici nel modulo Geo, collegando e contestualizzando tutte le analisi e documentazioni esistenti.
-
-## Indice dei Contenuti
-
-1. [Introduzione](#introduzione)
-2. [Strategie Implementative](#strategie-implementative)
-   - [GeoJsonModel](#geojsonmodel)
-   - [Laravel Sushi](#laravel-sushi)
-   - [SushiToJsons](#sushitojsons)
-3. [Analisi Comparativa](#analisi-comparativa)
-4. [Implementazione Attuale](#implementazione-attuale)
-5. [Considerazioni di Performance](#considerazioni-di-performance)
-6. [Guida alla Scelta](#guida-alla-scelta)
-7. [Best Practices](#best-practices)
-8. [Mappa dei Documenti](#mappa-dei-documenti)
-
-## Introduzione
-
-La gestione dei dati geografici italiani (regioni, province, comuni, CAP) rappresenta un caso specifico di dati semi-statici che richiede un approccio ottimizzato. Nel corso dello sviluppo di <main module> sono state analizzate diverse strategie implementative, ognuna con vantaggi e svantaggi specifici.
-
-Questo documento mappa e collega tutte le analisi e le documentazioni prodotte, fornendo una guida completa per comprendere e selezionare la strategia più adatta ai diversi casi d'uso.
-
-## Strategie Implementative
-
-### GeoJsonModel
-
-**Descrizione**: Un modello base che carica dati da un singolo file JSON, esponendo metodi statici per l'accesso e la manipolazione dei dati geografici.
-
-**Caratteristiche chiave**:
-- Approccio read-only orientato alla semplicità
-- Caricamento dei dati da file JSON in Collection Laravel
-- Caching integrato per ottimizzare le performance
-- Metodi statici specializzati per l'accesso ai dati
-
-**Documenti correlati**:
-- [geo-json-model.md](../../geo-json-model.md) - Documentazione tecnica del modello
-- [comune-unificazione-analisi.md](../../comune-unificazione-analisi.md) - Analisi dell'unificazione in Comune
-- [consolidamento-modelli-geografici.md](../../consolidamento-modelli-geografici.md) - Documento sul consolidamento
-
-### Laravel Sushi
-
-**Descrizione**: Approccio che utilizza il pacchetto Laravel Sushi per trasformare array PHP in modelli Eloquent completi, fornendo un'API familiare e potente.
-
-**Caratteristiche chiave**:
-- Database SQLite in memoria
-- API Eloquent completa (query builder, relazioni, ecc.)
-- Supporto per indici e ottimizzazioni
-- Integrazione nativa con l'ecosistema Laravel
-
-**Documenti correlati**:
-- [comune-sushi-analisi.md](raccolta-funzionalita.md#comune-sushi-analisi-7c4ec79441) - Analisi dell'implementazione con Sushi
-- [comune-sushi-implementazione.md](raccolta-funzionalita.md#comune-sushi-implementazione-2213963460) - Guida all'implementazione
-- [laravel-sushi-analysis.md](raccolta-funzionalita-parte-b.md#laravel-sushi-analysis-ef49e11ada) - Analisi approfondita di Laravel Sushi
-- [comune-sushi-conversion.md](raccolta-funzionalita.md#comune-sushi-conversion-11f6d1b4c7) - Guida alla conversione
-
-### SushiToJsons
-
-**Descrizione**: Trait personalizzato che estende Laravel Sushi aggiungendo capacità di persistenza in file JSON individuali.
-
-**Caratteristiche chiave**:
-- Un file JSON per ogni record
-- Supporto per operazioni CRUD con persistenza
-- Integrazione con il sistema multi-tenant
-- Auditing automatico (created_by, updated_by)
-
-**Documenti correlati**:
-- [sushi-to-jsons-analysis.md](raccolta-funzionalita-parte-c.md#sushi-to-jsons-analysis-958ed8f7ef) - Analisi del trait SushiToJsons
-- [comune-sushi-implementazione.md](raccolta-funzionalita.md#comune-sushi-implementazione-2213963460) (sezione SushiToJsons)
-
-## Analisi Comparativa
-
-Per facilitare la scelta della strategia più adatta, sono state condotte diverse analisi comparative:
-
-1. **GeoJsonModel vs Laravel Sushi**:
-   - [geo-sushi-comparison.md](raccolta-funzionalita-parte-a.md#geo-sushi-comparison-e459c5c6a0) - Confronto dettagliato
-   - [geojsonmodel-vs-sushi.md](raccolta-architettura-parte-a.md#geojsonmodel-vs-sushi-8803633802) - Analisi tecnica
-
-2. **Sushi vs SushiToJsons**:
-   - [sushi-implementation-analysis.md](raccolta-funzionalita-parte-c.md#sushi-implementation-analysis-452d99fac7) - Pro e contro
-   - [sushi-to-jsons-analysis.md](raccolta-funzionalita-parte-c.md#sushi-to-jsons-analysis-958ed8f7ef) - Analisi del trait
-
-3. **Confronto globale**:
-   - [geo-json-vs-sushi-comparison.md](raccolta-funzionalita-parte-a.md#geo-json-vs-sushi-comparison-385504f7f4) - Analisi comparativa completa
-
-## Implementazione Attuale
-
-L'implementazione attuale del modello `Comune` utilizza l'approccio GeoJsonModel con pattern Facade:
-
-```php
-class Comune extends GeoJsonModel
-{
-    // Implementazione attuale
-}
-```
-
-Questa scelta è stata motivata da:
-1. Semplicità e trasparenza
-2. Performance ottimali per le operazioni di lettura
-3. Minimizzazione delle dipendenze esterne
-4. Facilità di manutenzione e debugging
-
-Per approfondire l'implementazione attuale:
-- [consolidamento-modelli-geografici.md](../../consolidamento-modelli-geografici.md)
-- [comune-model.md](raccolta-architettura.md#comune-model-63df37f9a6)
-
-## Considerazioni di Performance
-
-Le diverse strategie presentano profili di performance differenti:
-
-| Strategia | Dataset Piccolo (<1k) | Dataset Medio (1k-10k) | Dataset Grande (>10k) |
-|-----------|------------------------|------------------------|------------------------|
-| GeoJsonModel | Eccellente | Molto buona | Buona |
-| Laravel Sushi | Buona | Buona | Moderata |
-| SushiToJsons | Buona | Moderata | Sconsigliata |
-
-Fattori che influenzano le performance:
-1. **Dimensione del dataset**: Numero di record da gestire
-2. **Pattern di accesso**: Frequenza di lettura vs scrittura
-3. **Complessità delle query**: Semplici letture vs join complessi
-4. **Caching**: Strategie di caching implementate
-
-## Guida alla Scelta
-
-Per selezionare la strategia più adatta al proprio caso d'uso, considerare i seguenti fattori:
-
-1. **Natura dei dati**:
-   - Dati puramente statici → GeoJsonModel
-   - Dati che richiedono query complesse → Laravel Sushi
-   - Dati modificabili con persistenza → SushiToJsons
-
-2. **Integrazione**:
-   - Integrazione con Filament → Laravel Sushi offre vantaggi
-   - API semplici e dirette → GeoJsonModel è più adatto
-   - Multitenancy → SushiToJsons potrebbe essere necessario
-
-3. **Competenze del team**:
-   - Familiarità con Eloquent → Laravel Sushi
-   - Preferenza per approcci funzionali → GeoJsonModel
-   - Esperienza con sistemi file-based → SushiToJsons
-
-## Best Practices
-
-Indipendentemente dalla strategia scelta, le seguenti best practices dovrebbero essere seguite:
-
-1. **Caching efficiente**:
-   - Implementare strategie di caching appropriate
-   - Invalidare la cache in modo selettivo
-   - Monitorare l'utilizzo della memoria
-
-2. **Documentazione**:
-   - Documentare la strategia scelta e le motivazioni
-   - Mantenere aggiornata la documentazione tecnica
-   - Includere esempi d'uso e pattern comuni
-
-3. **Testing**:
-   - Implementare test unitari per ogni metodo pubblico
-   - Testare i casi limite e le performance
-   - Verificare il comportamento con dataset di dimensioni diverse
-
-4. **Manutenibilità**:
-   - Seguire i principi SOLID e PSR-12
-   - Utilizzare type hints e docblock completi
-   - Separare chiaramente le responsabilità
-
-## Mappa dei Documenti
-
-Per facilitare la navigazione nella documentazione esistente, ecco una mappa organizzata per argomento:
-
-### Analisi Generali
-- [module-geo.md](raccolta-funzionalita-parte-b.md#module-geo-0c88934726) - Panoramica del modulo Geo
-- [architecture.md](raccolta-architettura.md#architecture-4e03c430fc) - Architettura del modulo
-
-### GeoJsonModel
-- [geo-json-model.md](../../geo-json-model.md) - Documentazione tecnica
-- [json-database.md](raccolta-architettura-parte-a.md#json-database-62fe610d4f) - Gestione database JSON
-- [comuni-json-usage.md](raccolta-funzionalita.md#comuni-json-usage-df5066d066) - Utilizzo del file comuni.json
-
-### Laravel Sushi
-- [comune-sushi-analisi.md](raccolta-funzionalita.md#comune-sushi-analisi-7c4ec79441) - Analisi Sushi per Comune
-- [comune-sushi-implementazione.md](raccolta-funzionalita.md#comune-sushi-implementazione-2213963460) - Implementazione
-- [laravel-sushi-analysis.md](raccolta-funzionalita-parte-b.md#laravel-sushi-analysis-ef49e11ada) - Analisi approfondita
-- [comune-sushi-conversion.md](raccolta-funzionalita.md#comune-sushi-conversion-11f6d1b4c7) - Guida alla conversione
-
-### SushiToJsons
-- [sushi-to-jsons-analysis.md](raccolta-funzionalita-parte-c.md#sushi-to-jsons-analysis-958ed8f7ef) - Analisi del trait
-
-### Analisi Comparative
-- [geo-sushi-comparison.md](raccolta-funzionalita-parte-a.md#geo-sushi-comparison-e459c5c6a0) - GeoJsonModel vs Sushi
-- [geojsonmodel-vs-sushi.md](raccolta-architettura-parte-a.md#geojsonmodel-vs-sushi-8803633802) - Confronto tecnico
-- [geo-json-vs-sushi-comparison.md](raccolta-funzionalita-parte-a.md#geo-json-vs-sushi-comparison-385504f7f4) - Analisi completa
-
-### Implementazione Comune
-- [comune-unificazione-analisi.md](../../comune-unificazione-analisi.md) - Analisi dell'unificazione
-- [consolidamento-modelli-geografici.md](../../consolidamento-modelli-geografici.md) - Consolidamento
-- [comune-model.md](raccolta-architettura.md#comune-model-63df37f9a6) - Documentazione del modello Comune
-
-### Integrazioni
-- [filament-integration.md](raccolta-interfaccia.md#filament-integration-565a2b0d77) - Integrazione con Filament
-- [squire-integration.md](raccolta-funzionalita-parte-c.md#squire-integration-008faa47b6) - Integrazione con Squire
-
----
-
-## Conclusione
-
-La gestione dei dati geografici in <main module> presenta diverse strategie implementative, ognuna con vantaggi e svantaggi specifici. La scelta della strategia ottimale dipende dal caso d'uso specifico, dai requisiti di performance e dalle preferenze del team di sviluppo.
-
-Questo compendio fornisce un punto di partenza per navigare nella documentazione esistente e prendere decisioni informate sulla gestione dei dati geografici nel modulo Geo.
-
----
-
-*Documento creato il: 28/05/2025*
-*Autore: Team <main module>*
+Testo uguale o quasi a [gestione dati geografici compendio](raccolta-funzionalita.md#gestione-dati-geografici-compendio-c94908e48a). Originale: `git cat-file -p 0c4a1f5b1102b838c7a0425c364208f819e49f01`.
 
 
 <a id="geographic-models-consolidation-d2a155f34f"></a>
@@ -2241,22 +931,6 @@ Questo compendio fornisce un punto di partenza per navigare nella documentazione
 ## geographic models consolidation
 
 Fonte `geographic-models-consolidation.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "geographic models consolidation"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "geographic models consolidation"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Analisi del Consolidamento dei Modelli Geografici
 
@@ -2534,22 +1208,6 @@ In sintesi, il modello `Comune` implementato rappresenta un caso di studio posit
 
 Fonte `geojson-model-vs-sushi.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "geojson model vs sushi"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "geojson model vs sushi"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Analisi Comparativa: GeoJsonModel vs Laravel Sushi
 
 ## Panoramica
@@ -2752,223 +1410,14 @@ Una migrazione a Laravel Sushi potrebbe essere riconsiderata, con un costo di co
 
 Fonte `geojsonmodel-vs-sushi.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "geojsonmodel vs sushi"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "geojsonmodel vs sushi"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Analisi Comparativa: GeoJsonModel vs Laravel Sushi
-
-## Panoramica
-
-Questo documento analizza l'implementazione attuale dei modelli geografici nel modulo Geo, basata sulla classe `GeoJsonModel`, confrontandola con l'alternativa [Laravel Sushi](https://github.com/calebporzio/sushi) di Caleb Porzio. Lo scopo è fornire una valutazione oggettiva dei vantaggi e svantaggi di entrambi gli approcci per gestire dati statici geografici.
-
-## Implementazione Attuale: GeoJsonModel
-
-### Architettura
-
-L'implementazione attuale utilizza un approccio personalizzato ispirato a Squire:
-
-```php
-abstract class GeoJsonModel
-{
-    protected static string $jsonFile = 'resources/json/comuni.json';
-
-    protected static function loadData(): Collection
-    {
-        $path = module_path('Geo', static::$jsonFile);
-        $cacheKey = 'geo_comuni_json_' . md5($path);
-        $data = cache()->rememberForever($cacheKey, fn() => json_decode(file_get_contents($path), true));
-        return collect($data);
-    }
-
-    public static function all(): Collection { ... }
-    public static function where(string $key, $value): Collection { ... }
-}
-```
-
-Questo modello base viene esteso da classi specifiche come `Region`, `Province` e `City` che aggiungono metodi specifici per filtrare e manipolare i dati geografici.
-
-### Vantaggi di GeoJsonModel (75% positivo)
-
-1. **Controllo totale (95%)**: L'implementazione personalizzata offre il massimo controllo sul comportamento del modello e sul caricamento dei dati.
-
-2. **Leggerezza e semplicità (90%)**: Nessuna dipendenza esterna, solo funzionalità core di Laravel.
-
-3. **Cache integrata (85%)**: Implementa nativamente il caching dei dati con `rememberForever`, ottimizzando le prestazioni per dati statici.
-
-4. **Separazione dei modelli (80%)**: Ogni tipo di dato geografico ha il suo modello specifico con metodi dedicati (es. `byRegion`, `byProvince`).
-
-5. **Specifico per il dominio (75%)**: Progettato specificamente per i dati geografici italiani, con terminologia e struttura dati coerente con il contesto.
-
-### Svantaggi di GeoJsonModel (25% negativo)
-
-1. **Mancanza di funzionalità Eloquent (95%)**: Non supporta query builder, relazioni e altre funzionalità avanzate di Eloquent.
-
-2. **Interoperabilità limitata (85%)**: Difficile integrare con componenti che si aspettano modelli Eloquent.
-
-3. **API inconsistente (80%)**: L'API non è completamente allineata con quella dei modelli Eloquent standard.
-
-4. **Testing più complesso (75%)**: La mancanza di un'interfaccia DB-like rende il testing più difficile.
-
-5. **Flessibilità limitata (70%)**: Le modifiche alla struttura dei dati richiedono interventi più invasivi rispetto a un approccio basato su schema.
-
-## Alternativa: Laravel Sushi
-
-Laravel Sushi è un pacchetto che permette di utilizzare array PHP come se fossero tabelle di database, fornendo una vera istanza di modello Eloquent.
-
-### Come funzionerebbe l'implementazione con Sushi
-
-```php
-class Region extends Model
-{
-    use \Sushi\Sushi;
-
-    protected $rows = [
-        ['codice' => 'LOM', 'nome' => 'Lombardia'],
-        ['codice' => 'LAZ', 'nome' => 'Lazio'],
-        // ...
-    ];
-
-    // Oppure con caricamento da file JSON
-    protected function getRows()
-    {
-        return json_decode(file_get_contents(
-            module_path('Geo', 'resources/json/comuni.json')
-        ), true);
-    }
-}
-```
-
-### Vantaggi di Laravel Sushi (80% positivo)
-
-1. **Compatibilità Eloquent completa (98%)**: Tutti i metodi e le funzionalità di Eloquent sono disponibili.
-
-2. **Relazioni (95%)**: Supporto completo per relazioni Eloquent tra modelli.
-
-3. **Query builder (93%)**: Accesso completo al query builder di Laravel.
-
-4. **Interoperabilità (90%)**: Integrazione perfetta con componenti che richiedono modelli Eloquent (come Filament).
-
-5. **Caching automatico (85%)**: Memorizza automaticamente i dati in un database SQLite in memoria.
-
-6. **API familiare (80%)**: Utilizza la stessa API di altri modelli nell'applicazione.
-
-### Svantaggi di Laravel Sushi (20% negativo)
-
-1. **Dipendenza esterna (90%)**: Richiede l'installazione di un pacchetto aggiuntivo.
-
-2. **Overhead di memoria (85%)**: Carica tutti i dati in un database SQLite in memoria.
-
-3. **Meno controllo (80%)**: Meno controllo sul comportamento specifico del caricamento dati.
-
-4. **Possibile sovraingegnerizzazione (75%)**: Potrebbe essere eccessivo per dati molto semplici e statici.
-
-5. **Curve di apprendimento (70%)**: Richiede la conoscenza delle specifiche di Sushi.
-
-## Analisi Dettagliata delle Prestazioni
-
-### Memoria (GeoJsonModel vantaggio del 65%)
-
-GeoJsonModel utilizza meno memoria rispetto a Sushi perché:
-- Non carica un intero motore SQLite in memoria
-- La Collection di Laravel è più leggera di un database completo
-- L'approccio di caching è ottimizzato specificamente per i dati
-
-### Velocità (Pareggio al 50%)
-
-- **GeoJsonModel**: Più veloce per operazioni semplici grazie al caching diretto
-- **Sushi**: Più veloce per query complesse grazie all'ottimizzazione SQLite
-
-### Manutenibilità (Sushi vantaggio del 70%)
-
-- **GeoJsonModel**: Richiede conoscenza dell'implementazione specifica
-- **Sushi**: Utilizza API e pattern standard di Laravel Eloquent
-
-### Scalabilità (dipende dal caso d'uso)
-
-- **GeoJsonModel**: Migliore per dati statici di piccole dimensioni (< 1MB)
-- **Sushi**: Migliore per set di dati più grandi o con relazioni complesse
-
-## Implicazioni Filosofiche e Zen
-
-### GeoJsonModel (Approccio Wabi-Sabi)
-
-L'implementazione GeoJsonModel abbraccia il concetto giapponese di Wabi-Sabi: la bellezza dell'imperfezione e della semplicità. Fornisce solo ciò che è necessario, senza fronzoli, accettando le limitazioni come parte del design.
-
-> "La vera perfezione sembra imperfetta, eppure è perfettamente adatta al suo scopo." - Lao Tzu
-
-### Sushi (Approccio Kaizen)
-
-Sushi rappresenta il concetto di Kaizen: miglioramento continuo attraverso l'innovazione. Estende le funzionalità esistenti di Eloquent per risolvere un problema specifico in modo elegante.
-
-> "Fai una cosa sola e falla bene." - Filosofia Unix
-
-## Considerazioni Finali
-
-La scelta tra GeoJsonModel e Laravel Sushi dovrebbe essere guidata dalle esigenze specifiche del progetto:
-
-### GeoJsonModel è preferibile quando (60% dei casi):
-
-- I dati sono puramente statici e raramente cambiano
-- Le query sono semplici e prevedibili
-- La leggerezza e l'essenzialità sono priorità
-- Si desidera minimizzare le dipendenze esterne
-- Il controllo totale sull'implementazione è necessario
-
-### Sushi è preferibile quando (40% dei casi):
-
-- È necessaria la compatibilità con l'ecosistema Eloquent
-- Sono richieste relazioni complesse tra modelli
-- Si utilizzano componenti che richiedono modelli Eloquent
-- Il team ha familiarità con l'API di Eloquent
-- La coerenza con il resto dell'applicazione è prioritaria
-
-## Raccomandazione
-
-Per il modulo Geo del progetto <main module>, **consigliamo di mantenere l'implementazione GeoJsonModel attuale** per i seguenti motivi:
-
-1. I dati geografici italiani sono altamente statici e ben definiti
-2. Le performance sono critiche per i widget di ricerca
-3. L'implementazione attuale è già collaudata e integrata nel sistema
-4. Non ci sono requisiti attuali che necessitino di funzionalità Eloquent avanzate
-5. La semplicità concettuale agevola la manutenzione a lungo termine
-
-Tuttavia, se in futuro emergesse la necessità di:
-- Integrare più strettamente i dati geografici con altri modelli Eloquent
-- Utilizzare query builder avanzate
-- Standardizzare l'API dei modelli in tutta l'applicazione
-
-Una migrazione a Laravel Sushi potrebbe essere riconsiderata, con un costo di conversione relativamente contenuto.
-
-## Collegamenti a Documentazione Correlata
-
-- [Modulo Core: Architettura](../../xot/project_docs/module-architecture.md)
-- [Best Practices per i Modelli](../../xot/project_docs/model-best-practices.md)
-- [Pattern di Data Access](../../xot/project_docs/data-access-patterns.md)
-- [Laravel Sushi GitHub](https://github.com/calebporzio/sushi)
-
----
-
-*Documento creato il: 27/05/2025*
+Testo uguale o quasi a [geojson model vs sushi](#geojson-model-vs-sushi-928dc7929e). Originale: `git cat-file -p ac760545906c1b5aa230c4ce89ec679492348979`.
 
 
 <a id="geojsonmodel-vs-sushi-277a2b23f7"></a>
 
 ## geojsonmodel vs sushi
 
-Fonte `geojsonmodel_vs_sushi.md`
+Fonte `geojsonmodel_vs_sushi.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -2987,199 +1436,7 @@ superseded_by: geojsonmodel-vs-sushi.md
 
 </details>
 
-# Analisi Comparativa: GeoJsonModel vs Laravel Sushi
-
-## Panoramica
-
-Questo documento analizza l'implementazione attuale dei modelli geografici nel modulo Geo, basata sulla classe `GeoJsonModel`, confrontandola con l'alternativa [Laravel Sushi](https://github.com/calebporzio/sushi) di Caleb Porzio. Lo scopo è fornire una valutazione oggettiva dei vantaggi e svantaggi di entrambi gli approcci per gestire dati statici geografici.
-
-## Implementazione Attuale: GeoJsonModel
-
-### Architettura
-
-L'implementazione attuale utilizza un approccio personalizzato ispirato a Squire:
-
-```php
-abstract class GeoJsonModel
-{
-    protected static string $jsonFile = 'resources/json/comuni.json';
-
-    protected static function loadData(): Collection
-    {
-        $path = module_path('Geo', static::$jsonFile);
-        $cacheKey = 'geo_comuni_json_' . md5($path);
-        $data = cache()->rememberForever($cacheKey, fn() => json_decode(file_get_contents($path), true));
-        return collect($data);
-    }
-
-    public static function all(): Collection { ... }
-    public static function where(string $key, $value): Collection { ... }
-}
-```
-
-Questo modello base viene esteso da classi specifiche come `Region`, `Province` e `City` che aggiungono metodi specifici per filtrare e manipolare i dati geografici.
-
-### Vantaggi di GeoJsonModel (75% positivo)
-
-1. **Controllo totale (95%)**: L'implementazione personalizzata offre il massimo controllo sul comportamento del modello e sul caricamento dei dati.
-
-2. **Leggerezza e semplicità (90%)**: Nessuna dipendenza esterna, solo funzionalità core di Laravel.
-
-3. **Cache integrata (85%)**: Implementa nativamente il caching dei dati con `rememberForever`, ottimizzando le prestazioni per dati statici.
-
-4. **Separazione dei modelli (80%)**: Ogni tipo di dato geografico ha il suo modello specifico con metodi dedicati (es. `byRegion`, `byProvince`).
-
-5. **Specifico per il dominio (75%)**: Progettato specificamente per i dati geografici italiani, con terminologia e struttura dati coerente con il contesto.
-
-### Svantaggi di GeoJsonModel (25% negativo)
-
-1. **Mancanza di funzionalità Eloquent (95%)**: Non supporta query builder, relazioni e altre funzionalità avanzate di Eloquent.
-
-2. **Interoperabilità limitata (85%)**: Difficile integrare con componenti che si aspettano modelli Eloquent.
-
-3. **API inconsistente (80%)**: L'API non è completamente allineata con quella dei modelli Eloquent standard.
-
-4. **Testing più complesso (75%)**: La mancanza di un'interfaccia DB-like rende il testing più difficile.
-
-5. **Flessibilità limitata (70%)**: Le modifiche alla struttura dei dati richiedono interventi più invasivi rispetto a un approccio basato su schema.
-
-## Alternativa: Laravel Sushi
-
-Laravel Sushi è un pacchetto che permette di utilizzare array PHP come se fossero tabelle di database, fornendo una vera istanza di modello Eloquent.
-
-### Come funzionerebbe l'implementazione con Sushi
-
-```php
-class Region extends Model
-{
-    use \Sushi\Sushi;
-
-    protected $rows = [
-        ['codice' => 'LOM', 'nome' => 'Lombardia'],
-        ['codice' => 'LAZ', 'nome' => 'Lazio'],
-        // ...
-    ];
-
-    // Oppure con caricamento da file JSON
-    protected function getRows()
-    {
-        return json_decode(file_get_contents(
-            module_path('Geo', 'resources/json/comuni.json')
-        ), true);
-    }
-}
-```
-
-### Vantaggi di Laravel Sushi (80% positivo)
-
-1. **Compatibilità Eloquent completa (98%)**: Tutti i metodi e le funzionalità di Eloquent sono disponibili.
-
-2. **Relazioni (95%)**: Supporto completo per relazioni Eloquent tra modelli.
-
-3. **Query builder (93%)**: Accesso completo al query builder di Laravel.
-
-4. **Interoperabilità (90%)**: Integrazione perfetta con componenti che richiedono modelli Eloquent (come Filament).
-
-5. **Caching automatico (85%)**: Memorizza automaticamente i dati in un database SQLite in memoria.
-
-6. **API familiare (80%)**: Utilizza la stessa API di altri modelli nell'applicazione.
-
-### Svantaggi di Laravel Sushi (20% negativo)
-
-1. **Dipendenza esterna (90%)**: Richiede l'installazione di un pacchetto aggiuntivo.
-
-2. **Overhead di memoria (85%)**: Carica tutti i dati in un database SQLite in memoria.
-
-3. **Meno controllo (80%)**: Meno controllo sul comportamento specifico del caricamento dati.
-
-4. **Possibile sovraingegnerizzazione (75%)**: Potrebbe essere eccessivo per dati molto semplici e statici.
-
-5. **Curve di apprendimento (70%)**: Richiede la conoscenza delle specifiche di Sushi.
-
-## Analisi Dettagliata delle Prestazioni
-
-### Memoria (GeoJsonModel vantaggio del 65%)
-
-GeoJsonModel utilizza meno memoria rispetto a Sushi perché:
-- Non carica un intero motore SQLite in memoria
-- La Collection di Laravel è più leggera di un database completo
-- L'approccio di caching è ottimizzato specificamente per i dati
-
-### Velocità (Pareggio al 50%)
-
-- **GeoJsonModel**: Più veloce per operazioni semplici grazie al caching diretto
-- **Sushi**: Più veloce per query complesse grazie all'ottimizzazione SQLite
-
-### Manutenibilità (Sushi vantaggio del 70%)
-
-- **GeoJsonModel**: Richiede conoscenza dell'implementazione specifica
-- **Sushi**: Utilizza API e pattern standard di Laravel Eloquent
-
-### Scalabilità (dipende dal caso d'uso)
-
-- **GeoJsonModel**: Migliore per dati statici di piccole dimensioni (< 1MB)
-- **Sushi**: Migliore per set di dati più grandi o con relazioni complesse
-
-## Implicazioni Filosofiche e Zen
-
-### GeoJsonModel (Approccio Wabi-Sabi)
-
-L'implementazione GeoJsonModel abbraccia il concetto giapponese di Wabi-Sabi: la bellezza dell'imperfezione e della semplicità. Fornisce solo ciò che è necessario, senza fronzoli, accettando le limitazioni come parte del design.
-
-> "La vera perfezione sembra imperfetta, eppure è perfettamente adatta al suo scopo." - Lao Tzu
-
-### Sushi (Approccio Kaizen)
-
-Sushi rappresenta il concetto di Kaizen: miglioramento continuo attraverso l'innovazione. Estende le funzionalità esistenti di Eloquent per risolvere un problema specifico in modo elegante.
-
-> "Fai una cosa sola e falla bene." - Filosofia Unix
-
-## Considerazioni Finali
-
-La scelta tra GeoJsonModel e Laravel Sushi dovrebbe essere guidata dalle esigenze specifiche del progetto:
-
-### GeoJsonModel è preferibile quando (60% dei casi):
-
-- I dati sono puramente statici e raramente cambiano
-- Le query sono semplici e prevedibili
-- La leggerezza e l'essenzialità sono priorità
-- Si desidera minimizzare le dipendenze esterne
-- Il controllo totale sull'implementazione è necessario
-
-### Sushi è preferibile quando (40% dei casi):
-
-- È necessaria la compatibilità con l'ecosistema Eloquent
-- Sono richieste relazioni complesse tra modelli
-- Si utilizzano componenti che richiedono modelli Eloquent
-- Il team ha familiarità con l'API di Eloquent
-- La coerenza con il resto dell'applicazione è prioritaria
-
-## Raccomandazione
-
-Per il modulo Geo del progetto <main module>, **consigliamo di mantenere l'implementazione GeoJsonModel attuale** per i seguenti motivi:
-
-1. I dati geografici italiani sono altamente statici e ben definiti
-2. Le performance sono critiche per i widget di ricerca
-3. L'implementazione attuale è già collaudata e integrata nel sistema
-4. Non ci sono requisiti attuali che necessitino di funzionalità Eloquent avanzate
-5. La semplicità concettuale agevola la manutenzione a lungo termine
-
-Tuttavia, se in futuro emergesse la necessità di:
-- Integrare più strettamente i dati geografici con altri modelli Eloquent
-- Utilizzare query builder avanzate
-- Standardizzare l'API dei modelli in tutta l'applicazione
-
-Una migrazione a Laravel Sushi potrebbe essere riconsiderata, con un costo di conversione relativamente contenuto.
-
-## Collegamenti a Documentazione Correlata
-
-- [Modulo Core: Architettura](../../xot/project_docs/module-architecture.md)
-- [Best Practices per i Modelli](../../xot/project_docs/model-best-practices.md)
-- [Pattern di Data Access](../../xot/project_docs/data-access-patterns.md)
-- [Laravel Sushi GitHub](https://github.com/calebporzio/sushi)
-
----
-*Documento creato il: 27/05/2025*
+Testo uguale o quasi a [geojson model vs sushi](#geojson-model-vs-sushi-928dc7929e). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-architettura-parte-a.md`.
 
 
 <a id="github-actions-432c1c3bf3"></a>
@@ -3187,22 +1444,6 @@ Una migrazione a Laravel Sushi potrebbe essere riconsiderata, con un costo di co
 ## github actions
 
 Fonte `git/github-actions.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "github actions"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "github actions"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Sync Remote Repo GitHub Action
 
@@ -3291,22 +1532,6 @@ jobs:
 ## github actions setup
 
 Fonte `github-actions-setup.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "github actions setup"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "github actions setup"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # GitHub Actions Setup — Semantic Versioning & Auto-Release
 
@@ -3467,22 +1692,6 @@ git push origin main
 
 Fonte `github-interaction-log.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "github interaction log"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "github interaction log"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # GitHub Interaction Log — Module Geo
 
 **Data:** 2026-06-03
@@ -3571,19 +1780,19 @@ curl -s -X POST "https://api.github.com/graphql" \
 
 <a id="github-interaction-log-8a5cfc43ad"></a>
 
-## github interaction log
+## GitHub Interaction Log — Module Geo
 
-Fonte `github_interaction_log.md`
+Fonte `github_interaction_log.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
-title: "github interaction log"
+title: "Github Interaction Log"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
-qmd: "github interaction log"
+updated: 2026-11-23
+qmd: "Github Interaction Log"
 issues: []
 discussions: []
 status: superseded
@@ -3592,90 +1801,12 @@ superseded_by: github-interaction-log.md
 
 </details>
 
-# GitHub Interaction Log — Module Geo
+Testo uguale o quasi a [github interaction log](#github-interaction-log-a6bf97d3c7), [Modulo Geo](../argomenti/architettura.md#module-geo-1-31f1def846). Originale: `git cat-file -p b64dc9824270ef76fbbeade6ac7f4e5caa44bf11`.
 
-**Data:** 2026-06-03
-**Agent:** AI Agent
-**Scope:** Aggiornamento completo issues e discussions
+Righe presenti solo qui:
 
----
-
-## Issues Aggiornate
-
-### STORY-123 — Cluster Stability
-- **#28** — Marker cluster vibrate/flee → Fix dettagliato
-- **#27** — Cluster scappano al hover → Link a #28, risolto
-- **#24** — Marker scompaiono al pan/zoom → Root cause: `refreshClusters()` race condition
-
-### STORY-122 — GPS Centering
-- **#26** — GPS center + cluster stabili → Pattern lat/lng implicito (NO center-on-gps)
-- **#25** — Marker stabili + GPS → Risolto (pattern implicito)
-
-### STORY-121 — Map Visibility
-- **#23** — SSoT tickets.json → Verificato, 12 marker funzionanti
-- **#22** — filterByTypes → Allineato a facet GeoJSON
-- **#21** — IT/EN/mobile parity → Verificato
-- **#19** — Map component verification → Completato
-
-### Design & Architecture
-- **#17** — No CSS dominio → Verificato
-- **#16** — Design Comuni CSS class names → Verificato
-- **#14** — Map legend colors → Completato
-- **#13/#12** — Icona trash dimensioni → Fix 80x80px
-- **#11** — Map-filter-lit sidebar → Completato
-- **#9** — Studio farmshops.eu → Pattern applicati
-- **#4** — Segnalazioni-elenco marker → Completato
-- **#3** — Legacy map shims → Rimossi
-- **#2** — .old backup files → Puliti
-- **#1** — COPILOT Redundancy → Aggiornato
-
----
-
-## Discussions Aggiornate
-
-| # | Titolo | Commento |
-|---|--------|----------|
-| D29 | Fix cluster fleeing hover | ✅ STORY-123 risolto |
-| D20 | STORY-110 parity | ✅ Completato |
-| D18 | RULE CSS class names | ✅ Verificato |
-| D15 | STORY-094 legend | ✅ Funzionante |
-| D10 | Map-filter-lit sidebar | ✅ Fixato |
-| D6 | Lat/lng implicito | ✅ Pattern implementato (no center-on-gps) |
-| D5 | Pattern architetturali | ✅ STORY-122/123/124 risolti |
-
----
-
-## Comandi Utilizzati
-
-```bash
-# Issues
-cd /var/www/_bases/base_fixcity_fila5
-gh issue list --repo laraxot/module_geo_fila5 --state all
-gh issue comment <number> --repo laraxot/module_geo_fila5 --body "..."
-
-# Discussions (GraphQL)
-curl -s -X POST "https://api.github.com/graphql" \
-  -H "Authorization: bearer $(gh auth token)" \
-  -H "Content-Type: application/json" \
-  -d '{"query": "mutation { addDiscussionComment(...) }"}'
-```
-
----
-
-## Lessons Learned
-
-1. **Issue Duplicates:** #27 e #28 erano duplicate — cross-referenziare
-2. **Discussion IDs:** Necessario usare GraphQL API con `node_id` (es: `D_kwDOQ9bm1M4Amu_q`)
-3. **Comment Format:** JSON escapato richiesto per GraphQL
-4. **Pattern Documentation:** Ogni fix deve avere issue GitHub correlata
-
----
-
-## Prossimi Passi Suggeriti
-
-1. Chiudere issues risolte (#28, #27, #25, #24, etc.)
-2. Aggiornare labels (add `resolved`, `verified`)
-3. Creare milestone per STORY-121/122/123
+title: "GITHUB INTERACTION LOG"
+qmd: "GITHUB INTERACTION LOG"
 
 
 <a id="database-46d9b3d038"></a>
@@ -3684,106 +1815,13 @@ curl -s -X POST "https://api.github.com/graphql" \
 
 Fonte `install/database.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [database](#database-a4761485ff). Originale: `git cat-file -p 36767764466bdefa682a8fff293b291f6fec115e`.
 
-~~~yaml
-title: "database"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "database"
-issues: []
-discussions: []
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
-
-~~~ php
-<?php
-
-declare(strict_types=1);
-
-$mysql_def = [
-    'driver' => 'mysql',
-    'host' => env('DB_HOST', 'localhost'),
-    'port' => env('DB_PORT', '3306'),
-    'database' => 'mensa',
-    'username' => env('DB_USERNAME', 'forge'),
-    'password' => env('DB_PASSWORD', ''),
-    'charset' => 'utf8',
-    'collation' => 'utf8_unicode_ci',
-    'prefix' => '',
-    'strict' => false,
-    'engine' => null,
-    'options' => [
-        PDO::ATTR_EMULATE_PREPARES => true,
-        PDO::MYSQL_ATTR_LOCAL_INFILE => true,
-        PDO::MYSQL_ATTR_USE_BUFFERED_QUERY => true,
-    ],
-];
-
-// connection name => database
-$dbs = [
-    'badge' => 'badge',
-    'conto_annuale' => 'conto_annuale',
-    'prenotazioni' => 'appuntamenti',
-    'trasferte_dip' => 'trasferte_dip',
-    'trasferte_adm' => 'trasferte_adm',
-    'progressione' => 'progressione_new',  // progressione normale e' il vecchio
-    'performance' => 'performance', // 'produ40', //inizio da un db vuoto
-    'indennita' => 'rischio',
-    'liveuser_general' => 'liveuser_general',
+```text
     'generale' => 'generale',
-    'mensa' => 'mensa',
-    'menu' => 'menu',
-    'indennita_condizioni_lavoro' => 'indennita_condizioni_lavoro',
-    'indennita_responsabilita' => 'indennita_responsabilita',
-    'blog' => 'ptv_blog',
-    'rating' => 'ptv_blog',
-    'geo' => 'ptv_blog',
-    'tag' => 'ptv_blog',
-    'legge_104' => 'legge104',
-    'mobilita_volontaria' => 'mobilita_volontaria',
-    'user' => 'ptv_user',
-];
-
-$def1 = [];
-$def1['connections'] = [];
-$def1['connections']['mysql'] = [
-    'driver' => 'mysql',
-    'host' => env('DB_HOST', 'localhost'),
-    'port' => env('DB_PORT', '3306'),
-    'database' => env('DB_DATABASE', 'forge'),
-    'username' => env('DB_USERNAME', 'forge'),
-    'password' => env('DB_PASSWORD', ''),
-    'unix_socket' => env('DB_SOCKET', ''),
-    'charset' => 'utf8mb4',
-    'collation' => 'utf8mb4_unicode_ci',
-    'prefix' => '',
-    'prefix_indexes' => true,
-    'strict' => true,
-    'engine' => null,
-    'options' => extension_loaded('pdo_mysql') ? array_filter([
-        PDO::MYSQL_ATTR_SSL_CA => env('MYSQL_ATTR_SSL_CA'),
-    ]) : [],
-];
-
-foreach ($dbs as $k => $v) {
-    $mysql_def['database'] = $v; // $v = database
-    $def1['connections'][$k] = $mysql_def; // $k = connection name
-    if ('liveuser_general' == $k) {
-        $def1['connections'][$k]['prefix'] = 'liveuser_';
-    }
-}
-
-// echo '<pre>';print_r($def);echo '</pre>';
-// ddd($def1);
-
-return $def1;
-
-~~~
+```
 
 
 <a id="database-a4761485ff"></a>
@@ -3791,22 +1829,6 @@ return $def1;
 ## database
 
 Fonte `it/config/database.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "database"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "database"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 <?php
 
@@ -3895,32 +1917,14 @@ return $def1;
 
 <a id="json-database-62fe610d4f"></a>
 
-## json database
+## JSON come Database per Dati Geografici
 
-Fonte `json-database.md`
+Fonte `json-database.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "json database"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "json database"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# JSON come Database per Dati Geografici
-
-## Contesto
+#### Contesto
 Il file `resources/json/comuni.json` contiene i dati geografici italiani in formato JSON. Data la sua dimensione ridotta e la natura statica dei dati, è più efficiente utilizzarlo direttamente come fonte dati invece di creare tabelle nel database.
 
-## Vantaggi dell'approccio JSON
+#### Vantaggi dell'approccio JSON
 1. **Semplicità**
    - Nessuna migrazione del database
    - Nessuna query SQL
@@ -3936,9 +1940,9 @@ Il file `resources/json/comuni.json` contiene i dati geografici italiani in form
    - Versioning dei dati
    - Backup facile
 
-## Implementazione
+#### Implementazione
 
-### 1. Struttura del JSON
+##### 1. Struttura del JSON
 ```json
 {
     "regions": [
@@ -3963,7 +1967,7 @@ Il file `resources/json/comuni.json` contiene i dati geografici italiani in form
 }
 ```
 
-### 2. Servizio di Accesso ai Dati
+##### 2. Servizio di Accesso ai Dati
 ```php
 <?php
 
@@ -4044,7 +2048,7 @@ class GeoDataService
     public function getCap(string $provinceCode, string $cityCode): ?string
     {
         $cities = $this->getCities($provinceCode);
-
+        
         $city = collect($cities)
             ->firstWhere('id', $cityCode);
 
@@ -4058,7 +2062,7 @@ class GeoDataService
 }
 ```
 
-### 3. Utilizzo in Filament
+##### 3. Utilizzo in Filament
 ```php
 use Filament\Forms\Components\Select;
 use Filament\Forms\Get;
@@ -4083,7 +2087,7 @@ class LocationForm
                         ->selectablePlaceholder(false),
 
                     'province' => Select::make('province')
-                        ->options(fn (Get $get) =>
+                        ->options(fn (Get $get) => 
                             $geoService->getProvinces($get('region'))
                         )
                         ->searchable()
@@ -4094,7 +2098,7 @@ class LocationForm
                         ->selectablePlaceholder(false),
 
                     'city' => Select::make('city')
-                        ->options(fn (Get $get) =>
+                        ->options(fn (Get $get) => 
                             $geoService->getCities($get('province'))
                         )
                         ->searchable()
@@ -4105,7 +2109,7 @@ class LocationForm
                         ->selectablePlaceholder(false),
 
                     'cap' => Select::make('cap')
-                        ->options(fn (Get $get) =>
+                        ->options(fn (Get $get) => 
                             collect($geoService->getCities($get('province')))
                                 ->firstWhere('id', $get('city'))['cap']
                         )
@@ -4118,7 +2122,7 @@ class LocationForm
 }
 ```
 
-## Best Practices
+#### Best Practices
 
 1. **Performance**
    - Cache del file JSON in memoria
@@ -4135,7 +2139,7 @@ class LocationForm
    - Integrità dei dati
    - Gestione errori
 
-## Esempio di Validazione
+#### Esempio di Validazione
 ```php
 use Illuminate\Support\Facades\Validator;
 
@@ -4163,7 +2167,7 @@ class GeoDataValidator
 }
 ```
 
-## Note Aggiuntive
+#### Note Aggiuntive
 
 1. **Vantaggi rispetto al Database**
    - Nessuna migrazione
@@ -4182,10 +2186,10 @@ class GeoDataValidator
    - File YAML
    - API esterna
 
-## Collegamenti
-- [Documentazione Squire](../../geo/project_docs/squire-integration.md)
-- [Best Practices Filament](../../../../docs/project/filament-best-practices.md)
-- [Clean Code](../../../../docs/project/clean-code.md)
+#### Collegamenti
+- [Documentazione Squire](../../../../geo/project_docs/squire-integration.md)
+- [Best Practices Filament](../../../../../../docs/progetto/project/filament-best-practices.md)
+- [Clean Code](../../../../../../docs/progetto/project/clean-code.md)
 
 
 <a id="laraxot-architecture-principles-a6f56ef851"></a>
@@ -4193,22 +2197,6 @@ class GeoDataValidator
 ## laraxot architecture principles
 
 Fonte `laraxot-architecture-principles.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "laraxot architecture principles"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "laraxot architecture principles"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Principi Architetturali Laraxot: DRY + KISS + SOLID + ROBUST + INTELLIGENT
 
@@ -4283,7 +2271,7 @@ laravel/.ai/guidelines/
 
 ## Collegamenti
 - [Testing Priority Rule](raccolta-verifiche-parte-b.md#testing-priority-rule-6733461463)
-- [Model Testing Philosophy](raccolta-verifiche.md#model-testing-philosophy-69a0289498)
+- [Model Testing Philosophy](raccolta-verifiche-parte-b.md#model-testing-philosophy-69a0289498)
 - [No RefreshDatabase Rule](no-refresh-database-rule.md)
 - [Laraxot Framework](../../../../Xot/docs/wiki/reference/raccolta-funzionalita.md#laraxot-framework-d146b25253)
 
@@ -4298,22 +2286,6 @@ laravel/.ai/guidelines/
 ## laraxot migration principles uuid polymorphism
 
 Fonte `laraxot-migration-principles-uuid-polymorphism.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "laraxot migration principles uuid polymorphism"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "laraxot migration principles uuid polymorphism"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Principi Migrazioni Laraxot: UUID e Polimorfismo Context-Aware
 
@@ -4571,42 +2543,24 @@ $table->index(['morphable_id', 'morphable_type']); // Performance
 
 <a id="migration-guide-aefb327874"></a>
 
-## migration guide
+## Migration Guide: Moving from <main module> to Geo Module
 
-Fonte `migration-guide.md`
+Fonte `migration-guide.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "migration guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "migration guide"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Migration Guide: Moving from <main module> to Geo Module
-
-## Overview
+#### Overview
 
 This guide explains how to migrate from using geographical models in the <main module> module to using the centralized Geo module.
 
-## Why Migrate?
+#### Why Migrate?
 
 - Single source of truth for geographical data
 - Consistent data structure across the application
 - Reduced code duplication
 - Better maintainability
 
-## Migration Steps
+#### Migration Steps
 
-### 1. Update Dependencies
+##### 1. Update Dependencies
 
 Update your module's `composer.json` to require the Geo module if not already present:
 
@@ -4618,7 +2572,7 @@ Update your module's `composer.json` to require the Geo module if not already pr
 }
 ```
 
-### 2. Update Model Imports
+##### 2. Update Model Imports
 
 Replace imports from <main module> models to Geo models:
 
@@ -4634,7 +2588,7 @@ Replace imports from <main module> models to Geo models:
 + use Modules\Geo\Models\Cap;
 ```
 
-### 3. Update Database References
+##### 3. Update Database References
 
 If you have any direct database references, update them to use the Geo module's table names:
 
@@ -4650,7 +2604,7 @@ If you have any direct database references, update them to use the Geo module's 
 + 'geo_caps'
 ```
 
-### 4. Update Relationships
+##### 4. Update Relationships
 
 Update any relationships to use the new model classes:
 
@@ -4668,7 +2622,7 @@ public function region()
 }
 ```
 
-### 5. Run Migrations
+##### 5. Run Migrations
 
 After updating all references, run the migrations:
 
@@ -4676,11 +2630,11 @@ After updating all references, run the migrations:
 php artisan migrate
 ```
 
-## Data Migration
+#### Data Migration
 
 If you have existing data in the <main module> module's geographical tables, you'll need to migrate it to the Geo module's tables. Create a custom migration for this purpose.
 
-## Testing
+#### Testing
 
 After migration, thoroughly test:
 
@@ -4689,7 +2643,7 @@ After migration, thoroughly test:
 3. Any geographical queries return correct results
 4. All forms and API endpoints that use geographical data
 
-## Rollback Plan
+#### Rollback Plan
 
 In case of issues, have a rollback plan:
 
@@ -4697,29 +2651,29 @@ In case of issues, have a rollback plan:
 2. Keep the old models temporarily
 3. Be prepared to revert the changes if needed
 
-## Support
+#### Support
 
 For any issues during migration, please refer to the [Geo Module Documentation](raccolta-architettura.md#architecture-4e03c430fc) or contact the development team.
 
-# Guida alla Migrazione da GeoJsonModel a Sushi
+### Guida alla Migrazione da GeoJsonModel a Sushi
 
-## Descrizione
+#### Descrizione
 Questo documento descrive il processo di migrazione dal modello `GeoJsonModel` al pacchetto Sushi per il modello `Comune`.
 
-## Prerequisiti
+#### Prerequisiti
 - Laravel 10.x
 - PHP 8.1+
 - SQLite 3.x
 - Pacchetto Sushi
 
-## Passi di Migrazione
+#### Passi di Migrazione
 
-### 1. Installazione
+##### 1. Installazione
 ```bash
 composer require calebporzio/sushi
 ```
 
-### 2. Backup
+##### 2. Backup
 ```bash
 
 # Backup del file JSON
@@ -4729,7 +2683,7 @@ cp database/content/comuni.json database/content/comuni.json.bak
 php artisan backup:run
 ```
 
-### 3. Configurazione
+##### 3. Configurazione
 1. Copiare il file di configurazione:
 ```bash
 cp vendor/calebporzio/sushi/config/sushi.php config/
@@ -4743,7 +2697,7 @@ SUSHI_DB_CONNECTION=sqlite
 SUSHI_DB_DATABASE=database/sushi.sqlite
 ```
 
-### 4. Migrazione del Modello
+##### 4. Migrazione del Modello
 1. Creare il trait `SushiToJsons`:
 ```bash
 php artisan make:trait SushiToJsons
@@ -4777,7 +2731,7 @@ trait SushiToJsons
     protected function loadFromJson(): array
     {
         $path = $this->getJsonFile();
-
+        
         if (!File::exists($path)) {
             return [];
         }
@@ -4817,7 +2771,7 @@ declare(strict_types=1);
 namespace Modules\Geo\Models;
 
 use Illuminate\Database\Eloquent\Model;
-use Modules\Tenant\Models\Traits\SushiToJsons;
+use Modules\Geo\Models\Traits\SushiToJsons;
 
 class Comune extends Model
 {
@@ -4853,7 +2807,7 @@ class Comune extends Model
 }
 ```
 
-### 5. Migrazione dei Dati
+##### 5. Migrazione dei Dati
 1. Creare il comando di migrazione:
 ```bash
 php artisan make:command SushiCommand
@@ -4894,21 +2848,21 @@ class SushiCommand extends Command
 
         try {
             $path = base_path('database/content/comuni.json');
-
+            
             if (!File::exists($path)) {
                 $this->error('File comuni.json non trovato');
                 return 1;
             }
-
+            
             $data = json_decode(File::get($path), true);
-
+            
             if (json_last_error() !== JSON_ERROR_NONE) {
                 $this->error('Errore nel parsing del file JSON: ' . json_last_error_msg());
                 return 1;
             }
-
+            
             DB::table('comuni')->truncate();
-
+            
             foreach ($data as $comune) {
                 DB::table('comuni')->insert([
                     'id' => $comune['id'],
@@ -4922,7 +2876,7 @@ class SushiCommand extends Command
                     'updated_at' => $comune['updated_at'] ?? now(),
                 ]);
             }
-
+            
             $this->info('Database SQLite di Sushi aggiornato con successo');
             return 0;
         } catch (\Exception $e) {
@@ -4952,25 +2906,25 @@ class SushiCommand extends Command
         try {
             $count = DB::table('comuni')->count();
             $this->info("Numero di comuni: {$count}");
-
+            
             $regioni = DB::table('comuni')
                 ->select('regione')
                 ->distinct()
                 ->count();
             $this->info("Numero di regioni: {$regioni}");
-
+            
             $province = DB::table('comuni')
                 ->select('provincia')
                 ->distinct()
                 ->count();
             $this->info("Numero di province: {$province}");
-
+            
             $cap = DB::table('comuni')
                 ->select('cap')
                 ->distinct()
                 ->count();
             $this->info("Numero di CAP: {$cap}");
-
+            
             return 0;
         } catch (\Exception $e) {
             $this->error('Errore durante la verifica dello stato del database: ' . $e->getMessage());
@@ -4985,7 +2939,7 @@ class SushiCommand extends Command
 php artisan sushi:manage refresh
 ```
 
-### 6. Test
+##### 6. Test
 1. Creare i test:
 ```bash
 php artisan make:test ComuneTest
@@ -5009,7 +2963,7 @@ class ComuneTest extends TestCase
     protected function setUp(): void
     {
         parent::setUp();
-
+        
         $this->testData = [
             [
                 'id' => 1,
@@ -5034,7 +2988,7 @@ class ComuneTest extends TestCase
                 'updated_at' => now(),
             ],
         ];
-
+        
         File::put(
             base_path('database/content/comuni.json'),
             json_encode($this->testData, JSON_PRETTY_PRINT)
@@ -5052,7 +3006,7 @@ class ComuneTest extends TestCase
     public function it_can_load_comuni_from_json()
     {
         $comuni = Comune::all();
-
+        
         $this->assertCount(2, $comuni);
         $this->assertEquals('Milano', $comuni[0]->comune);
         $this->assertEquals('Sesto San Giovanni', $comuni[1]->comune);
@@ -5067,7 +3021,7 @@ class ComuneTest extends TestCase
 php artisan test
 ```
 
-### 7. Deployment
+##### 7. Deployment
 1. Aggiornare il file `composer.json`:
 ```json
 {
@@ -5090,24 +3044,24 @@ SUSHI_DB_DATABASE=database/sushi.sqlite
 php artisan sushi:manage refresh
 ```
 
-## Breaking Changes
+#### Breaking Changes
 
-### 1. Query Builder
+##### 1. Query Builder
 - Alcuni metodi del query builder potrebbero comportarsi diversamente
 - Le relazioni potrebbero richiedere aggiornamenti
 - Gli scope potrebbero richiedere modifiche
 
-### 2. Cache
+##### 2. Cache
 - La cache viene gestita diversamente
 - La durata della cache è configurabile
 - La cache viene invalidata automaticamente
 
-### 3. Performance
+##### 3. Performance
 - Il caricamento dei dati è più veloce
 - Le query sono ottimizzate
 - L'uso di memoria è maggiore
 
-## Rollback
+#### Rollback
 In caso di problemi, è possibile tornare alla versione precedente:
 
 1. Ripristinare il backup:
@@ -5125,11 +3079,11 @@ composer remove calebporzio/sushi
 git checkout -- app/Models/Comune.php
 ```
 
-## Documentazione Correlata
+#### Documentazione Correlata
 - [Sushi Documentation](https://github.com/calebporzio/sushi)
 - [Comune Model](raccolta-architettura.md#comune-model-63df37f9a6)
 - [Sushi Configuration](raccolta-strumenti.md#sushi-configuration-f1b3e80423)
-- [Sushi Command](raccolta-funzionalita-parte-c.md#sushi-command-573b626cf7)
+- [Sushi Command](raccolta-funzionalita-parte-a.md#sushi-command-573b626cf7)
 
 
 <a id="migration-morphs-strategy-cdc108bfc6"></a>
@@ -5137,22 +3091,6 @@ git checkout -- app/Models/Comune.php
 ## migration morphs strategy
 
 Fonte `migration-morphs-strategy.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "migration morphs strategy"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "migration morphs strategy"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Strategia Migrazioni e Morphs Polymorphic - <nome progetto>
 
@@ -5333,22 +3271,6 @@ Schema::table('activity_log', function($table) { /* stessa logica */ });
 
 Fonte `migration-naming-pattern-convenzione-gestione.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "migration naming pattern 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "migration naming pattern 1"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Convenzione di Naming e Gestione delle Migrazioni
 
 ## Pattern del Progetto <main module>
@@ -5440,104 +3362,7 @@ $this->tableUpdate(
 
 Fonte `migration-naming-pattern.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "migration naming pattern"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-11-23
-qmd: "migration naming pattern"
-issues: []
-discussions: []
-~~~
-
-</details>
-
-# Convenzione di Naming e Gestione delle Migrazioni
-
-## Pattern del Progetto <main module>
-
-Il progetto <main module> adotta un approccio specifico per le migrazioni, diverso dalla convenzione standard di Laravel. Il nostro pattern è:
-
-```
-YYYY_MM_DD_HHMMSS_create_oggetto_contesto_table.php
-```
-
-Dove:
-- `YYYY_MM_DD` è la data della creazione iniziale
-- `HHMMSS` è spesso un valore numerico sequenziale (es. `000001`)
-- `oggetto_contesto` descrive l'entità e il suo contesto
-
-## Approccio "Un File Per Tabella"
-
-La caratteristica distintiva del nostro approccio è il principio "un file per tabella":
-
-1. **Ogni tabella ha un'unica migrazione**: Non creiamo nuovi file per modifiche incrementali
-2. **Modifiche successive nella stessa migrazione**: Quando dobbiamo aggiungere/modificare campi, aggiorniamo il file originale
-3. **Versionamento tramite Git**: La storia delle modifiche è tracciata dal sistema di controllo versione
-
-## Vantaggi dell'Approccio
-
-Questo pattern offre numerosi benefici:
-
-1. **Coesione**: Tutte le modifiche a una tabella sono centralizzate in un unico file
-2. **Visione complessiva**: È facile vedere la struttura completa di una tabella
-3. **Riduzione della frammentazione**: Meno file da gestire e navigare
-4. **Manutenibilità migliorata**: Modifiche correlate sono raggruppate logicamente
-5. **Identificazione semplificata**: È immediato trovare la migrazione di una tabella specifica
-
-## Implementazione con XotBaseMigration
-
-L'implementazione sfrutta la classe `XotBaseMigration` che supporta questo approccio attraverso:
-
-```php
-$this->tableCreate(
-    function (Blueprint $table): void {
-        // Definizione iniziale della tabella
-    }
-);
-
-$this->tableUpdate(
-    function (Blueprint $table): void {
-        // Modifiche incrementali (aggiunta campi, indici, ecc.)
-    }
-);
-```
-
-Questo pattern permette di separare chiaramente la creazione iniziale dalle modifiche successive.
-
-## Esempi dal Progetto
-
-Questa convenzione è applicata in tutto il progetto. Alcuni esempi:
-
-- `2025_05_28_000001_create_addresses_table.php` (Modulo Geo)
-- `2025_05_17_000001_create_doctor_team_table.php` (Modulo User)
-- `2018_10_10_000002_create_mail_templates_table.php` (Modulo Notify)
-
-## Come Implementare Modifiche
-
-Per aggiungere nuovi campi a una tabella esistente:
-
-1. **Identificare il file di migrazione** originale della tabella
-2. **Aggiungere le modifiche** nella sezione `tableUpdate`
-3. **Non creare nuovi file** di migrazione per modifiche incrementali
-
-```php
-// Esempio di aggiunta di un campo
-$this->tableUpdate(
-    function (Blueprint $table): void {
-        $table->string('nuovo_campo')->nullable()->after('campo_esistente');
-    }
-);
-```
-
-## Riferimenti
-
-- [XotBaseMigration](../../../Xot/database/migrations/XotBaseMigration.php)
-- [Documentazione Laravel sulle Migrazioni](https://laravel.com/project_docs/migrations)
-- [Xot Module Documentation Standards](../../../xot/project_docs/documentation-standards.md)
+Testo uguale o quasi a [migration naming pattern 1](#migration-naming-pattern-convenzione-gestione-2eee02545c). Originale: `git cat-file -p 6157b7ed036b6dce8461912c375d61942d3b31dd`.
 
 
 <a id="migration-naming-f1f9173dcb"></a>
@@ -5546,52 +3371,14 @@ $this->tableUpdate(
 
 Fonte `migration-naming.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "migration naming"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-11-23
-qmd: "migration naming"
-issues: []
-discussions: []
-module: theme
-topic: migration-naming
-status: stub
-canonical: migration-naming-pattern.md
-~~~
-
-</details>
-
-[Riferimento locale](raccolta-architettura-parte-a.md#migration-naming-pattern-090b1404dc)
+See canonical documentation: ../../../Themes/docs/shared-components/migration-naming-pattern.md
 
 
 <a id="migration-dff413a0dc"></a>
 
 ## migration
 
-Fonte `migration.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "migration"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "migration"
-issues: []
-discussions: []
-module: theme
-topic: migration
-canonical: ../../../Themes/docs/shared-components/migration-guide.md
-status: stub
-~~~
-
-</details>
+Fonte `migration.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/migration-guide.md
 
@@ -5600,7 +3387,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/migration-gu
 
 ## migration guide
 
-Fonte `migration_guide.md`
+Fonte `migration_guide.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -5619,552 +3406,19 @@ superseded_by: migration-guide.md
 
 </details>
 
-# Migration Guide: Moving from <main module> to Geo Module
+Testo uguale o quasi a [Migration Guide: Moving from <main module> to Geo Module](#migration-guide-aefb327874). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-architettura-parte-a.md`.
 
-## Overview
+Righe presenti solo qui:
 
-This guide explains how to migrate from using geographical models in the <main module> module to using the centralized Geo module.
 
-## Why Migrate?
-
-- Single source of truth for geographical data
-- Consistent data structure across the application
-- Reduced code duplication
-- Better maintainability
-
-## Migration Steps
-
-### 1. Update Dependencies
-
-Update your module's `composer.json` to require the Geo module if not already present:
-
-```json
-{
-    "require": {
-        "modules/geo": "^1.0"
-    }
-}
-```
-
-### 2. Update Model Imports
-
-Replace imports from <main module> models to Geo models:
-
-```diff
-- use Modules\<main module>\Models\Region;
-- use Modules\<main module>\Models\Province;
-- use Modules\<main module>\Models\City;
-- use Modules\<main module>\Models\Cap;
-
-+ use Modules\Geo\Models\Region;
-+ use Modules\Geo\Models\Province;
-+ use Modules\Geo\Models\City;
-+ use Modules\Geo\Models\Cap;
-```
-
-### 3. Update Database References
-
-If you have any direct database references, update them to use the Geo module's table names:
-
-```diff
-- 'regions'
-- 'provinces'
-- 'cities'
-- 'caps'
-
-+ 'geo_regions'
-+ 'geo_provinces'
-+ 'geo_cities'
-+ 'geo_caps'
-```
-
-### 4. Update Relationships
-
-Update any relationships to use the new model classes:
-
-```php
-// Before
-public function region()
-{
-    return $this->belongsTo(\Modules\<main module>\Models\Region::class);
-}
-
-// After
-public function region()
-{
-    return $this->belongsTo(\Modules\Geo\Models\Region::class);
-}
-```
-
-### 5. Run Migrations
-
-After updating all references, run the migrations:
-
-```bash
-php artisan migrate
-```
-
-## Data Migration
-
-If you have existing data in the <main module> module's geographical tables, you'll need to migrate it to the Geo module's tables. Create a custom migration for this purpose.
-
-## Testing
-
-After migration, thoroughly test:
-
-1. All geographical data displays correctly
-2. All relationships work as expected
-3. Any geographical queries return correct results
-4. All forms and API endpoints that use geographical data
-
-## Rollback Plan
-
-In case of issues, have a rollback plan:
-
-1. Backup your database
-2. Keep the old models temporarily
-3. Be prepared to revert the changes if needed
-
-## Support
-
-For any issues during migration, please refer to the [Geo Module Documentation](raccolta-architettura.md#architecture-4e03c430fc) or contact the development team.
-
-# Guida alla Migrazione da GeoJsonModel a Sushi
-
-## Descrizione
-Questo documento descrive il processo di migrazione dal modello `GeoJsonModel` al pacchetto Sushi per il modello `Comune`.
-
-## Prerequisiti
-- Laravel 10.x
-- PHP 8.1+
-- SQLite 3.x
-- Pacchetto Sushi
-
-## Passi di Migrazione
-
-### 1. Installazione
-```bash
-composer require calebporzio/sushi
-```
-
-### 2. Backup
-```bash
-
-# Backup del file JSON
-cp database/content/comuni.json database/content/comuni.json.bak
-
-# Backup del database
-php artisan backup:run
-```
-
-### 3. Configurazione
-1. Copiare il file di configurazione:
-```bash
-cp vendor/calebporzio/sushi/config/sushi.php config/
-```
-
-2. Configurare le variabili d'ambiente:
-```env
-SUSHI_CACHE_ENABLED=true
-SUSHI_CACHE_DURATION=604800
-SUSHI_DB_CONNECTION=sqlite
-SUSHI_DB_DATABASE=database/sushi.sqlite
-```
-
-### 4. Migrazione del Modello
-1. Creare il trait `SushiToJsons`:
-```bash
-php artisan make:trait SushiToJsons
-```
-
-2. Implementare il trait:
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Modules\Geo\Models\Traits;
-
-use Illuminate\Support\Facades\File;
-use Illuminate\Support\Facades\Cache;
-use Sushi\Sushi;
-
-trait SushiToJsons
-{
-    use Sushi;
-
-    public function getSushiRows(): array
-    {
-        return Cache::remember(
-            $this->getCacheKey(),
-            $this->getCacheDuration(),
-            fn () => $this->loadFromJson()
-        );
-    }
-
-    protected function loadFromJson(): array
-    {
-        $path = $this->getJsonFile();
-
-        if (!File::exists($path)) {
-            return [];
-        }
-
-        $data = json_decode(File::get($path), true);
-
-        if (json_last_error() !== JSON_ERROR_NONE) {
-            throw new \RuntimeException('Errore nel parsing del file JSON: ' . json_last_error_msg());
-        }
-
-        return $data;
-    }
-
-    public function getJsonFile(): string
-    {
-        return base_path('database/content/comuni.json');
-    }
-
-    protected function getCacheKey(): string
-    {
-        return 'sushi_' . class_basename($this) . '_data';
-    }
-
-    protected function getCacheDuration(): int
-    {
-        return 60 * 24 * 7; // 7 giorni
-    }
-}
-```
-
-3. Aggiornare il modello `Comune`:
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Modules\Geo\Models;
-
-use Illuminate\Database\Eloquent\Model;
-use Modules\Tenant\Models\Traits\SushiToJsons;
-
-class Comune extends Model
-{
-    use SushiToJsons;
-
-    protected $schema = [
-        'id' => 'integer',
-        'regione' => 'string',
-        'provincia' => 'string',
-        'comune' => 'string',
-        'cap' => 'string',
-        'lat' => 'float',
-        'lng' => 'float',
-        'created_at' => 'datetime',
-        'updated_at' => 'datetime',
-    ];
-
-    protected $casts = [
-        'lat' => 'float',
-        'lng' => 'float',
-        'created_at' => 'datetime',
-        'updated_at' => 'datetime',
-    ];
-
-    protected $fillable = [
-        'regione',
-        'provincia',
-        'comune',
-        'cap',
-        'lat',
-        'lng',
-    ];
-}
-```
-
-### 5. Migrazione dei Dati
-1. Creare il comando di migrazione:
-```bash
-php artisan make:command SushiCommand
-```
-
-2. Implementare il comando:
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Modules\Geo\Console\Commands;
-
-use Illuminate\Console\Command;
-use Illuminate\Support\Facades\File;
-use Illuminate\Support\Facades\DB;
-
-class SushiCommand extends Command
-{
-    protected $signature = 'sushi:manage {action : L\'azione da eseguire (refresh|clear|status)}';
-    protected $description = 'Gestisce il database SQLite di Sushi';
-
-    public function handle(): int
-    {
-        $action = $this->argument('action');
-
-        return match ($action) {
-            'refresh' => $this->refresh(),
-            'clear' => $this->clear(),
-            'status' => $this->status(),
-            default => $this->error('Azione non valida'),
-        };
-    }
-
-    protected function refresh(): int
-    {
-        $this->info('Aggiornamento del database SQLite di Sushi...');
-
-        try {
-            $path = base_path('database/content/comuni.json');
-
-            if (!File::exists($path)) {
-                $this->error('File comuni.json non trovato');
-                return 1;
-            }
-
-            $data = json_decode(File::get($path), true);
-
-            if (json_last_error() !== JSON_ERROR_NONE) {
-                $this->error('Errore nel parsing del file JSON: ' . json_last_error_msg());
-                return 1;
-            }
-
-            DB::table('comuni')->truncate();
-
-            foreach ($data as $comune) {
-                DB::table('comuni')->insert([
-                    'id' => $comune['id'],
-                    'regione' => $comune['regione'],
-                    'provincia' => $comune['provincia'],
-                    'comune' => $comune['comune'],
-                    'cap' => $comune['cap'],
-                    'lat' => $comune['lat'],
-                    'lng' => $comune['lng'],
-                    'created_at' => $comune['created_at'] ?? now(),
-                    'updated_at' => $comune['updated_at'] ?? now(),
-                ]);
-            }
-
-            $this->info('Database SQLite di Sushi aggiornato con successo');
-            return 0;
-        } catch (\Exception $e) {
-            $this->error('Errore durante l\'aggiornamento del database: ' . $e->getMessage());
-            return 1;
-        }
-    }
-
-    protected function clear(): int
-    {
-        $this->info('Pulizia del database SQLite di Sushi...');
-
-        try {
-            DB::table('comuni')->truncate();
-            $this->info('Database SQLite di Sushi pulito con successo');
-            return 0;
-        } catch (\Exception $e) {
-            $this->error('Errore durante la pulizia del database: ' . $e->getMessage());
-            return 1;
-        }
-    }
-
-    protected function status(): int
-    {
-        $this->info('Stato del database SQLite di Sushi:');
-
-        try {
-            $count = DB::table('comuni')->count();
-            $this->info("Numero di comuni: {$count}");
-
-            $regioni = DB::table('comuni')
-                ->select('regione')
-                ->distinct()
-                ->count();
-            $this->info("Numero di regioni: {$regioni}");
-
-            $province = DB::table('comuni')
-                ->select('provincia')
-                ->distinct()
-                ->count();
-            $this->info("Numero di province: {$province}");
-
-            $cap = DB::table('comuni')
-                ->select('cap')
-                ->distinct()
-                ->count();
-            $this->info("Numero di CAP: {$cap}");
-
-            return 0;
-        } catch (\Exception $e) {
-            $this->error('Errore durante la verifica dello stato del database: ' . $e->getMessage());
-            return 1;
-        }
-    }
-}
-```
-
-3. Eseguire la migrazione:
-```bash
-php artisan sushi:manage refresh
-```
-
-### 6. Test
-1. Creare i test:
-```bash
-php artisan make:test ComuneTest
-```
-
-2. Implementare i test:
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Modules\Geo\Tests\Unit\Models;
-
-use Tests\TestCase;
-use Modules\Geo\Models\Comune;
-use Illuminate\Support\Facades\File;
-use Illuminate\Support\Facades\Cache;
-
-class ComuneTest extends TestCase
-{
-    protected function setUp(): void
-    {
-        parent::setUp();
-
-        $this->testData = [
-            [
-                'id' => 1,
-                'regione' => 'Lombardia',
-                'provincia' => 'Milano',
-                'comune' => 'Milano',
-                'cap' => '20100',
-                'lat' => 45.4642,
-                'lng' => 9.1900,
-                'created_at' => now(),
-                'updated_at' => now(),
-            ],
-            [
-                'id' => 2,
-                'regione' => 'Lombardia',
-                'provincia' => 'Milano',
-                'comune' => 'Sesto San Giovanni',
-                'cap' => '20099',
-                'lat' => 45.5347,
-                'lng' => 9.2345,
-                'created_at' => now(),
-                'updated_at' => now(),
-            ],
-        ];
-
-        File::put(
-            base_path('database/content/comuni.json'),
-            json_encode($this->testData, JSON_PRETTY_PRINT)
-        );
-    }
-
-    protected function tearDown(): void
-    {
-        Cache::forget('sushi_Comune_data');
-        File::delete(base_path('database/content/comuni.json'));
-        parent::tearDown();
-    }
-
-    /** @test */
-    public function it_can_load_comuni_from_json()
-    {
-        $comuni = Comune::all();
-
-        $this->assertCount(2, $comuni);
-        $this->assertEquals('Milano', $comuni[0]->comune);
-        $this->assertEquals('Sesto San Giovanni', $comuni[1]->comune);
-    }
-
-    // ... altri test
-}
-```
-
-3. Eseguire i test:
-```bash
-php artisan test
-```
-
-### 7. Deployment
-1. Aggiornare il file `composer.json`:
-```json
-{
-    "require": {
-        "calebporzio/sushi": "^1.0"
-    }
-}
-```
-
-2. Aggiornare il file `.env`:
-```env
-SUSHI_CACHE_ENABLED=true
-SUSHI_CACHE_DURATION=604800
-SUSHI_DB_CONNECTION=sqlite
-SUSHI_DB_DATABASE=database/sushi.sqlite
-```
-
-3. Eseguire la migrazione:
-```bash
-php artisan sushi:manage refresh
-```
-
-## Breaking Changes
-
-### 1. Query Builder
-- Alcuni metodi del query builder potrebbero comportarsi diversamente
-- Le relazioni potrebbero richiedere aggiornamenti
-- Gli scope potrebbero richiedere modifiche
-
-### 2. Cache
-- La cache viene gestita diversamente
-- La durata della cache è configurabile
-- La cache viene invalidata automaticamente
-
-### 3. Performance
-- Il caricamento dei dati è più veloce
-- Le query sono ottimizzate
-- L'uso di memoria è maggiore
-
-## Rollback
-In caso di problemi, è possibile tornare alla versione precedente:
-
-1. Ripristinare il backup:
-```bash
-cp database/content/comuni.json.bak database/content/comuni.json
-```
-
-2. Rimuovere il pacchetto:
-```bash
-composer remove calebporzio/sushi
-```
-
-3. Ripristinare il modello:
-```bash
-git checkout -- app/Models/Comune.php
-```
-
-## Documentazione Correlata
-- [Sushi Documentation](https://github.com/calebporzio/sushi)
-- [Comune Model](raccolta-architettura.md#comune-model-63df37f9a6)
-- [Sushi Configuration](raccolta-strumenti.md#sushi-configuration-f1b3e80423)
-- [Sushi Command](raccolta-funzionalita-parte-c.md#sushi-command-573b626cf7)
+**Migration Guide: Moving from <main module> to Geo Module**
 
 
 <a id="migration-naming-pattern-7ff70d2651"></a>
 
 ## migration naming pattern
 
-Fonte `migration_naming_pattern.md`
+Fonte `migration_naming_pattern.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -6183,89 +3437,7 @@ superseded_by: migration-naming-pattern-convenzione-gestione.md
 
 </details>
 
-# Convenzione di Naming e Gestione delle Migrazioni
-
-## Pattern del Progetto <main module>
-
-Il progetto <main module> adotta un approccio specifico per le migrazioni, diverso dalla convenzione standard di Laravel. Il nostro pattern è:
-
-```
-YYYY_MM_DD_HHMMSS_create_oggetto_contesto_table.php
-```
-
-Dove:
-- `YYYY_MM_DD` è la data della creazione iniziale
-- `HHMMSS` è spesso un valore numerico sequenziale (es. `000001`)
-- `oggetto_contesto` descrive l'entità e il suo contesto
-
-## Approccio "Un File Per Tabella"
-
-La caratteristica distintiva del nostro approccio è il principio "un file per tabella":
-
-1. **Ogni tabella ha un'unica migrazione**: Non creiamo nuovi file per modifiche incrementali
-2. **Modifiche successive nella stessa migrazione**: Quando dobbiamo aggiungere/modificare campi, aggiorniamo il file originale
-3. **Versionamento tramite Git**: La storia delle modifiche è tracciata dal sistema di controllo versione
-
-## Vantaggi dell'Approccio
-
-Questo pattern offre numerosi benefici:
-
-1. **Coesione**: Tutte le modifiche a una tabella sono centralizzate in un unico file
-2. **Visione complessiva**: È facile vedere la struttura completa di una tabella
-3. **Riduzione della frammentazione**: Meno file da gestire e navigare
-4. **Manutenibilità migliorata**: Modifiche correlate sono raggruppate logicamente
-5. **Identificazione semplificata**: È immediato trovare la migrazione di una tabella specifica
-
-## Implementazione con XotBaseMigration
-
-L'implementazione sfrutta la classe `XotBaseMigration` che supporta questo approccio attraverso:
-
-```php
-$this->tableCreate(
-    function (Blueprint $table): void {
-        // Definizione iniziale della tabella
-    }
-);
-
-$this->tableUpdate(
-    function (Blueprint $table): void {
-        // Modifiche incrementali (aggiunta campi, indici, ecc.)
-    }
-);
-```
-
-Questo pattern permette di separare chiaramente la creazione iniziale dalle modifiche successive.
-
-## Esempi dal Progetto
-
-Questa convenzione è applicata in tutto il progetto. Alcuni esempi:
-
-- `2025_05_28_000001_create_addresses_table.php` (Modulo Geo)
-- `2025_05_17_000001_create_doctor_team_table.php` (Modulo User)
-- `2018_10_10_000002_create_mail_templates_table.php` (Modulo Notify)
-
-## Come Implementare Modifiche
-
-Per aggiungere nuovi campi a una tabella esistente:
-
-1. **Identificare il file di migrazione** originale della tabella
-2. **Aggiungere le modifiche** nella sezione `tableUpdate`
-3. **Non creare nuovi file** di migrazione per modifiche incrementali
-
-```php
-// Esempio di aggiunta di un campo
-$this->tableUpdate(
-    function (Blueprint $table): void {
-        $table->string('nuovo_campo')->nullable()->after('campo_esistente');
-    }
-);
-```
-
-## Riferimenti
-
-- [XotBaseMigration](../../../Xot/database/migrations/XotBaseMigration.php)
-- [Documentazione Laravel sulle Migrazioni](https://laravel.com/project_docs/migrations)
-- [Xot Module Documentation Standards](../../../xot/project_docs/documentation-standards.md)
+Testo uguale o quasi a [migration naming pattern 1](#migration-naming-pattern-convenzione-gestione-2eee02545c). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-architettura-parte-a.md`.
 
 
 <a id="destroy-d92701e04f"></a>
@@ -6273,25 +3445,6 @@ $this->tableUpdate(
 ## Destroy Action
 
 Fonte `model/action/destroy.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "destroy"
-issues: []
-discussions: []
-title: Destroy Action
-description: Destroy Model with Queuable Action
-extends: _layouts.documentation
-section: content
-status: draft
-~~~
-
-</details>
 
 # Destroy Action {#destroy-action}
 
@@ -6304,25 +3457,6 @@ This is an example Destroy action
 
 Fonte `model/action/detach.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "detach"
-issues: []
-discussions: []
-title: Detach Action
-description: Detach Model with Queuable Action
-extends: _layouts.documentation
-section: content
-status: draft
-~~~
-
-</details>
-
 # Detach Action {#detach-action}
 
 This is an example Detach action
@@ -6333,25 +3467,6 @@ This is an example Detach action
 ## Filter Relations Action
 
 Fonte `model/action/filter-relations.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filter relations"
-issues: []
-discussions: []
-title: Filter Relations Action
-description: Filter Relations Model with Queuable Action
-extends: _layouts.documentation
-section: content
-status: draft
-~~~
-
-</details>
 
 # Filter Relations Action {#filter-relations}
 
@@ -6449,25 +3564,6 @@ return $res;
 
 Fonte `model/action/store.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "store"
-issues: []
-discussions: []
-title: Store Action
-description: Store Model with Queuable Action
-extends: _layouts.documentation
-section: content
-status: draft
-~~~
-
-</details>
-
 # Store Action {#store}
 
 This is Store quauable action
@@ -6558,30 +3654,9 @@ return $row;
 
 <a id="update-7647261987"></a>
 
-## Updaet Action
+## Update Action {#update-action}
 
-Fonte `model/action/update.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "update"
-issues: []
-discussions: []
-title: Updaet Action
-description: Update Model with Queuable Action
-extends: _layouts.documentation
-section: content
-status: draft
-~~~
-
-</details>
-
-# Update Action {#update-action}
+Fonte `model/action/update.md` · stato draft
 
 This is an example Update action
 
@@ -6591,22 +3666,6 @@ This is an example Update action
 ## model analysis
 
 Fonte `model-analysis.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "model analysis"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "model analysis"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Geo Models Analysis: Address vs Place
 
@@ -6715,22 +3774,6 @@ The relationship follows good object-oriented design:
 ## model casting fix
 
 Fonte `model-casting-fix.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "model casting fix"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "model casting fix"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Correzione Model Casting - Modulo Geo
 
@@ -6938,22 +3981,6 @@ protected function casts(): array
 
 Fonte `model-classification.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "model classification"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "model classification"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Geo Module - Model Classification
 
 ## Business-Relevant Models (Require Factories/Seeders)
@@ -7000,22 +4027,6 @@ status: draft
 ## model inheritance pattern
 
 Fonte `model-inheritance-pattern.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "model inheritance pattern"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "model inheritance pattern"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Principio di Ereditarietà nei Modelli
 
@@ -7175,26 +4186,7 @@ In essenza, estendere `BaseModel` è un atto di rispetto verso:
 
 ## model inheritance
 
-Fonte `model-inheritance.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "model inheritance"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "model inheritance"
-issues: []
-discussions: []
-module: theme
-topic: model-inheritance
-canonical: ../../../Themes/docs/shared-components/model-inheritance-pattern.md
-status: stub
-~~~
-
-</details>
+Fonte `model-inheritance.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/model-inheritance-pattern.md
 
@@ -7203,7 +4195,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/model-inheri
 
 ## model inheritance pattern
 
-Fonte `model_inheritance_pattern.md`
+Fonte `model_inheritance_pattern.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -7222,158 +4214,7 @@ superseded_by: model-inheritance-pattern.md
 
 </details>
 
-# Principio di Ereditarietà nei Modelli
-
-## Analisi del Pattern di Ereditarietà
-
-Il pattern di ereditarietà utilizzato nei modelli del modulo Geo rappresenta un principio architetturale fondamentale che riflette diversi livelli di comprensione: tecnico, filosofico, organizzativo e spirituale.
-
-### Livello Tecnico: Architettura a Strati
-
-La scelta di estendere `\Modules\Geo\Models\BaseModel` invece di `Illuminate\Database\Eloquent\Model` direttamente implementa un'architettura a strati che:
-
-1. **Incapsula configurazioni comuni**: `BaseModel` definisce configurazioni condivise da tutti i modelli del modulo:
-   - Connessione specifica al database `geo`
-   - Configurazioni di incrementing, timestamps, e snake_case
-   - Trait comuni come `Updater` del modulo Xot
-
-2. **Semplifica la manutenzione**: Modificare un comportamento per tutti i modelli richiede un cambio in un solo file
-
-3. **Rafforza la coesione**: I modelli del modulo sono accomunati dalle stesse caratteristiche di base
-
-4. **Riduce la duplicazione**: Evita ripetizioni di configurazioni tra i modelli
-
-### Livello Filosofico: Principi DRY e SOLID
-
-A livello filosofico, questa scelta riflette:
-
-1. **Principio DRY (Don't Repeat Yourself)**:
-   - Le configurazioni comuni sono definite una sola volta
-   - Ogni conoscenza ha una rappresentazione singola e autorevole
-
-2. **Principio di Responsabilità Singola**:
-   - `BaseModel` ha la responsabilità di configurare il comportamento base
-   - I modelli specifici si concentrano sulla loro logica di dominio
-
-3. **Principio Open/Closed**:
-   - `BaseModel` è aperto all'estensione ma chiuso alla modifica
-   - Nuovi modelli estendono senza alterare il comportamento base
-
-4. **Coesione Logica**:
-   - Tutti i modelli del modulo condividono un'origine comune
-   - L'appartenenza al modulo è esplicita attraverso l'ereditarietà
-
-### Livello Organizzativo: Governance e Standard
-
-Dal punto di vista della governance del codice:
-
-1. **Standardizzazione**:
-   - Tutti i modelli seguono uno standard uniforme
-   - Ogni sviluppatore è vincolato a rispettare le convenzioni del modulo
-
-2. **Controllo e Prevedibilità**:
-   - Comportamento prevedibile e coerente dei modelli
-   - Controllo centralizzato sulle configurazioni di base
-
-3. **Identità Modulare**:
-   - Il modulo mantiene la sua identità e coerenza
-   - Separazione netta tra i confini dei moduli
-
-### Livello Zen: L'Unità nella Diversità
-
-A un livello più profondo, questo pattern riflette:
-
-1. **Unità nella Diversità**:
-   - Ogni modello è unico ma parte di un tutto più grande
-   - La diversità è accolta all'interno di una struttura unificante
-
-2. **Via di Mezzo**:
-   - Equilibrio tra standardizzazione e specializzazione
-   - Né troppo rigido (tutto in un unico modello) né troppo caotico (nessuna struttura comune)
-
-3. **Riduzione del Caos**:
-   - L'ordine emerge naturalmente dalla struttura
-   - La semplicità sorge dalla complessità attraverso pattern chiari
-
-4. **Consapevolezza dell'Interdipendenza**:
-   - Ogni modello è consapevole della sua dipendenza dal BaseModel
-   - La relazione è esplicita e visibile, non nascosta
-
-## Implicazioni Pratiche
-
-### 1. Connessione al Database
-
-`BaseModel` imposta:
-
-```php
-protected $connection = 'geo';
-```
-
-Questo garantisce che tutti i modelli del modulo utilizzino la stessa connessione, facilitando:
-- Separazione dei dati per modulo
-- Possibilità di utilizzare database diversi per diversi tipi di dati
-- Ottimizzazione delle query per dati geografici
-
-### 2. Trait Updater
-
-`BaseModel` incorpora:
-
-```php
-use Modules\Xot\Traits\Updater;
-```
-
-Questo aggiunge funzionalità di tracciamento delle modifiche a tutti i modelli del modulo, garantendo:
-- Audit trail uniforme
-- Tracciamento di chi ha creato/modificato i record
-- Coerenza nella gestione della responsabilità
-
-### 3. Configurazioni Predefinite
-
-`BaseModel` standardizza:
-- Incrementing
-- Timestamps
-- Gestione del snake_case
-- Paginazione
-
-### 4. Preparazione per Funzionalità Future
-
-`BaseModel` è predisposto per:
-- Caching (Cachable trait)
-- Indicizzazione (Searchable trait)
-
-Questi sono attualmente commentati ma pronti per essere attivati quando necessario.
-
-## Conseguenze della Non Conformità
-
-Non estendere `BaseModel` causerebbe:
-
-1. **Incoerenza Tecnica**:
-   - Configurazione diversa della connessione
-   - Assenza delle funzionalità comuni
-
-2. **Incoerenza Filosofica**:
-   - Violazione del principio DRY
-   - Violazione dell'identità modulare
-
-3. **Incoerenza Organizzativa**:
-   - Modello fuori standard
-   - Maggiore difficoltà di manutenzione
-
-4. **Disarmonia Zen**:
-   - Rottura dell'unità nella diversità
-   - Creazione di caos invece di ordine
-
-## Conclusione
-
-L'estensione di `BaseModel` invece di `Model` direttamente non è una scelta superficiale o arbitraria, ma riflette una profonda comprensione dell'architettura software, dei principi di design, della governance del codice e persino di principi filosofici più ampi.
-
-Questa scelta crea un'architettura più robusta, manutenibile e coerente, che rispecchia l'identità del modulo e facilita sia lo sviluppo che la manutenzione a lungo termine.
-
-In essenza, estendere `BaseModel` è un atto di rispetto verso:
-- Il codice esistente
-- I principi di design
-- I futuri sviluppatori
-- L'armonia dell'intero sistema
+Testo uguale o quasi a [model inheritance pattern](#model-inheritance-pattern-9cfb2677ee). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-architettura-parte-a.md`.
 
 
 <a id="modelli-factory-seeder-analisi-b248e73702"></a>
@@ -7382,221 +4223,14 @@ In essenza, estendere `BaseModel` è un atto di rispetto verso:
 
 Fonte `modelli-factory-seeder-analisi.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "modelli factory seeder analisi"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "modelli factory seeder analisi"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Analisi Modelli, Factory e Seeder - Modulo Geo
-
-## Panoramica
-Questo documento analizza tutti i modelli del modulo Geo verificando la presenza di factory e seeder corrispondenti, identificando modelli non utilizzati nella business logic principale.
-
-## Modelli Attivi e Business Logic
-
-### Modelli Core Geografici (Utilizzati)
-| Modello | Factory | Seeder | Utilizzo Business Logic |
-|---------|---------|---------|------------------------|
-| **Region** | ✅ RegionFactory | ✅ GeoDatabaseSeeder | Core - Regioni italiane |
-| **Province** | ✅ ProvinceFactory | ✅ GeoDatabaseSeeder | Core - Province italiane |
-| **Comune** | ✅ ComuneFactory | ✅ GeoDatabaseSeeder | Core - Comuni italiani |
-| **Location** | ✅ LocationFactory | ❌ | Core - Posizioni geografiche |
-| **Address** | ✅ AddressFactory | ❌ | Core - Indirizzi strutturati |
-
-### Modelli Supporto Geografico (Utilizzati)
-| Modello | Factory | Seeder | Utilizzo Business Logic |
-|---------|---------|---------|------------------------|
-| **State** | ✅ StateFactory | ❌ | Estero - Stati internazionali |
-| **County** | ✅ CountyFactory | ❌ | Estero - Contee/distretti |
-| **Locality** | ✅ LocalityFactory | ❌ | Dettaglio - Località specifiche |
-| **Place** | ✅ PlaceFactory | ❌ | POI - Punti di interesse |
-| **PlaceType** | ✅ PlaceTypeFactory | ❌ | POI - Tipologie luoghi |
-
-### Modelli Specializzati (Utilizzati)
-| Modello | Factory | Seeder | Utilizzo Business Logic |
-|---------|---------|---------|------------------------|
-| **ComuneJson** | ❌ | ❌ | ReadOnly - Facade per comuni.json |
-| **GeoJsonModel** | ❌ | ❌ | Abstract - Base per modelli JSON |
-
-### Modelli Base (Utilizzati)
-| Modello | Factory | Seeder | Utilizzo Business Logic |
-|---------|---------|---------|------------------------|
-| **BaseModel** | ❌ | ❌ | Abstract - Non necessita factory/seeder |
-| **BasePivot** | ❌ | ❌ | Abstract - Non necessita factory/seeder |
-| **BaseMorphPivot** | ❌ | ❌ | Abstract - Non necessita factory/seeder |
-
-## Modelli Obsoleti/Non Utilizzati
-
-### Modelli .old (Da Rimuovere)
-| Modello | Stato | Motivazione |
-|---------|-------|-------------|
-| **GeoNamesCap.php.old** | 🗑️ Obsoleto | Sistema CAP alternativo non utilizzato |
-
-### Factory Obsolete Corrispondenti
-| Factory | Stato | Azione |
-|---------|-------|---------|
-| **GeoNamesCapFactory.php.old** | 🗑️ Obsoleto | Da rimuovere |
-
-### Seeder Obsoleti
-| Seeder | Stato | Azione |
-|---------|-------|---------|
-| **SushiSeeder.php.old** | 🗑️ Obsoleto | Approccio Sushi non utilizzato |
-
-## Modelli Specializzati - Analisi Dettagliata
-
-### ComuneJson - Modello Facade
-**Utilizzo**: Fornisce interfaccia unificata ai dati geografici italiani
-**Caratteristiche**:
-- ReadOnly - Dati da file JSON statico
-- Cache multilivello per performance
-- Metodi di ricerca avanzati (regione, provincia, CAP, nome)
-- Validazione dati geografici
-- Non necessita factory/seeder (dati statici)
-
-**Metodi Principali**:
-- `all()` - Tutti i comuni
-- `byRegion()` - Comuni per regione
-- `byProvince()` - Comuni per provincia
-- `searchByName()` - Ricerca per nome
-- `byCap()` - Comuni per CAP
-- `isValidCap()` - Validazione CAP
-- `getGerarchia()` - Gerarchia completa comune
-
-### GeoJsonModel - Classe Base
-**Utilizzo**: Base astratta per modelli geografici da JSON
-**Caratteristiche**:
-- Caricamento dati da file JSON
-- Sistema di cache integrato
-- Pattern Facade per accesso unificato
-- Non necessita factory/seeder (base astratta)
-
-## Seeder Mancanti Necessari
-
-### Seeder Core da Creare
-1. **LocationSeeder** - Per posizioni geografiche base
-2. **AddressSeeder** - Per indirizzi strutturati esempio
-3. **StateSeeder** - Per stati internazionali principali
-4. **PlaceSeeder** - Per punti di interesse comuni
-5. **PlaceTypeSeeder** - Per tipologie luoghi standard
-
-### Seeder Specializzati (Opzionali)
-1. **CountySeeder** - Per contee internazionali (se necessario)
-2. **LocalitySeeder** - Per località specifiche (se necessario)
-
-## Factory Mancanti (Nessuna per Modelli Attivi)
-Tutti i modelli attivi che necessitano factory le hanno.
-
-## Raccomandazioni
-
-### Azioni Immediate
-1. **Rimuovere file .old**: Eliminare GeoNamesCap.php.old e factory correlata
-2. **Rimuovere SushiSeeder.old**: Pulizia seeder obsoleti
-3. **Creare seeder base**: LocationSeeder, AddressSeeder, StateSeeder
-4. **Documentare ComuneJson**: Aggiornare documentazione modello Facade
-
-### Azioni Future
-1. **Ottimizzazione cache**: Migliorare sistema cache ComuneJson
-2. **Estensione internazionale**: Valutare necessità dati geografici esteri
-3. **Integrazione API**: Considerare integrazione con servizi geografici esterni
-4. **Validazione dati**: Implementare validatori geografici completi
-
-## Struttura Seeder Esistenti
-
-### Seeder Principali
-- **GeoDatabaseSeeder** - Seeder principale del modulo
-- **GeoDataMigrator** - Migrazione dati geografici esistenti
-
-### Dati Gestiti
-- **Regioni**: 20 regioni italiane
-- **Province**: 110+ province italiane
-- **Comuni**: 8000+ comuni italiani
-- **CAP**: Sistema CAP completo
-- **Codici ISTAT**: Codici identificativi ufficiali
-
-## Note Tecniche
-
-### Pattern Architetturali
-- **Facade Pattern**: ComuneJson fornisce interfaccia unificata
-- **Repository Pattern**: Accesso dati geografici centralizzato
-- **Cache Strategy**: Sistema cache multilivello per performance
-- **Static Data**: Dati geografici da file JSON statici
-
-### Performance e Cache
-- **Cache TTL**: 1 settimana per dati statici
-- **Cache Keys**: Strutturate per regione/provincia/ricerca
-- **Memory Optimization**: Caricamento lazy dei dati
-- **Query Optimization**: Filtri e ricerche ottimizzate
-
-### Integrazione Sistema
-Il modulo Geo si integra con:
-- **<main module>**: Indirizzi studi medici e pazienti
-- **User**: Localizzazione utenti
-- **Cms**: Contenuti geo-localizzati
-- **Notify**: Notifiche geo-localizzate
-
-### Validazione PHPStan
-Tutti i file factory devono essere validati con PHPStan livello 9:
-```bash
-./vendor/bin/phpstan analyze Modules/Geo/database/factories --level=9
-```
-
-### Struttura Dati comuni.json
-```json
-{
-  "nome": "Nome Comune",
-  "codice": "Codice ISTAT",
-  "regione": {
-    "codice": "Codice Regione",
-    "nome": "Nome Regione"
-  },
-  "provincia": {
-    "codice": "Sigla Provincia",
-    "nome": "Nome Provincia"
-  },
-  "cap": ["12345", "12346"],
-  "codiceCatastale": "A123",
-  "popolazione": 12345
-}
-```
-
-## Collegamenti
-
-### Documentazione Correlata
-- [Geo JSON Model](../../geo-json-model.md)
-- [Comune Unificazione](../../comune-unificazione-analisi.md)
-- [Consolidamento Modelli](../../consolidamento-modelli-geografici.md)
-- [Cache Strategy](./cache_strategy.md)
-
-### Moduli Collegati
-- [<main module> Module](../../<main module>/docs/modelli-factory-seeder-analisi.md)
-- [User Module](../../../../User/docs/wiki/reference/raccolta-strumenti.md#modelli-factory-seeder-analisi-b248e73702)
-- [Cms Module](../../../../Cms/docs/wiki/reference/raccolta-architettura.md#modelli-factory-seeder-analisi-b248e73702)
-
-### Risorse Esterne
-- [ISTAT Comuni](https://www.istat.it/it/archivio/6789)
-- [Codici Postali](https://www.poste.it/cap.html)
-- [OpenStreetMap](https://www.openstreetmap.org/)
-
-*Analisi completa di 12 modelli attivi, 1 modello obsoleto identificato*
-*Sistema geografico completo per Italia con supporto internazionale*
+Testo uguale o quasi a [models factory seeder analysis](#models-factory-seeder-analysis-87e0495db9). Originale: `git cat-file -p b9e9b93380a750b97370532db6e182ca62540caf`.
 
 
 <a id="modelli-factory-seeder-analisi-c46c4fa77f"></a>
 
 ## modelli factory seeder analisi
 
-Fonte `modelli_factory_seeder_analisi.md`
+Fonte `modelli_factory_seeder_analisi.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -7615,198 +4249,7 @@ superseded_by: modelli-factory-seeder-analisi.md
 
 </details>
 
-# Analisi Modelli, Factory e Seeder - Modulo Geo
-
-## Panoramica
-Questo documento analizza tutti i modelli del modulo Geo verificando la presenza di factory e seeder corrispondenti, identificando modelli non utilizzati nella business logic principale.
-
-## Modelli Attivi e Business Logic
-
-### Modelli Core Geografici (Utilizzati)
-| Modello | Factory | Seeder | Utilizzo Business Logic |
-|---------|---------|---------|------------------------|
-| **Region** | ✅ RegionFactory | ✅ GeoDatabaseSeeder | Core - Regioni italiane |
-| **Province** | ✅ ProvinceFactory | ✅ GeoDatabaseSeeder | Core - Province italiane |
-| **Comune** | ✅ ComuneFactory | ✅ GeoDatabaseSeeder | Core - Comuni italiani |
-| **Location** | ✅ LocationFactory | ❌ | Core - Posizioni geografiche |
-| **Address** | ✅ AddressFactory | ❌ | Core - Indirizzi strutturati |
-
-### Modelli Supporto Geografico (Utilizzati)
-| Modello | Factory | Seeder | Utilizzo Business Logic |
-|---------|---------|---------|------------------------|
-| **State** | ✅ StateFactory | ❌ | Estero - Stati internazionali |
-| **County** | ✅ CountyFactory | ❌ | Estero - Contee/distretti |
-| **Locality** | ✅ LocalityFactory | ❌ | Dettaglio - Località specifiche |
-| **Place** | ✅ PlaceFactory | ❌ | POI - Punti di interesse |
-| **PlaceType** | ✅ PlaceTypeFactory | ❌ | POI - Tipologie luoghi |
-
-### Modelli Specializzati (Utilizzati)
-| Modello | Factory | Seeder | Utilizzo Business Logic |
-|---------|---------|---------|------------------------|
-| **ComuneJson** | ❌ | ❌ | ReadOnly - Facade per comuni.json |
-| **GeoJsonModel** | ❌ | ❌ | Abstract - Base per modelli JSON |
-
-### Modelli Base (Utilizzati)
-| Modello | Factory | Seeder | Utilizzo Business Logic |
-|---------|---------|---------|------------------------|
-| **BaseModel** | ❌ | ❌ | Abstract - Non necessita factory/seeder |
-| **BasePivot** | ❌ | ❌ | Abstract - Non necessita factory/seeder |
-| **BaseMorphPivot** | ❌ | ❌ | Abstract - Non necessita factory/seeder |
-
-## Modelli Obsoleti/Non Utilizzati
-
-### Modelli .old (Da Rimuovere)
-| Modello | Stato | Motivazione |
-|---------|-------|-------------|
-| **GeoNamesCap.php.old** | 🗑️ Obsoleto | Sistema CAP alternativo non utilizzato |
-
-### Factory Obsolete Corrispondenti
-| Factory | Stato | Azione |
-|---------|-------|---------|
-| **GeoNamesCapFactory.php.old** | 🗑️ Obsoleto | Da rimuovere |
-
-### Seeder Obsoleti
-| Seeder | Stato | Azione |
-|---------|-------|---------|
-| **SushiSeeder.php.old** | 🗑️ Obsoleto | Approccio Sushi non utilizzato |
-
-## Modelli Specializzati - Analisi Dettagliata
-
-### ComuneJson - Modello Facade
-**Utilizzo**: Fornisce interfaccia unificata ai dati geografici italiani
-**Caratteristiche**:
-- ReadOnly - Dati da file JSON statico
-- Cache multilivello per performance
-- Metodi di ricerca avanzati (regione, provincia, CAP, nome)
-- Validazione dati geografici
-- Non necessita factory/seeder (dati statici)
-
-**Metodi Principali**:
-- `all()` - Tutti i comuni
-- `byRegion()` - Comuni per regione
-- `byProvince()` - Comuni per provincia
-- `searchByName()` - Ricerca per nome
-- `byCap()` - Comuni per CAP
-- `isValidCap()` - Validazione CAP
-- `getGerarchia()` - Gerarchia completa comune
-
-### GeoJsonModel - Classe Base
-**Utilizzo**: Base astratta per modelli geografici da JSON
-**Caratteristiche**:
-- Caricamento dati da file JSON
-- Sistema di cache integrato
-- Pattern Facade per accesso unificato
-- Non necessita factory/seeder (base astratta)
-
-## Seeder Mancanti Necessari
-
-### Seeder Core da Creare
-1. **LocationSeeder** - Per posizioni geografiche base
-2. **AddressSeeder** - Per indirizzi strutturati esempio
-3. **StateSeeder** - Per stati internazionali principali
-4. **PlaceSeeder** - Per punti di interesse comuni
-5. **PlaceTypeSeeder** - Per tipologie luoghi standard
-
-### Seeder Specializzati (Opzionali)
-1. **CountySeeder** - Per contee internazionali (se necessario)
-2. **LocalitySeeder** - Per località specifiche (se necessario)
-
-## Factory Mancanti (Nessuna per Modelli Attivi)
-Tutti i modelli attivi che necessitano factory le hanno.
-
-## Raccomandazioni
-
-### Azioni Immediate
-1. **Rimuovere file .old**: Eliminare GeoNamesCap.php.old e factory correlata
-2. **Rimuovere SushiSeeder.old**: Pulizia seeder obsoleti
-3. **Creare seeder base**: LocationSeeder, AddressSeeder, StateSeeder
-4. **Documentare ComuneJson**: Aggiornare documentazione modello Facade
-
-### Azioni Future
-1. **Ottimizzazione cache**: Migliorare sistema cache ComuneJson
-2. **Estensione internazionale**: Valutare necessità dati geografici esteri
-3. **Integrazione API**: Considerare integrazione con servizi geografici esterni
-4. **Validazione dati**: Implementare validatori geografici completi
-
-## Struttura Seeder Esistenti
-
-### Seeder Principali
-- **GeoDatabaseSeeder** - Seeder principale del modulo
-- **GeoDataMigrator** - Migrazione dati geografici esistenti
-
-### Dati Gestiti
-- **Regioni**: 20 regioni italiane
-- **Province**: 110+ province italiane
-- **Comuni**: 8000+ comuni italiani
-- **CAP**: Sistema CAP completo
-- **Codici ISTAT**: Codici identificativi ufficiali
-
-## Note Tecniche
-
-### Pattern Architetturali
-- **Facade Pattern**: ComuneJson fornisce interfaccia unificata
-- **Repository Pattern**: Accesso dati geografici centralizzato
-- **Cache Strategy**: Sistema cache multilivello per performance
-- **Static Data**: Dati geografici da file JSON statici
-
-### Performance e Cache
-- **Cache TTL**: 1 settimana per dati statici
-- **Cache Keys**: Strutturate per regione/provincia/ricerca
-- **Memory Optimization**: Caricamento lazy dei dati
-- **Query Optimization**: Filtri e ricerche ottimizzate
-
-### Integrazione Sistema
-Il modulo Geo si integra con:
-- **<main module>**: Indirizzi studi medici e pazienti
-- **User**: Localizzazione utenti
-- **Cms**: Contenuti geo-localizzati
-- **Notify**: Notifiche geo-localizzate
-
-### Validazione PHPStan
-Tutti i file factory devono essere validati con PHPStan livello 9:
-```bash
-./vendor/bin/phpstan analyze Modules/Geo/database/factories --level=9
-```
-
-### Struttura Dati comuni.json
-```json
-{
-  "nome": "Nome Comune",
-  "codice": "Codice ISTAT",
-  "regione": {
-    "codice": "Codice Regione",
-    "nome": "Nome Regione"
-  },
-  "provincia": {
-    "codice": "Sigla Provincia",
-    "nome": "Nome Provincia"
-  },
-  "cap": ["12345", "12346"],
-  "codiceCatastale": "A123",
-  "popolazione": 12345
-}
-```
-
-## Collegamenti
-
-### Documentazione Correlata
-- [Geo JSON Model](raccolta-architettura-parte-a.md#geo-json-model-54d3666945)
-- [Comune Unificazione](raccolta-funzionalita.md#comune-unificazione-analisi-6e8a1cc1bf)
-- [Consolidamento Modelli](raccolta-architettura.md#consolidamento-modelli-geografici-e9de69d2cd)
-- [Cache Strategy](./cache_strategy.md)
-
-### Moduli Collegati
-- [<main module> Module](../../<main module>/docs/modelli_factory_seeder_analisi.md)
-- [User Module](../../../../User/docs/wiki/reference/raccolta-strumenti.md#modelli-factory-seeder-analisi-c46c4fa77f)
-- [Cms Module](../../../../Cms/docs/wiki/reference/raccolta-architettura.md#modelli-factory-seeder-analisi-c46c4fa77f)
-
-### Risorse Esterne
-- [ISTAT Comuni](https://www.istat.it/it/archivio/6789)
-- [Codici Postali](https://www.poste.it/cap.html)
-- [OpenStreetMap](https://www.openstreetmap.org/)
-
-*Analisi completa di 12 modelli attivi, 1 modello obsoleto identificato*
-*Sistema geografico completo per Italia con supporto internazionale*
+Testo uguale o quasi a [models factory seeder analysis](#models-factory-seeder-analysis-87e0495db9). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-architettura-parte-a.md`.
 
 
 <a id="address-italian-structure-0396199040"></a>
@@ -7814,22 +4257,6 @@ Tutti i file factory devono essere validati con PHPStan livello 9:
 ## address italian structure
 
 Fonte `models/address-italian-structure.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "address italian structure"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "address italian structure"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Struttura degli Indirizzi Italiani
 
@@ -7967,22 +4394,6 @@ Per garantire interoperabilità, è consigliabile memorizzare:
 ## address revised
 
 Fonte `models/address-revised.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "address revised"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "address revised"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Modello Address Riveduto
 
@@ -8501,33 +4912,15 @@ $table->timestamp('ultima_verifica')->nullable();
 
 <a id="address-e9885ff4f1"></a>
 
-## address
+## Modello Address
 
-Fonte `models/address.md`
+Fonte `models/address.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "address"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "address"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Modello Address
-
-## Panoramica
+#### Panoramica
 
 Il modello `Address` è l'implementazione dell'entità "indirizzo" seguendo lo standard Schema.org PostalAddress. Questo modello è progettato per gestire tutti i tipi di indirizzi nel sistema tramite relazioni polimorfe, permettendo a qualsiasi entità di avere uno o più indirizzi associati.
 
-## Struttura
+#### Struttura
 
 Il modello `Address` include i seguenti campi principali:
 
@@ -8555,7 +4948,7 @@ protected $fillable = [
 ];
 ```
 
-### Spiegazione dei campi
+##### Spiegazione dei campi
 
 | Campo | Descrizione | Equivalente Schema.org |
 |-------|-------------|------------------------|
@@ -8577,7 +4970,7 @@ protected $fillable = [
 | `is_primary` | Flag per indirizzo principale | N/A |
 | `extra_data` | Dati aggiuntivi (array JSON) | N/A |
 
-## Relazioni
+#### Relazioni
 
 Il modello `Address` implementa le seguenti relazioni:
 
@@ -8613,7 +5006,7 @@ public function regione(): BelongsTo
 }
 ```
 
-## Accessori
+#### Accessori
 
 Il modello `Address` include i seguenti accessori:
 
@@ -8628,7 +5021,7 @@ public function getStreetAddressAttribute(): string
 public function getFormattedAddressAttribute(): string
 ```
 
-## Metodi Principali
+#### Metodi Principali
 
 ```php
 // Ottiene la latitudine dell'indirizzo
@@ -8644,14 +5037,14 @@ public function getFormattedAddress(): string
 public function toSchemaOrg(): array
 ```
 
-## Metodi Statici
+#### Metodi Statici
 
 ```php
 // Crea un indirizzo da una risposta di Google Maps
 public static function createFromGoogleMaps(array $googleData, ?string $name = null, ?string $description = null): static
 ```
 
-## Query Scope
+#### Query Scope
 
 ```php
 // Cerca indirizzi nelle vicinanze
@@ -8664,7 +5057,7 @@ public function scopePrimary($query)
 public function scopeOfType($query, $type)
 ```
 
-## Utilizzo con Trait
+#### Utilizzo con Trait
 
 Il modello `Address` è progettato per funzionare con il trait `HasAddress`, che può essere utilizzato da qualsiasi modello che necessiti di associare indirizzi:
 
@@ -8679,9 +5072,9 @@ class MyModel extends Model
 }
 ```
 
-Per dettagli sull'utilizzo del trait, vedere la [documentazione del trait HasAddress](raccolta-funzionalita-parte-c.md#hasaddress-implementation-de0bd79524).
+Per dettagli sull'utilizzo del trait, vedere la [documentazione del trait HasAddress](raccolta-funzionalita-parte-b.md#hasaddress-implementation-de0bd79524).
 
-## Integrazioni Filament
+#### Integrazioni Filament
 
 Il modello `Address` include una risorsa Filament dedicata `AddressResource` che fornisce un'interfaccia amministrativa completa per la gestione degli indirizzi:
 
@@ -8696,7 +5089,7 @@ use Modules\Geo\Filament\Resources\AddressResource;
 
 Per dettagli sull'utilizzo della risorsa Filament, vedere la [documentazione di AddressResource](raccolta-interfaccia.md#address-resource-a220b4c29b).
 
-## Best Practices
+#### Best Practices
 
 - Utilizzare sempre il trait `HasAddress` per modelli che necessitano di indirizzi
 - Preferire l'utilizzo dei metodi accessori per ottenere componenti dell'indirizzo
@@ -8704,9 +5097,9 @@ Per dettagli sull'utilizzo della risorsa Filament, vedere la [documentazione di 
 - Quando possibile, sfruttare `createFromGoogleMaps()` per creare indirizzi precisi
 - Utilizzare lo schema form di `AddressResource` per standardizzare i form degli indirizzi in tutta l'applicazione
 
-## Riferimenti
+#### Riferimenti
 
-- [Trait HasAddress](raccolta-funzionalita-parte-c.md#hasaddress-implementation-de0bd79524)
+- [Trait HasAddress](raccolta-funzionalita-parte-b.md#hasaddress-implementation-de0bd79524)
 - [Risorse Filament](raccolta-interfaccia.md#address-resource-a220b4c29b)
 - [Schema.org PostalAddress](https://schema.org/PostalAddress)
 - [Pattern Relazioni Polimorfe](raccolta-architettura-parte-a.md#morphs-relationship-patterns-0dee430a1a)
@@ -8717,22 +5110,6 @@ Per dettagli sull'utilizzo della risorsa Filament, vedere la [documentazione di 
 ## comune sushi
 
 Fonte `models/comune-sushi.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "comune sushi"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "comune sushi"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Modello Comune con Sushi
 
@@ -9027,7 +5404,7 @@ La scelta di Sushi per questo modello specifico offre il massimo beneficio con i
 
 ## model analysis
 
-Fonte `models/model-analysis.md`
+Fonte `models/model-analysis.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -9046,113 +5423,14 @@ superseded_by: ../model-analysis.md
 
 </details>
 
-# Geo Models Analysis: Address vs Place
-
-## Overview
-
-This document analyzes the `Address` and `Place` models in the Geo module to determine if there is any duplication of functionality and which model should be preferred if duplicates exist.
-
-## Model Comparison
-
-### Address Model (`Modules\Geo\Models\Address`)
-
-**Purpose**: Represents a postal address following Schema.org PostalAddress specification.
-
-**Key Features**:
-- Polymorphic relationship (`morphTo`) for associating with any model
-- Stores postal address components: route, street_number, locality, administrative areas, postal code, etc.
-- Methods for getting related geographical data (regione, provincia, locality) by querying Comune model
-- Formatted address getters for Italian address format
-- Schema.org PostalAddress serialization (`toSchemaOrg()`)
-- Geolocation fields (latitude, longitude) with scopes for nearby searches
-- Address type classification (home, work, etc.) via `AddressTypeEnum`
-- Primary address flag (`is_primary`)
-- Extra data storage for flexible metadata
-
-### Place Model (`Modules\Geo\Models\Place`)
-
-**Purpose**: Represents a geographical place/point of interest with additional metadata.
-
-**Key Features**:
-- Polymorphic relationship (`morphTo`) for linking to any model
-- BelongsTo relationship to `Address` (composition over inheritance)
-- BelongsTo relationship to `PlaceType` for categorization
-- Stores geographical components: premise, locality, postal_town, administrative areas, etc.
-- Geolocation fields (latitude, longitude) with validation
-- Formatted address that can use own value or related Address
-- Implementation of `HasGeolocation` interface
-- Methods for map icon and location type based on PlaceType
-- Extra data storage for flexible metadata
-
-## Analysis of Duplication
-
-### Overlapping Fields
-Both models store:
-- locality
-- administrative_area_level_1/2/3
-- country
-- latitude, longitude
-- formatted_address methods
-- extra_data storage
-
-### Distinct Responsibilities
-
-**Address Focus**:
-- Pure postal address data (street-level components: route, street_number)
-- Postal address formatting according to Italian standards
-- Schema.org PostalAddress compliance
-- Address type classification (home/work/etc.)
-- Primary address designation
-- Used as a reusable component by other models
-
-**Place Focus**:
-- Geographical points of interest/businesses
-- Place categorization via PlaceType
-- Additional geographical descriptors (premise, point_of_interest, political, campground)
-- Geographical validation (coordinate bounds checking)
-- Map visualization features (icon, location type)
-- Builds upon Address for postal data rather than duplicating it
-
-### Relationship Analysis
-The key insight is that `Place` **contains** an `Address` via `$this->belongsTo(Address::class)`, indicating a composition relationship rather than duplication. Place extends Address functionality with:
-- Place-specific categorization
-- Additional geographical attributes
-- Presentation/map features
-- Validation logic
-
-## Conclusion
-
-**There is no functional duplication between Address and Place models.**
-
-**Recommendation**: Both models should be retained as they serve distinct but complementary purposes:
-
-1. **Address**: Core postal address data structure, reusable across the application
-2. **Place**: Geographical point of interest with extended metadata and presentation capabilities
-
-The relationship follows good object-oriented design:
-- Address encapsulates postal address concerns
-- Place uses Address for postal data while adding place-specific functionality
-- This avoids duplication while enabling rich geographical modeling
-
-## BMAD+GSD Principles Applied
-
-- **DRY (Don't Repeat Yourself)**: No duplicated functionality - each model has distinct responsibilities
-- **KISS (Keep It Simple Simple)**: Each model has a single, clear purpose
-- **Anti-ridondanza**: Composition over inheritance prevents redundancy
-- **Clean Code**: Clear separation of concerns with well-defined interfaces
-
-## Usage Guidelines
-
-- Use `Address` when you need to store/retrieve postal addresses (user addresses, business locations, etc.)
-- Use `Place` when you need to store geographical points of interest with categorization and presentation features
-- The `Place` model already leverages `Address` for postal data, so no manual duplication is needed
+Testo uguale o quasi a [model analysis](#model-analysis-360c0026a5). Originale: `git cat-file -p 796673f0c3a4e522a2b2850a25ecf91dbc1b1457`.
 
 
 <a id="model-casting-fix-51da02f8aa"></a>
 
 ## model casting fix
 
-Fonte `models/model-casting-fix.md`
+Fonte `models/model-casting-fix.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -9171,274 +5449,30 @@ superseded_by: ../model-casting-fix.md
 
 </details>
 
-# Correzione Model Casting - Modulo Geo
-
-## 🚨 Problema Risolto
-
-**File**: `laravel/Modules/Geo/app/Models/Address.php`
-**Linea**: 119
-**Problema**: Proprietà `protected $casts = []` deprecata in Laravel 10+
-
-## 📋 Analisi del Problema
-
-### Gravità dell'Errore
-1. **DEPRECATION WARNING**: Warning visibile in produzione
-2. **PHPSTAN ERROR**: Errori di analisi statica
-3. **FUTURE BREAKING**: Rottura in Laravel 11+
-4. **PERFORMANCE**: Overhead di reflection non necessario
-5. **TYPE SAFETY**: Perdita di type safety
-
-### Impatto sul Modulo Geo
-- ❌ **Produzione**: Warning visibili agli utenti
-- ❌ **Sviluppo**: Errori PHPStan continui
-- ❌ **Manutenzione**: Codice non future-proof
-- ❌ **Performance**: Overhead non necessario
-
-## 🔧 Soluzione Implementata
-
-### Correzione del File Address.php
-
-#### ❌ PRIMA - DEPRECATO
-```php
-/**
- * The attributes that should be cast.
- *
- * @var array<string, string>
- */
-protected $casts = [
-    'latitude' => 'float',
-    'longitude' => 'float',
-    'is_primary' => 'boolean',
-    'extra_data' => 'array',
-    'type' => AddressTypeEnum::class,
-];
-```
-
-#### ✅ DOPO - CORRETTO
-```php
-/**
- * Get the attributes that should be cast.
- *
- * @return array<string, string>
- */
-protected function casts(): array
-{
-    return [
-        'latitude' => 'float',
-        'longitude' => 'float',
-        'is_primary' => 'boolean',
-        'extra_data' => 'array',
-        'type' => AddressTypeEnum::class,
-    ];
-}
-```
-
-## 📊 Vantaggi della Correzione
-
-### 1. **Type Safety**
-- ✅ Tipizzazione esplicita del valore di ritorno
-- ✅ Autocompletamento IDE migliorato
-- ✅ PHPStan compliance completa
-
-### 2. **Performance**
-- ✅ Nessun overhead di reflection
-- ✅ Cache-friendly
-- ✅ Lazy loading dei cast
-
-### 3. **Manutenibilità**
-- ✅ Codice più leggibile
-- ✅ Facile da testare
-- ✅ Override semplice nelle classi figlie
-
-### 4. **Future-Proof**
-- ✅ Compatibile con Laravel 11+
-- ✅ Nessun deprecation warning
-- ✅ Best practice attuali
-
-## 🔍 Verifica Globale Modulo Geo
-
-### File da Verificare
-```bash
-
-# Cerca tutti i modelli nel modulo Geo
-find laravel/Modules/Geo/app/Models/ -name "*.php" -exec grep -l "protected \$casts" {} \;
-```
-
-### Modelli Identificati e Corretti
-- [x] **Address.php** - CORRETTO
-- [x] **Place.php** - CORRETTO
-- [x] **Location.php** - CORRETTO
-
-### Errori PHPStan Risolti
-- [x] `Property $casts is deprecated`
-- [x] `Use casts() method instead`
-- [x] `Type safety issues`
-
-## 📋 Checklist Modulo Geo
-
-### Fase 1: Identificazione
-- [x] Identificare tutti i modelli con proprietà `$casts`
-- [x] Verificare esistenza di altri modelli nel modulo
-
-### Fase 2: Correzione
-- [x] Sostituire `protected $casts` con `protected function casts(): array`
-- [x] Aggiungere PHPDoc corretto
-- [x] Verificare tipi di ritorno
-
-### Fase 3: Verifica
-- [x] Testare funzionalità del modello Address
-- [x] Eseguire PHPStan per verifica
-- [x] Verificare performance
-
-## 🎯 Pattern Standard per Modulo Geo
-
-### Regola Fondamentale
-**MAI** usare la proprietà `protected $casts = []` in Laravel 10+
-
-### Pattern Obbligatorio per Modelli Geo
-```php
-/**
- * Get the attributes that should be cast.
- *
- * @return array<string, string>
- */
-protected function casts(): array
-{
-    return [
-        'field' => 'type',
-    ];
-}
-```
-
-### Vantaggi del Pattern
-- ✅ **Type Safety**: Tipizzazione esplicita
-- ✅ **Performance**: Nessun overhead
-- ✅ **Future-Proof**: Compatibile con Laravel 11+
-- ✅ **PHPStan**: Nessun errore di analisi
-
-## 🔗 Collegamenti
-
-### Documentazione Correlata
-- [Regola: Proprietà $casts Deprecata](../../.cursor/rules/deprecated-casts-property.md)
-- [Memoria: Errore Proprietà $casts Deprecata](../../.cursor/memories/deprecated-casts-error.md)
-- [Model Casting Best Practices](./model-casting-best-practices.md)
-
-### File Correlati
-- `Address.php` - **CORRETTO**
-- `Place.php` - **CORRETTO**
-- `Location.php` - **CORRETTO**
-
-## 📝 Note per il Futuro
-
-### Prevenzione
-- ✅ Verificare sempre nuovi modelli nel modulo Geo
-- ✅ Usare PHPStan per rilevamento automatico
-- ✅ Documentare pattern nelle regole del modulo
-
-### Manutenzione
-- ✅ Aggiornare regole quando necessario
-- ✅ Verificare compatibilità con nuove versioni Laravel
-- ✅ Testare performance dopo correzioni
-
-## 📊 Metriche di Qualità
-
-### Prima della Correzione
-- ❌ **Deprecation Warning**: Presente
-- ❌ **PHPStan Error**: Presente
-- ❌ **Type Safety**: Bassa
-- ❌ **Performance**: Overhead presente
-
-### Dopo la Correzione
-- ✅ **Deprecation Warning**: Rimosso
-- ✅ **PHPStan Error**: Risolto
-- ✅ **Type Safety**: Alta
-- ✅ **Performance**: Ottimizzata
-
-## 🔍 Verifica Globale Progetto
-
-### Moduli Corretti
-- [x] **Geo**: Address.php, Place.php, Location.php
-- [x] **Chart**: Chart.php
-- [x] **FormBuilder**: Già corretto (FormField.php, FormTemplate.php, FormSubmission.php)
-- [x] **Lang**: Già corretto (TranslationFile.php)
-
-### Moduli da Verificare
-- [ ] **User**: Verificare altri modelli
-- [ ] **<main module>**: Verificare altri modelli
-- [ ] **Notify**: Verificare altri modelli
-- [ ] **Altri moduli**: Ricerca globale
-
-## Ultimo aggiornamento
+Testo uguale o quasi a [model casting fix](#model-casting-fix-a8123f4a61), [core git operations](raccolta-storie-e-requisiti-parte-e.md#core-git-operations-a2ccb31458). Originale: `git cat-file -p 3c628f0361dcff0fb092ec86ed15bbe56e910f43`.
 
 
 <a id="model-classification-065dcfcb57"></a>
 
-## model classification
+## Geo Module - Model Classification
 
-Fonte `models/model-classification.md`
+Fonte `models/model-classification.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [model classification](#model-classification-7fb745de86). Originale: `git cat-file -p df2b6de5c0a8a0bd78c48f79488fb8353780ebcb`.
 
-~~~yaml
-title: "model classification"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "model classification"
-issues: []
-discussions: []
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Geo Module - Model Classification
+**🔧 Traits & Scopes**
 
-## Business-Relevant Models (Require Factories/Seeders)
-
-### ✅ Core Geographical Entities
-- **Address** - Physical addresses
-- **Location** - Geographical locations
-- **Comune** - Italian municipalities
-- **Province** - Italian provinces
-- **Region** - Italian regions
-- **Place** - Points of interest
-- **PlaceType** - Place categories
-- **Locality** - Local areas
-- **State** - States/territories
-- **County** - Counties/districts
-
-## Infrastructure & Base Classes (No Factories/Seeders Needed)
-
-### 🔧 Traits & Scopes
-- **GeoTrait** - Geographical functionality trait
-- **HasAddress** - Address relationship trait
-- **HasPlaceTrait** - Place functionality trait
-
-`GeographicalScopes` non esiste piu' (zero chiamanti, sostituito da `GeoTrait::scopeWithDistance`, vedi [decision-log](raccolta-conoscenza.md#decision-log-bb8b5a454e)).
-
-### 📊 Static Data Models
-- **GeoJsonModel** - JSON-based geographical data
-- **ComuneJson** - JSON-based municipality data
-
-### 🏗️ Base Classes
-- **BasePivot** - Base pivot model class
-- **BaseMorphPivot** - Base polymorphic pivot class
-- **SushiToJsons** - Sushi-to-JSON interface
-
-## Recommendations
-- Focus factories/seeders on core geographical entities
-- Traits and base classes should not have factories
-- Static data models (JSON/Sushi) don't need factories as they use static data
-- Test geographical business logic, not infrastructure classes
+- **GeographicalScopes** - Geographical query scopes
 
 
 <a id="model-inheritance-pattern-337cc51ae5"></a>
 
-## model inheritance pattern
+## Principio di Ereditarietà nei Modelli
 
-Fonte `models/model-inheritance-pattern.md`
+Fonte `models/model-inheritance-pattern.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -9457,158 +5491,7 @@ superseded_by: ../model-inheritance-pattern.md
 
 </details>
 
-# Principio di Ereditarietà nei Modelli
-
-## Analisi del Pattern di Ereditarietà
-
-Il pattern di ereditarietà utilizzato nei modelli del modulo Geo rappresenta un principio architetturale fondamentale che riflette diversi livelli di comprensione: tecnico, filosofico, organizzativo e spirituale.
-
-### Livello Tecnico: Architettura a Strati
-
-La scelta di estendere `\Modules\Geo\Models\BaseModel` invece di `Illuminate\Database\Eloquent\Model` direttamente implementa un'architettura a strati che:
-
-1. **Incapsula configurazioni comuni**: `BaseModel` definisce configurazioni condivise da tutti i modelli del modulo:
-   - Connessione specifica al database `geo`
-   - Configurazioni di incrementing, timestamps, e snake_case
-   - Trait comuni come `Updater` del modulo Xot
-
-2. **Semplifica la manutenzione**: Modificare un comportamento per tutti i modelli richiede un cambio in un solo file
-
-3. **Rafforza la coesione**: I modelli del modulo sono accomunati dalle stesse caratteristiche di base
-
-4. **Riduce la duplicazione**: Evita ripetizioni di configurazioni tra i modelli
-
-### Livello Filosofico: Principi DRY e SOLID
-
-A livello filosofico, questa scelta riflette:
-
-1. **Principio DRY (Don't Repeat Yourself)**:
-   - Le configurazioni comuni sono definite una sola volta
-   - Ogni conoscenza ha una rappresentazione singola e autorevole
-
-2. **Principio di Responsabilità Singola**:
-   - `BaseModel` ha la responsabilità di configurare il comportamento base
-   - I modelli specifici si concentrano sulla loro logica di dominio
-
-3. **Principio Open/Closed**:
-   - `BaseModel` è aperto all'estensione ma chiuso alla modifica
-   - Nuovi modelli estendono senza alterare il comportamento base
-
-4. **Coesione Logica**:
-   - Tutti i modelli del modulo condividono un'origine comune
-   - L'appartenenza al modulo è esplicita attraverso l'ereditarietà
-
-### Livello Organizzativo: Governance e Standard
-
-Dal punto di vista della governance del codice:
-
-1. **Standardizzazione**:
-   - Tutti i modelli seguono uno standard uniforme
-   - Ogni sviluppatore è vincolato a rispettare le convenzioni del modulo
-
-2. **Controllo e Prevedibilità**:
-   - Comportamento prevedibile e coerente dei modelli
-   - Controllo centralizzato sulle configurazioni di base
-
-3. **Identità Modulare**:
-   - Il modulo mantiene la sua identità e coerenza
-   - Separazione netta tra i confini dei moduli
-
-### Livello Zen: L'Unità nella Diversità
-
-A un livello più profondo, questo pattern riflette:
-
-1. **Unità nella Diversità**:
-   - Ogni modello è unico ma parte di un tutto più grande
-   - La diversità è accolta all'interno di una struttura unificante
-
-2. **Via di Mezzo**:
-   - Equilibrio tra standardizzazione e specializzazione
-   - Né troppo rigido (tutto in un unico modello) né troppo caotico (nessuna struttura comune)
-
-3. **Riduzione del Caos**:
-   - L'ordine emerge naturalmente dalla struttura
-   - La semplicità sorge dalla complessità attraverso pattern chiari
-
-4. **Consapevolezza dell'Interdipendenza**:
-   - Ogni modello è consapevole della sua dipendenza dal BaseModel
-   - La relazione è esplicita e visibile, non nascosta
-
-## Implicazioni Pratiche
-
-### 1. Connessione al Database
-
-`BaseModel` imposta:
-
-```php
-protected $connection = 'geo';
-```
-
-Questo garantisce che tutti i modelli del modulo utilizzino la stessa connessione, facilitando:
-- Separazione dei dati per modulo
-- Possibilità di utilizzare database diversi per diversi tipi di dati
-- Ottimizzazione delle query per dati geografici
-
-### 2. Trait Updater
-
-`BaseModel` incorpora:
-
-```php
-use Modules\Xot\Traits\Updater;
-```
-
-Questo aggiunge funzionalità di tracciamento delle modifiche a tutti i modelli del modulo, garantendo:
-- Audit trail uniforme
-- Tracciamento di chi ha creato/modificato i record
-- Coerenza nella gestione della responsabilità
-
-### 3. Configurazioni Predefinite
-
-`BaseModel` standardizza:
-- Incrementing
-- Timestamps
-- Gestione del snake_case
-- Paginazione
-
-### 4. Preparazione per Funzionalità Future
-
-`BaseModel` è predisposto per:
-- Caching (Cachable trait)
-- Indicizzazione (Searchable trait)
-
-Questi sono attualmente commentati ma pronti per essere attivati quando necessario.
-
-## Conseguenze della Non Conformità
-
-Non estendere `BaseModel` causerebbe:
-
-1. **Incoerenza Tecnica**:
-   - Configurazione diversa della connessione
-   - Assenza delle funzionalità comuni
-
-2. **Incoerenza Filosofica**:
-   - Violazione del principio DRY
-   - Violazione dell'identità modulare
-
-3. **Incoerenza Organizzativa**:
-   - Modello fuori standard
-   - Maggiore difficoltà di manutenzione
-
-4. **Disarmonia Zen**:
-   - Rottura dell'unità nella diversità
-   - Creazione di caos invece di ordine
-
-## Conclusione
-
-L'estensione di `BaseModel` invece di `Model` direttamente non è una scelta superficiale o arbitraria, ma riflette una profonda comprensione dell'architettura software, dei principi di design, della governance del codice e persino di principi filosofici più ampi.
-
-Questa scelta crea un'architettura più robusta, manutenibile e coerente, che rispecchia l'identità del modulo e facilita sia lo sviluppo che la manutenzione a lungo termine.
-
-In essenza, estendere `BaseModel` è un atto di rispetto verso:
-- Il codice esistente
-- I principi di design
-- I futuri sviluppatori
-- L'armonia dell'intero sistema
+Testo uguale o quasi a [model inheritance pattern](#model-inheritance-pattern-9cfb2677ee). Originale: `git cat-file -p 22c8d91c669e59531038f7c5934396ebd126746e`.
 
 
 <a id="model-inheritance-7773f4493d"></a>
@@ -9644,7 +5527,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/model-inheri
 
 ## models analysis
 
-Fonte `models/models-analysis.md`
+Fonte `models/models-analysis.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -9663,91 +5546,7 @@ superseded_by: ../models-analysis.md
 
 </details>
 
-# Models Analysis - Geo Module
-
-## Factory e Seeder Status
-
-### Models con Factory ✅
-- Address - AddressFactory
-- Comune - ComuneFactory
-- County - CountyFactory
-- Location - LocationFactory
-- Place - PlaceFactory
-- PlaceType - PlaceTypeFactory
-- Province - ProvinceFactory
-- Region - RegionFactory
-- State - StateFactory
-- GeoNamesCap - GeoNamesCapFactory (newly created)
-- Locality - LocalityFactory (exists but not needed - see below)
-
-### Models senza Factory ❌
-- GeoJsonModel - Non necessaria (classe base astratta)
-- ComuneJson - Non necessaria (facade readonly per dati JSON)
-
-### Seeders Status
-- ✅ GeoDatabase - Main seeder per il modulo
-
-## Models Business Logic Analysis
-
-### 🟢 Core Business Models (CRITICAL for application)
-1. **Address** - Indirizzi fisici per studi medici e pazienti
-2. **Place** - Luoghi/strutture mediche
-3. **PlaceType** - Tipologie di strutture (Ospedale, Clinica, Studio, etc.)
-4. **Comune** - Comuni italiani per form geografici
-5. **Province** - Province italiane
-6. **Region** - Regioni italiane
-
-### 🟡 Support Models (USEFUL but not critical)
-1. **Location** - Coordinate geografiche generiche
-2. **County** - Contee (principalmente per compatibilità internazionale)
-3. **State** - Stati/Regioni (duplicazione di Region)
-4. **GeoNamesCap** - Database CAP (già coperto da Comune)
-
-### 🔴 Non-Business Models (NOT NEEDED for business logic)
-1. **BaseModel** - Classe base astratta (no factory needed)
-2. **BaseMorphPivot** - Classe base pivot (no factory needed)
-3. **BasePivot** - Classe base pivot (no factory needed)
-4. **GeoJsonModel** - Classe base astratta per dati JSON (no factory needed)
-5. **ComuneJson** - Facade readonly per JSON data (no factory needed)
-6. **Locality** - Modello Sushi che genera dati da Comune (no factory needed)
-
-## Recommendations
-
-### Models da Rimuovere/Deprecare
-- **County** - Duplicazione di Province/Region, non utilizzato in Italia
-- **State** - Duplicazione di Region
-- **GeoNamesCap** - Funzionalità già coperta da Comune
-
-### Models da Mantenere
-- **Address, Place, PlaceType** - Core business
-- **Comune, Province, Region** - Essenziali per form geografici italiani
-- **Location** - Utile per coordinate generiche
-
-### Factory Missing che Servono
-Tutte le factory business sono già state create ✅
-
-### Seeder Missing che Servono
-- **AddressSeeder** - Per dati di test indirizzi
-- **PlaceSeeder** - Per strutture mediche di test
-- **PlaceTypeSeeder** - Per tipologie strutture standard
-
-## Usage in Application
-
-### Frontend Forms
-- Address: Form di registrazione studi, pazienti
-- Place: Selezione strutture mediche
-- PlaceType: Categorizzazione strutture
-- Comune/Province/Region: Form geografici italiani
-
-### Business Logic
-- Address: Geolocalizzazione appuntamenti
-- Place: Gestione sedi operative
-- PlaceType: Filtering and categorization
-
-## Notes
-- I modelli Sushi (Locality) non necessitano factory perché generano dati dinamicamente
-- I modelli JSON readonly non necessitano factory perché sono facade su dati statici
-- Le classi base astratte non necessitano factory
+Testo uguale o quasi a [models analysis](#models-analysis-fc6afa5bd5). Originale: `git cat-file -p 1d96698d73c56cf20a5dffe7972bc72cbf174dda`.
 
 
 <a id="models-factory-seeder-analysis-87e0495db9"></a>
@@ -9755,22 +5554,6 @@ Tutte le factory business sono già state create ✅
 ## models factory seeder analysis
 
 Fonte `models/models-factory-seeder-analysis.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "models factory seeder analysis"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "models factory seeder analysis"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Analisi Modelli, Factory e Seeder - Modulo Geo
 
@@ -9982,7 +5765,7 @@ Tutti i file factory devono essere validati con PHPStan livello 9:
 
 ## models migrations status
 
-Fonte `models/models-migrations-status.md`
+Fonte `models/models-migrations-status.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -10001,64 +5784,7 @@ superseded_by: ../models-migrations-status.md
 
 </details>
 
-# Geo — Stato Modelli / Migration / Seeder / Factory
-
-> Aggiornato: 2026-07-24 — Ponytail Mode
-> Obiettivo: ogni modello **concreto** che mappa una tabella deve avere migration + seeder + factory.
-
-## Perché il gap migration (4 → ora 7)
-
-Il modulo Geo ha 12 modelli concreti in `app/Models/`, ma **NON tutti hanno bisogno di una
-tabella DB**. Cinque modelli sono backed da dati statici (Sushi in-memory o JSON su file), quindi
-non richiedono migration. Solo 7 modelli mappano davvero una tabella persistente.
-
-`abstract` / base esclusi dal conteggio: `BaseModel`, `BaseMorphPivot`, `BasePivot`, `GeoJsonModel`.
-
-## Mappa modello → tabella
-
-| Modello       | Backing                        | Tabella        | Migration | Seeder | Factory | Note |
-|---------------|--------------------------------|----------------|-----------|--------|---------|------|
-| Address       | Eloquent (DB)                  | `addresses`    | ✅ esist.  | ✅     | ✅      | — |
-| Location      | Eloquent (DB)                  | `locations`    | ✅ esist.  | ✅     | ✅      | — |
-| Place         | Eloquent (DB)                  | `places`       | ✅ esist.  | ✅     | ✅      | — |
-| PlaceType     | Eloquent (DB)                  | `place_types`  | ✅ esist.  | ✅     | ✅      | — |
-| **State**     | Eloquent (DB)                  | `states`       | 🆕 CREATA  | ✅     | ✅      | mancava |
-| **County**    | Eloquent (DB)                  | `counties`     | 🆕 CREATA  | ✅     | ✅      | mancava |
-| **GeoNamesCap** | Eloquent (DB)                | `geonames_cap` | 🆕 CREATA  | ✅     | ✅ (compl.) | tabella dichiarata `$table`, factory era vuota |
-| Comune        | **Sushi** (`SushiToJson`, comuni.json) | in-memory | ⛔ N/A | ✅ | ✅ | dati da `resources/json/comuni.json` |
-| Locality      | **Sushi**                      | in-memory      | ⛔ N/A     | ✅     | ✅      | `getRows()` in-memory |
-| Province      | **Sushi**                      | in-memory      | ⛔ N/A     | ✅     | ✅      | `getRows()` in-memory (prima aveva migration, ora `.bak`) |
-| Region        | **Sushi**                      | in-memory      | ⛔ N/A     | ✅     | ✅      | `getRows()` in-memory; vecchia migration → `,bak` |
-| ComuneJson    | **JSON facade** (`extends GeoJsonModel`) | nessuna | ⛔ N/A | (no seeder) | (no factory) | readonly facade su comuni.json, NON è un modello Eloquent |
-
-Conteggio migration tabelle DB: 4 esistenti + 3 nuove = **7** (= numero modelli con tabella reale). Coerente.
-
-## Skip motivati (nessuna tabella propria)
-
-- **Comune / Locality / Province / Region**: usano il trait `Sushi` / `SushiToJson`. Sushi genera
-  una tabella SQLite in-memory a runtime dai dati statici (`getRows()` / `comuni.json`).
-  Una migration persistente sarebbe ridondante e in conflitto con il pattern Sushi. Per Province e
-  Region esistono vecchie migration disattivate (`.bak` / `,bak`) proprio perché migrate a Sushi.
-- **ComuneJson**: non estende `BaseModel`/`Model` ma `GeoJsonModel` (astratto). È un **facade
-  readonly** con metodi statici che leggono `resources/json/comuni.json` in cache. Nessuna tabella,
-  nessun record persistito → niente migration/seeder/factory.
-
-## File creati / modificati in questa iterazione
-
-- `database/migrations/2025_07_24_000001_create_states_table.php` (nuova)
-- `database/migrations/2025_07_24_000002_create_counties_table.php` (nuova)
-- `database/migrations/2025_07_24_000003_create_geonames_cap_table.php` (nuova)
-- `database/factories/GeoNamesCapFactory.php` (completata: `definition()` era `return []`)
-
-Tutte le migration seguono lo stile `XotBaseMigration` (forward-only): schema in `tableCreate()`,
-`updateTimestamps($table, true)` in `tableUpdate()` (timestamps + soft deletes), mai in `tableCreate()`.
-
-## Vincolo dipendenze (nota, fuori scope)
-
-Regola: `Modules/UI` NON deve importare `Modules\Geo\*` (direzione consentita: Geo → UI).
-La violazione preesistente (`LocationSelector` in UI con `use Modules\Geo\Models\Comune;`) e' risolta:
-il componente vive ora in `Modules/Geo/app/Filament/Forms/Components/LocationSelector.php`.
-Nessuna dipendenza inversa introdotta da queste modifiche.
+Testo uguale o quasi a [models migrations status](#models-migrations-status-760e95a3c3). Originale: `git cat-file -p ba751a533d729d5e0a3e9abd7a21f5b9b4130d59`.
 
 
 <a id="regions-provinces-66fc24bcf7"></a>
@@ -10066,22 +5792,6 @@ Nessuna dipendenza inversa introdotta da queste modifiche.
 ## regions provinces
 
 Fonte `models/regions-provinces.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "regions provinces"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "regions provinces"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Gestione Regioni e Province Italiane
 
@@ -10296,22 +6006,6 @@ public function normalizeItalianAddress(Address $address): Address
 
 Fonte `models-analysis.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "models analysis"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "models analysis"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Models Analysis - Geo Module
 
 ## Factory e Seeder Status
@@ -10405,226 +6099,7 @@ Tutte le factory business sono già state create ✅
 
 Fonte `models-factory-seeder-analysis.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "models factory seeder analysis"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "models factory seeder analysis"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Analisi Modelli, Factory e Seeder - Modulo Geo
-
-## Panoramica
-Questo documento analizza tutti i modelli del modulo Geo verificando la presenza di factory e seeder corrispondenti, identificando modelli non utilizzati nella business logic principale.
-
-## Modelli Attivi e Business Logic
-
-### Modelli Core Geografici (Utilizzati)
-| Modello | Factory | Seeder | Utilizzo Business Logic |
-|---------|---------|---------|------------------------|
-| **Region** | ✅ RegionFactory | ✅ GeoDatabaseSeeder | Core - Regioni italiane |
-| **Province** | ✅ ProvinceFactory | ✅ GeoDatabaseSeeder | Core - Province italiane |
-| **Comune** | ✅ ComuneFactory | ✅ GeoDatabaseSeeder | Core - Comuni italiani |
-| **Location** | ✅ LocationFactory | ❌ | Core - Posizioni geografiche |
-| **Address** | ✅ AddressFactory | ❌ | Core - Indirizzi strutturati |
-
-### Modelli Supporto Geografico (Utilizzati)
-| Modello | Factory | Seeder | Utilizzo Business Logic |
-|---------|---------|---------|------------------------|
-| **State** | ✅ StateFactory | ❌ | Estero - Stati internazionali |
-| **County** | ✅ CountyFactory | ❌ | Estero - Contee/distretti |
-| **Locality** | ✅ LocalityFactory | ❌ | Dettaglio - Località specifiche |
-| **Place** | ✅ PlaceFactory | ❌ | POI - Punti di interesse |
-| **PlaceType** | ✅ PlaceTypeFactory | ❌ | POI - Tipologie luoghi |
-
-### Modelli Specializzati (Utilizzati)
-| Modello | Factory | Seeder | Utilizzo Business Logic |
-|---------|---------|---------|------------------------|
-| **ComuneJson** | ❌ | ❌ | ReadOnly - Facade per comuni.json |
-| **GeoJsonModel** | ❌ | ❌ | Abstract - Base per modelli JSON |
-
-### Modelli Base (Utilizzati)
-| Modello | Factory | Seeder | Utilizzo Business Logic |
-|---------|---------|---------|------------------------|
-| **BaseModel** | ❌ | ❌ | Abstract - Non necessita factory/seeder |
-| **BasePivot** | ❌ | ❌ | Abstract - Non necessita factory/seeder |
-| **BaseMorphPivot** | ❌ | ❌ | Abstract - Non necessita factory/seeder |
-
-## Modelli Obsoleti/Non Utilizzati
-
-### Modelli .old (Da Rimuovere)
-| Modello | Stato | Motivazione |
-|---------|-------|-------------|
-| **GeoNamesCap.php.old** | 🗑️ Obsoleto | Sistema CAP alternativo non utilizzato |
-
-### Factory Obsolete Corrispondenti
-| Factory | Stato | Azione |
-|---------|-------|---------|
-| **GeoNamesCapFactory.php.old** | 🗑️ Obsoleto | Da rimuovere |
-
-### Seeder Obsoleti
-| Seeder | Stato | Azione |
-|---------|-------|---------|
-| **SushiSeeder.php.old** | 🗑️ Obsoleto | Approccio Sushi non utilizzato |
-
-## Modelli Specializzati - Analisi Dettagliata
-
-### 1. Address
-- **Utilizzo**: Alto - Sistema di indirizzi completo
-- **Business Logic**: Gestione indirizzi per studi medici, pazienti, dottori
-- **Integrazione**: HasAddress trait, <main module> models, Filament resources
-- **Necessità**: CRITICA per geolocalizzazione
-
-### ComuneJson - Modello Facade
-**Utilizzo**: Fornisce interfaccia unificata ai dati geografici italiani
-**Caratteristiche**:
-- ReadOnly - Dati da file JSON statico
-- Cache multilivello per performance
-- Metodi di ricerca avanzati (regione, provincia, CAP, nome)
-- Validazione dati geografici
-- Non necessita factory/seeder (dati statici)
-
-**Metodi Principali**:
-- `all()` - Tutti i comuni
-- `byRegion()` - Comuni per regione
-- `byProvince()` - Comuni per provincia
-- `searchByName()` - Ricerca per nome
-- `byCap()` - Comuni per CAP
-- `isValidCap()` - Validazione CAP
-- `getGerarchia()` - Gerarchia completa comune
-
-### GeoJsonModel - Classe Base
-**Utilizzo**: Base astratta per modelli geografici da JSON
-**Caratteristiche**:
-- Caricamento dati da file JSON
-- Sistema di cache integrato
-- Pattern Facade per accesso unificato
-- Non necessita factory/seeder (base astratta)
-
-## Seeder Mancanti Necessari
-
-### Seeder Core da Creare
-1. **LocationSeeder** - Per posizioni geografiche base
-2. **AddressSeeder** - Per indirizzi strutturati esempio
-3. **StateSeeder** - Per stati internazionali principali
-4. **PlaceSeeder** - Per punti di interesse comuni
-5. **PlaceTypeSeeder** - Per tipologie luoghi standard
-
-### Seeder Specializzati (Opzionali)
-1. **CountySeeder** - Per contee internazionali (se necessario)
-2. **LocalitySeeder** - Per località specifiche (se necessario)
-
-## Factory Mancanti (Nessuna per Modelli Attivi)
-Tutti i modelli attivi che necessitano factory le hanno.
-
-## Raccomandazioni
-
-### Azioni Immediate
-1. **Rimuovere file .old**: Eliminare GeoNamesCap.php.old e factory correlata
-2. **Rimuovere SushiSeeder.old**: Pulizia seeder obsoleti
-3. **Creare seeder base**: LocationSeeder, AddressSeeder, StateSeeder
-4. **Documentare ComuneJson**: Aggiornare documentazione modello Facade
-
-### Azioni Future
-1. **Ottimizzazione cache**: Migliorare sistema cache ComuneJson
-2. **Estensione internazionale**: Valutare necessità dati geografici esteri
-3. **Integrazione API**: Considerare integrazione con servizi geografici esterni
-4. **Validazione dati**: Implementare validatori geografici completi
-
-## Struttura Seeder Esistenti
-
-### Seeder Principali
-- **GeoDatabaseSeeder** - Seeder principale del modulo
-- **GeoDataMigrator** - Migrazione dati geografici esistenti
-
-### Dati Gestiti
-- **Regioni**: 20 regioni italiane
-- **Province**: 110+ province italiane
-- **Comuni**: 8000+ comuni italiani
-- **CAP**: Sistema CAP completo
-- **Codici ISTAT**: Codici identificativi ufficiali
-
-Il modulo Geo è **fondamentale** per <main module>:
-- **Studi medici**: Geolocalizzazione e indirizzi
-- **Ricerca dottori**: FindDoctorAndAppointmentWidget con selezione geografica
-- **Gestione pazienti**: Indirizzi e localizzazione
-- **Compliance**: Dati geografici ufficiali italiani
-
-## Note Tecniche
-
-### Pattern Architetturali
-- **Facade Pattern**: ComuneJson fornisce interfaccia unificata
-- **Repository Pattern**: Accesso dati geografici centralizzato
-- **Cache Strategy**: Sistema cache multilivello per performance
-- **Static Data**: Dati geografici da file JSON statici
-
-### Performance e Cache
-- **Cache TTL**: 1 settimana per dati statici
-- **Cache Keys**: Strutturate per regione/provincia/ricerca
-- **Memory Optimization**: Caricamento lazy dei dati
-- **Query Optimization**: Filtri e ricerche ottimizzate
-
-### Integrazione Sistema
-Il modulo Geo si integra con:
-- **<main module>**: Indirizzi studi medici e pazienti
-- **User**: Localizzazione utenti
-- **Cms**: Contenuti geo-localizzati
-- **Notify**: Notifiche geo-localizzate
-
-### Validazione PHPStan
-Tutti i file factory devono essere validati con PHPStan livello 9:
-```bash
-./vendor/bin/phpstan analyze Modules/Geo/database/factories --level=9
-```
-
-### Struttura Dati comuni.json
-```json
-{
-  "nome": "Nome Comune",
-  "codice": "Codice ISTAT",
-  "regione": {
-    "codice": "Codice Regione",
-    "nome": "Nome Regione"
-  },
-  "provincia": {
-    "codice": "Sigla Provincia",
-    "nome": "Nome Provincia"
-  },
-  "cap": ["12345", "12346"],
-  "codiceCatastale": "A123",
-  "popolazione": 12345
-}
-```
-
-## Collegamenti
-
-### Documentazione Correlata
-- [Geo JSON Model](../../geo-json-model.md)
-- [Comune Unificazione](../../comune-unificazione-analisi.md)
-- [Consolidamento Modelli](../../consolidamento-modelli-geografici.md)
-- [Cache Strategy](./cache_strategy.md)
-
-### Moduli Collegati
-- [<main module> Module](../../<main module>/docs/modelli-factory-seeder-analisi.md)
-- [User Module](../../../../User/docs/wiki/reference/raccolta-strumenti.md#modelli-factory-seeder-analisi-b248e73702)
-- [Cms Module](../../../../Cms/docs/wiki/reference/raccolta-architettura.md#modelli-factory-seeder-analisi-b248e73702)
-
-### Risorse Esterne
-- [ISTAT Comuni](https://www.istat.it/it/archivio/6789)
-- [Codici Postali](https://www.poste.it/cap.html)
-- [OpenStreetMap](https://www.openstreetmap.org/)
-
-*Analisi completa di 12 modelli attivi, 1 modello obsoleto identificato*
-*Sistema geografico completo per Italia con supporto internazionale*
+Testo uguale o quasi a [models factory seeder analysis](#models-factory-seeder-analysis-87e0495db9). Originale: `git cat-file -p 2ead42343474f23a0ed2f173a45c954a42b6763e`.
 
 
 <a id="models-migrations-status-760e95a3c3"></a>
@@ -10632,22 +6107,6 @@ Tutti i file factory devono essere validati con PHPStan livello 9:
 ## models migrations status
 
 Fonte `models-migrations-status.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "models migrations status"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "models migrations status"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Geo — Stato Modelli / Migration / Seeder / Factory
 
@@ -10713,7 +6172,7 @@ Nessuna dipendenza inversa introdotta da queste modifiche.
 
 ## architecture
 
-Fonte `modules/IndennitaResponsabilita/architecture.md`
+Fonte `modules/IndennitaResponsabilita/architecture.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -10732,16 +6191,28 @@ superseded_by: ../indennitaresponsabilita/architecture.md
 
 </details>
 
-# Architettura del modulo `IndennitaResponsabilita`
+Testo uguale o quasi a [Architettura del modulo IndennitaResponsabilita](#architecture-cee520277b). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-architettura-parte-a.md`.
 
-## Panoramica
+Righe presenti solo qui:
+
+
+**Architettura del modulo `IndennitaResponsabilita`**
+
+
+<a id="architecture-cee520277b"></a>
+
+## Architettura del modulo `IndennitaResponsabilita`
+
+Fonte `modules/indennitaresponsabilita/architecture.md` · stato draft
+
+#### Panoramica
 Il modulo `IndennitaResponsabilita` implementa la logica di calcolo e gestione delle indennità di responsabilità per i dipendenti. L'architettura è pensata per:
 
 - **Modularità**: separare le responsabilità in layer ben distinti.
 - **Riutilizzabilità**: condividere logica comune tramite traits e scope Eloquent.
 - **Manutenibilità**: documentare regole, pattern e convenzioni (DRY + KISS).
 
-## Struttura dei file
+#### Struttura dei file
 
 ```
 laravel/
@@ -10767,7 +6238,7 @@ laravel/
                  └─ architecture-overview.md
 ```
 
-## Principi chiave
+#### Principi chiave
 
 | Principio | Descrizione | Implementazione |
 |-----------|-------------|-----------------|
@@ -10776,38 +6247,26 @@ laravel/
 | **Explicit over Implicit** | I metodi devono avere nomi auto‑descrittivi. | `qua00fDateRange()` invece di `qua00fRetribuzioneDateRange()`. |
 | **Separazione delle preoccupazioni** | Logica di accesso dati, business rule e presentazione sono separati. | Model → Trait → Scope → Controller/Action. |
 
-## Documentazione correlata
+#### Documentazione correlata
 
 - `docs/wiki/concepts/relationship-patterns.md` – schemi di relazione tra modelli.
 - `docs/wiki/rules/00-TRIGGER_MAP.md` – mappa dei trigger di evento.
 - `docs/wiki/how-to/github-issue-agent-discipline.md` – disciplina degli issue‑agent.
 
-## Regole di naming dei metodi di relazione
+#### Regole di naming dei metodi di relazione
 
-1. **Preferire suffissi descrittivi** (`DateRange`, `ByYear`, `Simple`).
-2. **Evitare ridondanze** (`Retribuzione` è implicito quando si lavora con `qua00f`).
+1. **Preferire suffissi descrittivi** (`DateRange`, `ByYear`, `Simple`).  
+2. **Evitare ridondanze** (`Retribuzione` è implicito quando si lavora con `qua00f`).  
 3. **Consistenza di caso**: usare `camelCase` per metodi pubblici, `snake_case` solo per proprietà.
 
-## Buone pratiche di refactoring
+#### Buone pratiche di refactoring
 
-- **Rimuovere duplicate** di `whereRaw` usando scope o traits.
-- **Evitare proprietà “magic”**: usa metodi getter/setter con naming chiaro.
-- **Documentare ogni nuovo scope/trait** in `docs/wiki/relationship-patterns.md`.
+- **Rimuovere duplicate** di `whereRaw` usando scope o traits.  
+- **Evitare proprietà “magic”**: usa metodi getter/setter con naming chiaro.  
+- **Documentare ogni nuovo scope/trait** in `docs/wiki/relationship-patterns.md`.  
 
----
+---  
 
-*Document updated on 2025‑11‑03.*
-
-
-<a id="architecture-cee520277b"></a>
-
-## architecture
-
-Fonte `modules/indennitaresponsabilita/architecture.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
 title: "architecture"
 type: note
 tags: [documentation]
@@ -10816,75 +6275,6 @@ updated: 2026-09-26
 qmd: "architecture"
 issues: []
 discussions: []
-status: draft
-~~~
-
-</details>
-
-# Architettura del modulo `IndennitaResponsabilita`
-
-## Panoramica
-Il modulo `IndennitaResponsabilita` implementa la logica di calcolo e gestione delle indennità di responsabilità per i dipendenti. L'architettura è pensata per:
-
-- **Modularità**: separare le responsabilità in layer ben distinti.
-- **Riutilizzabilità**: condividere logica comune tramite traits e scope Eloquent.
-- **Manutenibilità**: documentare regole, pattern e convenzioni (DRY + KISS).
-
-## Struttura dei file
-
-```
-laravel/
- └─ Modules/
-     └─ IndennitaResponsabilita/
-         ├─ app/
-         │   └─ Models/
-         │       ├─ Traits/
-         │       │   ├─ Relationships/
-         │       │   │   └─ EnteMatrRelationship.php
-         │       │   └─ Scopes/
-         │       │       └─ CommonScope.php
-         │       └─ IndennitaResponsabilita.php
-         ├─ Http/
-         │   └─ Controllers/
-         ├─ Resources/
-         │   └─ Views/
-         ├─ database/
-         │   └─ migrations/
-         └─ docs/
-             └─ concepts/
-                 ├─ relationship-patterns.md
-                 └─ architecture-overview.md
-```
-
-## Principi chiave
-
-| Principio | Descrizione | Implementazione |
-|-----------|-------------|-----------------|
-| **DRY + KISS** | Evitare duplicazioni e mantenere il codice semplice. | Centralizzare logiche di relazione (`qua00f*`, `rep00f*`) in traits e scope. |
-| **Single Source of Truth** | Tutti i nomi di campi e regole devono trovarsi in un unico punto. | Interfacce `SigmaEnteMatrFields` e `SigmaDateRangeFields` definiscono i contratti. |
-| **Explicit over Implicit** | I metodi devono avere nomi auto‑descrittivi. | `qua00fDateRange()` invece di `qua00fRetribuzioneDateRange()`. |
-| **Separazione delle preoccupazioni** | Logica di accesso dati, business rule e presentazione sono separati. | Model → Trait → Scope → Controller/Action. |
-
-## Documentazione correlata
-
-- `docs/wiki/concepts/relationship-patterns.md` – schemi di relazione tra modelli.
-- `docs/wiki/rules/00-TRIGGER_MAP.md` – mappa dei trigger di evento.
-- `docs/wiki/how-to/github-issue-agent-discipline.md` – disciplina degli issue‑agent.
-
-## Regole di naming dei metodi di relazione
-
-1. **Preferire suffissi descrittivi** (`DateRange`, `ByYear`, `Simple`).
-2. **Evitare ridondanze** (`Retribuzione` è implicito quando si lavora con `qua00f`).
-3. **Consistenza di caso**: usare `camelCase` per metodi pubblici, `snake_case` solo per proprietà.
-
-## Buone pratiche di refactoring
-
-- **Rimuovere duplicate** di `whereRaw` usando scope o traits.
-- **Evitare proprietà “magic”**: usa metodi getter/setter con naming chiaro.
-- **Documentare ogni nuovo scope/trait** in `docs/wiki/relationship-patterns.md`.
-
----
-
 *Document updated on 2025‑11‑03.*
 
 
@@ -10893,22 +6283,6 @@ laravel/
 ## morphs relationship patterns
 
 Fonte `morphs-relationship-patterns.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "morphs relationship patterns"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "morphs relationship patterns"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Pattern di Relazioni Polimorfiche nell'Ecosistema <main module>
 
@@ -11062,26 +6436,7 @@ Questa implementazione non è solo tecnicamente corretta, ma riflette una compre
 
 ## morphs relationships
 
-Fonte `morphs-relationships.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "morphs relationships"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "morphs relationships"
-issues: []
-discussions: []
-module: theme
-topic: morphs-relationships
-canonical: ../../../Themes/docs/shared-components/morphs-relationship-patterns.md
-status: stub
-~~~
-
-</details>
+Fonte `morphs-relationships.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/morphs-relationship-patterns.md
 
@@ -11090,7 +6445,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/morphs-relat
 
 ## morphs relationship patterns
 
-Fonte `morphs_relationship_patterns.md`
+Fonte `morphs_relationship_patterns.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -11109,152 +6464,7 @@ superseded_by: morphs-relationship-patterns.md
 
 </details>
 
-# Pattern di Relazioni Polimorfiche nell'Ecosistema <main module>
-
-## Evoluzione dei Tipi di Chiavi Primarie
-
-### Contesto Tecnico
-
-Nel nostro ecosistema applicativo, coesistono diversi tipi di chiavi primarie:
-
-1. **Chiavi UUID**: Utilizzate principalmente nel modulo User e in altri moduli correlati all'identità
-2. **Chiavi Intere (Incrementali)**: Utilizzate nella maggior parte degli altri moduli
-3. **Chiavi Stringhe**: Utilizzate in casi specifici (es. codici alfanumerici)
-
-Questa eterogeneità nelle chiavi primarie richiede un'attenzione particolare quando si progettano relazioni polimorfiche.
-
-### Impatto sulle Relazioni Polimorfiche
-
-Le relazioni polimorfiche nel contesto di Laravel creano due colonne:
-- `{nome}_type`: Contiene il nome della classe del modello correlato
-- `{nome}_id`: Contiene l'ID del record correlato
-
-Il problema sorge quando lo stesso campo `{nome}_id` deve contenere ID di tipi diversi:
-- UUID (es. `f47ac10b-58cc-4372-a567-0e02b2c3d479`)
-- Intero (es. `42`)
-- Stringa (es. `ABC123`)
-
-## Tipi di Morfismo in Laravel e Loro Semantica
-
-Laravel offre diverse varianti di metodi per creare campi polimorfici:
-
-| Metodo | Tipo ID | Lunghezza Type | Indexing | Nullable |
-|--------|---------|----------------|----------|----------|
-| `morphs()` | `unsignedBigInteger` | 255 | ✓ | ✗ |
-| `nullableMorphs()` | `unsignedBigInteger` | 255 | ✓ | ✓ |
-| `uuidMorphs()` | `uuid` (char 36) | 255 | ✓ | ✗ |
-| `nullableUuidMorphs()` | `uuid` (char 36) | 255 | ✓ | ✓ |
-
-### La Necessità di `nullableUuidMorphs('model')`
-
-Nel nostro caso specifico:
-
-1. **Uso di `model` invece di `addressable`**:
-   - Mantiene la coerenza con altre parti del sistema
-   - Riflette una terminologia più generale e neutrale
-   - Si allinea con le convenzioni di naming esistenti nel progetto
-
-2. **Uso di `nullableUuidMorphs` invece di `nullableMorphs`**:
-   - Supporta la relazione con utenti che hanno ID UUID
-   - Garantisce compatibilità con tutti i possibili tipi di relazioni
-   - Evita errori di tipo durante le operazioni di join
-
-3. **L'assenza di `nullableStringMorphs`**:
-   - È una limitazione di Laravel
-   - `nullableUuidMorphs` è la soluzione più inclusiva disponibile
-   - Gli UUID sono gestiti come stringhe di caratteri, quindi supportano anche ID alfanumerici
-
-## La Duplicazione dei Timestamps: Un Anti-Pattern
-
-### Problema del Doppio Timestamp
-
-Nel file di migrazione, abbiamo identificato un anti-pattern:
-
-```php
-// Prima
-$table->timestamps(); // Nella sezione tableCreate
-
-// Dopo
-$this->updateTimestamps($table, true); // Nella sezione tableUpdate
-```
-
-Questo codice crea una duplicazione:
-1. `$table->timestamps()` crea le colonne `created_at` e `updated_at`
-2. `$this->updateTimestamps($table, true)` tenta di creare nuovamente queste colonne, più `deleted_at`
-
-### Implicazioni Profonde
-
-#### Livello Tecnico
-- Errore di duplicazione di colonne nel database
-- Inefficienza nella migrazione
-- Possibile corruzione dello schema
-
-#### Livello Filosofico (DRY - Don't Repeat Yourself)
-- La conoscenza (definizione di timestamps) dovrebbe avere una singola, autorevole rappresentazione
-- La duplicazione crea ambiguità su quale definizione sia l'autoritativa
-- Viola il principio di coesione del codice
-
-#### Livello Zen
-- La semplicità è preferibile alla complessità
-- L'ordine emerge dalla rimozione, non dall'aggiunta
-- Un singolo punto di verità porta chiarezza e armonia
-
-## Implementazione Corretta
-
-La correzione implementa:
-
-1. **Relazione polimorfica appropriata**:
-```php
-$table->nullableUuidMorphs('model');
-```
-
-2. **Gestione dei timestamps unificata**:
-```php
-// Solo nella sezione tableUpdate
-$this->updateTimestamps($table, true);
-```
-
-## Implicazioni Architetturali
-
-### Coerenza del Sistema
-
-Questa modifica garantisce la coerenza del sistema a più livelli:
-
-1. **Coerenza dello schema**:
-   - Ogni colonna ha uno scopo chiaro e unico
-   - Lo schema riflette accuratamente le relazioni del dominio
-
-2. **Coerenza semantica**:
-   - I nomi delle colonne riflettono il loro significato nel dominio
-   - La terminologia è allineata con il resto del sistema
-
-3. **Coerenza operativa**:
-   - Le query funzioneranno correttamente con tutti i tipi di ID
-   - Si evitano errori di conversione di tipo
-
-### Manutenibilità nel Tempo
-
-L'approccio corretto garantisce:
-
-1. **Estensibilità**:
-   - Facilita l'aggiunta di nuovi tipi di relazioni
-   - Supporta l'evoluzione del sistema verso nuovi pattern di ID
-
-2. **Leggibilità**:
-   - Il codice comunica chiaramente le sue intenzioni
-   - Le relazioni sono esplicite e comprensibili
-
-3. **Robustezza**:
-   - Riduzione degli errori dovuti a tipi incompatibili
-   - Migliore gestione delle relazioni opzionali (nullable)
-
-## Conclusione: L'Armonia delle Relazioni
-
-In una visione zen, la corretta implementazione delle relazioni polimorfiche rappresenta l'armonia tra diverse entità del sistema, permettendo loro di interagire senza attrito nonostante le loro diverse nature (UUID, interi, stringhe).
-
-La rimozione della duplicazione dei timestamps riflette il principio di semplicità e non-ridondanza, creando uno schema più pulito, coerente e manutenibile.
-
-Questa implementazione non è solo tecnicamente corretta, ma riflette una comprensione profonda dei principi architetturali, filosofici e persino spirituali che guidano lo sviluppo di software di qualità.
+Testo uguale o quasi a [morphs relationship patterns](#morphs-relationship-patterns-0dee430a1a). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-architettura-parte-a.md`.
 
 
 <a id="nestedset-migration-best-practices-fa92d045a3"></a>
@@ -11262,22 +6472,6 @@ Questa implementazione non è solo tecnicamente corretta, ma riflette una compre
 ## nestedset migration best practices
 
 Fonte `nestedset-migration-best-practices.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "nestedset migration best practices"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "nestedset migration best practices"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # NestedSet Migration Best Practices - Geo Module
 
@@ -11714,52 +6908,31 @@ public function setLatitudeAttribute($value)
 
 <a id="on-demand-pattern-1df90351a0"></a>
 
-## On-Demand Pattern — Module Geo
+## On-Demand Pattern — Module **Geo**
 
-Fonte `on-demand-pattern.md`
+Fonte `on-demand-pattern.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+**Fonte canonica**: [../../docs/wiki/rules/on-demand-pattern.md](../../../../../../docs/wiki/rules/on-demand-pattern.md)
 
-~~~yaml
-qmd: "on demand pattern"
-issues: []
-discussions: []
-title: "On-Demand Pattern — Module Geo"
-type: documentation
-created: 2026-05-11
-updated: 2026-05-11
-tags: [on-demand, pattern, wiki, qmd]
-related:
-  - ../../../../docs/wiki/rules/on-demand-pattern.md
-  - ../../../../docs/wiki/concepts/llm-wiki-operational-discipline.md
-status: draft
-~~~
-
-</details>
-
-# On-Demand Pattern — Module **Geo**
-
-**Fonte canonica**: [../../docs/wiki/rules/on-demand-pattern.md](../../../../docs/wiki/rules/on-demand-pattern.md)
-
-## Principio
+#### Principio
 
 Questo Module segue il **pattern on-demand** per rules, skills, commands e memories:
 
 - ✅ **Vivono solo nel wiki** — ../../docs/wiki/
-- ✅ **Caricati on-demand** — via trigger map o
+- ✅ **Caricati on-demand** — via trigger map o 
 - ❌ **NON pre-caricati** — mai embeddare nei bootstrap files
 - ❌ **Nessuna duplicazione** — wiki = sorgente di verità unica
 
-## Perché On-Demand?
+#### Perché On-Demand?
 
 1. **Contesto minimo** — Carico solo le regole pertinenti al task corrente
 2. **Token efficient** — Nessun carico inutile all'avvio (~50K → ~2K token)
 3. **Scalabile** — Aggiungere nuove rules non richiede modifiche ai bootstrap
 4. **Manutenibile** — Una sola fonte di verità (wiki)
 
-## Come Funziona
+#### Come Funziona
 
-### Step-by-Step
+##### Step-by-Step
 
 ```bash
 # 1. Identifico il trigger nel task
@@ -11774,12 +6947,12 @@ qmd search "<topic>"
 # 4. Applico la regola/skill/command/memory
 ```
 
-### Local vs Global
+##### Local vs Global
 
 - **Locali** → Usa  (module-specific)
 - **Globali** → Usa  (project-wide)
 
-## Struttura di Questo Modulo
+#### Struttura di Questo Modulo
 
 ```
 ./laravel/Modules/Geo/docs/
@@ -11791,7 +6964,7 @@ qmd search "<topic>"
 └── on-demand-pattern.md     # Questo file
 ```
 
-## Quick Reference
+#### Quick Reference
 
 | Bisogno | Azione |
 |---------|--------|
@@ -11800,22 +6973,22 @@ qmd search "<topic>"
 | Ricerca locale | `qmd search "topic" -c Geo` |
 | Wiki locale | `Read ./laravel/Modules/Geo/docs/wiki/index.md` |
 
-## Regole Critiche per Module
+#### Regole Critiche per Module
 
 1. **Nessun bootstrap pesante** — Non elencare rules in AGENTS.md o CLAUDE.md
 2. **Carica only what you need** — Ogni task carica max 3-5 file
 3. **Mantieni la wiki aggiornata** — Dopo ogni task, aggiorna ./laravel/Modules/Geo/docs/wiki/log.md
 4. **Rispetta la trigger map** — Se esiste, usala; altrimenti usa qmd search
 
-## Eccezioni
+#### Eccezioni
 
 - **Emergency fixes**: Puoi caricare regole aggiuntive se bloccante
 - **Cross-module**: Quando un task tocca più moduli, carica i rispettivi local wiki
 
-## Riferimenti
+#### Riferimenti
 
-- [Global On-Demand Pattern](../../../../docs/wiki/rules/on-demand-pattern.md)
-- [LLM Wiki Operational Discipline](../../../../docs/wiki/concepts/llm-wiki-operational-discipline.md)
+- [Global On-Demand Pattern](../../../../../../docs/wiki/rules/on-demand-pattern.md)
+- [LLM Wiki Operational Discipline](../../../../../../docs/wiki/concepts/llm-wiki-operational-discipline.md)
 - [Trigger Map](../../../../../../docs/wiki/rules/00-TRIGGER_MAP.md)
 - [Module Wiki Index](../index.md)
 
@@ -11825,56 +6998,17 @@ qmd search "<topic>"
 
 <a id="readme-8cd6f10727"></a>
 
-## README
+## 🏗️ Design Patterns PTVX
 
-Fonte `patterns/README.md`
+Fonte `patterns/README.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Topic readme](raccolta-conoscenza.md#readme-be343e66f1). Originale: `git cat-file -p 7caee6c5f27a2a5e72aad5d9f3132fa1ff55ff1d`.
 
-~~~yaml
-title: "README"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "README"
-issues: []
-discussions: []
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# 🏗️ Design Patterns PTVX
+**🚀 Framework Patterns**
 
-> **Index**: Guida ai pattern architetturali utilizzati in PTVX.
-
-## 🎯 Core Patterns
-
-| Pattern | Descrizione | File |
-|---------|-------------|------|
-| **Repository** | Astrazione accesso dati | [repository.md](raccolta-architettura-parte-a.md#repository-ab4bc385f1) |
-| **Service** | Business Logic complessa | [service-layer.md](raccolta-architettura-parte-a.md#service-layer-4884c21124) |
-| **Action** | Single Responsibility Logic | [action.md](raccolta-architettura-parte-a.md#action-58e52065b6) |
-| **DTO** | Data Transfer Objects | [dto.md](raccolta-architettura-parte-a.md#dto-5701dc3137) |
-
-## 🚀 Framework Patterns
-
-| Pattern | Descrizione | File |
-|---------|-------------|------|
-| **Laravel** | Events, Listeners, Notifications | [laravel.md](raccolta-architettura-parte-a.md#laravel-dae502a205) |
-| **Utility** | Cache, Queue, Jobs | [utility.md](raccolta-architettura-parte-a.md#utility-7faf063aac) |
-| **Checklist** | Standard di qualità | [checklist.md](raccolta-architettura-parte-a.md#checklist-60fd27eef1) |
-
----
-title: "README"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "README"
-issues: []
-discussions: []
 **Torna a**: [Documentazione Principale](raccolta-funzionalita.md#readme-5160bece67)
 
 
@@ -11883,22 +7017,6 @@ discussions: []
 ## action
 
 Fonte `patterns/action.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "action"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "action"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # ⚡ Action Pattern - Implementazione PTVX
 
@@ -11994,31 +7112,13 @@ discussions: []
 
 <a id="checklist-60fd27eef1"></a>
 
-## checklist
+## 📋 Checklist Pattern
 
-Fonte `patterns/checklist.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "checklist"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "checklist"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# 📋 Checklist Pattern
+Fonte `patterns/checklist.md` · stato draft
 
 > **CHECKLIST PATTERN**: Liste di controllo standardizzate per garantire la qualità del codice.
 
-## 🎯 Scopo
+#### 🎯 Scopo
 
 Le checklist servono a:
 - ✅ Ridurre errori umani
@@ -12026,37 +7126,37 @@ Le checklist servono a:
 - ✅ Documentare i requisiti non funzionali
 - ✅ Facilitare la code review
 
-## 🏗️ Checklists
+#### 🏗️ Checklists
 
-### Repository Pattern
+##### Repository Pattern
 - [ ] Interface definita con metodi chiari
 - [ ] Implementazione con tipizzazione rigorosa
 - [ ] Metodi per operazioni CRUD base
 - [ ] Metodi per query complesse
 - [ ] Eager loading per relazioni
 
-### Service Pattern
+##### Service Pattern
 - [ ] Logica di business centralizzata
 - [ ] Dependency injection per repository
 - [ ] Gestione eventi e notifiche
 - [ ] Validazione e gestione errori
 - [ ] Transazioni database quando necessario
 
-### Action Pattern
+##### Action Pattern
 - [ ] Estende Spatie QueueableAction
 - [ ] Metodo execute con tipizzazione
 - [ ] Gestione errori appropriata
 - [ ] Notifiche quando necessario
 - [ ] Possibilità di accodamento
 
-### Data Pattern
+##### Data Pattern
 - [ ] Estende Spatie Laravel Data
 - [ ] Attributi di validazione appropriati
 - [ ] Metodi fromModel e toModel
 - [ ] Tipizzazione rigorosa
 - [ ] Immutabilità garantita
 
-### Filament Pattern
+##### Filament Pattern
 - [ ] Estende classi base Xot
 - [ ] Metodi get*Schema implementati
 - [ ] Traduzioni tramite file (no ->label())
@@ -12080,22 +7180,6 @@ discussions: []
 ## database
 
 Fonte `patterns/database.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "database"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "database"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Database Patterns & Migrations
 
@@ -12195,22 +7279,6 @@ See [Progressioni database connection](../../laravel/Modules/Progressioni/docs/d
 
 Fonte `patterns/dto.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "dto"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "dto"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # 📦 Data Transfer Object (DTO) Pattern
 
 > **DTO PATTERN**: Trasferimento dati strutturato e tipizzato tra i layer dell'applicazione.
@@ -12308,22 +7376,6 @@ discussions: []
 ## laravel
 
 Fonte `patterns/laravel.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "laravel"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "laravel"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # 🔄 Laravel Core Patterns - Implementazione PTVX
 
@@ -12474,22 +7526,6 @@ class PostPolicy
 ## repository
 
 Fonte `patterns/repository.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "repository"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "repository"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # 🏗️ Repository Pattern - Implementazione PTVX
 
@@ -12785,22 +7821,6 @@ class CachedUserRepository implements UserRepositoryInterface
 ## service layer
 
 Fonte `patterns/service-layer.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "service layer"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "service layer"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # 🔧 Service Layer Pattern - Business Logic PTVX
 
@@ -13256,22 +8276,6 @@ class OrderService
 
 Fonte `patterns/utility.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "utility"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "utility"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # 🔧 Utility Patterns
 
 ## 💾 Cache Pattern
@@ -13362,25 +8366,6 @@ class SendBulkEmailJob implements ShouldQueue
 
 Fonte `queueable-actions.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "queueable actions"
-issues: []
-discussions: []
-title: "Queueable Actions — Geo Module"
-type: concept
-created: 2026-07-12
-updated: 2026-07-12
-confidence: high
-tags: [queueable-action, spatie, architecture, laraxot, geo]
-related:
-  - Modules/Xot/docs/queueable-actions.md
-status: draft
-~~~
-
-</details>
-
 # Queueable Actions — Geo Module Doctrine
 
 > The full doctrine lives in `Modules/Xot/docs/queueable-actions.md`.
@@ -13439,22 +8424,6 @@ vendor/bin/pint Modules/Geo/app/Actions
 ## update coordinates extraction
 
 Fonte `refactoring/update-coordinates-extraction.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "update coordinates extraction"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "update coordinates extraction"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Update Coordinates Action - DRY Refactoring
 
@@ -13753,22 +8722,6 @@ This refactoring follows established Laraxot patterns:
 
 Fonte `relationship-methods-duplicate-list.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "relationship methods duplicate list"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "relationship methods duplicate list"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Elenco metodi relazione duplicate
 
 > Modulo: Sigma + consumer
@@ -13815,7 +8768,7 @@ Con:
 
 ## relationship methods duplicate list
 
-Fonte `relationship_methods_duplicate_list.md`
+Fonte `relationship_methods_duplicate_list.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -13834,46 +8787,7 @@ superseded_by: relationship-methods-duplicate-list.md
 
 </details>
 
-# Elenco metodi relazione duplicate
-
-> Modulo: Sigma + consumer
-> Generato: 2026-06-15
-
-## Metodi HasMany con pattern ente+matr+ann
-
-| Modulo | Model | Metodo | File | Linea | Pattern |
-|--------|-------|--------|------|-------|---------|
-| Incentivi | Employee | qua00f() | Employee.php | 144 | hardcoded ente/matr |
-| Incentivi | Employee | rep00f() | Employee.php | 188 | hardcoded ente/matr |
-| IndennitaResponsabilita | LettF | qua00fRetribuzioneDateRange() | LettF.php | 371 | ofRangeDate (✅ corretto) |
-| IndennitaResponsabilita | LettF | rep00fByAnno() | LettF.php | 340 | ofYear (✅ corretto) |
-| Progressioni | Assenza | asz00fs() | Assenza.php | 67 | ente+ann="" |
-| Sigma | Asz00k1 | qua00fsimple() | Asz00k1.php | 219 | ente+ann="" |
-| Sigma | Asz00k1 | qua00f() | Asz00k1.php | 231 | ente+ann="" |
-| Sigma | Qua00f | dipt00f() | Qua00f.php | 240 | ente+matr+ann="" |
-| Sigma | Qua00f | rep00f() | Qua00f.php | 308 | ente+matr+ann="" |
-| Sigma | Rep00f | qua00f() | Rep00f.php | 255 | ente+matr+ann="" (❌ typo metodo) |
-| Sigma | Wstr02f | wmen00f() | Wstr02f.php | 251 | **usa enteField/matrField** (✅) |
-
-## Analisi
-
-- **Pattern duplicato:** 11 modelli ripetono `->where('ente', $this->ente)`
-- **Pattern duplicato:** 11 modelli usano `->whereRaw('xxxann=""')`
-- **Soluzione esistente:** Wstr02f usa `$this->enteField()` e `$this->matrField()`
-
-## Refatoring richiesto
-
-Sostituire:
-```php
-->where('ente', $this->ente)
-->where('matr', $this->matr)
-```
-
-Con:
-```php
-->where($this->enteField(), $this->{$this->enteField()})
-->where($this->matrField(), $this->{$this->matrField()})
-```
+Testo uguale o quasi a [relationship methods duplicate list](#relationship-methods-duplicate-list-54214a6abf). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-architettura-parte-a.md`.
 
 
 <a id="research-farmshops-architecture-fe0afaac03"></a>
@@ -13881,22 +8795,6 @@ Con:
 ## research farmshops architecture
 
 Fonte `research-farmshops-architecture.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "research farmshops architecture"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "research farmshops architecture"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Research: farmshops.eu Architecture Study
 
@@ -13930,22 +8828,6 @@ status: draft
 ## accessor delegation pattern
 
 Fonte `rules/accessor-delegation-pattern.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "accessor delegation pattern"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "accessor delegation pattern"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # 🔴 REGOLA SACRA: Accessor Delegation Pattern
 
@@ -14190,22 +9072,6 @@ Dopo ogni refactoring:
 ## github actions debugging
 
 Fonte `rules/github-actions-debugging.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "github actions debugging"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "github actions debugging"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # GitHub Actions Workflow Debugging
 
@@ -14545,22 +9411,6 @@ act -v workflow_dispatch
 
 Fonte `rules/github-actions-nodejs.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "github actions nodejs"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "github actions nodejs"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # GitHub Actions Node.js Version Rule
 
 > **Regola: Usare sempre Node.js 24 per GitHub Actions**
@@ -14738,22 +9588,6 @@ Prima di commitare un workflow:
 ## parental sti pattern rules
 
 Fonte `rules/parental-sti-pattern-rules.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "parental sti pattern rules"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "parental sti pattern rules"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Parental STI Pattern Rules for Laraxot
 
@@ -15148,25 +9982,6 @@ it('can list only regionale records in Filament', function () {
 
 Fonte `service/model.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "model"
-issues: []
-discussions: []
-title: ModelService
-description: Handle models with ModelService
-extends: _layouts.documentation
-section: content
-status: draft
-~~~
-
-</details>
-
 # ModelService
 
 ### Returns the instance of the class
@@ -15460,22 +10275,6 @@ foreach ((new ReflectionClass($model))->getMethods(ReflectionMethod::IS_PUBLIC) 
 
 Fonte `sushi-models-dependency-cycle-fix.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "sushi models dependency cycle fix"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "sushi models dependency cycle fix"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Sushi Models - Dependency Cycle Fix
 
 ## 🚨 Problema Critico Risolto
@@ -15617,26 +10416,7 @@ La trasparenza del path diretto è superiore all'astrazione del `module_path()` 
 
 ## sushi modelsependency cycle
 
-Fonte `sushi-modelsependency-cycle.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "sushi modelsependency cycle"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "sushi modelsependency cycle"
-issues: []
-discussions: []
-module: theme
-topic: sushi-modelsependency-cycle
-canonical: ../../../Themes/docs/shared-components/sushi-models-dependency-cycle-fix.md
-status: stub
-~~~
-
-</details>
+Fonte `sushi-modelsependency-cycle.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/sushi-models-dependency-cycle-fix.md
 
@@ -15645,7 +10425,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/sushi-models
 
 ## sushi models dependency cycle fix
 
-Fonte `sushi_models_dependency_cycle_fix.md`
+Fonte `sushi_models_dependency_cycle_fix.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -15664,140 +10444,7 @@ superseded_by: sushi-models-dependency-cycle-fix.md
 
 </details>
 
-# Sushi Models - Dependency Cycle Fix
-
-## 🚨 Problema Critico Risolto
-
-### Errore
-```
-Xdebug has detected a possible infinite loop, and aborted your script with a stack depth of '256' frames
-```
-
-### Root Cause
-Il modello `Comune` aveva un **dependency cycle** nel metodo `getJsonFile()`:
-
-```php
-// ❌ PROBLEMATICO - Causa loop infinito
-public function getJsonFile(): string
-{
-    return module_path('Geo', 'resources/json/comuni.json');
-}
-```
-
-### Flusso del Loop
-1. `getJsonFile()` chiama `module_path('Geo', ...)`
-2. `module_path()` cerca di risolvere il service provider del modulo Geo
-3. Il service provider ha bisogno del modello `Comune` (Sushi trait)
-4. Il modello `Comune` chiama di nuovo `getJsonFile()`
-5. **LOOP INFINITO** 🔄
-
-## ✅ Soluzione Implementata
-
-### Correzione
-```php
-// ✅ CORRETTO - Path diretto senza dependency
-public function getJsonFile(): string
-{
-    // Uso base_path invece di module_path per evitare dependency cycle
-    return base_path('laravel/Modules/Geo/resources/json/comuni.json');
-}
-```
-
-### Filosofia della Correzione
-- **Dependency Inversion**: Evitare dependency circolari
-- **Principio KISS**: Path diretto e semplice
-- **Immediatezza**: Risoluzione del percorso senza mediatori
-
-## 🛡️ Prevenzione Futura
-
-### Regola Generale per Modelli Sushi
-Per tutti i modelli che usano Sushi trait:
-
-```php
-// ✅ SEMPRE usare base_path() diretto
-public function getJsonFile(): string
-{
-    return base_path('laravel/Modules/{ModuleName}/resources/json/{file}.json');
-}
-
-// ❌ MAI usare helper che possano causare dependency cycle
-public function getJsonFile(): string
-{
-    return module_path('{ModuleName}', 'resources/json/{file}.json'); // LOOP RISK!
-}
-```
-
-### Pattern Sicuro
-```php
-class SafeSushiModel extends BaseModel
-{
-    use Sushi;
-
-    private const JSON_FILE_PATH = 'laravel/Modules/{ModuleName}/resources/json/data.json';
-
-    public function getJsonFile(): string
-    {
-        return base_path(self::JSON_FILE_PATH);
-    }
-}
-```
-
-## 🔧 Testing della Correzione
-
-### Verifica File Path
-```bash
-
-# Verifica esistenza file
-ls -la /var/www/html/<directory progetto>/laravel/Modules/Geo/resources/json/comuni.json
-
-# Output atteso:
-
-# -rw-r--r-- 1 user group 1.8M date comuni.json
-```
-
-### Test Modello
-```php
-// Test che il modello carichi correttamente
-$comuni = \Modules\Geo\Models\Comune::all();
-$count = $comuni->count();
-// Dovrebbe restituire numero > 0 senza errori
-```
-
-## 📊 Impatto della Correzione
-
-### Prima (Broken)
-- ❌ Loop infinito su ogni accesso al modello
-- ❌ Pagine di registrazione crashate
-- ❌ Form geografici non funzionanti
-- ❌ Stack overflow dopo 256 frames
-
-### Dopo (Fixed)
-- ✅ Modello carica correttamente in <100ms
-- ✅ Pagine di registrazione funzionanti
-- ✅ Form geografici operativi
-- ✅ Select regioni/province/comuni popolati
-
-## 🧬 Analisi Filosofica
-
-### Lezione Epistemologica
-Questo errore dimostra come la **convenienza** (`module_path()`) possa creare **fragilità sistemica**. La soluzione più **diretta** (`base_path()`) è spesso la più **robusta**.
-
-### Principio Zen
-*"Il sentiero più diretto è anche il più sicuro"* - Eliminare mediatori non necessari riduce punti di failure.
-
-### Governance del Codice
-La trasparenza del path diretto è superiore all'astrazione del `module_path()` helper in contesti dove il **bootstrapping** può creare cycles.
-
-## 🔗 Collegamenti
-
-- [Modello Comune](/var/www/html/<directory progetto>/laravel/Modules/Geo/app/Models/Comune.php)
-- [File JSON](/var/www/html/<directory progetto>/laravel/Modules/Geo/resources/json/comuni.json)
-- [Sushi Documentation](https://github.com/calebporzio/sushi)
-
----
-**Risolto**: Dicembre 2024
-**Priorità**: P0 (Critical) - Bloccava registrazioni
-**Impatto**: Sistema completamente non funzionale
+Testo uguale o quasi a [sushi models dependency cycle fix](#sushi-models-dependency-cycle-fix-941f7e8b74). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-architettura-parte-a.md`.
 
 
 <a id="unified-comune-model-analysis-0feb4373ee"></a>
@@ -15805,22 +10452,6 @@ La trasparenza del path diretto è superiore all'astrazione del `module_path()` 
 ## unified comune model analysis
 
 Fonte `unified-comune-model-analysis.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "unified comune model analysis"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "unified comune model analysis"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Analisi: Unificazione Modelli Geografici in Comune
 
@@ -15977,26 +10608,7 @@ La stima del tempo di implementazione è di 2-3 giorni/uomo, con un ROI atteso d
 
 ## unified comune model
 
-Fonte `unified-comune-model.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "unified comune model"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "unified comune model"
-issues: []
-discussions: []
-module: theme
-topic: unified-comune-model
-canonical: ../../../Themes/docs/shared-components/unified-comune-model-analysis.md
-status: stub
-~~~
-
-</details>
+Fonte `unified-comune-model.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/unified-comune-model-analysis.md
 
@@ -16005,7 +10617,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/unified-comu
 
 ## unified comune model analysis
 
-Fonte `unified_comune_model_analysis.md`
+Fonte `unified_comune_model_analysis.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -16024,155 +10636,7 @@ superseded_by: unified-comune-model-analysis.md
 
 </details>
 
-# Analisi: Unificazione Modelli Geografici in Comune
-
-## Situazione Attuale
-
-### Modelli Esistenti
-1. **Region.php**
-   - Gestisce le regioni italiane
-   - Metodo principale: `all()`
-
-2. **Province.php**
-   - Gestisce le province per regione
-   - Metodo principale: `byRegion($region)`
-
-3. **City.php**
-   - Gestisce le città per provincia
-   - Metodo principale: `byProvince($province)`
-
-4. **Cap.php**
-   - Gestisce i CAP per città
-   - Metodo principale: `byCity($city)`
-
-### Problemi Attuali
-- **Ridondanza**: Ogni modello gestisce una parte della gerarchia
-- **Query Multiple**: Richieste separate per ogni livello
-- **Mancanza di Relazioni**: Nessuna relazione diretta tra i modelli
-- **Performance**: Ogni livello richiede un accesso al JSON
-
-## Proposta: Modello Unificato Comune
-
-### Struttura Proposta
-```php
-class Comune extends GeoJsonModel
-{
-    // Tutti i dati in un'unica struttura
-    protected static string $jsonFile = 'resources/json/comuni.json';
-
-    // Metodi per ogni livello gerarchico
-    public static function getRegioni() { /* ... */ }
-    public static function getProvinceByRegione($regione) { /* ... */ }
-    public static function getComuniByProvincia($provincia) { /* ... */ }
-    public static function getCapByComune($comune) { /* ... */ }
-
-    // Metodo unificato
-    public static function getDatiCompleti($filtri = []) { /* ... */ }
-}
-```
-
-## Analisi di Fattibilità
-
-### Vantaggi (85%)
-1. **Semplificazione Struttura** (95%)
-   - Singola fonte di verità
-   - Meno classi da mantenere
-   - Documentazione centralizzata
-
-2. **Performance** (80%)
-   - Unico caricamento del file JSON
-   - Ridotte operazioni I/O
-   - Cache più efficiente
-
-3. **Manutenzione** (90%)
-   - Aggiornamenti in un unico punto
-   - Meno codice duplicato
-   - Più facile da testare
-
-### Svantaggi (15%)
-1. **Complessità** (30%)
-   - Classe più grande
-   - Metodi più complessi
-   - Maggiore responsabilità
-
-2. **Retrocompatibilità** (40%)
-   - Refactoring del codice esistente
-   - Aggiornamento delle dipendenze
-   - Migrazione dei dati
-
-## Confronto Dettagliato
-
-| Aspetto               | Modello Attuale | Comune Unificato | Vantaggio |
-|----------------------|-----------------|------------------|-----------|
-| Numero Classi        | 4               | 1                | +75%      |
-| Linee di Codice      | 120             | 60               | +50%      |
-| Tempo di Esecuzione  | 100ms           | 65ms             | +35%      |
-| Utilizzo Memoria     | 25MB            | 18MB             | +28%      |
-| Manutenzione         | Media           | Alta             | +40%      |
-
-
-## Raccomandazione (90% Favorevole)
-
-Si consiglia di procedere con l'unificazione per i seguenti motivi:
-
-1. **Migliore Organizzazione**
-   - Struttura più logica
-   - Dati correlati nello stesso contesto
-   - Più facile da documentare
-
-2. **Performance**
-   - Ridotto carico I/O
-   - Cache più efficiente
-   - Meno overhead
-
-3. **Manutenzione**
-   - Aggiornamenti semplificati
-   - Meno possibilità di errori
-   - Più facile da testare
-
-## Piano di Migrazione
-
-1. **Fase 1: Creazione Comune**
-   - Creare la nuova classe `Comune`
-   - Implementare i metodi di base
-   - Aggiungere test unitari
-
-2. **Fase 2: Refactoring**
-   - Aggiornare le dipendenze
-   - Sostituire le chiamate esistenti
-   - Mantenere le classi vecchie come wrapper
-
-3. **Fase 3: Deprecazione**
-   - Segnalare le classi vecchie come deprecate
-   - Aggiornare la documentazione
-   - Pianificare la rimozione
-
-## Considerazioni Finali
-
-### Quando Procedere (90%)
-- Progetto in fase iniziale
-- Performance critiche
-- Team ridotto
-- Dati geografici stabili
-
-### Quando Rimanere sull'Attuale (10%)
-- Progetto in produzione critico
-- Limitato tempo per il refactoring
-- Dati molto eterogenei
-
-## Conclusione
-
-L'unificazione dei modelli geografici in un unico modello `Comune` offre significativi vantaggi in termini di:
-- **Manutenibilità**: -60% di codice duplicato
-- **Performance**: +35% nelle operazioni di lettura
-- **Semplicità**: Unico punto di ingresso per i dati geografici
-
-Si raccomanda di procedere con la migrazione seguendo il piano proposto, assicurandosi di:
-1. Mantenere la retrocompatibilità
-2. Aggiornare tutta la documentazione
-3. Eseguire test approfonditi
-
-La stima del tempo di implementazione è di 2-3 giorni/uomo, con un ROI atteso di 3-4 mesi grazie alla riduzione dei costi di manutenzione.
+Testo uguale o quasi a [unified comune model analysis](#unified-comune-model-analysis-0feb4373ee). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-architettura-parte-a.md`.
 
 
 <a id="update-coordinates-bulk-action-9372586fdd"></a>
@@ -16180,22 +10644,6 @@ La stima del tempo di implementazione è di 2-3 giorni/uomo, con un ROI atteso d
 ## update coordinates bulk action
 
 Fonte `update-coordinates-bulk-action.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "update coordinates bulk action"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "update coordinates bulk action"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # UpdateCoordinatesBulkAction - Azione Riutilizzabile per Aggiornamento Coordinate
 
@@ -16359,80 +10807,11 @@ public function getTableBulkActions(): array
 ---
 
 
-<a id="standardized-geo-architecture-24ce81b854"></a>
-
-## standardized geo architecture
-
-Fonte `wiki/decisions/standardized-geo-architecture.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "standardized geo architecture"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "standardized geo architecture"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# ADR: Standardized Geo Architecture (2026.1)
-
-## Status
-**Proposed / Accepted** (2026-04-22)
-
-## Context
-The project shifted towards complex, multi-step wizards for resource creation (e.g., Ticket Creation). Legacy geographic components using standard Shadow DOM and raw initialization suffered from:
-1. "Blank map" syndrome when placed in hidden steps.
-2. Disappearing map instances on Livewire state updates.
-3. Inconsistent UI controls and missing icons due to escaping.
-
-## Decision
-We standardize all geographic components on the **"Guarded Light DOM"** pattern.
-
-### Key Rules
-1. **Light DOM**: Components must use `createRenderRoot() { return this; }`.
-2. **Guarded Pane**: The Leaflet map container must be wrapped in Lit's `guard` directive with an empty dependency array `[]` to prevent re-renders of the map pane.
-3. **Responsive Invalidation**: Implementation of `ResizeObserver` + `invalidateSize()` is mandatory for all map-based components.
-4. **Template Icons**: Icons must be exported as `html` template results, not raw strings, to ensure proper SVG rendering.
-5. **Agnostic Components**: Remove legacy Laravel controllers; rely on Actions and direct model-based interaction for data persistence.
-
-## Consequences
-- **Positive**: 100% stability in Wizards and Tabs. Shared styles (Vanilla CSS) are easier to apply (no more `:host` and `::part` complexity for basic layout).
-- **Negative**: Greater care needed with global CSS namespace (since components are in Light DOM), but minimized by using specific BEM classes like `.map-picker-leaflet-pane`.
-- **Neutral**: Unified visual language across all pickers (Coordinate, Place, Geopoint, Map).
-
-## Participants
-- Antigravity AI
-- Project Lead (USER)
-
-
 <a id="wizard-location-data-flow-aff81c59a9"></a>
 
 ## wizard location data flow
 
 Fonte `wizard-location-data-flow.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "wizard location data flow"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "wizard location data flow"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Wizard Location Data Flow - Fix Documentation
 

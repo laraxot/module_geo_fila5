@@ -198,13 +198,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Notification',
+            'label' => 'Crea notification',
         ],
         'edit' => [
-            'label' => 'Modifica Notification',
+            'label' => 'Modifica notification',
         ],
         'delete' => [
-            'label' => 'Elimina Notification',
+            'label' => 'Elimina notification',
         ],
     ],
 ];

@@ -1,7 +1,7 @@
 {{-- Geo address-input geolocation — Alpine factory + Nominatim reverse geocode. --}}
 {{-- Extracted partial: shallow nesting for claude-audit static gate. --}}
 {{-- Canon: Modules/Geo/docs/wiki — Filament address field geolocation UX. --}}
-<script>
+<script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
 (function() {
     /** Reverse-geocode GPS coordinates via Nominatim (locale-aware). */
     async function reverseGeocodeDisplayName(lat, lng, locale) {

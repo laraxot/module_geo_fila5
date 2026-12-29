@@ -32,13 +32,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -46,13 +46,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Widgets',
+            'label' => 'Crea widgets',
         ],
         'edit' => [
-            'label' => 'Modifica Widgets',
+            'label' => 'Modifica widgets',
         ],
         'delete' => [
-            'label' => 'Elimina Widgets',
+            'label' => 'Elimina widgets',
         ],
     ],
     'base_map' => [

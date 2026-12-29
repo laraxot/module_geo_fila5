@@ -144,13 +144,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Validation',
+            'label' => 'Crea validation',
         ],
         'edit' => [
-            'label' => 'Modifica Validation',
+            'label' => 'Modifica validation',
         ],
         'delete' => [
-            'label' => 'Elimina Validation',
+            'label' => 'Elimina validation',
         ],
     ],
     'istat_code' => [

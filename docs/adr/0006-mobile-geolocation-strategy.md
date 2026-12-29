@@ -82,7 +82,7 @@ Chosen option: "la decisione descritta di seguito", because le ragioni sono quel
     su un iPhone SE le istruzioni finivano tagliate sotto il bordo. Il permesso negato cita anche la localizzazione del
     telefono spenta, perche' Chrome Android in quel caso risponde PERMISSION_DENIED.
 11. **Esito dal campo** (`reportLocationOutcome` → `POST /api/geo/location-reports`,
-    [contratto](../contracts/record-geolocation-report-action.md)): esito, codice, precisione arrotondata, durata,
+    [contratto](../contracts/operazioni-generali.md#record-geolocation-report-action-6205e51d98)): esito, codice, precisione arrotondata, durata,
     permesso e user agent nel log `geo.location_report`, mai coordinate ne' IP. Nessuna emulazione garantisce tutti i
     modelli; questo dice quali falliscono davvero.
 12. Le view Blade che non importano moduli usano `window.fixcityGeolocation` (stessa strategia, nessuna copia).

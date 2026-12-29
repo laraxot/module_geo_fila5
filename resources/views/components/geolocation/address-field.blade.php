@@ -53,7 +53,7 @@
 </div>
 
 {{-- Geolocation script - scoped to this component --}}
-<script>
+<script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
 function useMyLocation() {
     return {
         loading: false,

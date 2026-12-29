@@ -18,7 +18,8 @@ final class RouteDistanceStub implements CalculateDistanceActionContract
     public function __construct(
         private int $defaultMeters = 1000,
         private array $distances = [],
-    ) {}
+    ) {
+    }
 
     public function execute(LocationData $origin, LocationData $destination): array
     {

@@ -188,13 +188,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Sorting',
+            'label' => 'Crea sorting',
         ],
         'edit' => [
-            'label' => 'Modifica Sorting',
+            'label' => 'Modifica sorting',
         ],
         'delete' => [
-            'label' => 'Elimina Sorting',
+            'label' => 'Elimina sorting',
         ],
     ],
 ];

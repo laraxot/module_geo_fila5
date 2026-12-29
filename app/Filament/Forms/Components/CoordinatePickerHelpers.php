@@ -18,8 +18,6 @@ use Modules\Xot\Actions\Cast\SafeStringCastAction;
  * Nominatim is queried server-side (never from the browser) to respect its
  * rate-limiting and User-Agent policies. These are UI helpers for the field,
  * deliberately not an application action.
- *
- * @see Modules/Geo/docs/geo-sync-marker-repair.md
  */
 final class CoordinatePickerHelpers
 {

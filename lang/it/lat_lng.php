@@ -5,7 +5,7 @@ declare(strict_types=1);
 return [
     'navigation' => [
         'label' => 'Coordinate GPS',
-        'group' => 'Gestione Territorio',
+        'group' => 'Territorio',
         'icon' => 'heroicon-o-map-pin',
         'sort' => 30,
     ],
@@ -24,8 +24,8 @@ return [
         ],
     ],
     'actions' => [
-        'select_position' => 'Seleziona Posizione',
-        'update_coordinates' => 'Aggiorna Coordinate',
+        'select_position' => 'Seleziona posizione',
+        'update_coordinates' => 'Aggiorna coordinate',
     ],
     'messages' => [
         'coordinates_updated' => 'Coordinate aggiornate con successo',

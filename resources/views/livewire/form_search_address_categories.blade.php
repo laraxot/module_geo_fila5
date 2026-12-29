@@ -19,7 +19,7 @@ declare(strict_types=1);
                             class="home-address-input home-civic-input ng-pristine ng-valid ng-touched d-none">
                     @endif
                     <button class="home-address-button home-geolocalize-button" type="button">
-                        <img src="{{ Theme::asset('pub_theme::assets/img/svg/navigate.svg') }}" />
+                        <img src="{{ Theme::asset('pub_theme::assets/img/svg/navigate.svg') }}" alt="" />
                     </button>
                 </div>
                 <button class="home-address-button home-search-address-button" type="submit" wire:click="search()">
@@ -48,7 +48,7 @@ declare(strict_types=1);
             <div class="activities-categories-home">
                 @foreach ($enabledTypes as $type)
                     <a class="activities-categories-home-item" href="{{ $type->url }}">
-                        <img src="{{ $type->img_src }}" /><br />
+                        <img src="{{ $type->img_src }}" alt="" /><br />
                         <p>{{ $type->title }}</p>
                     </a>
                 @endforeach
@@ -81,7 +81,7 @@ declare(strict_types=1);
                         <p>
                             {{ __('geo::form_search_address_categories.sections.modal.description') }}
                         </p>
-                        <img src="{{ Theme::asset('pub_theme::assets/img/svg/missing_cap.svg') }}" width="100" />
+                        <img src="{{ Theme::asset('pub_theme::assets/img/svg/missing_cap.svg') }}" alt="" width="100" />
                         <br /><br />
 
                         <form wire:submit.prevent="saveNotServed" style="margin-bottom:50px;">
@@ -90,7 +90,7 @@ declare(strict_types=1);
                                 <div class="form-group">
                                     <div class="input-group">
                                         <span class="input-group-addon">
-                                            <img src="{{ Theme::asset('pub_theme::assets/img/svg/email.svg') }}"
+                                            <img src="{{ Theme::asset('pub_theme::assets/img/svg/email.svg') }}" alt=""
                                                 width="24" /></span>
                                         <input type="text" class="form-control @error('email') is-invalid @enderror"
                                             id="email" name="email" placeholder="{{ __('geo::form_search_address_categories.modal.email.placeholder') }}" wire:model.lazy="email">
@@ -104,7 +104,7 @@ declare(strict_types=1);
                                 <div class="form-group">
                                     <div class="input-group">
                                         <span class="input-group-addon">
-                                            <img src="{{ Theme::asset('pub_theme::assets/img/svg/cap.svg') }}"
+                                            <img src="{{ Theme::asset('pub_theme::assets/img/svg/cap.svg') }}" alt=""
                                                 width="24" /></span>
                                         <input type="text" class="form-control @error('cap') is-invalid @enderror"
                                             id="cap" name="cap" placeholder="{{ __('geo::form_search_address_categories.modal.cap.placeholder') }}" wire:model.lazy="cap">
@@ -147,7 +147,7 @@ declare(strict_types=1);
 @endpush
 
 @push('scripts')
-    <script>
+    <script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
         //Function that will be called by Google Places Library
         function initAutocomplete() {
 

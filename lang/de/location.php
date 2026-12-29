@@ -7,7 +7,7 @@ return [
         'name' => 'Orte',
         'plural' => 'Orte',
         'group' => [
-            'name' => 'Geo',
+            'name' => 'Gebiet',
             'description' => 'Verwaltung von Standorten und geografischen Positionen',
         ],
         'label' => 'Standorte',
@@ -119,6 +119,6 @@ return [
         'get_directions' => 'Wegbeschreibung',
         'copy_coordinates' => 'Koordinaten kopieren',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'Standort',
+    'plural_label' => 'Standorte',
 ];

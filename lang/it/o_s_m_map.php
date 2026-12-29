@@ -4,8 +4,9 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
+        'icon' => 'heroicon-o-map',
         'label' => 'Mappa OSM',
-        'group' => 'Geo',
+        'group' => 'Territorio',
     ],
     'label' => 'Mappa OSM',
     'plural_label' => 'Mappe OSM',
@@ -17,13 +18,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',

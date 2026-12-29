@@ -4,29 +4,40 @@ declare(strict_types=1);
 
 return [
     'fields' => [
+        'lng' => [
+            'label' => 'Longitudine',
+        ],
+        'lat' => [
+            'label' => 'Latitudine',
+        ],
         'name' => [
-            'label' => 'name',
-        ],
-        'latitude' => [
-            'label' => 'latitude',
-        ],
-        'longitude' => [
-            'label' => 'longitude',
+            'label' => 'Nome',
         ],
         'street' => [
-            'label' => 'street',
+            'label' => 'Via',
         ],
         'city' => [
-            'label' => 'city',
+            'label' => 'Città',
         ],
         'state' => [
-            'label' => 'state',
+            'label' => 'Stato o regione',
         ],
         'zip' => [
-            'label' => 'zip',
+            'label' => 'CAP',
         ],
         'formatted_address' => [
-            'label' => 'formatted_address',
+            'label' => 'Indirizzo completo',
+        ],
+    ],
+    'sections' => [
+        'main' => [
+            'heading' => 'Dati della località',
+        ],
+        'position' => [
+            'heading' => 'Posizione',
+        ],
+        'address' => [
+            'heading' => 'Indirizzo',
         ],
     ],
 ];

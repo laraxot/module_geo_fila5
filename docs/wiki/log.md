@@ -43,7 +43,7 @@ module: "Geo"
 ## [2026-06-03] bmad | STORY-132 — filename JS solo inglese
 
 - [js-file-english-naming-rule.md](rules/js-file-english-naming-rule.md) · [js-file-english-naming-standing-rule.md](memories/js-file-english-naming-standing-rule.md)
-- Rename pianificato: `popup-segnalazione.js` → `popup-ticket.js` ([STORY-132](../../../../../docs/stories/STORY-132-rename-popup-segnalazione-js-english.md))
+- Rename pianificato: `popup-segnalazione.js` → `popup-ticket.js` ([STORY-132](../../../../../docs/progetto/stories/STORY-132-rename-popup-segnalazione-js-english.md))
 
 ## [2026-06-03] docs | map-lit ricostruzione + registro correzioni
 
@@ -120,4 +120,4 @@ module: "Geo"
 
 - Nove file di `docs/` (immagini, favicon, PDF del manuale) erano testo `version https://git-lfs...`, vietato dalla regola `no git lfs`.
   Sostituiti con i file della root (`7215cbb023`): lo sha256 di ciascuno coincide con l'`oid` scritto nel puntatore.
-- Restano puntatori in `docs/assets`, `docs/source` e `docs/manuals/assets`: nella root non ci sono i file veri.
+- Restano puntatori in `docs/risorse/assets`, `docs/raw/source` e `docs/manuals/assets`: nella root non ci sono i file veri.

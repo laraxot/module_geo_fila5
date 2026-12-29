@@ -77,7 +77,7 @@
 </x-dynamic-component>
 
 @once
-    <script>
+    <script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
         (() => {
             if (window.initLatitudeLongitudeLitField) {
                 return;

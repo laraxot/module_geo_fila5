@@ -186,13 +186,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -200,13 +200,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Errors',
+            'label' => 'Crea errors',
         ],
         'edit' => [
-            'label' => 'Modifica Errors',
+            'label' => 'Modifica errors',
         ],
         'delete' => [
-            'label' => 'Elimina Errors',
+            'label' => 'Elimina errors',
         ],
     ],
 ];

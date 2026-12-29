@@ -4,6 +4,9 @@ declare(strict_types=1);
 use Illuminate\Support\Env;
 
 return [
+    'name' => 'Geo',
+    'icon' => 'heroicon-o-map-pin', // registro PanelModuleAdapter (#1315)
+    'navigation_sort' => 110,
     /*
      * |--------------------------------------------------------------------------
      * | API Keys
@@ -16,6 +19,10 @@ return [
         'google_maps' => Env::get('GOOGLE_MAPS_API_KEY'),
         'bing_maps' => Env::get('BING_MAPS_API_KEY'),
         'mapbox' => Env::get('MAPBOX_API_KEY'),
+        'here' => Env::get('HERE_API_KEY'),
+        'opencage' => Env::get('OPENCAGE_API_KEY'),
+        'locationiq' => Env::get('LOCATIONIQ_API_KEY'),
+        'openweather' => Env::get('OPENWEATHER_API_KEY'),
     ],
     /*
      * |--------------------------------------------------------------------------
@@ -153,8 +160,8 @@ return [
      * | Il browser non contatta terzi (privacy: niente IP del visitatore a OSMF prima del consenso) e le
      * | regole di OSMF sono rispettate dal server: User-Agent con contatto, Referer inoltrato, cache di
      * | almeno 7 giorni con richieste condizionali (tile), 1 richiesta al secondo e cache (Nominatim, che
-     * | raccomanda proprio un proxy con cache). Le mappe usano il proxy solo se il layout lo dichiara
-     * | (`<html data-geo-tile-url data-geo-nominatim-url>`): senza, restano sugli indirizzi pubblici.
+     * | raccomanda proprio un proxy con cache). Le mappe usano sempre il proxy; il layout
+     * | puo' indicare percorsi diversi con `<html data-geo-tile-url data-geo-nominatim-url>`.
      * | `nominatim.enabled` = false spegne il geocoding senza toccare il codice (richiesto dalla policy).
      * | Chiave completa: `geo.config.osm_proxy`.
      * |

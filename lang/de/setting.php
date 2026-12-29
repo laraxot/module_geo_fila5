@@ -4,49 +4,52 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
-        'name' => 'Impostazioni Geo',
-        'plural' => 'Impostazioni Geo',
+        'name' => 'Geo-Einstellungen',
+        'plural' => 'Geo-Einstellungen',
         'group' => [
-            'name' => 'Geo',
-            'description' => 'Configurazione del modulo geografico',
+            'name' => 'Konfiguration',
+            'description' => 'Konfiguration des geografischen Moduls',
         ],
-        'label' => 'Impostazioni',
-        'sort' => '34',
+        'label' => 'Einstellungen',
+        'sort' => 34,
         'icon' => 'ui-settings',
     ],
     'fields' => [
         'default_map_provider' => [
-            'label' => 'Provider Mappa Predefinito',
+            'label' => 'Standard-Kartenanbieter',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'api_keys' => [
-            'google_maps' => 'API Key Google Maps',
-            'mapbox' => 'API Key Mapbox',
-            'here' => 'API Key HERE Maps',
+            'google_maps' => 'API-Schlüssel Google Maps',
+            'mapbox' => 'API-Schlüssel Mapbox',
+            'here' => 'API-Schlüssel HERE Maps',
             'label' => '',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'default_location' => [
-            'lat' => 'Latitudine Predefinita',
-            'lng' => 'Longitudine Predefinita',
-            'zoom' => 'Zoom Predefinito',
+            'lat' => 'Standard-Breitengrad',
+            'lng' => 'Standard-Längengrad',
+            'zoom' => 'Standard-Zoom',
             'label' => '',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'display_options' => [
-            'units' => 'Unità di Misura',
-            'language' => 'Lingua Mappe',
-            'theme' => 'Tema Mappe',
+            'units' => 'Maßeinheiten',
+            'language' => 'Kartensprache',
+            'theme' => 'Karten-Theme',
             'label' => '',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
+        ],
+        'enabled' => [
+            'label' => 'Aktiv',
         ],
     ],
     'providers' => [
@@ -56,9 +59,24 @@ return [
         'osm' => 'OpenStreetMap',
     ],
     'units' => [
-        'metric' => 'Metrico',
-        'imperial' => 'Imperiale',
+        'metric' => 'Metrisch',
+        'imperial' => 'Imperial',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'Einstellung',
+    'plural_label' => 'Einstellung (Plural)',
+    'actions' => [
+        'create' => [
+            'label' => 'Einstellung erstellen',
+        ],
+        'edit' => [
+            'label' => 'Einstellung bearbeiten',
+        ],
+        'delete' => [
+            'label' => 'Einstellung löschen',
+        ],
+        'save' => [
+            'label' => 'Speichern',
+        ],
+    ],
+    'title' => 'Einstellungen',
 ];

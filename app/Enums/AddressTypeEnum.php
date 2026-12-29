@@ -4,16 +4,17 @@ declare(strict_types=1);
 
 namespace Modules\Geo\Enums;
 
+use Filament\Support\Contracts\HasColor;
+use Filament\Support\Contracts\HasIcon;
 use Filament\Support\Contracts\HasLabel;
 use Modules\Xot\Traits\EnumTrait;
 
 /**
  * Enum for address types.
  *
- * Uses EnumTrait for getLabel().
- * Configure values in: Modules/Geo/lang/{locale}/enums.php
+ * Etichetta, colore e icona: `lang/{locale}/address_type_enum.php`.
  */
-enum AddressTypeEnum: string implements HasLabel
+enum AddressTypeEnum: string implements HasColor, HasIcon, HasLabel
 {
     use EnumTrait;
 

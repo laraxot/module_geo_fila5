@@ -140,7 +140,7 @@ docs/project/visual-comparison/
 docs/visual-comparison/
 .git/
 tests/coverage-*.*
-docs/screenshots/
+docs/risorse/screenshots/
 tests/graphify-out/
 ruvector.db
 archive/
@@ -157,3 +157,6 @@ docs/graphify/
 # Dipendenze: mai nel repo del pacchetto, a qualsiasi profondita (ADR Xot 0044)
 node_modules/
 vendor/
+
+# Lock del modulo: build riproducibile da pulito (story 6224)
+!package-lock.json

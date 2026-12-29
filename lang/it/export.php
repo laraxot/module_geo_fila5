@@ -163,13 +163,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Export',
+            'label' => 'Crea export',
         ],
         'edit' => [
-            'label' => 'Modifica Export',
+            'label' => 'Modifica export',
         ],
         'delete' => [
-            'label' => 'Elimina Export',
+            'label' => 'Elimina export',
         ],
     ],
 ];

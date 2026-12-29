@@ -41,7 +41,7 @@ it('returns null when google api key not configured', function (): void {
 
     Config::set('geo.config.api_keys.google_maps', null);
     Config::set('geo.config.api_keys.bing_maps', null);
-    Config::set('services.opencage.api_key', null);
+    Config::set('geo.config.api_keys.opencage', null);
 
     // Azzerare le chiavi non spegne la catena: `GetCoordinatesByAddressAction`
     // prova cinque fornitori, e gli ultimi due — Nominatim e open-meteo — non
@@ -59,7 +59,7 @@ it('returns null for non-existent address with mock', function (): void {
 
     Config::set('geo.config.api_keys.google_maps', 'fake-key');
     Config::set('geo.config.api_keys.bing_maps', null);
-    Config::set('services.opencage.api_key', null);
+    Config::set('geo.config.api_keys.opencage', null);
 
     // Il finto su Google non bastava: una richiesta che nessuna regola
     // intercetta passa alla rete vera, e la catena arriva fino a open-meteo,

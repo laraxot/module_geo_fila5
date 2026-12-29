@@ -3,15 +3,16 @@ title: "Geo · Architettura"
 type: reference
 qmd: "Geo Architettura indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Geo · Architettura
 
 Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vanno confrontate con le decisioni e i contratti correnti.
 
-- [Mappa di migrazione della radice di docs](#docs-migration-map-4825e5b72d) · `DOCS-MIGRATION-MAP.md`
-- [update coordinates action](#update-coordinates-action-5aad386566) · `actions/update-coordinates-action.md`
+- [Mappa di migrazione della radice di docs/](#docs-migration-map-4825e5b72d) · `DOCS-MIGRATION-MAP.md` · stato proposed
+- [UpdateCoordinatesAction (Spatie Queueable Action)](#update-coordinates-action-5aad386566) · `actions/update-coordinates-action.md` · stato draft
 - [address migration guide](#address-migration-guide-e9b7799616) · `address-migration-guide.md`
 - [address migration](#address-migration-f6da152681) · `address-migration.md`
 - [address model italian](#address-model-italian-8801bfcbda) · `address-model-italian.md`
@@ -24,16 +25,16 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [anti patterns](#anti-patterns-09c3bc2dd7) · `anti-patterns.md`
 - [architectural philosophy](#architectural-philosophy-6e4aae0370) · `architectural-philosophy.md`
 - [architectural violation fix plan](#architectural-violation-fix-plan-8e34461c60) · `architectural-violation-fix-plan.md`
-- [actions over services](#actions-over-services-f49f6e82d7) · `architecture/actions-over-services.md`
+- [Migrazione da Services ad Actions](#actions-over-services-f49f6e82d7) · `architecture/actions-over-services.md` · stato active
 - [model inheritance](#model-inheritance-ea48f64030) · `architecture/model-inheritance.md`
-- [models](#models-146bf29785) · `architecture/models.md`
+- [Model Architecture](#models-146bf29785) · `architecture/models.md` · stato draft
 - [modules](#modules-b5aa3d0546) · `architecture/modules.md`
 - [patterns](#patterns-fb63bf4fe1) · `architecture/patterns.md`
 - [polymorphic relations](#polymorphic-relations-73da537c6d) · `architecture/polymorphic-relations.md`
-- [structure](#structure-21124eb80b) · `architecture/structure.md`
+- [Modulo Geo](#structure-21124eb80b) · `architecture/structure.md` · stato draft
 - [timestamps management](#timestamps-management-0f64f93f24) · `architecture/timestamps-management.md`
 - [translation structure expanded](#translation-structure-expanded-999d11a904) · `architecture/translation-structure-expanded.md`
-- [architecture](#architecture-4e03c430fc) · `architecture.md`
+- [Geo Module Architecture](#architecture-4e03c430fc) · `architecture.md` · stato draft
 - [migrations guide](#migrations-guide-18a7456090) · `best-practices/migrations-guide.md`
 - [cast actions centralized](#cast-actions-centralized-a73d02e13a) · `cast-actions-centralized.md`
 - [casting actions usage](#casting-actions-usage-c84ef95e00) · `casting-actions-usage.md`
@@ -51,11 +52,11 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [sto00f basedaterangemodel](#sto00f-basedaterangemodel-1d3d3a0121) · `chat/sto00f-basedaterangemodel.md`
 - [class not found errors](#class-not-found-errors-190b1fc7ab) · `class-not-found-errors.md`
 - [class not founds](#class-not-founds-b07820a973) · `class-not-founds.md`
-- [README](#readme-dff67a834e) · `claude/architecture/README.md`
+- [Critical Architecture Rules](#readme-dff67a834e) · `claude/architecture/README.md` · stato draft
 - [guidelines](#guidelines-d27f48411e) · `claude/architecture/guidelines.md`
-- [architecture rules](#architecture-rules-ac19b1d122) · `claude/architecture-rules.md`
-- [README](#readme-6cb123bf5b) · `claude/patterns/README.md`
-- [checklist](#checklist-858adf5206) · `claude/patterns/checklist.md`
+- [Architecture Rules](#architecture-rules-ac19b1d122) · `claude/architecture-rules.md` · stato draft
+- [Code Patterns](#readme-6cb123bf5b) · `claude/patterns/README.md` · stato draft
+- [DRY + KISS Refactoring Checklist](#checklist-858adf5206) · `claude/patterns/checklist.md` · stato draft
 - [consolidation](#consolidation-edebaf48f7) · `claude/patterns/dry/consolidation.md`
 - [helper methods](#helper-methods-797e7fe137) · `claude/patterns/dry/helper-methods.md`
 - [clean code](#clean-code-7848069587) · `claude/patterns/kiss/clean-code.md`
@@ -72,11 +73,11 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [Geo Module - Data Classes Consolidation Completed](#data-consolidation-edf0808a12) · `data-consolidation.md`
 - [migrations philosophy](#migrations-philosophy-d9c42275f7) · `database/migrations-philosophy.md`
 - [produzione migration checklist](#produzione-migration-checklist-58d8c4cdb5) · `database/produzione-migration-checklist.md`
-- [produzione migration checklist](#produzione-migration-checklist-62b28e9f9c) · `database/produzione_migration_checklist.md`
+- [📋 Produzione Migration Checklist](#produzione-migration-checklist-62b28e9f9c) · `database/produzione_migration_checklist.md` · stato superseded
 - [quick start](#quick-start-767ada09cf) · `database/seeding/quick-start.md`
 - [quick start](#quick-start-8eb4b52316) · `database/seeding/quick_start.md`
 - [database population guide](#database-population-guide-f44a9649bf) · `database-population-guide.md`
-- [database seeding](#database-seeding-e68f15c206) · `database-seeding.md`
+- [Database Seeding - Moduli  e ](#database-seeding-e68f15c206) · `database-seeding.md` · stato draft
 - [databases](#databases-c4e827a96f) · `databases.md`
 - [data objects](#data-objects-372538ed47) · `development/data-objects.md`
 - [queueable actions](#queueable-actions-63508ceb2c) · `development/queueable-actions.md`
@@ -84,489 +85,146 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 
 <a id="docs-migration-map-4825e5b72d"></a>
 
-## Mappa di migrazione della radice di docs
+## Mappa di migrazione della radice di `docs/`
 
-Fonte `DOCS-MIGRATION-MAP.md`
+Fonte `DOCS-MIGRATION-MAP.md` · stato proposed
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Mappa di migrazione della radice di docs](#docs-migration-map-e392e18a7b). Originale: `git cat-file -p 7a71ebd0ed6a3db25371280e21fdade4cc764f8e`.
 
-~~~yaml
-title: "Mappa di migrazione della radice di docs"
-type: migration-map
-status: proposed
-updated: 2026-11-23
-tags: [docs, migration-map, geo, p4-docs-geo]
-qmd: "geo docs migration map root cleanup"
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Mappa di migrazione della radice di `docs/`
+**Gruppo A: Indici e navigazione (12)**
 
-Fase BMAD: documentazione/qualita. Questa mappa e una **proposta**: nessun file e stato spostato, rinominato o cancellato. Ogni riga ha stato `proposto` finche una persona non decide (vedi sezione "Decisioni richieste").
-
-File lungo per costruzione (una riga per ognuno dei 622 file della radice): e una tabella di dati, non prosa.
-
-Punto d ingresso: [INDEX.md](raccolta-funzionalita.md#index-869681e91b). Registro decisioni: [decision-log.md](raccolta-conoscenza.md#decision-log-bb8b5a454e).
-
-## Misura di partenza
-
-- File nella radice di `docs/` (misurati prima di creare questo file): **622**, di cui **575** `.md` e **47** non documentazione (configurazione, tooling, file senza estensione).
-- Copie byte-identiche (stesso md5) di un altro file della radice: **62** (in **62** gruppi). Per ciascun gruppo e indicato un canonico; le altre copie sono proposte per `wiki/_archive/duplicates/`.
-- Destinazioni gia occupate da un file con lo stesso nome: **78** (**59** identici, **19** diversi). Per i diversi lo spostamento sovrascriverebbe contenuto: la nota della riga lo segnala e serve un confronto.
-- Indici concorrenti nella radice: `INDEX.md`, `00-INDEX.md`, `00-index.md`, `index.md` (indice PTVX generico, non di Geo), `indice-documentazione.md`, `indice-documentazione.md`, `indiceocumentazione.md`, `documentation-index.md`, `rules-index.md`, `start-here.md`, `modules-optimization-index.md`, `testing-supreme-index.md`.
-- Link relativi (strumento `bashscripts/tools/docs/docs-organizer.py links`, escluse `raw/` e `stories/`): vedi `docs/decision-log.md`, voce del 2026-10-14, per i numeri prima e dopo.
-- Il filesystem di sviluppo distingue le maiuscole ma Windows/macOS no: molte coppie (`PRD.md`/`prd.md`, `bad-practices.md`/`bad-practices.md`) collidono su un clone case-insensitive. Il file `case-conflicts.md` ne parla.
-
-## Riepilogo per gruppo
-
-| Gruppo | Descrizione | File | Destinazione proposta |
-|---|---|---|---|
-| R | Resta in radice (punto d ingresso) | 4 | `(radice)` |
-| A | Indici e navigazione | 12 | `wiki/_archive/indexes/` |
-| B | Contratti, regole e policy | 42 | `rules/` |
-| C | Piani di prodotto, roadmap e sprint | 31 | `roadmap/` |
-| D | Report PHPStan e qualita del codice | 82 | `phpstan/` |
-| E | Conflitti git e merge | 19 | `merge-conflicts/` |
-| F | Audit ridondanza e duplicati | 64 | `analysis/` |
-| G | Provider geocoding e integrazioni | 23 | `integrations/` |
-| H | Strumenti AI, MCP e agenti | 18 | `ai/` |
-| I | Azioni e logica applicativa | 10 | `actions/` |
-| J | Modello indirizzo, comuni, Sushi e JSON | 127 | `models/` |
-| K | Componenti Filament, indirizzo e mappa | 65 | `filament/` |
-| L | Testing | 13 | `testing/` |
-| M | Architettura, filosofia e guide | 48 | `architecture/` |
-| N | Report di sessione e riepiloghi | 8 | `wiki/_archive/reports/` |
-| Z | File di configurazione e tooling copiati nella radice | 50 | `config/` |
-| Y | Da classificare (revisione umana) | 6 | varie, riga per riga |
-
-Le destinazioni sono cartelle **gia esistenti** in `docs/` (`rules/`, `phpstan/`, `roadmap/`, `merge-conflicts/`, `analysis/`, `integrations/`, `ai/`, `mcp/`, `actions/`, `models/`, `filament/`, `testing/`, `architecture/`, `config/`, `_integration/`, `wiki/_archive/`) tranne le sottocartelle `wiki/_archive/{indexes,duplicates,reports,unclassified}/`. Nessuna cartella nuova di primo livello.
-
-## Decisioni richieste prima di eseguire
-
-1. **Duplicati**: approvare `wiki/_archive/duplicates/` come destinazione delle 62 copie byte-identiche (oppure marcarle `status: superseded` con `docs-organizer.py dups --fix` e lasciarle dove sono).
-2. **Configurazione nella radice**: i 50 file del gruppo Z non sono documentazione. 7 esistono anche nella radice del modulo ma con contenuto diverso (`.gitattributes`, `.gitignore`, `composer.json`, `module.json`, `package.json`, `vite.config.js`, `webpack.mix.js`); gli altri 43 non esistono nel modulo. Decidere se sono copie obsolete (archivio) o se vanno ripristinati nel modulo.
-3. **Riscrittura dei link**: ogni spostamento rompe i link relativi verso e dal file. Procedura: spostare per gruppo con `git mv`, poi `python3 bashscripts/tools/docs/docs-organizer.py links laravel/Modules/Geo/docs --fix` e rimisurare fino a zero link correggibili.
-4. **Gruppo Y**: sei file senza bersaglio certo (quattro scratch di test e due file dal nome malformato) richiedono una decisione umana.
-5. **Destinazioni occupate**: le 19 righe con "DESTINAZIONE GIA OCCUPATA" non vanno spostate con `git mv` senza prima confrontare i due file (rinominare, fondere o archiviare); le 59 con file identico si risolvono archiviando la copia in radice.
-6. **Nomi corrotti**: i file con la nota "nome corrotto o sospetto" derivano da una sostituzione di massa (lettere perse, suffisso `-sumy`, trattino finale). Se hanno un omonimo con nome corretto e contenuto uguale vanno archiviati; se il contenuto e unico, serve un nome corretto deciso da una persona.
-
-## Come leggere le tabelle
-
-`Vecchio` e il percorso attuale rispetto a `docs/`; `Nuovo proposto` il percorso di destinazione; `Scopo` e il titolo `#` del file (o il campo `title`); `Nota` riporta le prove misurate (md5, link in ingresso dai `.md` di `docs/`, dimensione). Percorsi in `code` e non link, cosi la mappa non genera link rotti.
-
-## Gruppo R: Resta in radice (punto d ingresso) (4)
-
-Motivo del gruppo: punti d ingresso e registri da tenere in radice. Stato: `proposto` (nessun cambiamento).
-
-| Vecchio | Nuovo proposto | Scopo | Nota | Stato |
-|---|---|---|---|---|
-| `CHANGELOG.md` | `CHANGELOG.md` | Changelog | omonimo con contenuto diverso: `changelog.md`; link in ingresso: 0 | proposto |
-| `decision-log.md` | `decision-log.md` | Decision Log - Geo | link in ingresso: 2 | proposto |
-| `INDEX.md` | `INDEX.md` | Geo Module Documentation Index | omonimo con contenuto diverso: `index.md`; link in ingresso: 5 | proposto |
-| `README.md` | `README.md` | Modulo Geo | link in ingresso: 43 | proposto |
-
-## Gruppo A: Indici e navigazione (12)
-
-Motivo del gruppo: indice doppio: il punto d ingresso unico e INDEX.md. Stato di tutte le righe: `proposto`.
-
-| Vecchio | Nuovo proposto | Scopo | Nota | Stato |
-|---|---|---|---|---|
-| `00-INDEX.md` | `wiki/_archive/indexes/00-INDEX.md` | Geo Module - Documentation Index | omonimo con contenuto diverso: `00-index.md`; collisione di maiuscole nella destinazione; link in ingresso: 1 | proposto |
-| `00-index.md` | `wiki/_archive/indexes/00-index.md` | Indice Documentazione Modulo Geo | omonimo con contenuto diverso: `00-INDEX.md`; collisione di maiuscole nella destinazione; link in ingresso: 5 | proposto |
-| `docs-health.md` | `wiki/_archive/indexes/docs-health.md` | Docs Health - Geo | link in ingresso: 0 | proposto |
-| `documentation-index.md` | `wiki/_archive/indexes/documentation-index.md` | Indice della Documentazione del Modulo Geo | link in ingresso: 0 | proposto |
-| `index.md` | `wiki/_archive/indexes/index.md` | PTVX - Documentazione Completa | omonimo con contenuto diverso: `INDEX.md`; link in ingresso: 1 | proposto |
-| `indice-documentazione.md` | `wiki/_archive/indexes/indice-documentazione.md` | Indice della Documentazione del Modulo Geo | canonico delle copie byte-identiche; link in ingresso: 0 | proposto |
 | `indice-documentazione.md` | `wiki/_archive/duplicates/indice-documentazione.md` | Indice della Documentazione del Modulo Geo | copia byte-identica di `indice-documentazione.md`; link in ingresso: 0 | proposto |
-| `indiceocumentazione.md` | `wiki/_archive/indexes/indiceocumentazione.md` | indiceocumentazione | stub (<200 caratteri); nome corrotto o sospetto; link in ingresso: 0 | proposto |
-| `modules-optimization-index.md` | `wiki/_archive/indexes/modules-optimization-index.md` | Indice Completo - Analisi e Ottimizzazioni Moduli | link in ingresso: 0 | proposto |
-| `rules-index.md` | `wiki/_archive/indexes/rules-index.md` | rules index | stub (<200 caratteri); link in ingresso: 0 | proposto |
-| `start-here.md` | `wiki/_archive/indexes/start-here.md` | START HERE - PTVX Project Documentation | link in ingresso: 0 | proposto |
-| `testing-supreme-index.md` | `wiki/_archive/indexes/testing-supreme-index.md` | INDICE SUPREMO: Testing Business Behavior Rules | identico anche a `testing/testing-supreme-index.md`; link in ingresso: 0 | proposto |
 
-## Gruppo B: Contratti, regole e policy (42)
+**Gruppo B: Contratti, regole e policy (42)**
 
-Motivo del gruppo: regola o convenzione normativa: casa naturale rules/. Stato di tutte le righe: `proposto`.
-
-| Vecchio | Nuovo proposto | Scopo | Nota | Stato |
-|---|---|---|---|---|
-| `anti-patterns.md` | `rules/anti-patterns.md` | Anti-Pattern Comuni in Laraxot | link in ingresso: 1 | proposto |
-| `bad-practices.md` | `rules/bad-practices.md` | Bad Practices - Geo Module | canonico delle copie byte-identiche; link in ingresso: 0 | proposto |
 | `bad-practices.md` | `rules/bad-practices.md` | Bad Practices - Geo Module | omonimo con contenuto diverso: `bad-practices.md`; link in ingresso: 0 | proposto |
 | `bad-practices.md` | `wiki/_archive/duplicates/bad-practices.md` | Bad Practices - Geo Module | copia byte-identica di `bad-practices.md`; link in ingresso: 0 | proposto |
-| `best-practices.md` | `rules/best-practices.md` | Best Practices - Geo Module | canonico delle copie byte-identiche; link in ingresso: 9 | proposto |
 | `BEST_PRACTICES.md` | `rules/BEST_PRACTICES.md` | Best Practices - Geo Module | omonimo con contenuto diverso: `best-practices.md`; link in ingresso: 0 | proposto |
 | `best-practices.md` | `wiki/_archive/duplicates/best-practices.md` | Best Practices - Geo Module | copia byte-identica di `best-practices.md`; link in ingresso: 0 | proposto |
-| `boy-scout-rule.md` | `rules/boy-scout-rule.md` | Regola del Buon Boy Scout - Progetto nome progetto | link in ingresso: 0 | proposto |
-| `contracts-naming.md` | `rules/contracts-naming.md` | Contracts Naming & Placement in Geo | link in ingresso: 0 | proposto |
-| `dependabot-security-policy.md` | `rules/dependabot-security-policy.md` | Dependabot & Security Policy | link in ingresso: 0 | proposto |
-| `factory-best-practices.md` | `rules/factory-best-practices.md` | Factory Best Practices - Laraxot nome progetto | link in ingresso: 1 | proposto |
-| `factory-email-rule.md` | `rules/factory-email-rule.md` | Regola Critica: Email nelle Factory - Progetto nome progetto | link in ingresso: 0 | proposto |
-| `false-friends.md` | `rules/false-friends.md` | False Friends - Geo Module | canonico delle copie byte-identiche; link in ingresso: 0 | proposto |
 | `false-friends.md` | `rules/false-friends.md` | False Friends - Geo Module | omonimo con contenuto diverso: `false-friends.md`; link in ingresso: 0 | proposto |
 | `false-friends.md` | `wiki/_archive/duplicates/false-friends.md` | False Friends - Geo Module | copia byte-identica di `false-friends.md`; link in ingresso: 0 | proposto |
 | `filament-extension-rules.md` | `rules/filament-extension-rules.md` | Filament Class Extension Rules | omonimo con contenuto diverso: `filament_extension_rules.md`; link in ingresso: 0 | proposto |
 | `filament_extension_rules.md` | `rules/filament_extension_rules.md` | filament extension rules | stub (<200 caratteri); omonimo con contenuto diverso: `filament-extension-rules.md`; link in ingresso: 4 | proposto |
-| `file-naming-rules.md` | `rules/file-naming-rules.md` | file naming rules | stub (<200 caratteri); link in ingresso: 0 | proposto |
-| `folio-volt-best-practices.md` | `rules/folio-volt-best-practices.md` | folio volt best practices | stub (<200 caratteri); link in ingresso: 0 | proposto |
-| `forbidden-docs-directories-rule.md` | `rules/forbidden-docs-directories-rule.md` | Forbidden Documentation Directories Rule | link in ingresso: 1 | proposto |
-| `inheritance-analysis-rule.md` | `rules/inheritance-analysis-rule.md` | Inheritance Analysis Rule - Critical Requirement | link in ingresso: 0 | proposto |
-| `laraxot-architecture-principles.md` | `rules/laraxot-architecture-principles.md` | Principi Architetturali Laraxot: DRY + KISS + SOLID + ROBUST + INTELLIGENT | link in ingresso: 1 | proposto |
-| `laraxot-migration-principles-uuid-polymorphism.md` | `rules/laraxot-migration-principles-uuid-polymorphism.md` | Principi Migrazioni Laraxot: UUID e Polimorfismo Context-Aware | link in ingresso: 0 | proposto |
 | `migration-naming-pattern.md` | `rules/migration-naming-pattern.md` | Convenzione di Naming e Gestione delle Migrazioni | nome corrotto o sospetto; link in ingresso: 0 | proposto |
-| `migration-naming-pattern.md` | `rules/migration-naming-pattern.md` | migration naming pattern | stub (<200 caratteri); omonimo con contenuto diverso: `migration-naming-pattern.md`; link in ingresso: 0 | proposto |
-| `migration-naming.md` | `rules/migration-naming.md` | migration naming | stub (<200 caratteri); link in ingresso: 0 | proposto |
 | `migration-naming-pattern.md` | `rules/migration-naming-pattern.md` | Convenzione di Naming e Gestione delle Migrazioni | omonimo con contenuto diverso: `migration-naming-pattern.md`; link in ingresso: 0 | proposto |
-| `naming-conventions.md` | `rules/naming-conventions.md` | Convenzioni di Naming nel Modulo Geo | canonico delle copie byte-identiche; link in ingresso: 0 | proposto |
 | `naming-conventions.md` | `wiki/_archive/duplicates/naming-conventions.md` | Convenzioni di Naming nel Modulo Geo | copia byte-identica di `naming-conventions.md`; link in ingresso: 0 | proposto |
-| `nestedset-migration-best-practices.md` | `rules/nestedset-migration-best-practices.md` | NestedSet Migration Best Practices - Geo Module | link in ingresso: 0 | proposto |
-| `no-ai-tool-scaffold-dirs.md` | `rules/no-ai-tool-scaffold-dirs.md` | Perché queste cartelle non devono esistere qui | link in ingresso: 0 | proposto |
-| `no-phpstan-probe-policy.md` | `rules/no-phpstan-probe-policy.md` | No PHPStan probe files in Geo | link in ingresso: 1 | proposto |
-| `rules-testing-no-migrate-fresh.md` | `rules/rules-testing-no-migrate-fresh.md` | rules testing no migrate fresh | stub (<200 caratteri); link in ingresso: 0 | proposto |
-| `script-organization.md` | `rules/script-organization.md` | Organizzazione Script - Regole Fondamentali | link in ingresso: 0 | proposto |
-| `scripts-location-convention.md` | `rules/scripts-location-convention.md` | Convenzione Posizione Script | canonico delle copie byte-identiche; link in ingresso: 0 | proposto |
 | `scripts-location-convention.md` | `wiki/_archive/duplicates/scripts-location-convention.md` | Convenzione Posizione Script | copia byte-identica di `scripts-location-convention.md`; link in ingresso: 0 | proposto |
-| `testing-best-practices.md` | `rules/testing-best-practices.md` | Best Practices Testing Globali - nome progetto | link in ingresso: 1 | proposto |
-| `testing-business-behavior-supreme-rule.md` | `rules/testing-business-behavior-supreme-rule.md` | REGOLA SUPREMA: TESTING BUSINESS BEHAVIOR ONLY | identico anche a `testing/testing-business-behavior-supreme-rule.md`; link in ingresso: 1 | proposto |
-| `testing-principles.md` | `rules/testing-principles.md` | Principi di Testing | identico anche a `testing/testing-principles.md`; link in ingresso: 0 | proposto |
-| `testing-priority-rule.md` | `rules/testing-priority-rule.md` | REGOLA ASSOLUTA: Priorità dei Test in Laraxot | link in ingresso: 4 | proposto |
-| `testing-rules.md` | `rules/testing-rules.md` | testing rules | identico anche a `testing/testing-rules.md`; stub (<200 caratteri); link in ingresso: 1 | proposto |
-| `windsurf-rules-update.md` | `rules/windsurf-rules-update.md` | Windsurf Rules Update - Forbidden Documentation Directories | link in ingresso: 0 | proposto |
 
-## Gruppo C: Piani di prodotto, roadmap e sprint (31)
+**Gruppo C: Piani di prodotto, roadmap e sprint (31)**
 
-Motivo del gruppo: piano/roadmap/sprint: casa naturale roadmap/ (prodotto in project/). Stato di tutte le righe: `proposto`.
-
-| Vecchio | Nuovo proposto | Scopo | Nota | Stato |
-|---|---|---|---|---|
-| `launch.md` | `roadmap/launch.md` | Product Launch Plan - Geo Module | stub (<200 caratteri); link in ingresso: 0 | proposto |
-| `PRD.md` | `roadmap/PRD.md` | Product Requirements Document (PRD) - Geo Module | omonimo con contenuto diverso: `prd.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
-| `prd.md` | `roadmap/prd.md` | Geo - Product Requirements Document (PRD) | omonimo con contenuto diverso: `PRD.md`; collisione di maiuscole nella destinazione; link in ingresso: 1 | proposto |
-| `product-launch-plan.md` | `roadmap/product-launch-plan.md` | product launch plan | stub (<200 caratteri); omonimo con contenuto diverso: `PRODUCT_LAUNCH_PLAN.md`; link in ingresso: 0 | proposto |
-| `product-roadmap.md` | `roadmap/product-roadmap.md` | product roadmap | stub (<200 caratteri); omonimo con contenuto diverso: `PRODUCT_ROADMAP.md`; link in ingresso: 1 | proposto |
-| `product-strategy.md` | `roadmap/product-strategy.md` | Geo - Product Strategy | omonimo con contenuto diverso: `PRODUCT_STRATEGY.md`; link in ingresso: 0 | proposto |
-| `PRODUCT_LAUNCH_PLAN.md` | `roadmap/PRODUCT_LAUNCH_PLAN.md` | Geo Module - Product Launch Plan | omonimo con contenuto diverso: `product-launch-plan.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
+| `product-launch-plan.md` | `roadmap/product-launch-plan.md` | product launch plan | stub (<200 caratteri); omonimo con contenuto diverso: `product_launch_plan.md`; link in ingresso: 0 | proposto |
+| `product-roadmap.md` | `roadmap/product-roadmap.md` | product roadmap | stub (<200 caratteri); omonimo con contenuto diverso: `product_roadmap.md`; link in ingresso: 1 | proposto |
+| `product-strategy.md` | `roadmap/product-strategy.md` | Geo - Product Strategy | omonimo con contenuto diverso: `product_strategy.md`; link in ingresso: 0 | proposto |
+| `product_launch_plan.md` | `roadmap/PRODUCT_LAUNCH_PLAN.md` | Geo Module - Product Launch Plan | omonimo con contenuto diverso: `product-launch-plan.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
 | `product_launch_plan.md` | `roadmap/product_launch_plan.md` | product launch plan | stub (<200 caratteri); omonimo con contenuto diverso: `product-launch-plan.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
-| `PRODUCT_ROADMAP.md` | `roadmap/PRODUCT_ROADMAP.md` | Geo Module - Product Roadmap | omonimo con contenuto diverso: `product-roadmap.md`; collisione di maiuscole nella destinazione; link in ingresso: 1 | proposto |
+| `product_roadmap.md` | `roadmap/PRODUCT_ROADMAP.md` | Geo Module - Product Roadmap | omonimo con contenuto diverso: `product-roadmap.md`; collisione di maiuscole nella destinazione; link in ingresso: 1 | proposto |
 | `product_roadmap.md` | `roadmap/product_roadmap.md` | product roadmap | stub (<200 caratteri); omonimo con contenuto diverso: `product-roadmap.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
-| `PRODUCT_STRATEGY.md` | `roadmap/PRODUCT_STRATEGY.md` | Geo Module - Product Strategy | omonimo con contenuto diverso: `product-strategy.md`; collisione di maiuscole nella destinazione; link in ingresso: 1 | proposto |
+| `product_strategy.md` | `roadmap/PRODUCT_STRATEGY.md` | Geo Module - Product Strategy | omonimo con contenuto diverso: `product-strategy.md`; collisione di maiuscole nella destinazione; link in ingresso: 1 | proposto |
 | `product_strategy.md` | `roadmap/product_strategy.md` | product strategy | stub (<200 caratteri); omonimo con contenuto diverso: `product-strategy.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
-| `project-backup.md` | `roadmap/project-backup.md` | project backup | stub (<200 caratteri); omonimo con contenuto diverso: `PROJECT.md`; link in ingresso: 0 | proposto |
-| `PROJECT.md` | `roadmap/PROJECT.md` | PROJECT | omonimo con contenuto diverso: `project.md`; collisione di maiuscole nella destinazione; link in ingresso: 1 | proposto |
-| `project.md` | `roadmap/project.md` | project | stub (<200 caratteri); omonimo con contenuto diverso: `PROJECT.md`; collisione di maiuscole nella destinazione; link in ingresso: 359 | proposto |
-| `PROJECT.md` | `roadmap/PROJECT.md` | project backup | omonimo con contenuto diverso: `project-backup.md`; link in ingresso: 0 | proposto |
-| `research.md` | `roadmap/research.md` | User Research - Geo Module | stub (<200 caratteri); link in ingresso: 0 | proposto |
-| `roadmap-and-issues.md` | `roadmap/roadmap-and-issues.md` | Geo Module - Roadmap, Issues & Optimization | link in ingresso: 0 | proposto |
-| `roadmap-vision.md` | `roadmap/roadmap-vision.md` | Geo Module Roadmap 2026 | link in ingresso: 0 | proposto |
-| `ROADMAP.md` | `roadmap/ROADMAP.md` | ROADMAP - Modulo Geo | omonimo con contenuto diverso: `roadmap.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
-| `roadmap.md` | `roadmap/roadmap.md` | Roadmap (Module Geo) | omonimo con contenuto diverso: `ROADMAP.md`; collisione di maiuscole nella destinazione; link in ingresso: 370 | proposto |
-| `sprint-planning.md` | `roadmap/sprint-planning.md` | sprint planning | stub (<200 caratteri); omonimo con contenuto diverso: `SPRINT_PLANNING.md`; link in ingresso: 0 | proposto |
-| `sprint.md` | `roadmap/sprint.md` | Sprint Planning Meeting - Geo Module | stub (<200 caratteri); link in ingresso: 0 | proposto |
-| `SPRINT_PLANNING.md` | `roadmap/SPRINT_PLANNING.md` | Geo Module - Sprint Planning | omonimo con contenuto diverso: `sprint-planning.md`; collisione di maiuscole nella destinazione; link in ingresso: 1 | proposto |
+| `project-backup.md` | `roadmap/project-backup.md` | project backup | stub (<200 caratteri); omonimo con contenuto diverso: `project.md`; link in ingresso: 0 | proposto |
+| `project.md` | `roadmap/PROJECT.md` | project backup | omonimo con contenuto diverso: `project-backup.md`; link in ingresso: 0 | proposto |
+| `sprint-planning.md` | `roadmap/sprint-planning.md` | sprint planning | stub (<200 caratteri); omonimo con contenuto diverso: `sprint_planning.md`; link in ingresso: 0 | proposto |
+| `sprint_planning.md` | `roadmap/SPRINT_PLANNING.md` | Geo Module - Sprint Planning | omonimo con contenuto diverso: `sprint-planning.md`; collisione di maiuscole nella destinazione; link in ingresso: 1 | proposto |
 | `sprint_planning.md` | `roadmap/sprint_planning.md` | sprint planning | stub (<200 caratteri); omonimo con contenuto diverso: `sprint-planning.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
-| `stabilization-roadmap.md` | `roadmap/stabilization-roadmap.md` | Stabilization Roadmap - Geo Module | link in ingresso: 1 | proposto |
-| `strategy.md` | `roadmap/strategy.md` | Product Strategy Doc - Geo Module | link in ingresso: 0 | proposto |
-| `todo.md` | `roadmap/todo.md` | Geo Module - PHPStan Error Resolution Roadmap | link in ingresso: 0 | proposto |
-| `user-research.md` | `roadmap/user-research.md` | user research | stub (<200 caratteri); omonimo con contenuto diverso: `USER_RESEARCH.md`; link in ingresso: 0 | proposto |
-| `USER_RESEARCH.md` | `roadmap/USER_RESEARCH.md` | Geo Module - User Research | omonimo con contenuto diverso: `user-research.md`; collisione di maiuscole nella destinazione; link in ingresso: 2 | proposto |
+| `user-research.md` | `roadmap/user-research.md` | user research | stub (<200 caratteri); omonimo con contenuto diverso: `user_research.md`; link in ingresso: 0 | proposto |
+| `user_research.md` | `roadmap/USER_RESEARCH.md` | Geo Module - User Research | omonimo con contenuto diverso: `user-research.md`; collisione di maiuscole nella destinazione; link in ingresso: 2 | proposto |
 | `user_research.md` | `roadmap/user_research.md` | user research | stub (<200 caratteri); omonimo con contenuto diverso: `user-research.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
 
-## Gruppo D: Report PHPStan e qualita del codice (82)
+**Gruppo D: Report PHPStan e qualita del codice (82)**
 
-Motivo del gruppo: report puntuale di una sessione di correzione: obsoleto, storico. Stato di tutte le righe: `proposto`.
-
-| Vecchio | Nuovo proposto | Scopo | Nota | Stato |
-|---|---|---|---|---|
 | `class-not-found-errors.md` | `phpstan/class-not-found-errors.md` | PHPStan Class Not Found Errors - Legacy Module References | omonimo con contenuto diverso: `class_not_found_errors.md`; link in ingresso: 0 | proposto |
-| `class-not-founds.md` | `phpstan/class-not-founds.md` | class not founds | stub (<200 caratteri); link in ingresso: 0 | proposto |
 | `class_not_found_errors.md` | `phpstan/class_not_found_errors.md` | PHPStan Class Not Found Errors - Legacy Module References | omonimo con contenuto diverso: `class-not-found-errors.md`; link in ingresso: 2 | proposto |
-| `code-quality-analysis.md` | `phpstan/code-quality-analysis.md` | Geo Module - Code Quality Analysis Report | link in ingresso: 0 | proposto |
-| `code-quality-improvement-report.md` | `phpstan/code-quality-improvement-report.md` | Code Quality Improvement Report - Geo | link in ingresso: 0 | proposto |
-| `code-quality-report.md` | `phpstan/code-quality-report.md` | Code quality - modulo Geo | link in ingresso: 0 | proposto |
-| `code-quality.md` | `phpstan/code-quality.md` | Geo Module - Code Quality Analysis Report | link in ingresso: 0 | proposto |
-| `codex-error-fix.md` | `phpstan/codex-error-fix.md` | codex error fix | stub (<200 caratteri); link in ingresso: 0 | proposto |
-| `complexity-refactoring-plan.md` | `phpstan/complexity-refactoring-plan.md` | Geo Module - Complexity Refactoring Plan | link in ingresso: 0 | proposto |
 | `correzioni-phpstan-multiple-completate.md` | `phpstan/correzioni-phpstan-multiple-completate.md` | correzioni phpstan multiple completate | stub (<200 caratteri); omonimo con contenuto diverso: `correzioni_phpstan_multiple_completate.md`; link in ingresso: 0 | proposto |
 | `correzioni_phpstan_multiple_completate.md` | `phpstan/correzioni_phpstan_multiple_completate.md` | CORREZIONI PHPStan MULTIPLE COMPLETATE | omonimo con contenuto diverso: `correzioni-phpstan-multiple-completate.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
 | `correzioni_phpstan_multiple_completate.md` | `phpstan/correzioni_phpstan_multiple_completate.md` | CORREZIONI PHPStan MULTIPLE COMPLETATE | omonimo con contenuto diverso: `correzioni-phpstan-multiple-completate.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
 | `coverage-full.md` | `phpstan/coverage-full.md` | coverage full | omonimo con contenuto diverso: `coverage_full.md`; link in ingresso: 0 | proposto |
-| `coverage.md` | `phpstan/coverage.md` | Code Coverage: Geo | link in ingresso: 0 | proposto |
 | `coverage_clean.md` | `phpstan/coverage_clean.md` | Coverage Clean | link in ingresso: 0 | proposto |
 | `coverage_full.md` | `phpstan/coverage_full.md` | Coverage Full | omonimo con contenuto diverso: `coverage-full.md`; link in ingresso: 0 | proposto |
-| `cyclomatic-complexity-report.md` | `phpstan/cyclomatic-complexity-report.md` | Cyclomatic Complexity Report - Module: Geo | link in ingresso: 1 | proposto |
-| `deprecated-form-method-upgrade.md` | `phpstan/deprecated-form-method-upgrade.md` | Deprecated Form Method Upgrade | link in ingresso: 0 | proposto |
-| `dry-kiss-analysis.md` | `phpstan/dry-kiss-analysis.md` | DRY & KISS Analysis - Geo | link in ingresso: 0 | proposto |
-| `dry-kiss-improvements.md` | `phpstan/dry-kiss-improvements.md` | Geo Module - DRY + KISS Improvements | link in ingresso: 0 | proposto |
-| `factory-phpstan-fixes.md` | `phpstan/factory-phpstan-fixes.md` | Factory PHPStan Fixes - Geo Module | link in ingresso: 0 | proposto |
-| `google-maps-service-provider-error.md` | `phpstan/google-maps-service-provider-error.md` | Errore FilamentGoogleMapsServiceProvider - Risoluzione | link in ingresso: 0 | proposto |
-| `inheritance-violations-fixed.md` | `phpstan/inheritance-violations-fixed.md` | Violazioni Ereditarietà Corrette - Modulo Geo | canonico delle copie byte-identiche; link in ingresso: 0 | proposto |
-| `inheritance-violationsed.md` | `phpstan/inheritance-violationsed.md` | inheritance violationsed | stub (<200 caratteri); nome corrotto o sospetto; link in ingresso: 0 | proposto |
 | `inheritance-violations-fixed.md` | `wiki/_archive/duplicates/inheritance-violations-fixed.md` | Violazioni Ereditarietà Corrette - Modulo Geo | copia byte-identica di `inheritance-violations-fixed.md`; link in ingresso: 0 | proposto |
-| `model-casting-fix.md` | `phpstan/model-casting-fix.md` | Correzione Model Casting - Modulo Geo | identico anche a `models/model-casting-fix.md`; link in ingresso: 0 | proposto |
-| `phpstan-activity-fixes-complete.md` | `phpstan/phpstan-activity-fixes-complete.md` | Correzioni PHPStan Modulo Activity Completate | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-activity-fixes-complete.md`; link in ingresso: 0 | proposto |
-| `phpstan-activity-fixes-completed.md` | `phpstan/phpstan-activity-fixes-completed.md` | Correzioni PHPStan Modulo Activity Completate | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; canonico delle copie byte-identiche; identico anche a `phpstan/phpstan-activity-fixes-completed.md`; link in ingresso: 0 | proposto |
-| `phpstan-activityesd.md` | `phpstan/phpstan-activityesd.md` | phpstan activityesd | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-activityesd.md`; stub (<200 caratteri); nome corrotto o sospetto; link in ingresso: 0 | proposto |
-| `phpstan-analysis-business-logic.md` | `phpstan/phpstan-analysis-business-logic.md` | PHPStan Analysis - Business Logic & Factory Issues | DESTINAZIONE GIA OCCUPATA da un file diverso: confrontare prima di spostare; link in ingresso: 0 | proposto |
-| `phpstan-analysis-geo.md` | `phpstan/phpstan-analysis-geo.md` | PHPStan Analysis - Geo Module | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-analysis-geo.md`; link in ingresso: 0 | proposto |
-| `phpstan-analysis-pattern.md` | `phpstan/phpstan-analysis-pattern.md` | PHPStan Analysis Pattern - Lock & Dispatch | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-analysis-pattern.md`; link in ingresso: 0 | proposto |
-| `phpstan-bing-maps-action-fix-completion.md` | `phpstan/phpstan-bing-maps-action-fix-completion.md` | PHPStan Fix Completion - GetAddressFromBingMapsAction - Gennaio 2026 | DESTINAZIONE GIA OCCUPATA da un file diverso: confrontare prima di spostare; link in ingresso: 0 | proposto |
-| `phpstan-bing-maps-action-fix-roadmap.md` | `phpstan/phpstan-bing-maps-action-fix-roadmap.md` | PHPStan Fix Roadmap - GetAddressFromBingMapsAction - Gennaio 2026 | DESTINAZIONE GIA OCCUPATA da un file diverso: confrontare prima di spostare; link in ingresso: 3 | proposto |
-| `phpstan-class-references-fix.md` | `phpstan/phpstan-class-references-fix.md` | PHPStan Class References Fix - Geo Module | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-class-references-fix.md`; link in ingresso: 0 | proposto |
-| `phpstan-compliance-status.md` | `phpstan/phpstan-compliance-status.md` | PHPStan Level 10 Compliance Status | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-compliance-status.md`; link in ingresso: 3 | proposto |
-| `phpstan-compliance.md` | `phpstan/phpstan-compliance.md` | PHPStan Compliance - Geo Module | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-compliance.md`; link in ingresso: 0 | proposto |
-| `phpstan-corrections.md` | `phpstan/phpstan-corrections.md` | PHPStan Corrections - Geo Module | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-corrections.md`; link in ingresso: 0 | proposto |
-| `phpstan-critical-rule.md` | `phpstan/phpstan-critical-rule.md` | Regola Critica PHPStan - NON Modificare phpstan.neon | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-critical-rule.md`; link in ingresso: 0 | proposto |
-| `phpstan-error-resolution-roadmap.md` | `phpstan/phpstan-error-resolution-roadmap.md` | PHPStan Error Resolution Roadmap - Modulo Geo - Gennaio 2026 | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-error-resolution-roadmap.md`; link in ingresso: 2 | proposto |
-| `phpstan-error-resolution.md` | `phpstan/phpstan-error-resolution.md` | Risoluzione Errori PHPStan - 8 Gennaio 2025 | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-error-resolution.md`; link in ingresso: 0 | proposto |
-| `phpstan-errors-resolution-roadmap.md` | `phpstan/phpstan-errors-resolution-roadmap.md` | Geo Module - PHPStan Level 10 Errors Resolution Roadmap | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-errors-resolution-roadmap.md`; link in ingresso: 1 | proposto |
-| `phpstan-errors-roadmap-.md` | `phpstan/phpstan-errors-roadmap-.md` | PHPStan Level Max Errors Roadmap - Geo Module | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-errors-roadmap-.md`; omonimo con contenuto diverso: `phpstan-errors-roadmap.md`; link in ingresso: 0 | proposto |
-| `phpstan-errors-roadmap-2026-01-12.md` | `phpstan/phpstan-errors-roadmap-2026-01-12.md` | PHPStan Level Max Errors Roadmap - Geo Module | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-errors-roadmap-2026-01-12.md`; link in ingresso: 1 | proposto |
-| `phpstan-errors-roadmap.md` | `phpstan/phpstan-errors-roadmap.md` | PHPStan Level Max Errors Roadmap - Geo Module | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-errors-roadmap.md`; omonimo con contenuto diverso: `phpstan-errors-roadmap-.md`; link in ingresso: 1 | proposto |
-| `phpstan-errors.md` | `phpstan/phpstan-errors.md` | PHPStan Errors - Geo Module | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-errors.md`; link in ingresso: 0 | proposto |
-| `phpstan-fixes-.md` | `phpstan/phpstan-fixes-.md` | Correzioni PHPStan Modulo Geo - 2025-01-27 | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-fixes-.md`; omonimo con contenuto diverso: `phpstan-fixes.md`; link in ingresso: 0 | proposto |
+| `phpstan-errors-roadmap-2026-01-12.md` | `phpstan/phpstan-errors-roadmap-2026-01-12.md` | PHPStan Level Max Errors Roadmap - Geo Module | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-errors-roadmap-2026-01-12.md`; link in ingresso: 1 | fatto: entrambe le copie datate tolte, resta `phpstan-errors-roadmap.md` |
 | `phpstan-fixes-2.md` | `phpstan/phpstan-fixes-2.md` | PHPStan Fixes for Geo Module | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-fixes-2.md`; link in ingresso: 0 | proposto |
 | `phpstan-fixes-3.md` | `phpstan/phpstan-fixes-3.md` | Correzioni PHPStan Modulo Geo - (DATE) | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-fixes-3.md`; link in ingresso: 0 | proposto |
 | `phpstan-fixes-gennaio.md` | `phpstan/phpstan-fixes-gennaio.md` | PHPStan Fixes - Modulo Geo - Gennaio 2025 | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-fixes-gennaio.md`; link in ingresso: 1 | proposto |
-| `phpstan-fixes-gennaio-2025.md` | `phpstan/phpstan-fixes-gennaio-2025.md` | PHPStan Fixes - Modulo Geo - Gennaio 2025 | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-fixes-gennaio-2025.md`; link in ingresso: 1 | proposto |
-| `phpstan-fixes-gennaio.md` | `phpstan/phpstan-fixes-gennaio.md` | PHPStan Fixes - Modulo Geo - Gennaio 2025 | DESTINAZIONE GIA OCCUPATA da un file diverso: confrontare prima di spostare; link in ingresso: 0 | proposto |
-| `phpstan-fixes-january.md` | `phpstan/phpstan-fixes-january.md` | PHPStan Fixes - Modulo Geo - Gennaio 2025 | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-fixes-january.md`; link in ingresso: 0 | proposto |
-| `phpstan-fixes-notify-module.md` | `phpstan/phpstan-fixes-notify-module.md` | PHPStan Fixes for Notify Module | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-fixes-notify-module.md`; link in ingresso: 0 | proposto |
-| `phpstan-fixes-renamed.md` | `phpstan/phpstan-fixes-renamed.md` | PHPStan Fixes - Modulo Geo - Gennaio 2025 | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-fixes-renamed.md`; link in ingresso: 0 | proposto |
-| `phpstan-fixes-roadmap.md` | `phpstan/phpstan-fixes-roadmap.md` | PHPStan Level 10 Fixes Roadmap - Modulo Geo | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-fixes-roadmap.md`; link in ingresso: 1 | proposto |
-| `phpstan-fixes-saluteora.md` | `phpstan/phpstan-fixes-saluteora.md` | Correzioni PHPStan nome progetto - Uso Azioni Cast Xot | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-fixes-saluteora.md`; link in ingresso: 0 | proposto |
 | `phpstan-fixes-uppercase.md` | `phpstan/phpstan-fixes-uppercase.md` | phpstan fixes uppercase | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-fixes-uppercase.md`; stub (<200 caratteri); omonimo con contenuto diverso: `phpstanes.md`; link in ingresso: 0 | proposto |
-| `phpstan-fixes.md` | `phpstan/phpstan-fixes.md` | Correzioni PHPStan Modulo Geo - 2025-01-27 | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-fixes.md`; omonimo con contenuto diverso: `phpstan-fixes-.md`; link in ingresso: 0 | proposto |
-| `phpstan-immediate-fixes.md` | `phpstan/phpstan-immediate-fixes.md` | Geo Module - Immediate PHPStan Fixes | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-immediate-fixes.md`; link in ingresso: 0 | proposto |
-| `phpstan-multiple-corrections-complete.md` | `phpstan/phpstan-multiple-corrections-complete.md` | CORREZIONI PHPStan MULTIPLE COMPLETATE | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-multiple-corrections-complete.md`; link in ingresso: 0 | proposto |
-| `phpstan-return-type-errors.md` | `phpstan/phpstan-return-type-errors.md` | PHPStan Return Type Mismatch Errors | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; canonico delle copie byte-identiche; identico anche a `phpstan/phpstan-return-type-errors.md`; link in ingresso: 0 | proposto |
-| `phpstan-return-types.md` | `phpstan/phpstan-return-types.md` | phpstan return types | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-return-types.md`; stub (<200 caratteri); link in ingresso: 0 | proposto |
-| `phpstan-roadmap-geo.md` | `phpstan/phpstan-roadmap-geo.md` | PHPStan Level 10 - Roadmap Modulo Geo | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-roadmap-geo.md`; link in ingresso: 2 | proposto |
-| `phpstan-roadmap.md` | `phpstan/phpstan-roadmap.md` | PHPStan Roadmap - Geo Module | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-roadmap.md`; link in ingresso: 1 | proposto |
-| `phpstan-session-4-5-fixes-complete.md` | `phpstan/phpstan-session-4-5-fixes-complete.md` | Geo Module - PHPStan Session 4 & 5 Fixes Complete | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-session-4-5-fixes-complete.md`; link in ingresso: 0 | proposto |
-| `phpstan-stabilization.md` | `phpstan/phpstan-stabilization.md` | PHPStan Stabilization - Geo Module | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-stabilization.md`; link in ingresso: 0 | proposto |
-| `phpstan-standards.md` | `phpstan/phpstan-standards.md` | PHPStan Level 10 Standards - Geo Module | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstan-standards.md`; link in ingresso: 0 | proposto |
-| `phpstan-sushitojson-contract.md` | `phpstan/phpstan-sushitojson-contract.md` | PHPStan: SushiToJsonContract per Comune | DESTINAZIONE GIA OCCUPATA da un file diverso: confrontare prima di spostare; link in ingresso: 0 | proposto |
-| `phpstan.md` | `phpstan/phpstan.md` | PHPStan Level 10 Roadmap - Geo Module | link in ingresso: 0 | proposto |
 | `phpstan-activity-fixes-completed.md` | `wiki/_archive/duplicates/phpstan-activity-fixes-completed.md` | Correzioni PHPStan Modulo Activity Completate | copia byte-identica di `phpstan-activity-fixes-completed.md`; identico anche a `phpstan/phpstan-activity-fixes-completed.md`; link in ingresso: 0 | proposto |
 | `phpstanes.md` | `phpstan/phpstanes.md` | PHPStan Fixes for Geo Module | omonimo con contenuto diverso: `phpstan-fixes-.md`; collisione di maiuscole nella destinazione; link in ingresso: 2 | proposto |
 | `phpstanes.md` | `phpstan/phpstanes.md` | PHPStan Fixes for Geo Module | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstanes.md`; omonimo con contenuto diverso: `phpstan-fixes-.md`; collisione di maiuscole nella destinazione; link in ingresso: 2 | proposto |
 | `phpstanes.md` | `phpstan/phpstanes.md` | PHPStan Fixes for Geo Module | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstanes.md`; omonimo con contenuto diverso: `phpstan-fixes-uppercase.md`; link in ingresso: 0 | proposto |
 | `phpstan-return-type-errors.md` | `wiki/_archive/duplicates/phpstan-return-type-errors.md` | PHPStan Return Type Mismatch Errors | copia byte-identica di `phpstan-return-type-errors.md`; identico anche a `phpstan/phpstan-return-type-errors.md`; link in ingresso: 0 | proposto |
-| `phpstanes-uppercase.md` | `phpstan/phpstanes-uppercase.md` | phpstanes uppercase | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstanes-uppercase.md`; stub (<200 caratteri); nome corrotto o sospetto; link in ingresso: 0 | proposto |
-| `phpstanes.md` | `phpstan/phpstanes.md` | PHPStan Fixes for Geo Module | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `phpstan/phpstanes.md`; nome corrotto o sospetto; link in ingresso: 0 | proposto |
-| `quality-improvements.md` | `phpstan/quality-improvements.md` | Quality Improvements - Geo Module | link in ingresso: 0 | proposto |
-| `sintassi-array-correzione-.md` | `phpstan/sintassi-array-correzione-.md` | Correzione Sintassi Obsoleta Array() - Modulo Geo | omonimo con contenuto diverso: `sintassi-array-correzione.md`; link in ingresso: 0 | proposto |
-| `sintassi-array-correzione.md` | `phpstan/sintassi-array-correzione.md` | Correzione Sintassi Obsoleta Array() - Modulo Geo | omonimo con contenuto diverso: `sintassi-array-correzione-.md`; link in ingresso: 0 | proposto |
-| `syntax-array-correction.md` | `phpstan/syntax-array-correction.md` | Correzione Sintassi Obsoleta Array() - Modulo Geo | link in ingresso: 0 | proposto |
 | `verification-report.md` | `phpstan/verification-report.md` | Verification Report - Compliance and XotBase Refactoring | omonimo con contenuto diverso: `verification_report.md`; link in ingresso: 0 | proposto |
 | `verification_report.md` | `phpstan/verification_report.md` | Verification Report - Compliance and XotBase Refactoring | omonimo con contenuto diverso: `verification-report.md`; link in ingresso: 0 | proposto |
 
-## Gruppo E: Conflitti git e merge (19)
+**Gruppo E: Conflitti git e merge (19)**
 
-Motivo del gruppo: report di risoluzione conflitti: casa naturale merge-conflicts/. Stato di tutte le righe: `proposto`.
-
-| Vecchio | Nuovo proposto | Scopo | Nota | Stato |
-|---|---|---|---|---|
-| `case-conflicts.md` | `merge-conflicts/case-conflicts.md` | Case-Insensitive File Conflicts | link in ingresso: 0 | proposto |
-| `conflict-resolution-1.md` | `merge-conflicts/conflict-resolution-1.md` | Risoluzione Conflitti Git - Modulo Geo | nome corrotto o sospetto; link in ingresso: 0 | proposto |
-| `conflict-resolution-fixes.md` | `merge-conflicts/conflict-resolution-fixes.md` | Risoluzione Conflitti Git - Modulo Geo | canonico delle copie byte-identiche; link in ingresso: 0 | proposto |
 | `conflict-resolution.md` | `merge-conflicts/conflict-resolution.md` | Risoluzione Conflitti Git - Modulo Geo | omonimo con contenuto diverso: `conflict_resolution.md`; link in ingresso: 0 | proposto |
 | `conflict-resolution-fixes.md` | `merge-conflicts/conflict-resolution-fixes.md` | Risoluzione Conflitti Git - Modulo Geo | nome corrotto o sospetto; link in ingresso: 0 | proposto |
 | `conflict_resolution.md` | `merge-conflicts/conflict_resolution.md` | Risoluzione Conflitti Git - Modulo Geo | omonimo con contenuto diverso: `conflict-resolution.md`; link in ingresso: 1 | proposto |
 | `conflict_resolution_fixes.md` | `wiki/_archive/duplicates/conflict_resolution_fixes.md` | Risoluzione Conflitti Git - Modulo Geo | copia byte-identica di `conflict-resolution-fixes.md`; link in ingresso: 0 | proposto |
-| `git-conflict-resolution.md` | `merge-conflicts/git-conflict-resolution.md` | Audit collisioni Git committate in bashscripts | link in ingresso: 1 | proposto |
-| `git-conflicts-report.md` | `merge-conflicts/git-conflicts-report.md` | Global Git Conflict Report | identico anche a `git/git-conflicts-report.md`; link in ingresso: 0 | proposto |
-| `git-conflicts-resolution-guide.md` | `merge-conflicts/git-conflicts-resolution-guide.md` | Guida alla Risoluzione Conflitti Git - nome progetto | link in ingresso: 1 | proposto |
-| `merge-conflict-files-list.md` | `merge-conflicts/merge-conflict-files-list.md` | merge conflict files list | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `merge-conflicts/merge-conflict-files-list.md`; stub (<200 caratteri); link in ingresso: 0 | proposto |
-| `merge-conflict-marker-cleanup.md` | `merge-conflicts/merge-conflict-marker-cleanup.md` | Merge Conflict Marker Cleanup | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `merge-conflicts/merge-conflict-marker-cleanup.md`; link in ingresso: 0 | proposto |
 | `merge-conflicts-analysis.md` | `merge-conflicts/merge-conflicts-analysis.md` | Analisi Conflitti di Merge - Modulo Geo | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; canonico delle copie byte-identiche; identico anche a `merge-conflicts/merge-conflicts-analysis.md`; link in ingresso: 0 | proposto |
-| `merge-conflicts-list.md` | `merge-conflicts/merge-conflicts-list.md` | merge conflicts list | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `merge-conflicts/merge-conflicts-list.md`; stub (<200 caratteri); link in ingresso: 0 | proposto |
 | `merge-conflicts-resolution.md` | `merge-conflicts/merge-conflicts-resolution.md` | Risoluzione Conflitti di Merge - Modulo Geo | DESTINAZIONE GIA OCCUPATA da un file diverso: confrontare prima di spostare; omonimo con contenuto diverso: `merge_conflicts_resolution.md`; link in ingresso: 0 | proposto |
 | `merge-conflicts-analysis.md` | `wiki/_archive/duplicates/merge-conflicts-analysis.md` | Analisi Conflitti di Merge - Modulo Geo | copia byte-identica di `merge-conflicts-analysis.md`; identico anche a `merge-conflicts/merge-conflicts-analysis.md`; link in ingresso: 0 | proposto |
 | `merge_conflicts_resolution.md` | `merge-conflicts/merge_conflicts_resolution.md` | Risoluzione Conflitti di Merge - Modulo Geo | DESTINAZIONE GIA OCCUPATA da un file diverso: confrontare prima di spostare; omonimo con contenuto diverso: `merge-conflicts-resolution.md`; link in ingresso: 0 | proposto |
-| `merges-resolution.md` | `merge-conflicts/merges-resolution.md` | merges resolution | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `merge-conflicts/merges-resolution.md`; stub (<200 caratteri); link in ingresso: 0 | proposto |
-| `merges.md` | `merge-conflicts/merges.md` | merges | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `merge-conflicts/merges.md`; stub (<200 caratteri); link in ingresso: 0 | proposto |
 
-## Gruppo F: Audit ridondanza e duplicati (64)
+**Gruppo F: Audit ridondanza e duplicati (64)**
 
-Motivo del gruppo: analisi di duplicati e ridondanza: casa naturale analysis/. Stato di tutte le righe: `proposto`.
-
-| Vecchio | Nuovo proposto | Scopo | Nota | Stato |
-|---|---|---|---|---|
-| `analisi-completa-modelli-factory-seeder.md` | `analysis/analisi-completa-modelli-factory-seeder.md` | Analisi Completa Modelli, Factory e Seeder - Sistema nome progetto | link in ingresso: 0 | proposto |
-| `analisi-modelli-doppi.md` | `analysis/analisi-modelli-doppi.md` | Analisi Modelli Doppi nel Geo Module | link in ingresso: 2 | proposto |
-| `analisi-moduli-completata.md` | `analysis/analisi-moduli-completata.md` | ANALISI MODULI COMPLETATA - Report Finale | link in ingresso: 0 | proposto |
-| `analisi-moduli-ottimizzazioni.md` | `analysis/analisi-moduli-ottimizzazioni.md` | Analisi Completa Moduli - Ottimizzazioni e Miglioramenti | link in ingresso: 1 | proposto |
-| `audit-relazioni-duplicate-sigma.md` | `analysis/audit-relazioni-duplicate-sigma.md` | Audit Metodi Relazioni Duplicate - Modulo Sigma | link in ingresso: 0 | proposto |
-| `business-logic-analysis.md` | `analysis/business-logic-analysis.md` | Business Logic Analysis - Progetto nome progetto | link in ingresso: 0 | proposto |
-| `business-logic-consolidated.md` | `analysis/business-logic-consolidated.md` | Business Logic Consolidata - Progetto nome progetto | link in ingresso: 0 | proposto |
-| `business-logic-factory-seeder-audit.md` | `analysis/business-logic-factory-seeder-audit.md` | Business Logic Factory & Seeder Audit Completo | link in ingresso: 1 | proposto |
-| `business-logic-overview.md` | `analysis/business-logic-overview.md` | Geo Module - Business Logic Overview | link in ingresso: 0 | proposto |
 | `copilot-redundancy-audit.md` | `analysis/copilot-redundancy-audit-2026-05-25.md` | copilot redundancy audit 2026 05 25 | link in ingresso: 0 | proposto |
-| `copilot-redundancy-audit.md` | `analysis/copilot-redundancy-audit.md` | copilot redundancy audit | link in ingresso: 0 | proposto |
 | `data-consolidation.md` | `analysis/DATA-CONSOLIDATION-2026-06-30.md` | Geo Module - Data Consolidation Report | link in ingresso: 0 | proposto |
-| `data-consolidation.md` | `analysis/data-consolidation.md` | Geo Module - Data Consolidation Report | omonimo con contenuto diverso: `data-consolidation.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
-| `data-consolidation.md` | `analysis/data-consolidation.md` | Geo Module - Data Consolidation Report | omonimo con contenuto diverso: `data-consolidation.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
-| `duplicate-analysis.md` | `analysis/duplicate-analysis.md` | Geo Models Duplicate Analysis | link in ingresso: 0 | proposto |
-| `duplicate-methods-analysis.md` | `analysis/duplicate-methods-analysis.md` | ANALISI METODI DUPLICATI - SUPER MUCCA EDITION | link in ingresso: 0 | proposto |
-| `duplicate-relationship-methods.md` | `analysis/duplicate-relationship-methods.md` | Censimento Metodi Relazione Duplicati | link in ingresso: 0 | proposto |
 | `duplicate_methods_report.md` | `analysis/duplicate_methods_report.md` | Report: Metodi con nome duplicato nei moduli e nei temi | link in ingresso: 0 | proposto |
-| `elenco-relazioni-metodi-duplicate.md` | `analysis/elenco-relazioni-metodi-duplicate.md` | Elenco metodi che restituiscono relazioni duplicate | link in ingresso: 0 | proposto |
-| `geo-models-domain-analysis.md` | `analysis/geo-models-domain-analysis.md` | Analisi dominio modelli Geo (app/Models) | link in ingresso: 3 | proposto |
-| `metodi-duplicati-analisi.md` | `analysis/metodi-duplicati-analisi.md` | metodi duplicati analisi | stub (<200 caratteri); omonimo con contenuto diverso: `METODI_DUPLICATI_ANALISI.md`; link in ingresso: 0 | proposto |
-| `metodi-duplicati-report.md` | `analysis/metodi-duplicati-report.md` | Analisi Metodi Duplicati | link in ingresso: 0 | proposto |
-| `metodi-relazione-duplicati.md` | `analysis/metodi-relazione-duplicati.md` | Metodi Relazione Duplicati | link in ingresso: 0 | proposto |
-| `METODI_DUPLICATI_ANALISI.md` | `analysis/METODI_DUPLICATI_ANALISI.md` | METODI DUPLICATI ANALISI | stub (<200 caratteri); omonimo con contenuto diverso: `metodi-duplicati-analisi.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
+| `metodi-duplicati-analisi.md` | `analysis/metodi-duplicati-analisi.md` | metodi duplicati analisi | stub (<200 caratteri); omonimo con contenuto diverso: `metodi_duplicati_analisi.md`; link in ingresso: 0 | proposto |
+| `metodi_duplicati_analisi.md` | `analysis/METODI_DUPLICATI_ANALISI.md` | METODI DUPLICATI ANALISI | stub (<200 caratteri); omonimo con contenuto diverso: `metodi-duplicati-analisi.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
 | `metodi_duplicati_analisi.md` | `analysis/metodi_duplicati_analisi.md` | ANALISI METODI DUPLICATI - SUPER MUCCA EDITION | omonimo con contenuto diverso: `metodi-duplicati-analisi.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
-| `metodiuplicati-analisi.md` | `analysis/metodiuplicati-analisi.md` | metodiuplicati analisi | stub (<200 caratteri); nome corrotto o sospetto; link in ingresso: 0 | proposto |
-| `model-analysis.md` | `analysis/model-analysis.md` | Geo Models Analysis: Address vs Place | identico anche a `models/model-analysis.md`; link in ingresso: 0 | proposto |
-| `models-analysis.md` | `analysis/models-analysis.md` | Models Analysis - Geo Module | identico anche a `models/models-analysis.md`; link in ingresso: 0 | proposto |
-| `modularity-audit-summary.md` | `analysis/modularity-audit-summary.md` | Audit di Modularità - Riepilogo Completo | link in ingresso: 0 | proposto |
-| `modularity-audit-sumy.md` | `analysis/modularity-audit-sumy.md` | Audit di Modularità - Riepilogo Completo | nome corrotto o sospetto; link in ingresso: 0 | proposto |
-| `modularity-hardcoded-names.md` | `analysis/modularity-hardcoded-names.md` | Regola Critica: Mai Hardcodare Nomi di Progetto nei Moduli Riutilizzabili | link in ingresso: 4 | proposto |
-| `module-analysis-and-optimization-plan.md` | `analysis/module-analysis-and-optimization-plan.md` | Module Analysis and Optimization Plan | link in ingresso: 1 | proposto |
-| `module-analysis-complete.md` | `analysis/module-analysis-complete.md` | Analisi Completa Modulo Geo - Factory, Seeder e Test | link in ingresso: 1 | proposto |
 | `module-analysis.md` | `analysis/module-analysis.md` | Modulo Geo - Geolocalizzazione e Mappe | omonimo con contenuto diverso: `module_analysis.md`; link in ingresso: 0 | proposto |
 | `module_analysis.md` | `analysis/module_analysis.md` | Modulo Geo - Geolocalizzazione e Mappe | omonimo con contenuto diverso: `module-analysis.md`; link in ingresso: 0 | proposto |
-| `modules-analysis-and-optimization.md` | `analysis/modules-analysis-and-optimization.md` | Analisi e Ottimizzazioni Moduli Laraxot - nome progetto | link in ingresso: 0 | proposto |
-| `modules-optimization-summary.md` | `analysis/modules-optimization-summary.md` | Riepilogo Analisi Ottimizzazione - Tutti i Moduli nome progetto | link in ingresso: 0 | proposto |
-| `modules-optimization-sumy.md` | `analysis/modules-optimization-sumy.md` | Riepilogo Analisi Ottimizzazione - Tutti i Moduli nome progetto | nome corrotto o sospetto; link in ingresso: 0 | proposto |
-| `optimization-analysis.md` | `analysis/optimization-analysis.md` | Analisi di Ottimizzazione - Modulo Geo | link in ingresso: 2 | proposto |
-| `optimization-recommendations.md` | `wiki/_archive/duplicates/optimization-recommendations.md` | Raccomandazioni di Ottimizzazione - Modulo Geo | copia byte-identica di `optimization-recommendations.md`; link in ingresso: 0 | proposto |
 | `optimization-sumy-report.md` | `analysis/optimization-sumy-report.md` | Report di Sintesi - Analisi e Ottimizzazioni Moduli | link in ingresso: 0 | proposto |
-| `optimization-sumy-report.md` | `analysis/optimization-sumy-report.md` | Report di Sintesi - Analisi e Ottimizzazioni Moduli | nome corrotto o sospetto; link in ingresso: 0 | proposto |
 | `optimization-recommendations.md` | `analysis/optimization-recommendations.md` | Raccomandazioni di Ottimizzazione - Modulo Geo | canonico delle copie byte-identiche; link in ingresso: 1 | proposto |
-| `PERFORMANCE-OPTIMIZATION.md` | `analysis/PERFORMANCE-OPTIMIZATION.md` | Performance Optimization - Module Geo | omonimo con contenuto diverso: `performance-optimization.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
-| `performance-optimization.md` | `analysis/performance-optimization.md` | Performance Optimization - Module Geo | omonimo con contenuto diverso: `PERFORMANCE-OPTIMIZATION.md`; collisione di maiuscole nella destinazione; link in ingresso: 3 | proposto |
 | `ponytail-audit.md` | `analysis/ponytail-audit-2026-07-02.md` | Ponytail-audit 2026-07-02: Geo module findings | link in ingresso: 0 | proposto |
-| `ponytail-audit-over-engineering.md` | `analysis/ponytail-audit-over-engineering.md` | Ponytail audit - Geo (over-engineering) | link in ingresso: 2 | proposto |
-| `ponytail-audit-plan.md` | `analysis/ponytail-audit-plan.md` | Ponytail audit - planning | link in ingresso: 4 | proposto |
-| `ponytail-audit-report.md` | `analysis/ponytail-audit-report.md` | Ponytail audit - report | link in ingresso: 2 | proposto |
-| `ponytail-audit.md` | `analysis/ponytail-audit.md` | Ponytail-audit 2026-07-02: Geo module findings | link in ingresso: 0 | proposto |
-| `redundancy-analysis.md` | `analysis/redundancy-analysis.md` | redundancy analysis | canonico delle copie byte-identiche; stub (<200 caratteri); link in ingresso: 0 | proposto |
 | `redundancy-audit.md` | `analysis/redundancy-audit-2026-05-21.md` | Geo redundancy audit 2026-05-21 | link in ingresso: 0 | proposto |
-| `redundancy-audit.md` | `analysis/redundancy-audit.md` | Geo redundancy audit 2026-05-21 | link in ingresso: 0 | proposto |
 | `redundancy-report.md` | `analysis/redundancy-report.md` | Redundancy Report - Geo Module | omonimo con contenuto diverso: `redundancy_report.md`; link in ingresso: 0 | proposto |
-| `REDUNDANCY_ANALYSIS.md` | `analysis/REDUNDANCY_ANALYSIS.md` | REDUNDANCY ANALYSIS | stub (<200 caratteri); omonimo con contenuto diverso: `redundancy-analysis.md`; link in ingresso: 0 | proposto |
+| `redundancy_analysis.md` | `analysis/REDUNDANCY_ANALYSIS.md` | REDUNDANCY ANALYSIS | stub (<200 caratteri); omonimo con contenuto diverso: `redundancy-analysis.md`; link in ingresso: 0 | proposto |
 | `redundancy_analysis.md` | `wiki/_archive/duplicates/redundancy_analysis.md` | redundancy analysis | copia byte-identica di `redundancy-analysis.md`; stub (<200 caratteri); link in ingresso: 0 | proposto |
 | `redundancy_report.md` | `analysis/redundancy_report.md` | Analisi di Codice Ridondante | omonimo con contenuto diverso: `redundancy-report.md`; link in ingresso: 0 | proposto |
-| `relationship-methods-duplicate-list.md` | `analysis/relationship-methods-duplicate-list.md` | Elenco metodi relazione duplicate | canonico delle copie byte-identiche; link in ingresso: 0 | proposto |
 | `relationship-methods-duplicate-list.md` | `analysis/relationship-methods-duplicate-list.md` | Elenco metodi relazione duplicate | omonimo con contenuto diverso: `relationship-methods-duplicate-list.md`; link in ingresso: 0 | proposto |
 | `relationship-methods-duplicate-list.md` | `wiki/_archive/duplicates/relationship-methods-duplicate-list.md` | Elenco metodi relazione duplicate | copia byte-identica di `relationship-methods-duplicate-list.md`; link in ingresso: 0 | proposto |
-| `relazioni-duplicati.md` | `analysis/relazioni-duplicati.md` | Elenco Metodi di Relazione Duplicati | link in ingresso: 0 | proposto |
-| `unified-comune-model-analysis.md` | `analysis/unified-comune-model-analysis.md` | Analisi: Unificazione Modelli Geografici in Comune | canonico delle copie byte-identiche; link in ingresso: 3 | proposto |
-| `unified-comune-model.md` | `analysis/unified-comune-model.md` | unified comune model | stub (<200 caratteri); link in ingresso: 0 | proposto |
 | `unified-comune-model-analysis.md` | `wiki/_archive/duplicates/unified-comune-model-analysis.md` | Analisi: Unificazione Modelli Geografici in Comune | copia byte-identica di `unified-comune-model-analysis.md`; link in ingresso: 0 | proposto |
 
-## Gruppo G: Provider geocoding e integrazioni (23)
+**Gruppo G: Provider geocoding e integrazioni (23)**
 
-Motivo del gruppo: integrazione con servizio esterno: casa naturale integrations/. Stato di tutte le righe: `proposto`.
-
-| Vecchio | Nuovo proposto | Scopo | Nota | Stato |
-|---|---|---|---|---|
-| `farmshops-analysis.md` | `integrations/farmshops-analysis.md` | ANALISI PROGETTO FARMSHOPS.EU | link in ingresso: 0 | proposto |
-| `farmshops-integration-analysis.md` | `integrations/farmshops-integration-analysis.md` | Farmshops.eu Integration Analysis | link in ingresso: 1 | proposto |
-| `farmshops-integration.md` | `integrations/farmshops-integration.md` | FARMSHOPS.EU - INTEGRATION GUIDE | link in ingresso: 1 | proposto |
-| `here-com-integration.md` | `integrations/here-com-integration.md` | here_com | stub (<200 caratteri); link in ingresso: 0 | proposto |
 | `here-com.md` | `wiki/_archive/duplicates/here-com.md` | here com | copia byte-identica di `here_com.md`; stub (<200 caratteri); link in ingresso: 0 | proposto |
-| `here-integration.md` | `integrations/here-integration.md` | here | link in ingresso: 0 | proposto |
-| `here.md` | `integrations/here.md` | here | link in ingresso: 3 | proposto |
 | `here_com.md` | `integrations/here_com.md` | here com | canonico delle copie byte-identiche; stub (<200 caratteri); link in ingresso: 3 | proposto |
-| `link2-integration.md` | `integrations/link2-integration.md` | link2 | link in ingresso: 0 | proposto |
-| `link2.md` | `integrations/link2.md` | link2 | stub (<200 caratteri); link in ingresso: 3 | proposto |
-| `link3-integration.md` | `integrations/link3-integration.md` | link3 | link in ingresso: 0 | proposto |
-| `link3.md` | `integrations/link3.md` | link3 | stub (<200 caratteri); link in ingresso: 3 | proposto |
-| `mappe-integrazione.md` | `integrations/mappe-integrazione.md` | Integrazione Mappe - Geo Module | link in ingresso: 0 | proposto |
-| `mappe-solo-gratuite.md` | `integrations/mappe-solo-gratuite.md` | Regola Critica: Solo Servizi Mappe Gratuiti | link in ingresso: 0 | proposto |
-| `research-farmshops-architecture.md` | `integrations/research-farmshops-architecture.md` | Research: farmshops.eu Architecture Study | link in ingresso: 0 | proposto |
 | `squire-integration.md` | `integrations/squire-integration-1.md` | Integrazione con Squire per dati geografici | nome corrotto o sospetto; link in ingresso: 0 | proposto |
-| `squire-integration.md` | `integrations/squire-integration.md` | Integrazione con Squire per dati geografici | canonico delle copie byte-identiche; link in ingresso: 12 | proposto |
 | `squire-integration.md` | `wiki/_archive/duplicates/squire-integration.md` | Integrazione con Squire per dati geografici | copia byte-identica di `squire-integration.md`; link in ingresso: 0 | proposto |
-| `tips-and-links-integration.md` | `integrations/tips-and-links-integration.md` | tips_and_links | link in ingresso: 0 | proposto |
 | `tips-and-links.md` | `integrations/tips-and-links.md` | tips and links | stub (<200 caratteri); omonimo con contenuto diverso: `tips_and_links.md`; link in ingresso: 0 | proposto |
 | `tips_and_links.md` | `integrations/tips_and_links.md` | tips and links | omonimo con contenuto diverso: `tips-and-links.md`; link in ingresso: 3 | proposto |
 | `tomtom-com.md` | `integrations/tomtom-com.md` | tomtom com | stub (<200 caratteri); omonimo con contenuto diverso: `tomtom_com.md`; link in ingresso: 0 | proposto |
 | `tomtom_com.md` | `integrations/tomtom_com.md` | tomtom com | stub (<200 caratteri); omonimo con contenuto diverso: `tomtom-com.md`; link in ingresso: 3 | proposto |
 
-## Gruppo H: Strumenti AI, MCP e agenti (18)
+**Gruppo H: Strumenti AI, MCP e agenti (18)**
 
-Motivo del gruppo: strumenti agente: casa naturale ai/ (mcp/ per MCP). Stato di tutte le righe: `proposto`.
-
-| Vecchio | Nuovo proposto | Scopo | Nota | Stato |
-|---|---|---|---|---|
 | `AGENT_GUIDE.md` | `ai/AGENT_GUIDE.md` | AGENT GUIDE | stub (<200 caratteri); omonimo con contenuto diverso: `agent_guide.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
 | `agent_guide.md` | `ai/agent_guide.md` | agent guide | identico anche a `raw/root-import/agent-guide.md`; stub (<200 caratteri); omonimo con contenuto diverso: `AGENT_GUIDE.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
-| `ai-methodologies.md` | `ai/ai-methodologies.md` | ai methodologies | stub (<200 caratteri); link in ingresso: 0 | proposto |
 | `mcp-server-recommended-uppercase.md` | `ai/mcp-server-recommended-uppercase.md` | mcp server recommended uppercase | stub (<200 caratteri); omonimo con contenuto diverso: `mcp_server_recommended.md`; link in ingresso: 0 | proposto |
 | `mcp-server-recommended.md` | `ai/mcp-server-recommended.md` | mcp server recommended | stub (<200 caratteri); omonimo con contenuto diverso: `mcp_server_recommended.md`; link in ingresso: 0 | proposto |
-| `mcp-tools-integration.md` | `ai/mcp-tools-integration.md` | MCP Tools Integration - Geo Module | canonico delle copie byte-identiche; link in ingresso: 0 | proposto |
 | `mcp_server_recommended.md` | `ai/mcp_server_recommended.md` | MCP Server Consigliati per il Modulo Geo | omonimo con contenuto diverso: `mcp-server-recommended.md`; collisione di maiuscole nella destinazione; link in ingresso: 1 | proposto |
 | `mcp_server_recommended.md` | `ai/mcp_server_recommended.md` | MCP Server Consigliati per il Modulo Geo | omonimo con contenuto diverso: `mcp-server-recommended.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
 | `mcp_server_recommended.md` | `ai/mcp_server_recommended.md` | MCP Server Consigliati per il Modulo Geo | omonimo con contenuto diverso: `mcp-server-recommended-uppercase.md`; link in ingresso: 0 | proposto |
 | `mcp_tools_integration.md` | `ai/mcp_tools_integration.md` | MCP Tools Integration - Geo Module | omonimo con contenuto diverso: `mcp-tools-integration.md`; link in ingresso: 0 | proposto |
 | `mcp_tools_integration.md` | `wiki/_archive/duplicates/mcp_tools_integration.md` | MCP Tools Integration - Geo Module | copia byte-identica di `mcp-tools-integration.md`; link in ingresso: 0 | proposto |
-| `ON-DEMAND-PATTERN.md` | `ai/ON-DEMAND-PATTERN.md` | On-Demand Pattern - Module Geo | omonimo con contenuto diverso: `on-demand-pattern.md`; collisione di maiuscole nella destinazione; link in ingresso: 2 | proposto |
-| `on-demand-pattern.md` | `ai/on-demand-pattern.md` | On-Demand Pattern - Module Geo | omonimo con contenuto diverso: `ON-DEMAND-PATTERN.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
-| `QMD-SETUP.md` | `ai/QMD-SETUP.md` | QMD SETUP | stub (<200 caratteri); omonimo con contenuto diverso: `qmd-setup.md`; collisione di maiuscole nella destinazione; link in ingresso: 2 | proposto |
-| `qmd-setup.md` | `ai/qmd-setup.md` | qmd setup | stub (<200 caratteri); omonimo con contenuto diverso: `QMD-SETUP.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
-| `visual-tools.md` | `ai/visual-tools.md` | Visual Regression & Documentation Tool (Playwright) | link in ingresso: 0 | proposto |
-| `windsurf-enums.md` | `ai/windsurf-enums.md` | Regole per gli Enum nel Modulo Geo (Windsurf) | link in ingresso: 0 | proposto |
-| `windsurf.md` | `ai/windsurf.md` | Entità Geografiche - Windsurf | link in ingresso: 0 | proposto |
 
-## Gruppo I: Azioni e logica applicativa (10)
+**Gruppo I: Azioni e logica applicativa (10)**
 
-Motivo del gruppo: Actions/cast: casa naturale actions/. Stato di tutte le righe: `proposto`.
-
-| Vecchio | Nuovo proposto | Scopo | Nota | Stato |
-|---|---|---|---|---|
-| `bulk-coordinate-updates.md` | `actions/bulk-coordinate-updates.md` | Bulk Coordinate Updates | link in ingresso: 1 | proposto |
-| `cast-actions-centralized.md` | `actions/cast-actions-centralized.md` | Azioni Cast Centralizzate - Regola di Progetto | link in ingresso: 0 | proposto |
-| `casting-actions-usage.md` | `actions/casting-actions-usage.md` | Uso delle Azioni di Cast Xot | link in ingresso: 1 | proposto |
 | `geo-actions-sumy.md` | `actions/geo-actions-sumy.md` | Geo Actions Summary | link in ingresso: 0 | proposto |
-| `geo-actions-sumy.md` | `actions/geo-actions-sumy.md` | Geo Actions Summary | nome corrotto o sospetto; link in ingresso: 0 | proposto |
-| `geo-actions.md` | `actions/geo-actions.md` | Geo Actions Architecture | link in ingresso: 0 | proposto |
-| `queueable-action-testing.md` | `actions/queueable-action-testing.md` | Testare le QueueableAction: convenzione di chiamata | link in ingresso: 0 | proposto |
-| `queueable-actions.md` | `actions/queueable-actions.md` | Queueable Actions - Geo Module Doctrine | link in ingresso: 0 | proposto |
-| `update-coordinates-bulk-action.md` | `actions/update-coordinates-bulk-action.md` | UpdateCoordinatesBulkAction - Azione Riutilizzabile per Aggiornamento Coord | link in ingresso: 0 | proposto |
-| `update-coordinates-refactoring-completed.md` | `actions/update-coordinates-refactoring-completed.md` | Refactoring Update Coordinates Bulk Action | link in ingresso: 0 | proposto |
 
-## Gruppo J: Modello indirizzo, comuni, Sushi e JSON (127)
+**Gruppo J: Modello indirizzo, comuni, Sushi e JSON (127)**
 
-Motivo del gruppo: modello dati geografico: casa naturale models/. Stato di tutte le righe: `proposto`.
-
-| Vecchio | Nuovo proposto | Scopo | Nota | Stato |
-|---|---|---|---|---|
-| `address-column-implementation-complete.md` | `models/address-column-implementation-complete.md` | AddressColumn Implementation Complete | link in ingresso: 0 | proposto |
-| `address-column-implementation.md` | `models/address-column-implementation.md` | AddressColumn Implementation Plan | link in ingresso: 1 | proposto |
-| `address-implementation.md` | `models/address-implementation.md` | Implementazione del Modello Address | canonico delle copie byte-identiche; link in ingresso: 14 | proposto |
-| `address-item-enum-guide.md` | `models/address-item-enum-guide.md` | AddressItemEnum - Comprehensive Guide | link in ingresso: 0 | proposto |
-| `address-migration-guide.md` | `wiki/_archive/duplicates/address-migration-guide.md` | Guida alla Migrazione del Modello Address | copia byte-identica di `address-migration-guide.md`; link in ingresso: 0 | proposto |
-| `address-migration.md` | `models/address-migration.md` | address migration | stub (<200 caratteri); link in ingresso: 0 | proposto |
-| `address-model-italian.md` | `models/address-model-italian.md` | Modello Address per Indirizzi Italiani | canonico delle copie byte-identiche; link in ingresso: 3 | proposto |
-| `address-relationships.md` | `models/address-relationships.md` | Relazioni del Modello Address | canonico delle copie byte-identiche; link in ingresso: 0 | proposto |
-| `address-translation-fixes-.md` | `models/address-translation-fixes-.md` | Correzioni Traduzioni Address - Gennaio 2025 | omonimo con contenuto diverso: `address-translation-fixes.md`; link in ingresso: 0 | proposto |
 | `address-translation-fixes.md` | `models/address-translation-fixes.md` | Correzioni Traduzioni Address - Gennaio 2025 | nome corrotto o sospetto; link in ingresso: 0 | proposto |
-| `address-translation-fixes-1.md` | `models/address-translation-fixes-1.md` | Correzioni Traduzioni Address - Gennaio 2025 | nome corrotto o sospetto; link in ingresso: 0 | proposto |
-| `address-translation-fixes.md` | `models/address-translation-fixes.md` | Correzioni Traduzioni Address - Gennaio 2025 | omonimo con contenuto diverso: `address-translation-fixes-.md`; link in ingresso: 1 | proposto |
-| `address-translationes.md` | `models/address-translationes.md` | Correzioni Traduzioni Address - Gennaio 2025 | nome corrotto o sospetto; link in ingresso: 0 | proposto |
 | `address-implementation.md` | `wiki/_archive/duplicates/address-implementation.md` | Implementazione del Modello Address | copia byte-identica di `address-implementation.md`; link in ingresso: 0 | proposto |
 | `address-migration-guide.md` | `models/address-migration-guide.md` | Guida alla Migrazione del Modello Address | canonico delle copie byte-identiche; link in ingresso: 1 | proposto |
 | `address-model-italian.md` | `wiki/_archive/duplicates/address-model-italian.md` | Modello Address per Indirizzi Italiani | copia byte-identica di `address-model-italian.md`; link in ingresso: 0 | proposto |
 | `address-relationships.md` | `wiki/_archive/duplicates/address-relationships.md` | Relazioni del Modello Address | copia byte-identica di `address-relationships.md`; link in ingresso: 0 | proposto |
-| `addressitemenum-translations-complete.md` | `models/addressitemenum-translations-complete.md` | AddressItemEnum Translations - Complete Implementation | link in ingresso: 0 | proposto |
-| `complete-models-factory-seeder.md` | `models/complete-models-factory-seeder.md` | complete models factory seeder | stub (<200 caratteri); link in ingresso: 0 | proposto |
-| `comune-implementation.md` | `models/comune-implementation.md` | Implementazione del Modello Comune | canonico delle copie byte-identiche; link in ingresso: 0 | proposto |
-| `comune-model.md` | `models/comune-model.md` | Modello Comune | canonico delle copie byte-identiche; link in ingresso: 14 | proposto |
-| `comune-sushi-analisi.md` | `models/comune-sushi-analisi.md` | Analisi: Comune.php come modello Laravel Sushi | canonico delle copie byte-identiche; link in ingresso: 11 | proposto |
-| `comune-sushi-analysis.md` | `models/comune-sushi-analysis.md` | Analisi: Comune.php come modello Laravel Sushi | link in ingresso: 1 | proposto |
-| `comune-sushi-conversion.md` | `models/comune-sushi-conversion.md` | Analisi: Conversione del Modello Comune a Laravel Sushi | canonico delle copie byte-identiche; link in ingresso: 9 | proposto |
 | `comune-sushi-implementation.md` | `models/comune-sushi-implementation.md` | Implementazione Sushi per il Modello Comune | nome corrotto o sospetto; link in ingresso: 0 | proposto |
-| `comune-sushi-implementation.md` | `models/comune-sushi-implementation.md` | comune sushi implementation | stub (<200 caratteri); omonimo con contenuto diverso: `comune-sushi-implementation.md`; link in ingresso: 3 | proposto |
-| `comune-sushi-implementazione.md` | `models/comune-sushi-implementazione.md` | Implementazione di Comune.php con Laravel Sushi | canonico delle copie byte-identiche; link in ingresso: 12 | proposto |
-| `comune-unification-analysis.md` | `models/comune-unification-analysis.md` | Analisi: Unificazione dei modelli geografici in Comune.php | link in ingresso: 0 | proposto |
-| `comune-unificazione-analisi.md` | `models/comune-unificazione-analisi.md` | Analisi: Unificazione dei modelli geografici in Comune.php | canonico delle copie byte-identiche; link in ingresso: 14 | proposto |
-| `comune-unificazione-analysis.md` | `models/comune-unificazione-analysis.md` | comune unificazione analysis | stub (<200 caratteri); link in ingresso: 0 | proposto |
 | `comune-implementation.md` | `wiki/_archive/duplicates/comune-implementation.md` | Implementazione del Modello Comune | copia byte-identica di `comune-implementation.md`; link in ingresso: 0 | proposto |
 | `comune-model.md` | `wiki/_archive/duplicates/comune-model.md` | Modello Comune | copia byte-identica di `comune-model.md`; link in ingresso: 0 | proposto |
 | `comune-sushi-analisi.md` | `wiki/_archive/duplicates/comune-sushi-analisi.md` | Analisi: Comune.php come modello Laravel Sushi | copia byte-identica di `comune-sushi-analisi.md`; link in ingresso: 0 | proposto |
@@ -574,91 +232,31 @@ Motivo del gruppo: modello dati geografico: casa naturale models/. Stato di tutt
 | `comune-sushi-implementation.md` | `models/comune-sushi-implementation.md` | Implementazione Sushi per il Modello Comune | omonimo con contenuto diverso: `comune-sushi-implementation.md`; link in ingresso: 0 | proposto |
 | `comune-sushi-implementazione.md` | `wiki/_archive/duplicates/comune-sushi-implementazione.md` | Implementazione di Comune.php con Laravel Sushi | copia byte-identica di `comune-sushi-implementazione.md`; link in ingresso: 0 | proposto |
 | `comune-unificazione-analisi.md` | `wiki/_archive/duplicates/comune-unificazione-analisi.md` | Analisi: Unificazione dei modelli geografici in Comune.php | copia byte-identica di `comune-unificazione-analisi.md`; link in ingresso: 3 | proposto |
-| `comuni-json-usage.md` | `models/comuni-json-usage.md` | Using comuni.json for Location Data | canonico delle copie byte-identiche; link in ingresso: 6 | proposto |
 | `comuni-json-usage.md` | `wiki/_archive/duplicates/comuni-json-usage.md` | Using comuni.json for Location Data | copia byte-identica di `comuni-json-usage.md`; link in ingresso: 0 | proposto |
-| `consolidamento-modelli-geografici.md` | `models/consolidamento-modelli-geografici.md` | Analisi del Consolidamento dei Modelli Geografici | canonico delle copie byte-identiche; link in ingresso: 12 | proposto |
 | `consolidamento-modelli-geografici.md` | `wiki/_archive/duplicates/consolidamento-modelli-geografici.md` | Analisi del Consolidamento dei Modelli Geografici | copia byte-identica di `consolidamento-modelli-geografici.md`; link in ingresso: 3 | proposto |
-| `database-population-guide.md` | `models/database-population-guide.md` | Guida al Popolamento Database - Laraxot nome progetto | link in ingresso: 0 | proposto |
-| `database-seeding.md` | `models/database-seeding.md` | Database Seeding - Moduli nome modulo e nome progetto | link in ingresso: 1 | proposto |
-| `databases.md` | `models/databases.md` | databases | stub (<200 caratteri); link in ingresso: 3 | proposto |
-| `enums-implementation.md` | `models/enums-implementation.md` | Implementazione degli Enum nel Modulo Geo | canonico delle copie byte-identiche; link in ingresso: 1 | proposto |
-| `enums.md` | `models/enums.md` | Regole per gli Enum nel Modulo Geo | link in ingresso: 0 | proposto |
 | `enums-implementation.md` | `wiki/_archive/duplicates/enums-implementation.md` | Implementazione degli Enum nel Modulo Geo | copia byte-identica di `enums-implementation.md`; link in ingresso: 0 | proposto |
-| `factory-creation-geo-module.md` | `models/factory-creation-geo-module.md` | Factory Creation - Geo Module | link in ingresso: 1 | proposto |
-| `factory-seeder-consolidated.md` | `models/factory-seeder-consolidated.md` | Factory e Seeder Consolidati - Progetto nome progetto | link in ingresso: 0 | proposto |
-| `geo-entities.md` | `wiki/_archive/duplicates/geo-entities.md` | Entità Geografiche | copia byte-identica di `geo-entities.md`; link in ingresso: 2 | proposto |
 | `geo-json-model.md` | `models/geo-json-model.md` | Modello GeoJsonModel (ispirato a Squire) per Laravel | nome corrotto o sospetto; link in ingresso: 0 | proposto |
-| `geo-json-model-1.md` | `models/geo-json-model-1.md` | Modello GeoJsonModel (ispirato a Squire) per Laravel | nome corrotto o sospetto; link in ingresso: 0 | proposto |
-| `geo-json-model.md` | `models/geo-json-model.md` | geo json model | stub (<200 caratteri); omonimo con contenuto diverso: `geo-json-model.md`; link in ingresso: 33 | proposto |
-| `geo-json-vs-sushi-comparison.md` | `models/geo-json-vs-sushi-comparison.md` | GeoJsonModel vs Laravel Sushi: Analisi e Confronto | canonico delle copie byte-identiche; link in ingresso: 9 | proposto |
-| `geo-sushi-comparison-1.md` | `models/geo-sushi-comparison-1.md` | Confronto: GeoJsonModel (readonly JSON) vs Laravel Sushi | nome corrotto o sospetto; link in ingresso: 0 | proposto |
-| `geo-sushi-comparison.md` | `models/geo-sushi-comparison.md` | Confronto: GeoJsonModel (readonly JSON) vs Laravel Sushi | canonico delle copie byte-identiche; link in ingresso: 19 | proposto |
 | `geo-entities.md` | `models/geo-entities.md` | Entità Geografiche | canonico delle copie byte-identiche; link in ingresso: 16 | proposto |
 | `geo-json-model.md` | `models/geo-json-model.md` | Modello GeoJsonModel (ispirato a Squire) per Laravel | omonimo con contenuto diverso: `geo-json-model.md`; link in ingresso: 3 | proposto |
 | `geo-json-vs-sushi-comparison.md` | `wiki/_archive/duplicates/geo-json-vs-sushi-comparison.md` | GeoJsonModel vs Laravel Sushi: Analisi e Confronto | copia byte-identica di `geo-json-vs-sushi-comparison.md`; link in ingresso: 0 | proposto |
 | `geo-sushi-comparison.md` | `wiki/_archive/duplicates/geo-sushi-comparison.md` | Confronto: GeoJsonModel (readonly JSON) vs Laravel Sushi | copia byte-identica di `geo-sushi-comparison.md`; link in ingresso: 0 | proposto |
-| `geographic-data-management-compendium.md` | `models/geographic-data-management-compendium.md` | Compendio sulla Gestione dei Dati Geografici in main module | link in ingresso: 0 | proposto |
-| `geographic-models-consolidation.md` | `models/geographic-models-consolidation.md` | Analisi del Consolidamento dei Modelli Geografici | link in ingresso: 0 | proposto |
-| `geojson-model-vs-sushi.md` | `models/geojson-model-vs-sushi.md` | Analisi Comparativa: GeoJsonModel vs Laravel Sushi | omonimo con contenuto diverso: `geojsonmodel-vs-sushi.md`; link in ingresso: 0 | proposto |
-| `geojson-vs-sushi-comparison.md` | `models/geojson-vs-sushi-comparison.md` | GeoJsonModel vs Laravel Sushi: Analisi e Confronto | omonimo con contenuto diverso: `geo-json-vs-sushi-comparison.md`; link in ingresso: 0 | proposto |
-| `geojsonmodel-vs-sushi.md` | `models/geojsonmodel-vs-sushi.md` | Analisi Comparativa: GeoJsonModel vs Laravel Sushi | canonico delle copie byte-identiche; link in ingresso: 9 | proposto |
 | `geojsonmodel-vs-sushi.md` | `wiki/_archive/duplicates/geojsonmodel-vs-sushi.md` | Analisi Comparativa: GeoJsonModel vs Laravel Sushi | copia byte-identica di `geojsonmodel-vs-sushi.md`; link in ingresso: 0 | proposto |
-| `gestione-dati-geografici-compendio.md` | `models/gestione-dati-geografici-compendio.md` | Compendio sulla Gestione dei Dati Geografici in main module | canonico delle copie byte-identiche; link in ingresso: 3 | proposto |
 | `gestione-dati-geografici-compendio.md` | `wiki/_archive/duplicates/gestione-dati-geografici-compendio.md` | Compendio sulla Gestione dei Dati Geografici in main module | copia byte-identica di `gestione-dati-geografici-compendio.md`; link in ingresso: 0 | proposto |
-| `gestioneati-geografici-compendio.md` | `models/gestioneati-geografici-compendio.md` | gestioneati geografici compendio | stub (<200 caratteri); nome corrotto o sospetto; link in ingresso: 0 | proposto |
-| `has-address-trait.md` | `models/has-address-trait.md` | Trait HasAddress | canonico delle copie byte-identiche; link in ingresso: 3 | proposto |
 | `has-address-trait.md` | `wiki/_archive/duplicates/has-address-trait.md` | Trait HasAddress | copia byte-identica di `has-address-trait.md`; link in ingresso: 0 | proposto |
-| `json-database.md` | `models/json-database.md` | JSON come Database per Dati Geografici | canonico delle copie byte-identiche; link in ingresso: 11 | proposto |
 | `json-usage.md` | `models/json-usage-1.md` | Utilizzo del file JSON dei comuni | nome corrotto o sospetto; link in ingresso: 0 | proposto |
-| `json-usage.md` | `models/json-usage.md` | Utilizzo del file JSON dei comuni | canonico delle copie byte-identiche; link in ingresso: 3 | proposto |
 | `json-database.md` | `wiki/_archive/duplicates/json-database.md` | JSON come Database per Dati Geografici | copia byte-identica di `json-database.md`; link in ingresso: 0 | proposto |
 | `json-usage.md` | `wiki/_archive/duplicates/json-usage.md` | Utilizzo del file JSON dei comuni | copia byte-identica di `json-usage.md`; link in ingresso: 0 | proposto |
-| `jsonatabase.md` | `models/jsonatabase.md` | jsonatabase | stub (<200 caratteri); nome corrotto o sospetto; link in ingresso: 0 | proposto |
-| `laravel-sushi-analysis.md` | `models/laravel-sushi-analysis.md` | Laravel Sushi: Analisi Approfondita | canonico delle copie byte-identiche; link in ingresso: 11 | proposto |
-| `laravel-sushi-guide.md` | `models/laravel-sushi-guide.md` | Laravel Sushi: Guida Completa | canonico delle copie byte-identiche; link in ingresso: 0 | proposto |
-| `laravel-sushi.md` | `models/laravel-sushi.md` | laravel sushi | stub (<200 caratteri); link in ingresso: 0 | proposto |
 | `laravel-sushi-analysis.md` | `wiki/_archive/duplicates/laravel-sushi-analysis.md` | Laravel Sushi: Analisi Approfondita | copia byte-identica di `laravel-sushi-analysis.md`; link in ingresso: 0 | proposto |
 | `laravel-sushi-guide.md` | `wiki/_archive/duplicates/laravel-sushi-guide.md` | Laravel Sushi: Guida Completa | copia byte-identica di `laravel-sushi-guide.md`; link in ingresso: 0 | proposto |
-| `migration-guide.md` | `models/migration-guide.md` | Migration Guide: Moving from main module to Geo Module | canonico delle copie byte-identiche; link in ingresso: 7 | proposto |
-| `migration-morphs-strategy.md` | `models/migration-morphs-strategy.md` | Strategia Migrazioni e Morphs Polymorphic - nome progetto | link in ingresso: 0 | proposto |
-| `migration.md` | `models/migration.md` | migration | stub (<200 caratteri); link in ingresso: 0 | proposto |
 | `migration-guide.md` | `wiki/_archive/duplicates/migration-guide.md` | Migration Guide: Moving from main module to Geo Module | copia byte-identica di `migration-guide.md`; link in ingresso: 0 | proposto |
-| `missing-factories-audit.md` | `models/missing-factories-audit.md` | Factory Mancanti - Modulo Geo | link in ingresso: 0 | proposto |
-| `model-classification.md` | `models/model-classification.md` | Geo Module - Model Classification | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `models/model-classification.md`; link in ingresso: 0 | proposto |
-| `model-factory-seeder-audit.md` | `models/model-factory-seeder-audit.md` | Model/Factory/Seeder Audit | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `models/model-factory-seeder-audit.md`; link in ingresso: 0 | proposto |
 | `model-inheritance-pattern.md` | `models/model-inheritance-pattern.md` | Principio di Ereditarietà nei Modelli | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; canonico delle copie byte-identiche; identico anche a `models/model-inheritance-pattern.md`; link in ingresso: 0 | proposto |
-| `model-inheritance.md` | `models/model-inheritance.md` | model inheritance | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `models/model-inheritance.md`; stub (<200 caratteri); link in ingresso: 0 | proposto |
-| `model-testing-philosophy.md` | `models/model-testing-philosophy.md` | Filosofia dei Test: Modelli "Slim" - NO Test Inutili | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `models/model-testing-philosophy.md`; link in ingresso: 3 | proposto |
 | `model-inheritance-pattern.md` | `wiki/_archive/duplicates/model-inheritance-pattern.md` | Principio di Ereditarietà nei Modelli | copia byte-identica di `model-inheritance-pattern.md`; identico anche a `models/model-inheritance-pattern.md`; link in ingresso: 0 | proposto |
-| `modelli-factory-seeder-analisi.md` | `wiki/_archive/duplicates/modelli-factory-seeder-analisi.md` | Analisi Modelli, Factory e Seeder - Modulo Geo | copia byte-identica di `modelli-factory-seeder-analisi.md`; link in ingresso: 0 | proposto |
 | `modelli-factory-seeder-analisi.md` | `models/modelli-factory-seeder-analisi.md` | Analisi Modelli, Factory e Seeder - Modulo Geo | canonico delle copie byte-identiche; link in ingresso: 1 | proposto |
-| `models-factory-seeder-analysis.md` | `models/models-factory-seeder-analysis.md` | Analisi Modelli, Factory e Seeder - Modulo Geo | DESTINAZIONE GIA OCCUPATA da un file diverso: confrontare prima di spostare; link in ingresso: 0 | proposto |
-| `models-migrations-status.md` | `models/models-migrations-status.md` | Geo - Stato Modelli / Migration / Seeder / Factory | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `models/models-migrations-status.md`; link in ingresso: 0 | proposto |
-| `modules-factory-seeder-analysis.md` | `models/modules-factory-seeder-analysis.md` | Complete Modules Factory & Seeder Analysis | link in ingresso: 0 | proposto |
-| `modules-factory-seeder.md` | `models/modules-factory-seeder.md` | Analisi Completa Modelli, Factory e Seeder - Sistema nome progetto | link in ingresso: 0 | proposto |
-| `morphs-relationship-patterns.md` | `models/morphs-relationship-patterns.md` | Pattern di Relazioni Polimorfiche nell'Ecosistema main module | canonico delle copie byte-identiche; link in ingresso: 5 | proposto |
-| `morphs-relationships.md` | `models/morphs-relationships.md` | morphs relationships | stub (<200 caratteri); link in ingresso: 0 | proposto |
 | `morphs-relationship-patterns.md` | `wiki/_archive/duplicates/morphs-relationship-patterns.md` | Pattern di Relazioni Polimorfiche nell'Ecosistema main module | copia byte-identica di `morphs-relationship-patterns.md`; link in ingresso: 0 | proposto |
-| `place-address-schemaorg.md` | `models/place-address-schemaorg.md` | Place, Address e la separazione Regione/Provincia negli indirizzi italiani | canonico delle copie byte-identiche; link in ingresso: 3 | proposto |
 | `place-address-schemaorg.md` | `wiki/_archive/duplicates/place-address-schemaorg.md` | Place, Address e la separazione Regione/Provincia negli indirizzi italiani | copia byte-identica di `place-address-schemaorg.md`; link in ingresso: 0 | proposto |
-| `poligon.md` | `models/poligon.md` | poligon | stub (<200 caratteri); link in ingresso: 3 | proposto |
-| `polygon-integration.md` | `models/polygon-integration.md` | poligon | link in ingresso: 1 | proposto |
-| `polygon-mysql-integration.md` | `models/polygon-mysql-integration.md` | polygon_mysql | link in ingresso: 0 | proposto |
 | `polygon-mysql.md` | `models/polygon-mysql.md` | polygon mysql | stub (<200 caratteri); omonimo con contenuto diverso: `polygon_mysql.md`; link in ingresso: 0 | proposto |
-| `polygon.md` | `models/polygon.md` | polygon | link in ingresso: 0 | proposto |
 | `polygon_mysql.md` | `models/polygon_mysql.md` | polygon mysql | omonimo con contenuto diverso: `polygon-mysql.md`; link in ingresso: 3 | proposto |
-| `principi-migrazioni-laraxot-uuid-polimorfismo.md` | `models/principi-migrazioni-laraxot-uuid-polimorfismo.md` | principi migrazioni laraxot uuid polimorfismo | stub (<200 caratteri); link in ingresso: 0 | proposto |
-| `refactoring-bashscriptsatabase-seeding.md` | `models/refactoring-bashscriptsatabase-seeding.md` | Refactoring Bashscripts Database Seeding - Rimozione Riferimenti Specifici | nome corrotto o sospetto; link in ingresso: 0 | proposto |
-| `structure.md` | `models/structure.md` | Modulo Geo | link in ingresso: 9 | proposto |
-| `sushi-command.md` | `models/sushi-command.md` | sushi command | canonico delle copie byte-identiche; stub (<200 caratteri); link in ingresso: 4 | proposto |
-| `sushi-configuration.md` | `models/sushi-configuration.md` | Configurazione Sushi | canonico delle copie byte-identiche; link in ingresso: 2 | proposto |
-| `sushi-implementation-analysis.md` | `models/sushi-implementation-analysis.md` | Analisi Implementazione Comune con Laravel Sushi | canonico delle copie byte-identiche; link in ingresso: 6 | proposto |
-| `sushi-implementation-guide.md` | `models/sushi-implementation-guide.md` | Sushi Implementation for Comune Model | canonico delle copie byte-identiche; link in ingresso: 0 | proposto |
 | `sushi-implementation.md` | `models/sushi-implementation.md` | sushi implementation | stub (<200 caratteri); omonimo con contenuto diverso: `sushi_implementation.md`; link in ingresso: 1 | proposto |
-| `sushi-models-dependency-cycle-fix.md` | `models/sushi-models-dependency-cycle-fix.md` | Sushi Models - Dependency Cycle Fix | canonico delle copie byte-identiche; link in ingresso: 0 | proposto |
-| `sushi-modelsependency-cycle.md` | `models/sushi-modelsependency-cycle.md` | sushi modelsependency cycle | stub (<200 caratteri); nome corrotto o sospetto; link in ingresso: 0 | proposto |
-| `sushi-to-jsons-analysis.md` | `models/sushi-to-jsons-analysis.md` | Analisi di SushiToJsons per il Modello Comune | canonico delle copie byte-identiche; link in ingresso: 14 | proposto |
-| `sushi-to-jsons.md` | `models/sushi-to-jsons.md` | sushi to jsons | stub (<200 caratteri); link in ingresso: 0 | proposto |
 | `sushi_command.md` | `wiki/_archive/duplicates/sushi_command.md` | sushi command | copia byte-identica di `sushi-command.md`; stub (<200 caratteri); link in ingresso: 0 | proposto |
 | `sushi-configuration.md` | `wiki/_archive/duplicates/sushi-configuration.md` | Configurazione Sushi | copia byte-identica di `sushi-configuration.md`; link in ingresso: 0 | proposto |
 | `sushi_implementation.md` | `models/sushi_implementation.md` | Implementazione di Sushi nel Modulo Geo | omonimo con contenuto diverso: `sushi-implementation.md`; link in ingresso: 0 | proposto |
@@ -667,283 +265,74 @@ Motivo del gruppo: modello dati geografico: casa naturale models/. Stato di tutt
 | `sushi-models-dependency-cycle-fix.md` | `wiki/_archive/duplicates/sushi-models-dependency-cycle-fix.md` | Sushi Models - Dependency Cycle Fix | copia byte-identica di `sushi-models-dependency-cycle-fix.md`; link in ingresso: 0 | proposto |
 | `sushi-to-jsons-analysis.md` | `wiki/_archive/duplicates/sushi-to-jsons-analysis.md` | Analisi di SushiToJsons per il Modello Comune | copia byte-identica di `sushi-to-jsons-analysis.md`; link in ingresso: 0 | proposto |
 
-## Gruppo K: Componenti Filament, indirizzo e mappa (65)
+**Gruppo K: Componenti Filament, indirizzo e mappa (65)**
 
-Motivo del gruppo: componente/risorsa Filament, picker, mappa: casa naturale filament/. Stato di tutte le righe: `proposto`.
-
-| Vecchio | Nuovo proposto | Scopo | Nota | Stato |
-|---|---|---|---|---|
-| `address-autocomplete-integration.md` | `filament/address-autocomplete-integration.md` | address_autocomplete | link in ingresso: 0 | proposto |
-| `address-autocomplete.md` | `wiki/_archive/duplicates/address-autocomplete.md` | address autocomplete | copia byte-identica di `address-autocomplete.md`; link in ingresso: 1 | proposto |
-| `address-field-component.md` | `filament/address-field-component.md` | Geo Module - AddressInput Component | link in ingresso: 2 | proposto |
-| `address-field.md` | `filament/address-field.md` | Address Field Component - Geolocalizzazione con Reverse Geocoding | link in ingresso: 1 | proposto |
-| `address-input-component.md` | `filament/address-input-component.md` | AddressInput Component - Filament Field con Geolocalizzazione | link in ingresso: 3 | proposto |
-| `address-input-implementation-summary.md` | `filament/address-input-implementation-summary.md` | AddressInput Component Implementation Summary | link in ingresso: 0 | proposto |
 | `address-resource.md` | `filament/address-resource.md` | Risorsa Filament per il Modello Address | nome corrotto o sospetto; link in ingresso: 0 | proposto |
 | `address-resource.md` | `filament/address-resource.md` | Risorsa Filament per il Modello Address | nome corrotto o sospetto; link in ingresso: 0 | proposto |
-| `address-resource-analysis.md` | `filament/address-resource-analysis.md` | Analisi AddressResource.php | omonimo con contenuto diverso: `addressresource-analysis.md`; link in ingresso: 0 | proposto |
-| `address-resource-improvements.md` | `filament/address-resource-improvements.md` | Suggerimenti di Miglioramento per AddressResource.php | omonimo con contenuto diverso: `addressresource-improvements.md`; link in ingresso: 0 | proposto |
-| `address-resource-summary.md` | `filament/address-resource-summary.md` | Sintesi Analisi AddressResource - Modulo Geo | omonimo con contenuto diverso: `addressresource-summary.md`; link in ingresso: 0 | proposto |
-| `address-resource-sumy.md` | `filament/address-resource-sumy.md` | Sintesi Analisi AddressResource - Modulo Geo | nome corrotto o sospetto; omonimo con contenuto diverso: `addressresource-sumy.md`; link in ingresso: 0 | proposto |
-| `address-resource.md` | `filament/address-resource.md` | address resource | DESTINAZIONE GIA OCCUPATA da un file diverso: confrontare prima di spostare; stub (<200 caratteri); omonimo con contenuto diverso: `address-resource.md`; link in ingresso: 4 | proposto |
 | `address-autocomplete.md` | `filament/address-autocomplete.md` | address autocomplete | canonico delle copie byte-identiche; link in ingresso: 3 | proposto |
 | `address-resource.md` | `filament/address-resource.md` | Risorsa Filament per il Modello Address | omonimo con contenuto diverso: `address-resource.md`; link in ingresso: 0 | proposto |
-| `addressresource-analysis.md` | `filament/addressresource-analysis.md` | Analisi AddressResource.php | omonimo con contenuto diverso: `address-resource-analysis.md`; link in ingresso: 0 | proposto |
-| `addressresource-improvements.md` | `filament/addressresource-improvements.md` | Suggerimenti di Miglioramento per AddressResource.php | omonimo con contenuto diverso: `address-resource-improvements.md`; link in ingresso: 0 | proposto |
-| `addressresource-summary.md` | `filament/addressresource-summary.md` | addressresource summary | stub (<200 caratteri); omonimo con contenuto diverso: `address-resource-summary.md`; link in ingresso: 0 | proposto |
-| `addressresource-sumy.md` | `filament/addressresource-sumy.md` | Sintesi Analisi AddressResource - Modulo Geo | nome corrotto o sospetto; omonimo con contenuto diverso: `address-resource-sumy.md`; link in ingresso: 0 | proposto |
-| `addressresource.md` | `filament/addressresource.md` | addressresource | stub (<200 caratteri); omonimo con contenuto diverso: `address-resource.md`; link in ingresso: 0 | proposto |
 | `addressresource_analysis.md` | `filament/addressresource_analysis.md` | Analisi AddressResource.php | omonimo con contenuto diverso: `address-resource-analysis.md`; link in ingresso: 3 | proposto |
 | `addressresource_improvements.md` | `filament/addressresource_improvements.md` | Suggerimenti di Miglioramento per AddressResource.php | omonimo con contenuto diverso: `address-resource-improvements.md`; link in ingresso: 3 | proposto |
 | `addressresource_summary.md` | `filament/addressresource_summary.md` | Sintesi Analisi AddressResource - Modulo Geo | omonimo con contenuto diverso: `address-resource-summary.md`; link in ingresso: 3 | proposto |
-| `addresssection-philosophy.md` | `filament/addresssection-philosophy.md` | AddressSection - Filosofia del Componente Riutilizzabile | link in ingresso: 0 | proposto |
-| `autocomplete-integration.md` | `filament/autocomplete-integration.md` | autocomplete | link in ingresso: 0 | proposto |
-| `autocomplete.md` | `filament/autocomplete.md` | autocomplete | link in ingresso: 3 | proposto |
-| `coordinate-picker-blade-fix.md` | `filament/coordinate-picker-blade-fix.md` | Coordinate Picker Blade Template Fix | link in ingresso: 0 | proposto |
-| `coordinate-picker-purpose.md` | `filament/coordinate-picker-purpose.md` | Scopo e Utilità del Coordinate Picker nella Creazione Ticket | link in ingresso: 3 | proposto |
-| `DAISYUI.md` | `filament/DAISYUI.md` | Geo Module - daisyUI Documentation | omonimo con contenuto diverso: `daisyui.md`; collisione di maiuscole nella destinazione; link in ingresso: 1 | proposto |
-| `daisyui.md` | `filament/daisyui.md` | Geo Module - daisyUI Documentation | omonimo con contenuto diverso: `DAISYUI.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
 | `filament-4x-compatibility.md` | `filament/filament-4x-compatibility.md` | Compatibilità Filament 4.x - Modulo Geo | omonimo con contenuto diverso: `filament_4x_compatibility.md`; link in ingresso: 0 | proposto |
-| `filament-5x-compatibility.md` | `filament/filament-5x-compatibility.md` | Filament 5.x compatibility - modulo Geo | link in ingresso: 0 | proposto |
-| `filament-forms-components.md` | `filament/filament-forms-components.md` | Geo Module - Filament Forms Components | link in ingresso: 3 | proposto |
-| `filament-geo-pickers-philosophy.md` | `filament/filament-geo-pickers-philosophy.md` | Geo Filament Pickers - Filosofia, Visione e Regole | link in ingresso: 1 | proposto |
-| `filament-integration.md` | `filament/filament-integration.md` | Integrazione con Filament | canonico delle copie byte-identiche; link in ingresso: 12 | proposto |
-| `filament-v4-upgrade-notes.md` | `filament/filament-v4-upgrade-notes.md` | Geo Module - Filament v4 Upgrade Notes | link in ingresso: 0 | proposto |
-| `filament-view-record-implementation.md` | `filament/filament-view-record-implementation.md` | Filament ViewRecord Implementation - Geo Module | link in ingresso: 0 | proposto |
-| `filament.md` | `filament/filament.md` | filament | link in ingresso: 9 | proposto |
 | `filament_4x_compatibility.md` | `filament/filament_4x_compatibility.md` | Compatibilità Filament 4.x - Modulo Geo | omonimo con contenuto diverso: `filament-4x-compatibility.md`; link in ingresso: 3 | proposto |
 | `filament-integration.md` | `wiki/_archive/duplicates/filament-integration.md` | Integrazione con Filament | copia byte-identica di `filament-integration.md`; link in ingresso: 0 | proposto |
-| `form-schema-reuse.md` | `filament/form-schema-reuse.md` | Riutilizzo degli Schemi Form tra Moduli | canonico delle copie byte-identiche; link in ingresso: 6 | proposto |
 | `form-schema-reuse.md` | `wiki/_archive/duplicates/form-schema-reuse.md` | Riutilizzo degli Schemi Form tra Moduli | copia byte-identica di `form-schema-reuse.md`; link in ingresso: 0 | proposto |
-| `geo-map-widget.md` | `filament/geo-map-widget.md` | GeoMapWidget | link in ingresso: 0 | proposto |
-| `helper-text-normalization-fix-.md` | `filament/helper-text-normalization-fix-.md` | Helper Text Normalization Fix - Modulo Geo | omonimo con contenuto diverso: `helper-text-normalization-fix.md`; link in ingresso: 0 | proposto |
-| `helper-text-normalization-fix.md` | `filament/helper-text-normalization-fix.md` | Helper Text Normalization Fix - Modulo Geo | omonimo con contenuto diverso: `helper-text-normalization-fix-.md`; link in ingresso: 0 | proposto |
-| `helper-text-normalization.md` | `filament/helper-text-normalization.md` | Helper Text Normalization Fix - Modulo Geo | link in ingresso: 0 | proposto |
-| `homepage-architecture-overview.md` | `filament/homepage-architecture-overview.md` | Architettura Homepage - Panoramica Sistema | link in ingresso: 0 | proposto |
-| `icon-design.md` | `filament/icon-design.md` | Geo Module - Icon Design | link in ingresso: 0 | proposto |
-| `leaflet-marker-map-input.md` | `filament/leaflet-marker-map-input.md` | LeafletMarkerMapInput Componente Filament | link in ingresso: 1 | proposto |
-| `location-select.md` | `filament/location-select.md` | Location Select Component | canonico delle copie byte-identiche; link in ingresso: 10 | proposto |
-| `location-spinner-ux.md` | `filament/location-spinner-ux.md` | Location Spinner UX Pattern | link in ingresso: 1 | proposto |
 | `location-select.md` | `wiki/_archive/duplicates/location-select.md` | Location Select Component | copia byte-identica di `location-select.md`; link in ingresso: 0 | proposto |
-| `map-lit-lessons-learned.md` | `filament/map-lit-lessons-learned.md` | Map-Lit: Lessons Learned & Error Resolution | link in ingresso: 1 | proposto |
-| `map-picker-lit.md` | `filament/map-picker-lit.md` | CoordinatePickerLit Component Implementation | link in ingresso: 0 | proposto |
-| `map-positioner.md` | `filament/map-positioner.md` | MapPositioner (Filament v5) | link in ingresso: 0 | proposto |
-| `map-test-integration.md` | `filament/map-test-integration.md` | map_test | link in ingresso: 0 | proposto |
 | `map-test.md` | `filament/map-test.md` | map test | stub (<200 caratteri); omonimo con contenuto diverso: `map_test.md`; link in ingresso: 0 | proposto |
-| `map-vista-di-default-e-posizione-non-disponibile.md` | `filament/map-vista-di-default-e-posizione-non-disponibile.md` | Mappa del picker: vista di default e posizione non disponibile | link in ingresso: 0 | proposto |
 | `map_test.md` | `filament/map_test.md` | map test | stub (<200 caratteri); omonimo con contenuto diverso: `map-test.md`; link in ingresso: 3 | proposto |
-| `navigation-translations-fixes.md` | `filament/navigation-translations-fixes.md` | Correzioni Traduzioni Navigation - Modulo Geo | link in ingresso: 0 | proposto |
-| `nested-resources.md` | `filament/nested-resources.md` | Geo Module - Nested Resource Implementation Guide | link in ingresso: 0 | proposto |
-| `static-map-clickable-implementation.md` | `filament/static-map-clickable-implementation.md` | Mappa Statica Cliccabile - Implementazione | link in ingresso: 1 | proposto |
-| `story-map-component-analysis.md` | `filament/story-map-component-analysis.md` | Analisi del Componente Mappa per Ticket Wizard | link in ingresso: 4 | proposto |
-| `translation-structure-expanded.md` | `filament/translation-structure-expanded.md` | translation structure expanded | stub (<200 caratteri); link in ingresso: 0 | proposto |
-| `translation.md` | `filament/translation.md` | Translation Audit Report - (DATE) | link in ingresso: 0 | proposto |
-| `wizard-location-data-flow.md` | `filament/wizard-location-data-flow.md` | Wizard Location Data Flow - Fix Documentation | link in ingresso: 0 | proposto |
 
-## Gruppo L: Testing (13)
+**Gruppo M: Architettura, filosofia e guide (48)**
 
-Motivo del gruppo: documentazione di test: casa naturale testing/. Stato di tutte le righe: `proposto`.
-
-| Vecchio | Nuovo proposto | Scopo | Nota | Stato |
-|---|---|---|---|---|
-| `architecture-testing-env.md` | `testing/architecture-testing-env.md` | Testing Environment | link in ingresso: 0 | proposto |
-| `basemodel-testing-lessons-learned.md` | `testing/basemodel-testing-lessons-learned.md` | BaseModel Testing - Lessons Learned (Gennaio 2025) | link in ingresso: 0 | proposto |
-| `module-testing-analysis.md` | `testing/module-testing-analysis.md` | Analisi Completa Testing e Factory Moduli - nome progetto | link in ingresso: 0 | proposto |
-| `testatabase-elimination-strategy.md` | `testing/testatabase-elimination-strategy.md` | Strategia di Eliminazione Database dai Test - nome progetto | nome corrotto o sospetto; link in ingresso: 0 | proposto |
-| `testing-architecture-overview.md` | `testing/testing-architecture-overview.md` | Architettura di Testing - nome progetto | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `testing/testing-architecture-overview.md`; link in ingresso: 3 | proposto |
-| `testing-guide.md` | `testing/testing-guide.md` | nome progetto Testing Guide | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `testing/testing-guide.md`; link in ingresso: 0 | proposto |
-| `testing-guidelines.md` | `testing/testing-guidelines.md` | Geo Module - Testing Guidelines | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `testing/testing-guidelines.md`; link in ingresso: 5 | proposto |
-| `testing-implementation-complete.md` | `testing/testing-implementation-complete.md` | Implementazione Completa Test Pest per Moduli nome progetto | DESTINAZIONE GIA OCCUPATA da un file diverso: confrontare prima di spostare; link in ingresso: 0 | proposto |
-| `testing-psr4-standards.md` | `testing/testing-psr4-standards.md` | Standard PSR-4 per i Test in Laraxot nome progetto | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `testing/testing-psr4-standards.md`; link in ingresso: 0 | proposto |
-| `testing-resolution.md` | `testing/testing-resolution.md` | Testing Error Resolution Guide - nome progetto Project | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `testing/testing-resolution.md`; link in ingresso: 0 | proposto |
-| `testing-strategy-modules.md` | `testing/testing-strategy-modules.md` | Strategia di Testing per i Moduli nome progetto | DESTINAZIONE GIA OCCUPATA da un file diverso: confrontare prima di spostare; link in ingresso: 1 | proposto |
-| `testing-testcase-database-connection-fix.md` | `testing/testing-testcase-database-connection-fix.md` | Fix: Geo TestCase - Database Connection Configuration | DESTINAZIONE GIA OCCUPATA da un file diverso: confrontare prima di spostare; link in ingresso: 0 | proposto |
-| `testing.md` | `testing/testing.md` | Testing in the Geo Module | destinazione gia occupata da un file IDENTICO: la copia in radice e superflua; identico anche a `testing/testing.md`; link in ingresso: 4 | proposto |
-
-## Gruppo M: Architettura, filosofia e guide (48)
-
-Motivo del gruppo: architettura/guida concettuale: casa naturale architecture/. Stato di tutte le righe: `proposto`.
-
-| Vecchio | Nuovo proposto | Scopo | Nota | Stato |
-|---|---|---|---|---|
-| `about.md` | `architecture/about.md` | BashScripts Fila3 | link in ingresso: 0 | proposto |
 | `advanced-features-backup.md` | `architecture/advanced-features-backup.md` | advanced features backup | stub (<200 caratteri); omonimo con contenuto diverso: `advanced_features.md`; link in ingresso: 0 | proposto |
 | `advanced-features.md` | `architecture/advanced-features.md` | advanced features | stub (<200 caratteri); omonimo con contenuto diverso: `advanced_features.md`; link in ingresso: 0 | proposto |
 | `advanced_features.md` | `architecture/advanced_features.md` | Funzionalità Avanzate del Modulo Geo | omonimo con contenuto diverso: `advanced-features.md`; collisione di maiuscole nella destinazione; link in ingresso: 1 | proposto |
 | `advanced_features.md` | `architecture/advanced_features.md` | Funzionalità Avanzate del Modulo Geo | omonimo con contenuto diverso: `advanced-features.md`; collisione di maiuscole nella destinazione; link in ingresso: 3 | proposto |
 | `advanced_features.md` | `architecture/advanced_features.md` | Funzionalità Avanzate del Modulo Geo | omonimo con contenuto diverso: `advanced-features-backup.md`; link in ingresso: 0 | proposto |
-| `app-integration.md` | `architecture/app-integration.md` | app | link in ingresso: 3 | proposto |
-| `app.md` | `architecture/app.md` | app | stub (<200 caratteri); link in ingresso: 3 | proposto |
-| `architectural-philosophy.md` | `architecture/architectural-philosophy.md` | Architectural Philosophy - Geo Module | link in ingresso: 1 | proposto |
-| `architectural-violation-fix-plan.md` | `architecture/architectural-violation-fix-plan.md` | PIANO DI CORREZIONE: Violazione Architetturale Critica | link in ingresso: 0 | proposto |
-| `architecture.md` | `architecture/architecture.md` | Geo Module Architecture | link in ingresso: 29 | proposto |
-| `comprehensive-backup.md` | `architecture/comprehensive-backup.md` | comprehensive backup | stub (<200 caratteri); link in ingresso: 0 | proposto |
 | `comprehensive-guide-backup.md` | `architecture/comprehensive-guide-backup.md` | comprehensive guide backup | stub (<200 caratteri); omonimo con contenuto diverso: `comprehensive_guide.md`; link in ingresso: 0 | proposto |
 | `comprehensive-guide.md` | `architecture/comprehensive-guide.md` | comprehensive guide | stub (<200 caratteri); omonimo con contenuto diverso: `comprehensive_guide.md`; link in ingresso: 0 | proposto |
-| `comprehensive.md` | `architecture/comprehensive.md` | comprehensive | stub (<200 caratteri); link in ingresso: 0 | proposto |
 | `comprehensive_guide.md` | `architecture/comprehensive_guide.md` | Comprehensive Guide for Geo Module | omonimo con contenuto diverso: `comprehensive-guide.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
 | `comprehensive_guide.md` | `architecture/comprehensive_guide.md` | Comprehensive Guide for Geo Module | omonimo con contenuto diverso: `comprehensive-guide.md`; collisione di maiuscole nella destinazione; link in ingresso: 3 | proposto |
 | `comprehensive_guide.md` | `architecture/comprehensive_guide.md` | Comprehensive Guide for Geo Module | omonimo con contenuto diverso: `comprehensive-guide-backup.md`; link in ingresso: 0 | proposto |
-| `dependencies.md` | `architecture/dependencies.md` | Dependencies (Module Geo) | link in ingresso: 1 | proposto |
-| `dependency-intelligence.md` | `architecture/dependency-intelligence.md` | Dependency Intelligence - Module Geo | link in ingresso: 1 | proposto |
-| `eloquent-integration.md` | `architecture/eloquent-integration.md` | __eloquent | link in ingresso: 0 | proposto |
-| `eloquent.md` | `architecture/eloquent.md` | eloquent | stub (<200 caratteri); omonimo con contenuto diverso: `--eloquent.md`; link in ingresso: 0 | proposto |
 | `implementation-summary-1.md` | `architecture/implementation-summary-1.md` | Riepilogo Implementazione AddressesField | nome corrotto o sospetto; link in ingresso: 0 | proposto |
 | `implementation-summary.md` | `architecture/implementation-summary.md` | Riepilogo Implementazione AddressesField | omonimo con contenuto diverso: `implementation_summary.md`; link in ingresso: 0 | proposto |
-| `implementation-sumy.md` | `architecture/implementation-sumy.md` | Riepilogo Implementazione AddressesField | canonico delle copie byte-identiche; nome corrotto o sospetto; link in ingresso: 0 | proposto |
-| `implementation.md` | `architecture/implementation.md` | implementation | stub (<200 caratteri); link in ingresso: 0 | proposto |
 | `implementation_summary.md` | `architecture/implementation_summary.md` | Riepilogo Implementazione AddressesField | omonimo con contenuto diverso: `implementation-summary.md`; link in ingresso: 0 | proposto |
 | `implementation-sumy.md` | `wiki/_archive/duplicates/implementation-sumy.md` | Riepilogo Implementazione AddressesField | copia byte-identica di `implementation-sumy.md`; nome corrotto o sospetto; link in ingresso: 0 | proposto |
-| `laravel-packages-integration.md` | `architecture/laravel-packages-integration.md` | laravel_packages | link in ingresso: 0 | proposto |
-| `laravel-packages.md` | `wiki/_archive/duplicates/laravel-packages.md` | laravel packages | copia byte-identica di `laravel-packages.md`; link in ingresso: 0 | proposto |
 | `laravel-packages.md` | `architecture/laravel-packages.md` | laravel packages | canonico delle copie byte-identiche; link in ingresso: 3 | proposto |
-| `logging-performance.md` | `architecture/logging-performance.md` | Logging Performance Optimization | link in ingresso: 0 | proposto |
-| `module-geo-1.md` | `architecture/module-geo-1.md` | Modulo Geo | nome corrotto o sospetto; link in ingresso: 0 | proposto |
-| `module-geo.md` | `wiki/_archive/duplicates/module-geo.md` | Modulo Geo | copia byte-identica di `module-geo.md`; link in ingresso: 0 | proposto |
-| `module-reusability-guidelines.md` | `architecture/module-reusability-guidelines.md` | Linee Guida per la Riusabilità dei Moduli Laraxot | link in ingresso: 0 | proposto |
-| `module-reusability-implementation-plan.md` | `architecture/module-reusability-implementation-plan.md` | Piano di Implementazione Riusabilità Moduli | link in ingresso: 0 | proposto |
-| `module.md` | `architecture/module.md` | module | stub (<200 caratteri); link in ingresso: 0 | proposto |
 | `module-geo.md` | `architecture/module-geo.md` | Modulo Geo | canonico delle copie byte-identiche; link in ingresso: 16 | proposto |
-| `PHILOSOPHY.md` | `architecture/PHILOSOPHY.md` | Geo Module Philosophy | omonimo con contenuto diverso: `philosophy.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
-| `philosophy.md` | `architecture/philosophy.md` | philosophy | stub (<200 caratteri); omonimo con contenuto diverso: `PHILOSOPHY.md`; collisione di maiuscole nella destinazione; link in ingresso: 1 | proposto |
-| `PROJECT-STRUCTURE.md` | `architecture/PROJECT-STRUCTURE.md` | Project Structure - Module Geo | omonimo con contenuto diverso: `project-structure.md`; collisione di maiuscole nella destinazione; link in ingresso: 0 | proposto |
-| `project-structure.md` | `architecture/project-structure.md` | Project Structure - Module Geo | omonimo con contenuto diverso: `PROJECT-STRUCTURE.md`; collisione di maiuscole nella destinazione; link in ingresso: 1 | proposto |
-| `readme-en.md` | `architecture/readme-en.md` | Geo - English presentation | link in ingresso: 0 | proposto |
-| `reusable-components-philosophy.md` | `architecture/reusable-components-philosophy.md` | Filosofia dei Componenti Riutilizzabili | link in ingresso: 1 | proposto |
-| `TECHNICAL.md` | `architecture/TECHNICAL.md` | Documentazione Tecnica Modulo Geo | omonimo con contenuto diverso: `technical.md`; collisione di maiuscole nella destinazione; link in ingresso: 4 | proposto |
-| `technical.md` | `architecture/technical.md` | technical | stub (<200 caratteri); omonimo con contenuto diverso: `TECHNICAL.md`; collisione di maiuscole nella destinazione; link in ingresso: 3 | proposto |
-| `tutorial.md` | `architecture/tutorial.md` | tutorial | link in ingresso: 3 | proposto |
-| `vite-build-configuration.md` | `architecture/vite-build-configuration.md` | Geo Module Vite Build Configuration | link in ingresso: 1 | proposto |
 
-## Gruppo N: Report di sessione e riepiloghi (8)
+**Gruppo N: Report di sessione e riepiloghi (8)**
 
-Motivo del gruppo: riepilogo di lavoro passato: storico, da archiviare. Stato di tutte le righe: `proposto`.
-
-| Vecchio | Nuovo proposto | Scopo | Nota | Stato |
-|---|---|---|---|---|
-| `changelog.md` | `wiki/_archive/reports/changelog.md` | Changelog | identico anche a `raw/root-import/changelog.md`; stub (<200 caratteri); omonimo con contenuto diverso: `CHANGELOG.md`; link in ingresso: 0 | proposto |
-| `github-actions-setup.md` | `wiki/_archive/reports/github-actions-setup.md` | GitHub Actions Setup - Semantic Versioning & Auto-Release | link in ingresso: 0 | proposto |
-| `github-interaction-log.md` | `wiki/_archive/reports/github-interaction-log.md` | GitHub Interaction Log - Module Geo | canonico delle copie byte-identiche; link in ingresso: 0 | proposto |
 | `github_interaction_log.md` | `wiki/_archive/reports/github_interaction_log.md` | GitHub Interaction Log - Module Geo | omonimo con contenuto diverso: `github-interaction-log.md`; link in ingresso: 0 | proposto |
 | `github_interaction_log.md` | `wiki/_archive/duplicates/github_interaction_log.md` | GitHub Interaction Log - Module Geo | copia byte-identica di `github-interaction-log.md`; link in ingresso: 0 | proposto |
-| `session-summary-refactoring.md` | `wiki/_archive/reports/session-summary-refactoring.md` | SESSION SUMMARY - Refactoring Module Inheritance | canonico delle copie byte-identiche; link in ingresso: 0 | proposto |
 | `SESSION_SUMMARY_REFACTORING.md` | `wiki/_archive/reports/SESSION_SUMMARY_REFACTORING.md` | SESSION SUMMARY - Refactoring Module Inheritance | omonimo con contenuto diverso: `session-summary-refactoring.md`; link in ingresso: 0 | proposto |
 | `session-summary-refactoring.md` | `wiki/_archive/duplicates/session-summary-refactoring.md` | SESSION SUMMARY - Refactoring Module Inheritance | copia byte-identica di `session-summary-refactoring.md`; link in ingresso: 0 | proposto |
 
-## Gruppo Z: File di configurazione e tooling copiati nella radice (50)
+**Gruppo Y: Da classificare (revisione umana) (6)**
 
-Motivo del gruppo: non e documentazione: copia di tooling del modulo. Stato di tutte le righe: `proposto`.
-
-| Vecchio | Nuovo proposto | Scopo | Nota | Stato |
-|---|---|---|---|---|
-| `.dockerignore` | `config/.dockerignore` | (senza titolo, 30 byte) | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `.env.example` | `config/.env.example` | (senza titolo, 31 byte) | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `.gitattributes` | `config/.gitattributes` | CSS, SCSS, JS files are vendored | diverso dal file di pari nome nella radice del modulo; link in ingresso: 0 | proposto |
-| `.gitignore` | `config/.gitignore` | (senza titolo, 27 byte) | DESTINAZIONE GIA OCCUPATA da un file diverso: confrontare prima di spostare; diverso dal file di pari nome nella radice del modulo; link in ingresso: 0 | proposto |
-| `.gitkeep` | `config/.gitkeep` | (vuoto, 0 byte) | identico anche a `workbench/app/Models/.gitkeep`; assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `.md` | `config/.md` | (senza titolo, 298 byte) | nome corrotto o sospetto; assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `.php_cs` | `config/.php_cs` | (senza titolo, 938 byte) | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `.windsurfrules` | `config/.windsurfrules` | Regole per i Trait del Modulo User | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `.wslconfig` | `config/.wslconfig` | Ollama Optimization for i5-8400, 30GB RAM system | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `a.git` | `config/a.git` | (senza titolo, 66 byte) | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `bmm-workflow-status.yaml` | `config/bmm-workflow-status.yaml` | BMAD Method Workflow Status | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `composer.json` | `config/composer.json` | (vuoto, 0 byte) | DESTINAZIONE GIA OCCUPATA da un file diverso: confrontare prima di spostare; identico anche a `workbench/app/Models/.gitkeep`; diverso dal file di pari nome nella radice del modulo; link in ingresso: 0 | proposto |
-| `composer_6x.json` | `config/composer_6x.json` | (senza titolo, 2529 byte) | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `cursor.mdc` | `config/cursor.mdc` | Cursor - Regole, Best Practice e Integrazione MCP | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `enums.mdc` | `config/enums.mdc` | (senza titolo, 172 byte) | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `index.html` | `config/index.html` | (senza titolo, 126 byte) | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `LICENSE` | `config/LICENSE` | (senza titolo, 1063 byte) | omonimo con contenuto diverso: `license.md`; collisione di maiuscole nella destinazione; assente nella radice del modulo; link in ingresso: 4 | proposto |
-| `license` | `config/license` | (senza titolo, 1063 byte) | omonimo con contenuto diverso: `license.md`; collisione di maiuscole nella destinazione; assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `license.md` | `config/license.md` | LICENSE | omonimo con contenuto diverso: `license.md`; collisione di maiuscole nella destinazione; assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `license.md` | `config/license.md` | license | identico anche a `raw/history/license.md`; omonimo con contenuto diverso: `license.md`; collisione di maiuscole nella destinazione; assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `location-select.mdc` | `config/location-select.mdc` | Regola: Path LocationForm | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `mcp-config.json` | `config/mcp-config.json` | (senza titolo, 943 byte) | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `module.json` | `config/module.json` | (senza titolo, 6629 byte) | diverso dal file di pari nome nella radice del modulo; link in ingresso: 0 | proposto |
-| `package.json` | `config/package.json` | (senza titolo, 432 byte) | DESTINAZIONE GIA OCCUPATA da un file diverso: confrontare prima di spostare; diverso dal file di pari nome nella radice del modulo; link in ingresso: 0 | proposto |
-| `phpmd.ruleset.xml` | `config/phpmd.ruleset.xml` | (senza titolo, 2376 byte) | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `phpstan-baseline.neon` | `config/phpstan-baseline.neon` | (vuoto, 0 byte) | identico anche a `workbench/app/Models/.gitkeep`; assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `phpstan-sigma-ignore.neon` | `config/phpstan-sigma-ignore.neon` | Specifico per i problemi di covarianza nei modelli Eloquent | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `phpstan-sigma-test.neon` | `config/phpstan-sigma-test.neon` | (senza titolo, 1275 byte) | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `phpstan-single.neon` | `config/phpstan-single.neon` | (senza titolo, 862 byte) | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `phpstan-temp.neon` | `config/phpstan-temp.neon` | (senza titolo, 2285 byte) | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `phpstan.neon` | `config/phpstan.neon` | (senza titolo, 920 byte) | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `phpstan.neon.dist` | `config/phpstan.neon.dist` | Template PHPStan per pacchetti sotto docs/ (adatta paths / includes a | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `phpstan.neon.test` | `config/phpstan.neon.test` | (senza titolo, 1624 byte) | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `phpunit.xml` | `config/phpunit.xml` | (senza titolo, 2544 byte) | DESTINAZIONE GIA OCCUPATA da un file diverso: confrontare prima di spostare; assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `phpunit.xml.dist` | `config/phpunit.xml.dist` | (senza titolo, 1011 byte) | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `pint.json` | `config/pint.json` | (senza titolo, 1938 byte) | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `postcss.config.js` | `config/postcss.config.js` | (vuoto, 0 byte) | DESTINAZIONE GIA OCCUPATA da un file diverso: confrontare prima di spostare; identico anche a `workbench/app/Models/.gitkeep`; assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `prd.json` | `config/prd.json` | (senza titolo, 1124 byte) | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `psalm.xml` | `config/psalm.xml` | (senza titolo, 735 byte) | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `ptvx.local.conf` | `config/ptvx.local.conf` | Deprecato - SSOT: laravel/config/vhost/ptvx.local.conf | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `README.md.cleaned` | `config/README.md.cleaned` | Geo Module - Gestione Avanzata Dati Geografici | omonimo con contenuto diverso: `readme.md.cleaned`; collisione di maiuscole nella destinazione; assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `readme.md.cleaned` | `config/readme.md.cleaned` | Geo Module - Gestione Avanzata Dati Geografici | omonimo con contenuto diverso: `README.md.cleaned`; collisione di maiuscole nella destinazione; assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `sedhkvjre` | `config/sedhkvjre` | (senza titolo, 3730 byte) | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `sprint-status.yaml` | `config/sprint-status.yaml` | BMAD Method Sprint Status (Claude layer) | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `tailwind.config.js` | `config/tailwind.config.js` | (vuoto, 0 byte) | DESTINAZIONE GIA OCCUPATA da un file diverso: confrontare prima di spostare; identico anche a `workbench/app/Models/.gitkeep`; assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `testbench.yaml` | `config/testbench.yaml` | (senza titolo, 11 byte) | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `vite.config.js` | `config/vite.config.js` | (vuoto, 0 byte) | identico anche a `workbench/app/Models/.gitkeep`; diverso dal file di pari nome nella radice del modulo; link in ingresso: 0 | proposto |
-| `webpack.mix.js` | `config/webpack.mix.js` | (vuoto, 0 byte) | identico anche a `workbench/app/Models/.gitkeep`; diverso dal file di pari nome nella radice del modulo; link in ingresso: 0 | proposto |
-| `windsurf-enums.mdc` | `config/windsurf-enums.mdc` | (senza titolo, 199 byte) | assente nella radice del modulo; link in ingresso: 0 | proposto |
-| `windsurf.mdc` | `config/windsurf.mdc` | (senza titolo, 181 byte) | assente nella radice del modulo; link in ingresso: 0 | proposto |
-
-## Gruppo Y: Da classificare (revisione umana) (6)
-
-Motivo del gruppo: scratch di prova (file di test vuoti o quasi) o nome malformato: nessun bersaglio certo, serve una decisione umana. Stato di tutte le righe: `proposto`.
-
-| Vecchio | Nuovo proposto | Scopo | Nota | Stato |
-|---|---|---|---|---|
-| `--eloquent.md` | `wiki/_archive/duplicates/--eloquent.md` | eloquent | copia byte-identica di `--eloquent.md`; nome corrotto o sospetto; link in ingresso: 0 | proposto |
 | `--eloquent.md` | `_integration/--eloquent.md` | eloquent | DESTINAZIONE GIA OCCUPATA da un file diverso: confrontare prima di spostare; canonico delle copie byte-identiche; nome corrotto o sospetto; link in ingresso: 3 | proposto |
 | `test.md` | `wiki/_archive/unclassified/test-27.md` | test 27 02 2024 | identico anche a `raw/root-import/test-27.md`; stub (<200 caratteri); link in ingresso: 0 | proposto |
 | `test.md` | `wiki/_archive/unclassified/test-27-02.md` | test 27 02 2024 | identico anche a `raw/root-import/test-27-02.md`; stub (<200 caratteri); link in ingresso: 0 | proposto |
-| `test.md` | `wiki/_archive/unclassified/test.md` | test | identico anche a `raw/root-import/test.md`; stub (<200 caratteri); link in ingresso: 0 | proposto |
-| `test1.md` | `wiki/_archive/unclassified/test1.md` | test1 | identico anche a `raw/root-import/test1.md`; stub (<200 caratteri); link in ingresso: 0 | proposto |
 | `test_27_02_2024.md` | `wiki/_archive/unclassified/test_27_02_2024.md` | Test 27 02 2024 | stub (<200 caratteri); link in ingresso: 0 | proposto |
-
-## Come eseguire (dopo la decisione)
-
-1. Una persona approva i gruppi uno alla volta e cambia lo stato in `approvato` nella riga o nel `decision-log.md`.
-2. Per ogni gruppo approvato: `git mv` file per file (nessun comando che cancelli), poi `docs-organizer.py links ... --fix`.
-3. Rimisurare: `docs-organizer.py links laravel/Modules/Geo/docs` deve restituire zero eventi `fixed`; gli `unresolved` residui puntano a file inesistenti e vanno annotati (`--annotate`) o riscritti, mai inventando bersagli.
-4. Aggiornare `INDEX.md` e `wiki/log.md` con la voce dello spostamento.
 
 
 <a id="update-coordinates-action-5aad386566"></a>
 
-## update coordinates action
+## `UpdateCoordinatesAction` (Spatie Queueable Action)
 
-Fonte `actions/update-coordinates-action.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "update coordinates action"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "update coordinates action"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# `UpdateCoordinatesAction` (Spatie Queueable Action)
+Fonte `actions/update-coordinates-action.md` · stato draft
 
 This document describes the `UpdateCoordinatesAction`, a Spatie Queueable Action responsible for handling the core business logic of geocoding and updating the geographic coordinates (latitude/longitude) of a collection of Eloquent models. It is designed to be highly reusable, type-safe, and capable of processing large batches efficiently.
 
-## Location
+#### Location
 
 `laravel/Modules/Geo/app/Actions/UpdateCoordinatesAction.php`
 
-## Purpose
+#### Purpose
 
 To encapsulate the geocoding process and coordinate update logic for various Eloquent models. This action supports bulk processing, error tracking, and adheres to Laraxot principles by separating business logic from UI concerns.
 
-## Key Features
+#### Key Features
 
 *   **Spatie Queueable Action:** Can be dispatched as a job to the queue, allowing for asynchronous processing of large datasets.
 *   **Bulk Processing:** Designed to process a `Collection` of models efficiently.
@@ -952,7 +341,7 @@ To encapsulate the geocoding process and coordinate update logic for various Elo
 *   **Configurable Address Attribute:** Allows specifying which model attribute contains the full address for geocoding (defaults to `'full_address'`).
 *   **Type-Safe:** Fully type-hinted and PHPStan-compliant (Level 10) for robust code.
 
-## Usage Example
+#### Usage Example
 
 The action is typically invoked by a Filament action (like `UpdateCoordinatesBulkAction`) or directly within services/commands:
 
@@ -978,7 +367,7 @@ if ($result->isCompleteSuccess()) {
 }
 ```
 
-## Technical Details
+#### Technical Details
 
 *   **Extends:** Uses `Spatie\QueueableAction\QueueableAction` trait.
 *   **`execute(Collection $models, string $addressAttribute = 'full_address'): UpdateCoordinatesResult`:**
@@ -992,7 +381,7 @@ if ($result->isCompleteSuccess()) {
     *   Returns an `UpdateCoordinatesResult` object containing processing statistics and errors.
 *   **`getModelName(Model $model): string`:** A private helper method to generate a human-readable name for models, used primarily in error messages. It attempts to use common name attributes ('name', 'company_name', 'title', 'id') before falling back to class name and ID.
 
-## `UpdateCoordinatesResult` Data Structure
+#### `UpdateCoordinatesResult` Data Structure
 
 The `UpdateCoordinatesResult` object contains:
 *   `totalProcessed`: Total number of models attempted.
@@ -1000,7 +389,7 @@ The `UpdateCoordinatesResult` object contains:
 *   `failureCount`: Number of models that failed to update.
 *   `errors`: A `Collection` of arrays, each containing `model` (identifier) and `error` (message).
 
-## Adherence to Laraxot Principles
+#### Adherence to Laraxot Principles
 
 *   **DRY (Don't Repeat Yourself):** Centralizes geocoding and coordinate update logic, preventing duplication across different Filament resources or other parts of the application.
 *   **KISS (Keep It Simple, Stupid):** The action provides a clear, focused responsibility.
@@ -1008,10 +397,10 @@ The `UpdateCoordinatesResult` object contains:
 *   **Modularization:** Resides within the `Geo` module, encapsulating geography-related business logic.
 *   **Separation of Concerns:** Clearly separates the geocoding business logic from UI actions (e.g., `UpdateCoordinatesBulkAction`).
 
-## Related Documentation
+#### Related Documentation
 
-*   [`UpdateCoordinatesBulkAction` Documentation](`./filament/actions/update-coordinates-bulk-action.md`)
-*   [`GetAddressDataFromFullAddressAction` Documentation](`./get-address-data-from-full-address-action.md`)
+*   [`UpdateCoordinatesBulkAction` Documentation](../../actions/%60./filament/actions/update-coordinates-bulk-action.md%60)
+*   [`GetAddressDataFromFullAddressAction` Documentation](../../actions/%60./get-address-data-from-full-address-action.md%60)
 *   [Spatie Queueable Actions](https://github.com/spatie/laravel-queueable-action)
 
 
@@ -1020,22 +409,6 @@ The `UpdateCoordinatesResult` object contains:
 ## address migration guide
 
 Fonte `address-migration-guide.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "address migration guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "address migration guide"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Guida alla Migrazione del Modello Address
 
@@ -1175,26 +548,7 @@ Questa struttura, combinata con l'uso di `nullableMorphs('addressable')` per la 
 
 ## address migration
 
-Fonte `address-migration.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "address migration"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "address migration"
-issues: []
-discussions: []
-module: theme
-topic: address-migration
-canonical: ../../../Themes/docs/shared-components/address-migration-guide.md
-status: stub
-~~~
-
-</details>
+Fonte `address-migration.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/address-migration-guide.md
 
@@ -1204,22 +558,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/address-migr
 ## address model italian
 
 Fonte `address-model-italian.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "address model italian"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "address model italian"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Modello Address per Indirizzi Italiani
 
@@ -1569,22 +907,6 @@ La corretta gestione degli indirizzi italiani richiede una struttura dedicata ch
 ## address relationships
 
 Fonte `address-relationships.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "address relationships"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "address relationships"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Relazioni del Modello Address
 
@@ -1973,7 +1295,7 @@ In tutti i casi, è importante mantenere una struttura coerente per gli indirizz
 
 ## address migration guide
 
-Fonte `address_migration_guide.md`
+Fonte `address_migration_guide.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -1992,145 +1314,14 @@ superseded_by: address-migration-guide.md
 
 </details>
 
-# Guida alla Migrazione del Modello Address
-
-## Struttura della Tabella Indirizzi
-
-Quando progettiamo la tabella per il modello `Address`, è importante considerare le convenzioni di naming e l'ottimizzazione della struttura.
-
-### Migrazione Proposta
-
-```php
-public function up(): void
-{
-    Schema::create('addresses', function (Blueprint $table) {
-        $table->id();
-        $table->nullableMorphs('addressable'); // Relazione polimorfica
-        $table->string('name')->nullable()->comment('Nome identificativo dell\'indirizzo');
-        $table->text('description')->nullable()->comment('Descrizione dell\'indirizzo');
-        $table->string('type', 20)->nullable()->comment('Tipo di indirizzo (casa, lavoro, ecc.)');
-        $table->boolean('is_primary')->default(false)->comment('Indica se è l\'indirizzo principale');
-
-        // Componenti dell'indirizzo
-        $table->string('street_number', 20)->nullable()->comment('Numero civico');
-        $table->string('route', 100)->nullable()->comment('Via/Strada');
-        $table->string('locality', 100)->nullable()->comment('Località/Città');
-        $table->string('administrative_area_level_3', 50)->nullable()->comment('Provincia');
-        $table->string('administrative_area_level_2', 50)->nullable()->comment('Regione');
-        $table->string('administrative_area_level_1', 50)->nullable()->comment('Paese/Stato');
-        $table->string('country', 2)->nullable()->comment('Codice paese ISO 3166-1 alpha-2');
-        $table->string('postal_code', 20)->nullable()->comment('Codice postale');
-
-        // Dati di geolocalizzazione
-        $table->string('formatted_address')->nullable()->comment('Indirizzo formattato completo');
-        $table->string('place_id')->nullable()->comment('ID del luogo (es. Google Place ID)');
-        $table->decimal('latitude', 10, 8)->nullable()->comment('Latitudine');
-        $table->decimal('longitude', 11, 8)->nullable()->comment('Longitudine');
-
-        // Dati aggiuntivi
-        $table->json('extra_data')->nullable()->comment('Dati aggiuntivi in formato JSON');
-
-        // Timestamp standard
-        $table->timestamps();
-    });
-}
-```
-
-## Convenzioni di Naming
-
-### Perché Evitare il Prefisso "address_" nei Campi?
-
-Nella tua domanda hai giustamente notato:
-
-> poi perché `$table->string('address_locality', 100)->nullable()->comment('Località/Città');
-> $table->string('address_region', 100)->nullable()->comment('Regione/Provincia');
-> $table->string('postal_code', 20)->nullable()->comment('Codice postale');
-> $table->string('address_country', 2)->nullable()->comment('Codice paese ISO 3166-1 alpha-2');`
->
-> ripetere "address" quando siamo già nella tabella address?
-
-Hai perfettamente ragione. Esistono diverse considerazioni riguardo alle convenzioni di naming:
-
-1. **Evitare la ridondanza**: Quando un campo è già nella tabella `addresses`, aggiungere il prefisso `address_` è ridondante e va contro il principio DRY (Don't Repeat Yourself).
-
-2. **Contesto implicito**: Il nome della tabella fornisce già il contesto che questi campi sono relativi a un indirizzo.
-
-3. **Query più pulite**: Nelle query, è più elegante scrivere `addresses.locality` piuttosto che `addresses.address_locality`.
-
-4. **Compatibilità con Google Maps API**: I campi senza il prefisso `address_` si allineano meglio con la struttura dei dati restituiti dalle API di Google Maps e altre API di geocoding.
-
-5. **Convenzioni Laravel**: Nelle convenzioni Laravel, i nomi dei campi sono generalmente semplici e descrittivi, senza ridondanze.
-
-### Alternativa Schema.org
-
-Se vogliamo seguire strettamente la nomenclatura di Schema.org per i campi PostalAddress, potremmo utilizzare:
-
-```php
-$table->string('streetAddress', 100)->nullable();
-$table->string('addressLocality', 100)->nullable();
-$table->string('addressRegion', 100)->nullable();
-$table->string('postalCode', 20)->nullable();
-$table->string('addressCountry', 2)->nullable();
-```
-
-Tuttavia, anche in questo caso è consigliabile personalizzare i nomi per:
-
-1. **Supportare la struttura amministrativa italiana**: Aggiungere campi specifici per provincia, regione, ecc.
-2. **Compatibilità con le API**: Facilitare l'integrazione con Google Maps e altre API
-3. **Flessibilità**: Adattare lo schema alle esigenze specifiche dell'applicazione
-
-## Scelta del Campo `nullableMorphs('addressable')`
-
-La scelta di utilizzare `nullableMorphs('addressable')` per la relazione polimorfica è ottima per diversi motivi:
-
-1. **Riutilizzabilità**: Un indirizzo può essere associato a diversi tipi di entità (persone, negozi, ordini)
-2. **Flessibilità**: Il campo nullable permette di avere indirizzi non associati (utile per indirizzi temporanei o di sistema)
-3. **Convenzione Laravel**: Segue le convenzioni standard di Laravel per le relazioni polimorfiche
-4. **Indici automatici**: Crea automaticamente gli indici necessari sui campi `addressable_type` e `addressable_id`
-
-Questa implementazione permette di utilizzare il modello Address in vari contesti:
-
-```php
-// Esempio di utilizzo
-$user->addresses()->create([
-    'type' => 'home',
-    'street_number' => '123',
-    'route' => 'Via Roma',
-    'locality' => 'Milano',
-    'administrative_area_level_3' => 'MI',
-    'administrative_area_level_2' => 'Lombardia',
-    'postal_code' => '20100',
-    'country' => 'IT',
-]);
-```
-
-## Migrazione da Campi con Prefisso a Campi Senza Prefisso
-
-Se stai migrando da un sistema esistente che utilizza campi con prefisso `address_`, puoi utilizzare questa strategia:
-
-1. **Crea la nuova tabella** con i campi senza prefisso
-2. **Migra i dati** dalla vecchia tabella alla nuova, mappando i campi
-3. **Aggiorna il codice** per utilizzare i nuovi nomi dei campi
-4. **Depreca e rimuovi** la vecchia tabella dopo un periodo di transizione
-
-## Conclusione
-
-La scelta di evitare il prefisso `address_` nei campi della tabella `addresses` è una decisione di design solida che:
-
-1. **Riduce la ridondanza**
-2. **Migliora la leggibilità**
-3. **Facilita l'integrazione con API esterne**
-4. **Segue le convenzioni Laravel**
-5. **Rende il codice più manutenibile**
-
-Questa struttura, combinata con l'uso di `nullableMorphs('addressable')` per la relazione polimorfica, fornisce un modello Address flessibile e riutilizzabile in diversi contesti applicativi.
+Testo uguale o quasi a [address migration guide](#address-migration-guide-e9b7799616). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-architettura.md`.
 
 
 <a id="address-model-italian-06de8a1a47"></a>
 
 ## address model italian
 
-Fonte `address_model_italian.md`
+Fonte `address_model_italian.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -2149,354 +1340,14 @@ superseded_by: address-model-italian.md
 
 </details>
 
-# Modello Address per Indirizzi Italiani
-
-## Struttura Amministrativa Italiana
-L'Italia ha una struttura amministrativa specifica che richiede un'attenzione particolare nella modellazione degli indirizzi:
-
-1. **Regioni** (20 totali)
-2. **Province** (107 totali, incluse città metropolitane)
-3. **Comuni** (circa 7.900)
-4. **Frazioni** o località minori
-
-## Implementazione nel Modello Address
-
-Il modello `Address` è stato progettato per supportare questa struttura gerarchica attraverso i seguenti campi:
-
-```php
-protected $fillable = [
-    // ... altri campi
-    'administrative_area_level_1', // Regione
-    'administrative_area_level_2', // Provincia
-    'administrative_area_level_3', // Comune
-    'locality',                    // Frazione o località
-    'postal_code',                 // CAP
-    // ... altri campi
-];
-```
-
-### Mappatura dei Campi per Indirizzi Italiani
-
-| Campo del Modello          | Struttura Italiana | Esempio          |
-|----------------------------|---------------------|------------------|
-| administrative_area_level_1 | Regione            | Lombardia        |
-| administrative_area_level_2 | Provincia          | Milano           |
-| administrative_area_level_3 | Comune             | Milano           |
-| locality                   | Frazione/Località   | Baggio           |
-| postal_code                | CAP                | 20146            |
-| route                      | Via/Piazza         | Via Roma         |
-| street_number              | Numero civico      | 123              |
-
-## Relazioni con Altri Modelli
-
-Per garantire la coerenza dei dati e facilitare le ricerche, il modello `Address` può essere collegato ai modelli esistenti nel modulo Geo:
-
-```php
-/**
- * Relazione con il modello Region (Regione).
- */
-public function region()
-{
-    return $this->belongsTo(Region::class, 'administrative_area_level_1', 'code');
-}
-
-/**
- * Relazione con il modello Province (Provincia).
- */
-public function province()
-{
-    return $this->belongsTo(Province::class, 'administrative_area_level_2', 'code');
-}
-
-/**
- * Relazione con il modello Comune (Comune).
- */
-public function comune()
-{
-    return $this->belongsTo(Comune::class, 'administrative_area_level_3', 'code');
-}
-```
-
-## Validazione degli Indirizzi Italiani
-
-Per gli indirizzi italiani, è importante implementare regole di validazione specifiche:
-
-1. **CAP**: 5 cifre numeriche
-2. **Provincia**: Codice di 2 lettere valido
-3. **Regione**: Codice regionale valido
-4. **Comune**: Codice ISTAT valido
-
-Esempio di regole di validazione:
-
-```php
-$rules = [
-    'postal_code' => ['required', 'regex:/^[0-9]{5}$/'],
-    'administrative_area_level_1' => ['required', 'exists:regions,code'],
-    'administrative_area_level_2' => ['required', 'exists:provinces,code'],
-    'administrative_area_level_3' => ['required', 'exists:comuni,code'],
-];
-```
-
-## Interfacciamento con GeoJsonModel
-
-Il modulo Geo utilizza `GeoJsonModel` per gestire i dati geografici italiani. Il modello `Address` può interfacciarsi con questa implementazione:
-
-```php
-// Recupero del codice regione dal nome
-$regionCode = GeoJsonModel::getRegionCodeByName($regionName);
-
-// Recupero del codice provincia dal nome
-$provinceCode = GeoJsonModel::getProvinceCodeByName($provinceName);
-
-// Recupero del codice comune dal nome
-$comuneCode = GeoJsonModel::getComuneCodeByName($comuneName, $provinceCode);
-```
-
-## Form di Inserimento Indirizzi
-
-Per semplificare l'inserimento degli indirizzi italiani, è consigliabile implementare un form che:
-
-1. Mostri un dropdown per la selezione della regione
-2. Filtri dinamicamente le province in base alla regione selezionata
-3. Filtri dinamicamente i comuni in base alla provincia selezionata
-4. Filtri dinamicamente i CAP in base al comune selezionato
-
-Esempio di implementazione con Filament:
-
-```php
-// In un form Filament
-public static function getFormSchema(): array
-{
-    return [
-        'administrative_area_level_1' => Select::make('administrative_area_level_1')
-            ->label('Regione')
-            ->options(fn () => GeoJsonModel::getRegionsForSelect())
-            ->reactive()
-            ->required(),
-
-        'administrative_area_level_2' => Select::make('administrative_area_level_2')
-            ->label('Provincia')
-            ->options(fn (callable $get) =>
-                GeoJsonModel::getProvincesForSelect($get('administrative_area_level_1')))
-            ->reactive()
-            ->required()
-            ->disabled(fn (callable $get) => !$get('administrative_area_level_1')),
-
-        'administrative_area_level_3' => Select::make('administrative_area_level_3')
-            ->label('Comune')
-            ->options(fn (callable $get) =>
-                GeoJsonModel::getComuniForSelect($get('administrative_area_level_2')))
-            ->reactive()
-            ->required()
-            ->disabled(fn (callable $get) => !$get('administrative_area_level_2')),
-
-        'postal_code' => Select::make('postal_code')
-            ->label('CAP')
-            ->options(fn (callable $get) =>
-                GeoJsonModel::getCapsForSelect($get('administrative_area_level_3')))
-            ->required()
-            ->disabled(fn (callable $get) => !$get('administrative_area_level_3')),
-    ];
-}
-```
-
-## Formattazione degli Indirizzi Italiani
-
-La formattazione standard degli indirizzi italiani segue questo schema:
-
-```
-Nome Destinatario
-Via/Piazza Nome Via, Numero Civico
-CAP Comune (Sigla Provincia)
-ITALIA
-```
-
-Esempio di implementazione:
-
-```php
-/**
- * Genera un indirizzo italiano formattato.
- */
-public function formatItalianAddress(): string
-{
-    $parts = [];
-
-    // Nome via e numero civico
-    if (!empty($this->route)) {
-        $addressLine = $this->route;
-        if (!empty($this->street_number)) {
-            $addressLine .= ', ' . $this->street_number;
-        }
-        $parts[] = $addressLine;
-    }
-
-    // CAP, Comune e Provincia
-    $locationLine = '';
-    if (!empty($this->postal_code)) {
-        $locationLine .= $this->postal_code . ' ';
-    }
-
-    if (!empty($this->administrative_area_level_3)) {
-        $locationLine .= $this->administrative_area_level_3;
-
-        // Aggiungi sigla provincia tra parentesi
-        if (!empty($this->administrative_area_level_2)) {
-            $locationLine .= ' (' . $this->administrative_area_level_2 . ')';
-        }
-    }
-
-    if (!empty($locationLine)) {
-        $parts[] = $locationLine;
-    }
-
-    // Paese (se diverso dall'Italia, altrimenti implicito)
-    if (!empty($this->country) && strtoupper($this->country) !== 'ITALIA' && strtoupper($this->country_code) !== 'IT') {
-        $parts[] = strtoupper($this->country);
-    }
-
-    return implode("\n", $parts);
-}
-```
-
-## Ricerca e Filtri
-
-È importante implementare metodi di ricerca specifici per gli indirizzi italiani:
-
-```php
-/**
- * Filtra gli indirizzi per regione.
- */
-public function scopeInRegion($query, $regionCode)
-{
-    return $query->where('administrative_area_level_1', $regionCode);
-}
-
-/**
- * Filtra gli indirizzi per provincia.
- */
-public function scopeInProvince($query, $provinceCode)
-{
-    return $query->where('administrative_area_level_2', $provinceCode);
-}
-
-/**
- * Filtra gli indirizzi per comune.
- */
-public function scopeInComune($query, $comuneCode)
-{
-    return $query->where('administrative_area_level_3', $comuneCode);
-}
-
-/**
- * Filtra gli indirizzi per CAP.
- */
-public function scopeInPostalCode($query, $postalCode)
-{
-    return $query->where('postal_code', $postalCode);
-}
-```
-
-## Conversione da e verso Altri Formati
-
-### Da Google Maps API a Modello Address
-
-```php
-/**
- * Popola un indirizzo italiano dai componenti restituiti da Google Maps API.
- */
-public function populateFromGoogleComponents(array $components): self
-{
-    foreach ($components as $component) {
-        $types = $component['types'] ?? [];
-        $value = $component['long_name'] ?? '';
-        $shortValue = $component['short_name'] ?? '';
-
-        if (in_array('postal_code', $types)) {
-            $this->postal_code = $value;
-        } elseif (in_array('administrative_area_level_1', $types)) {
-            // Regione
-            $this->administrative_area_level_1 = $value;
-        } elseif (in_array('administrative_area_level_2', $types)) {
-            // Provincia
-            $this->administrative_area_level_2 = $shortValue; // Usiamo la sigla (MI, RM, ecc.)
-        } elseif (in_array('administrative_area_level_3', $types)) {
-            // Comune
-            $this->administrative_area_level_3 = $value;
-        } elseif (in_array('locality', $types)) {
-            $this->locality = $value;
-        } elseif (in_array('route', $types)) {
-            $this->route = $value;
-        } elseif (in_array('street_number', $types)) {
-            $this->street_number = $value;
-        } elseif (in_array('country', $types)) {
-            $this->country = $value;
-            $this->country_code = $shortValue;
-        }
-    }
-
-    return $this;
-}
-```
-
-## Best Practices per Indirizzi Italiani
-
-1. **Utilizzare codici standard**: Usare i codici ISTAT per comuni, province e regioni
-2. **Validare il CAP**: Verificare che il CAP sia coerente con il comune
-3. **Normalizzazione**: Normalizzare i nomi delle vie (es. "VIA" → "Via")
-4. **Abbreviazioni**: Gestire le abbreviazioni comuni (es. "S." per "San/Santo")
-5. **Omonimi**: Gestire i comuni con lo stesso nome ma in province diverse
-
-## Geocodifica degli Indirizzi Italiani
-
-Per ottenere le coordinate geografiche degli indirizzi italiani, è possibile utilizzare:
-
-1. **Google Geocoding API**: Ottimo per la copertura ma a pagamento
-2. **OpenStreetMap/Nominatim**: Alternativa open source con buona copertura in Italia
-3. **ISTAT/IGM**: Fonti ufficiali italiane per dati geografici
-
-Esempio di implementazione:
-
-```php
-/**
- * Geocodifica un indirizzo italiano.
- */
-public function geocode(): bool
-{
-    $address = $this->formatItalianAddress();
-
-    // Utilizzo di un servizio di geocodifica
-    $result = app(GeocodingService::class)->geocode($address);
-
-    if ($result && isset($result['latitude'], $result['longitude'])) {
-        $this->latitude = $result['latitude'];
-        $this->longitude = $result['longitude'];
-        $this->save();
-
-        return true;
-    }
-
-    return false;
-}
-```
-
-## Considerazioni per Multilingua
-
-Per supportare gli indirizzi italiani in un contesto multilingua:
-
-1. **Traduzioni**: Mantenere i nomi originali italiani ma fornire traduzioni per le etichette dei form
-2. **Formattazione**: Adattare la formattazione in base alla lingua dell'utente
-3. **Validation**: Mantenere regole di validazione specifiche per l'Italia
-
-## Conclusione
-
-La corretta gestione degli indirizzi italiani richiede una struttura dedicata che rispetti la suddivisione amministrativa del paese. Il modello `Address` proposto, con i campi e le relazioni specifiche per regioni, province e comuni italiani, fornisce una base solida per implementare un sistema di indirizzi completo e conforme agli standard italiani.
+Testo uguale o quasi a [address model italian](#address-model-italian-8801bfcbda). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-architettura.md`.
 
 
 <a id="address-relationships-9174e1dc57"></a>
 
 ## address relationships
 
-Fonte `address_relationships.md`
+Fonte `address_relationships.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -2515,387 +1366,7 @@ superseded_by: address-relationships.md
 
 </details>
 
-# Relazioni del Modello Address
-
-## Casi d'Uso Tipici
-Il modello `Address` è stato progettato per essere riutilizzabile in diversi contesti applicativi. Questa documentazione descrive i vari casi d'uso e le relazioni che il modello può avere con altre entità del sistema.
-
-## Relazione Polimorfica
-
-Il modello `Address` implementa una relazione polimorfica `addressable` che consente di associarlo a qualsiasi altro modello dell'applicazione:
-
-```php
-/**
- * Get the addressable model that the address belongs to.
- *
- * @return \Illuminate\Database\Eloquent\Relations\MorphTo
- */
-public function addressable()
-{
-    return $this->morphTo();
-}
-```
-
-## Casi d'Uso Principali
-
-### 1. Indirizzi di Persona
-
-Ogni persona può avere più indirizzi (casa, lavoro, ecc.):
-
-```php
-// Nel modello Person
-public function addresses()
-{
-    return $this->morphMany(Address::class, 'addressable');
-}
-
-// Esempio di utilizzo
-$person->addresses()->create([
-    'type' => Address::TYPE_HOME,
-    'street_address' => 'Via Roma 123',
-    'postal_code' => '00100',
-    'administrative_area_level_3' => 'Roma',
-    'administrative_area_level_2' => 'RM',
-    'administrative_area_level_1' => 'Lazio',
-    'country' => 'Italia',
-    'country_code' => 'IT',
-]);
-```
-
-### 2. Indirizzi di Struttura Sanitaria
-
-Una struttura sanitaria può avere una sede principale e diverse sedi secondarie:
-
-```php
-// Nel modello HealthFacility
-public function addresses()
-{
-    return $this->morphMany(Address::class, 'addressable');
-}
-
-// Sede principale
-$facility->addresses()->create([
-    'type' => Address::TYPE_HEADQUARTER,
-    'is_primary' => true,
-    // ... altri campi dell'indirizzo
-]);
-
-// Sede secondaria
-$facility->addresses()->create([
-    'type' => Address::TYPE_BRANCH,
-    'is_primary' => false,
-    // ... altri campi dell'indirizzo
-]);
-```
-
-### 3. Indirizzi di Negozio/Attività
-
-Un negozio o un'attività commerciale può avere un indirizzo fisico:
-
-```php
-// Nel modello Store
-public function address()
-{
-    return $this->morphOne(Address::class, 'addressable');
-}
-
-// Oppure per supportare multiple sedi
-public function addresses()
-{
-    return $this->morphMany(Address::class, 'addressable');
-}
-```
-
-### 4. Indirizzi per Ordini e Fatturazione
-
-Gli ordini possono avere indirizzi di spedizione e fatturazione diversi:
-
-```php
-// Nel modello Order
-public function shippingAddress()
-{
-    return $this->morphOne(Address::class, 'addressable')
-        ->where('type', Address::TYPE_SHIPPING);
-}
-
-public function billingAddress()
-{
-    return $this->morphOne(Address::class, 'addressable')
-        ->where('type', Address::TYPE_BILLING);
-}
-```
-
-## Implementazione nei Diversi Modelli
-
-### Trait Reusable
-
-Per semplificare l'implementazione, è possibile creare un trait che può essere utilizzato in qualsiasi modello che necessita di indirizzi:
-
-```php
-namespace Modules\Geo\Traits;
-
-use Modules\Geo\Models\Address;
-
-trait HasAddresses
-{
-    /**
-     * Get all addresses for this model.
-     */
-    public function addresses()
-    {
-        return $this->morphMany(Address::class, 'addressable');
-    }
-
-    /**
-     * Get the primary address for this model.
-     */
-    public function primaryAddress()
-    {
-        return $this->morphOne(Address::class, 'addressable')
-            ->where('is_primary', true);
-    }
-
-    /**
-     * Get addresses of a specific type.
-     */
-    public function addressesOfType(string $type)
-    {
-        return $this->morphMany(Address::class, 'addressable')
-            ->where('type', $type);
-    }
-
-    /**
-     * Get the home address for this model.
-     */
-    public function homeAddress()
-    {
-        return $this->morphOne(Address::class, 'addressable')
-            ->where('type', Address::TYPE_HOME);
-    }
-
-    /**
-     * Get the work address for this model.
-     */
-    public function workAddress()
-    {
-        return $this->morphOne(Address::class, 'addressable')
-            ->where('type', Address::TYPE_WORK);
-    }
-
-    /**
-     * Get the billing address for this model.
-     */
-    public function billingAddress()
-    {
-        return $this->morphOne(Address::class, 'addressable')
-            ->where('type', Address::TYPE_BILLING);
-    }
-
-    /**
-     * Get the shipping address for this model.
-     */
-    public function shippingAddress()
-    {
-        return $this->morphOne(Address::class, 'addressable')
-            ->where('type', Address::TYPE_SHIPPING);
-    }
-}
-```
-
-Utilizzo del trait:
-
-```php
-class Doctor extends Model
-{
-    use HasAddresses;
-
-    // ... altri metodi e proprietà
-}
-
-// Ora il modello Doctor ha tutti i metodi per gestire gli indirizzi
-$doctor->addresses()->create([...]);
-$primaryAddress = $doctor->primaryAddress;
-$workAddresses = $doctor->addressesOfType(Address::TYPE_WORK);
-```
-
-## Integrazione con Filament
-
-### Form Component Riusabile
-
-Per facilitare l'inserimento degli indirizzi nei form Filament, è possibile creare un componente riusabile:
-
-```php
-namespace Modules\Geo\Filament\Forms;
-
-use Filament\Forms;
-use Illuminate\Database\Eloquent\Model;
-
-class AddressForm
-{
-    public static function make(): array
-    {
-        return [
-            Forms\Components\Grid::make()
-                ->schema([
-                    Forms\Components\TextInput::make('street_address')
-                        ->label('address-form.fields.street_address')
-                        ->required(),
-
-                    Forms\Components\TextInput::make('address_line2')
-                        ->label('address-form.fields.address_line2'),
-                ])
-                ->columns(2),
-
-            Forms\Components\Grid::make()
-                ->schema([
-                    // Componenti per regione, provincia e comune
-                    // ... componenti geografici specifici per l'Italia
-                ])
-                ->columns(3),
-
-            Forms\Components\Grid::make()
-                ->schema([
-                    Forms\Components\TextInput::make('postal_code')
-                        ->label('address-form.fields.postal_code')
-                        ->required(),
-
-                    Forms\Components\Select::make('type')
-                        ->label('address-form.fields.type')
-                        ->options(function () {
-                            return Address::getTypes();
-                        })
-                        ->default(Address::TYPE_HOME)
-                        ->required(),
-
-                    Forms\Components\Toggle::make('is_primary')
-                        ->label('address-form.fields.is_primary')
-                        ->default(false),
-                ])
-                ->columns(3),
-        ];
-    }
-
-    public static function saveAddress(Model $model, array $data): void
-    {
-        $address = $model->addresses()->updateOrCreate(
-            [
-                'type' => $data['type'],
-                'is_primary' => $data['is_primary'] ?? false,
-            ],
-            [
-                'street_address' => $data['street_address'],
-                'address_line2' => $data['address_line2'] ?? null,
-                'postal_code' => $data['postal_code'],
-                'administrative_area_level_1' => $data['administrative_area_level_1'] ?? null,
-                'administrative_area_level_2' => $data['administrative_area_level_2'] ?? null,
-                'administrative_area_level_3' => $data['administrative_area_level_3'] ?? null,
-                'country' => $data['country'] ?? 'Italia',
-                'country_code' => $data['country_code'] ?? 'IT',
-            ]
-        );
-
-        // Se questo è l'indirizzo principale, imposta tutti gli altri come non principali
-        if ($data['is_primary'] ?? false) {
-            $model->addresses()
-                ->where('id', '!=', $address->id)
-                ->update(['is_primary' => false]);
-        }
-    }
-}
-```
-
-## Pattern di Implementazione Consigliati
-
-### 1. Address come Entità Indipendente
-
-In questo pattern, `Address` è un'entità indipendente con una propria tabella e può essere collegata a qualsiasi altra entità.
-
-**Pro**:
-- Massima flessibilità
-- Riutilizzo completo
-- Supporta relazioni multiple (una persona può avere più indirizzi)
-
-**Contro**:
-- Complessità leggermente maggiore
-- Richiede join per accedere ai dati dell'indirizzo
-
-### 2. Address come Trait e JSON
-
-In questo pattern, i campi dell'indirizzo sono memorizzati come JSON in una colonna della tabella principale.
-
-```php
-trait HasAddress
-{
-    public function getAddressAttribute(): array
-    {
-        return json_decode($this->attributes['address_data'] ?? '{}', true);
-    }
-
-    public function setAddressAttribute(array $value): void
-    {
-        $this->attributes['address_data'] = json_encode($value);
-    }
-}
-```
-
-**Pro**:
-- Semplice da implementare
-- Nessun join necessario
-- Buono per casi d'uso semplici
-
-**Contro**:
-- Meno flessibile
-- Difficile da interrogare e indicizzare
-- Non adatto per relazioni multiple
-
-### 3. Address come Modello Embeddable (con Laravel 10+)
-
-Con Laravel 10+, è possibile utilizzare i nuovi modelli embeddable:
-
-```php
-// In una versione futura con Laravel 10+
-class Address
-{
-    public function __construct(
-        public string $street_address,
-        public ?string $address_line2,
-        public string $postal_code,
-        public string $city,
-        public string $province,
-        public string $region,
-        public string $country = 'Italia',
-        public string $country_code = 'IT',
-    ) {
-    }
-}
-
-class Person extends Model
-{
-    protected $casts = [
-        'home_address' => Address::class,
-        'work_address' => Address::class,
-    ];
-}
-```
-
-**Pro**:
-- Elegante e tipizzato
-- Buon equilibrio tra semplicità e funzionalità
-- Supporta multiple istanze di indirizzi
-
-**Contro**:
-- Richiede Laravel 10+
-- Meno flessibile della relazione polimorfica completa
-
-## Conclusioni
-
-Il modello `Address` è stato progettato per essere altamente riutilizzabile in diversi contesti applicativi. La scelta del pattern di implementazione dipende dalle specifiche esigenze del progetto:
-
-1. **Per massima flessibilità**: Utilizzare il modello completo con relazione polimorfica
-2. **Per semplicità**: Utilizzare il trait HasAddress con JSON
-3. **Per tipizzazione**: Considerare i modelli embeddable (con Laravel 10+)
-
-In tutti i casi, è importante mantenere una struttura coerente per gli indirizzi in tutta l'applicazione e seguire le best practices per la validazione e la formattazione degli indirizzi italiani.
+Testo uguale o quasi a [address relationships](#address-relationships-8ad883ce1d). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-architettura.md`.
 
 
 <a id="analisi-completa-modelli-factory-seeder-a2d8a05d69"></a>
@@ -2903,22 +1374,6 @@ In tutti i casi, è importante mantenere una struttura coerente per gli indirizz
 ## analisi completa modelli factory seeder
 
 Fonte `analisi-completa-modelli-factory-seeder.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "analisi completa modelli factory seeder"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "analisi completa modelli factory seeder"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Analisi Completa Modelli, Factory e Seeder - Sistema <nome progetto>
 
@@ -3229,22 +1684,6 @@ Tutti i modelli BaseModel, BasePivot, BaseUser, etc. sono classi astratte utiliz
 
 Fonte `analisi-modelli-doppi.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "analisi modelli doppi"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "analisi modelli doppi"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Analisi Modelli Doppi nel Geo Module
 
 ## Introduzione
@@ -3399,22 +1838,6 @@ La strategia migliore è:
 ## anti patterns
 
 Fonte `anti-patterns.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "anti patterns"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "anti patterns"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Anti-Pattern Comuni in Laraxot
 
@@ -3682,22 +2105,6 @@ php artisan test
 
 Fonte `architectural-philosophy.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "architectural philosophy"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "architectural philosophy"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # 🏛️ Architectural Philosophy - Geo Module
 
 ## 🎯 Core Principles
@@ -3936,22 +2343,6 @@ discussions: []
 
 Fonte `architectural-violation-fix-plan.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "architectural violation fix plan"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "architectural violation fix plan"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # 🚨 PIANO DI CORREZIONE: Violazione Architetturale Critica
 
 ## VIOLAZIONE IDENTIFICATA
@@ -4078,9 +2469,9 @@ discussions: []
 
 <a id="actions-over-services-f49f6e82d7"></a>
 
-## actions over services
+## Migrazione da Services ad Actions
 
-Fonte `architecture/actions-over-services.md`
+Fonte `architecture/actions-over-services.md` · stato active
 
 <details><summary>Metadati della fonte</summary>
 
@@ -4127,7 +2518,7 @@ Quando si migra da un Service a una o più Actions:
 2. Creare una Action separata per ciascuna operazione
 3. Utilizzare Data Objects (Spatie Laravel Data) per il passaggio dei parametri
 4. Aggiornare i chiamanti per utilizzare le nuove Actions
-5. Rimuovere il Service obsoleto e la directory `app/Services/` dopo aver migrato tutte le funzionalità (gate: path assente; se merge riesuma → delete-again, vedi [services-zombie-delete-wave3](raccolta-storie-e-requisiti-parte-i.md#services-zombie-delete-wave3-story-63e847cc00))
+5. Rimuovere il Service obsoleto e la directory `app/Services/` dopo aver migrato tutte le funzionalità (gate: path assente; se merge riesuma → delete-again, vedi [services-zombie-delete-wave3](raccolta-storie-e-requisiti-parte-f.md#services-zombie-delete-wave3-story-63e847cc00))
 
 ## Struttura delle Directories
 
@@ -4221,28 +2612,21 @@ public function store(Request $request, CreateUserAction $action)
 }
 ```
 
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+5. Rimuovere il Service obsoleto solo dopo aver migrato tutte le funzionalità
+    │   └── Services/            # Contiene solo Services legacy non ancora migrati
+~~~~~~
+
+</details>
+
 
 <a id="model-inheritance-ea48f64030"></a>
 
 ## model inheritance
 
 Fonte `architecture/model-inheritance.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "model inheritance"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "model inheritance"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Principi di Ereditarietà dei Modelli
 
@@ -4344,60 +2728,42 @@ Ogni volta che creiamo un nuovo modello nel modulo Geo, la sua estensione da `Ba
 
 <a id="models-146bf29785"></a>
 
-## models
+## Model Architecture
 
-Fonte `architecture/models.md`
+Fonte `architecture/models.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "models"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "models"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Model Architecture
-
-## Base Models
+#### Base Models
 ```txt
 ${cat /mnt/f/var/www/healthcare_app/laravel/Modules/Xot/_docs/_models.txt}
 ```
 
-## Relationships
+#### Relationships
 ```txt
 ${cat /mnt/f/var/www/healthcare_app/laravel/Modules/Xot/_docs/relationship.txt}
 ```
 
-## Pivot Tables
+#### Pivot Tables
 ```txt
 ${cat /mnt/f/var/www/healthcare_app/laravel/Modules/Xot/_docs/_pivot.txt}
 ${cat /mnt/f/var/www/healthcare_app/laravel/Modules/Xot/_docs/pivot.txt}
 ```
 
-## Custom Casts
+#### Custom Casts
 ```txt
 ${cat /mnt/f/var/www/healthcare_app/laravel/Modules/Xot/_docs/custom_casts.txt}
 ```
 
-## View Models
+#### View Models
 ```txt
 ${cat /mnt/f/var/www/healthcare_app/laravel/Modules/Xot/_docs/view_models.txt}
 ```
 
-## Type Hinting
+#### Type Hinting
 ```txt
 ${cat /mnt/f/var/www/healthcare_app/laravel/Modules/Xot/_docs/type_hinting.txt}
 ```
 
-## Scopes
+#### Scopes
 ```txt
 ${cat /mnt/f/var/www/healthcare_app/laravel/Modules/Xot/_docs/scope.txt}
 ```
@@ -4408,22 +2774,6 @@ ${cat /mnt/f/var/www/healthcare_app/laravel/Modules/Xot/_docs/scope.txt}
 ## modules
 
 Fonte `architecture/modules.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "modules"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "modules"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Moduli
 
@@ -4715,22 +3065,6 @@ trait RelationshipTrait
 
 Fonte `architecture/patterns.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "patterns"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "patterns"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Design Patterns and Architecture
 
 ## Clean Architecture
@@ -4774,22 +3108,6 @@ ${cat /mnt/f/var/www/healthcare_app/laravel/Modules/Xot/_docs/bad_practices.txt}
 ## polymorphic relations
 
 Fonte `architecture/polymorphic-relations.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "polymorphic relations"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "polymorphic relations"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Relazioni Polimorfiche e Tipi di ID
 
@@ -4893,30 +3211,11 @@ La scelta di `nullableUuidMorphs('model')` non è una mera decisione tecnica, ma
 
 <a id="structure-21124eb80b"></a>
 
-## structure
+## Modulo Geo
 
-Fonte `architecture/structure.md`
+Fonte `architecture/structure.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "structure"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "structure"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Modulo Geo
-
-
-## Informazioni generali
+#### Informazioni generali
 
 - **Namespace principale**: Modules\\Geo
 Modules\\Geo\\Database\\Factories
@@ -4927,7 +3226,7 @@ Marco Sottana
 - **Totale file PHP**: 197
 - **Totale classi/interfacce**: 129
 
-## Struttura delle directory
+#### Struttura delle directory
 
 ```
 
@@ -5267,7 +3566,7 @@ database/factories
 database/migrations
 database/seeders
 docs
-docs/phpstan
+docs/qualita/phpstan
 lang
 lang/en
 lang/it
@@ -5340,7 +3639,7 @@ tests/Feature
 tests/Unit
 ```
 
-## Namespace e autoload
+#### Namespace e autoload
 
 ```json
     "autoload": {
@@ -5378,7 +3677,7 @@ tests/Unit
             "pestphp/pest-plugin": true,
 ```
 
-## Dipendenze da altri moduli
+#### Dipendenze da altri moduli
 
 -       8 Modules\Xot\Filament\Pages\XotBasePage;
 -       4 Modules\Xot\Traits\Updater;
@@ -5391,10 +3690,10 @@ tests/Unit
 -       1 Modules\Xot\Providers\Filament\XotBasePanelProvider;
 -       1 Modules\Xot\Filament\Widgets\EnvWidget;
 
-## Collegamenti alla documentazione generale
+#### Collegamenti alla documentazione generale
 
 - [Analisi strutturale complessiva](/docs/phpstan/modules_structure_analysis.md)
-- [Report PHPStan](/docs/phpstan/)
+- [Report PHPStan](/docs/qualita/phpstan/)
 
 
 <a id="timestamps-management-0f64f93f24"></a>
@@ -5402,22 +3701,6 @@ tests/Unit
 ## timestamps management
 
 Fonte `architecture/timestamps-management.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "timestamps management"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "timestamps management"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Gestione dei Timestamps e Soft Delete
 
@@ -5515,22 +3798,6 @@ Questa scelta non è superficiale ma esprime una visione coerente dell'architett
 ## translation structure expanded
 
 Fonte `architecture/translation-structure-expanded.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "translation structure expanded"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "translation structure expanded"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Struttura Traduzioni Espansa - Modulo Geo
 
@@ -5721,34 +3988,16 @@ I file di traduzione non italiani (en, de) contengono testo italiano invece dell
 
 <a id="architecture-4e03c430fc"></a>
 
-## architecture
+## Geo Module Architecture
 
-Fonte `architecture.md`
+Fonte `architecture.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "architecture"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "architecture"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Geo Module Architecture
-
-## Overview
+#### Overview
 The Geo module is responsible for managing all geographical data and functionality across the application. It provides a centralized way to handle locations, addresses, and geographical hierarchies.
 
-## Key Components
+#### Key Components
 
-### Models
+##### Models
 - `Region`: Represents a geographical region (e.g., Lombardy, Lazio)
 - `Province`: Represents a province within a region
 - `City`: Represents a city within a province
@@ -5757,13 +4006,13 @@ The Geo module is responsible for managing all geographical data and functionali
 - `Location`: Manages geographical coordinates and locations
 - `Place`: Represents points of interest with geographical data
 
-### Relationships
+##### Relationships
 - Region has many Provinces
 - Province belongs to a Region and has many Cities
 - City belongs to a Province and has many CAPs
 - CAP belongs to a City
 
-## Usage in Other Modules
+#### Usage in Other Modules
 
 Other modules should import and use the Geo module's models instead of maintaining their own geographical data. For example:
 
@@ -5773,93 +4022,101 @@ use Modules\Geo\Models\Province;
 use Modules\Geo\Models\Region;
 ```
 
-## Data Management
+#### Data Management
 
-### Migrations
+##### Migrations
 All geographical data migrations are stored in the Geo module's `database/migrations` directory. These include:
 - Region, Province, City, and CAP tables
 - Location and Place related tables
 - Any geographical indexes and relationships
 
-### Seeders
+##### Seeders
 Seeders for geographical data are provided to populate the database with initial data.
 
-## Best Practices
+#### Best Practices
 1. Always use the Geo module's models for geographical data
 2. Don't create duplicate geographical models in other modules
 3. Use the provided relationships to navigate geographical hierarchies
 4. Keep all geographical business logic within this module
 
-## Related Documentation
-- [Geo Module API Reference](./api.md)
-- [Data Models](raccolta-architettura.md#models-146bf29785)
-- [Migrations](./migrations.md)
+#### Related Documentation
+- [Geo Module API Reference](../../api.md)
+- [Data Models](../../models.md)
+- [Migrations](../../migrations.md)
 
-## Separazione regione e provincia negli indirizzi italiani
+#### Separazione regione e provincia negli indirizzi italiani
 
 Per tutti gli indirizzi italiani è obbligatorio:
 - Salvare **regione** e **provincia** come campi separati (mai concatenati)
 - La provincia va sempre salvata come sigla (es. MI), la regione come nome completo (es. Lombardia)
-- Seguire la struttura e i mapping descritti in [place-address-schemaorg.md](raccolta-funzionalita-parte-b.md#place-address-schemaorg-66a624cca9)
+- Seguire la struttura e i mapping descritti in [place-address-schemaorg.md](raccolta-funzionalita-parte-a.md#place-address-schemaorg-66a624cca9)
 
-## Perché tutti i modelli Geo DEVONO estendere BaseModel (e NON Model)?
+#### Perché tutti i modelli Geo DEVONO estendere BaseModel (e NON Model)?
 
-### Filosofia
+##### Filosofia
 - **Centralizzazione**: BaseModel incapsula tutte le policy, i trait, le convenzioni e le regole comuni a TUTTI i modelli geografici. Questo garantisce coerenza, DRY, e facilita la manutenzione.
 - **Connessione dedicata**: BaseModel imposta la connessione `geo` per tutti i modelli, separando i dati geografici dal resto dell'applicazione (multi-db ready, multi-tenant ready).
 - **Trait Updater**: Tutti i modelli ereditano la gestione automatica di updated_by, created_by, ecc. (audit trail, accountability, trasparenza).
 - **Override centralizzato**: Qualsiasi logica trasversale (snakeAttributes, perPage, timestamps, fillable, casts, ecc.) viene gestita in un solo punto.
 
-### Religione
+##### Religione
 - **Non avrai altro Model all'infuori di BaseModel**: la purezza architetturale si ottiene solo eliminando le eccezioni e le derive. Ogni deviazione è fonte di caos e bug futuri.
 
-### Politica
+##### Politica
 - **Governance del dato**: separare i modelli geografici dal resto del dominio permette policy di backup, restore, replica, caching e performance dedicate.
 - **Facilità di refactoring**: se domani cambi DB, caching, policy, basta toccare BaseModel.
 
-### Zen
+##### Zen
 - **Un solo punto di verità**: meno codice, meno errori, più serenità.
 - **La via del modulo**: ogni modulo ha la sua BaseModel, ogni BaseModel è figlia della sua filosofia.
 
-### Best practice
+##### Best practice
 - **Mai** estendere direttamente Model nei modelli del modulo Geo.
 - **Sempre** estendere BaseModel.
 - **Aggiornare la documentazione e Xot/docs in caso di modifica della policy.
 
 > Vedi anche: Xot/docs/standards/coding-standards.md, Xot/docs/filosofia.md, Xot/docs/zen.md
 
-## Perché usare nullableUuidMorphs('model') invece di nullableMorphs('addressable')?
+#### Perché usare nullableUuidMorphs('model') invece di nullableMorphs('addressable')?
 
-### Logica e motivazione
+##### Logica e motivazione
 - In un sistema multi-tenant e multi-modello, alcuni modelli (es. User) usano UUID come chiave primaria, altri usano integer.
 - `nullableUuidMorphs('model')` crea due colonne: `model_type` (string) e `model_id` (uuid, nullable), permettendo di collegare sia modelli con chiave integer che uuid.
 - `nullableMorphs('addressable')` crea sempre `addressable_id` come integer, causando errori o incoerenze con modelli a chiave uuid.
 - Non esiste (ad oggi) un metodo Laravel `nullableStringMorphs`, quindi la scelta più compatibile e forward-proof è `nullableUuidMorphs`.
 - Il nome 'model' è semantico, neutro, e coerente con la filosofia del modulo Geo (vedi anche Place, Location, ecc.).
 
-### Filosofia
+##### Filosofia
 - **Universalità**: la relazione polimorfica deve poter collegare qualsiasi modello, senza vincoli di tipo chiave.
 - **Neutralità semantica**: 'model' è più generico e riusabile di 'addressable', 'placeable', ecc.
 - **Futuro-proof**: se domani tutti i modelli passano a uuid, la struttura è già pronta.
 
-### Religione
+##### Religione
 - **Non avrai altro morph all'infuori di model**: la purezza architetturale si ottiene solo eliminando le derive e le eccezioni.
 
-### Politica
+##### Politica
 - **Inclusività**: ogni modello, uuid o integer, è benvenuto nella relazione.
 - **Governance**: la struttura è pronta per ogni evoluzione futura del dominio.
 
-### Zen
+##### Zen
 - **Un solo morph per domarli tutti**: meno codice, meno errori, più serenità.
 
-### Best practice
+##### Best practice
 - Usare sempre `$table->nullableUuidMorphs('model')` per le relazioni polimorfiche in Geo.
 - Non usare mai `$table->nullableMorphs('addressable')` o simili.
 - Documentare sempre la scelta e aggiornarla in caso di evoluzione di Laravel.
 
 ---
 
-## Perché non usare $table->timestamps() ma updateTimestamps($table, true)?
+title: "architecture"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "architecture"
+issues: []
+discussions: []
+#### Perché non usare $table->timestamps() ma updateTimestamps($table, true)?
 
 - La funzione custom `updateTimestamps($table, true)` aggiunge sia i timestamps standard (`created_at`, `updated_at`) sia (se configurato) i soft deletes (`deleted_at`), e può gestire anche colonne custom come `created_by`, `updated_by`.
 - Usare solo `$table->timestamps()` sarebbe limitante e non garantirebbe la coerenza con la policy di audit trail e accountability del progetto.
@@ -5876,46 +4133,12 @@ Per tutti gli indirizzi italiani è obbligatorio:
 
 Fonte `best-practices/migrations-guide.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "migrations guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "migrations guide"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-
-
 
 <a id="cast-actions-centralized-a73d02e13a"></a>
 
 ## cast actions centralized
 
 Fonte `cast-actions-centralized.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "cast actions centralized"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "cast actions centralized"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Azioni Cast Centralizzate - Regola di Progetto
 
@@ -6006,22 +4229,6 @@ Ogni volta che si utilizzano queste azioni:
 ## casting actions usage
 
 Fonte `casting-actions-usage.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "casting actions usage"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "casting actions usage"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Uso delle Azioni di Cast Xot
 
@@ -6183,7 +4390,7 @@ discussions: []
 
 ## 06 15 sto00f basedaterangemodel
 
-Fonte `chat/06-15-sto00f-basedaterangemodel.md`
+Fonte `chat/06-15-sto00f-basedaterangemodel.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -6206,43 +4413,7 @@ superseded_by: sto00f-basedaterangemodel.md
 
 </details>
 
-# Sto00f — refactoring su BaseDateRangeModel
-
-## Task
-
-`Sto00f` (storico dipendente) estendeva `BaseModel` ma ha campi data range:
-- `st2kas` — data dal (rangeFromField)
-- `st2kdi` — data al (rangeToField)
-- `stann` — annullamento (annFieldName)
-
-Deve estendere `BaseDateRangeModel` come `Asz00f`, `Qua00f`, `Qua03f`, `Rep00f`.
-
-## Stato finale
-
-- `class Sto00f extends BaseDateRangeModel` ✅
-- `rangeFromField(): 'st2kas'` ✅
-- `rangeToField(): 'st2kdi'` ✅
-- `annFieldName(): 'stann'` ✅
-- Scope ridondanti (`scopeOfYear`, `scopeOfEnteYear`) rimossi — già in `CommonScope` via trait
-- `$timestamps = false` rimosso — già in `BaseDateRangeModel`
-- `$connection = 'generale'` rimosso — già in `BaseModel`
-
-## Pattern architetturale (da ricordare)
-
-Tutti i modelli Sigma con campi dal/al/ann devono estendere `BaseDateRangeModel` e implementare i 3 metodi `rangeFromField()`, `rangeToField()`, `annFieldName()`. Non devono MAI duplicare gli scope (`scopeOfYear`, `scopeOfEnteYear`, ecc.) già forniti da `CommonScope`.
-
-## Altri modelli da valutare
-
-- `Sto00k1` — ha st2kas/st2kdi/stann ma è un modello semplice (solo $table). Da valutare se serve BaseDateRangeModel.
-- `Dipt00f` — ✅ convertito a BaseDateRangeModel (dtdal/dtal/dtannu). Aggiornamento successivo.
-
-## Docs aggiornati
-
-- architecture.md — gerarchia modelli
-- concepts/sigma-model-inheritance.md — lista modern
-- concepts/common-scope-date-range-ownership.md — lista modern
-- rules/basemodel-hierarchy.md — lista modern
-- docs/wiki/log.md — entry aggiornata
+Testo uguale o quasi a [sto00f basedaterangemodel](#sto00f-basedaterangemodel-1d3d3a0121). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-architettura.md`.
 
 
 <a id="compaction-fix-1269921e7c"></a>
@@ -6250,22 +4421,6 @@ Tutti i modelli Sigma con campi dal/al/ann devono estendere `BaseDateRangeModel`
 ## compaction fix
 
 Fonte `chat/compaction-fix.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "compaction fix"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "compaction fix"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Fix per "Compaction exhausted: context still exceeds model limits after 3 attempts"
 
@@ -6307,22 +4462,6 @@ status: draft
 ## context compaction strategy
 
 Fonte `chat/context-compaction-strategy.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "context compaction strategy"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "context compaction strategy"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Context Compaction Strategy
 
@@ -6395,22 +4534,6 @@ ctx_search:
 ## file locking pattern
 
 Fonte `chat/file-locking-pattern.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "file locking pattern"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "file locking pattern"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # File Locking Pattern for Concurrent File Modifications
 
@@ -6533,28 +4656,7 @@ If validation fails, keep the `.lock` file present until issue is resolved (manu
 
 ## handoff — ann field relazioni
 
-Fonte `chat/handoff-ann-field-relationships.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "handoff ann field relationships"
-issues: []
-discussions: []
-title: "handoff — ann field relazioni"
-type: handoff
-module: Sigma
-status: completed
-completed: 2026-06-15
-related:
-  - ../../../../../docs/wiki/rules/model-owned-ann-field-relationships.md
-  - ../wiki/concepts/ente-matr-field-ownership.md
-~~~
-
-</details>
+Fonte `chat/handoff-ann-field-relationships.md` · stato completed
 
 # Handoff — ann field nelle relazioni
 
@@ -6580,26 +4682,6 @@ Proposta errata in audit: `relatedByAnno(Qua00f::class, 'quaann')`.
 ## handoff revert asz relationship bypass
 
 Fonte `chat/handoff-asz-relationship-revert.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-created: 2026-09-26
-qmd: "handoff asz relationship revert"
-issues: []
-discussions: []
-title: handoff revert asz relationship bypass
-type: chat
-tags: [handoff, eloquent, asz, ptv, architecture]
-updated: 2026-06-15
-related:
-  - ../wiki/rules/eloquent-relationship-encapsulation.md
-  - ../wiki/patterns/scheda-asz-relationship-query.md
-  - handoff-phpstan-modules-zero.md
-status: draft
-~~~
-
-</details>
 
 # Handoff — revert bypass `asz()` in ListaAszTipCodEsclusoSubito
 
@@ -6631,22 +4713,6 @@ Rimosso anti-pattern `Asz00k1::query()->where(matr, ente, aszann)`.
 ## handoff contract inheritance no redeclare
 
 Fonte `chat/handoff-contract-inheritance-no-redeclare.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "handoff contract inheritance no redeclare"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "handoff contract inheritance no redeclare"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Handoff — Contract Inheritance Fix (2026-06-15)
 
@@ -6695,28 +4761,7 @@ Altri 5 modelli Sigma (Asz00k1, Asz00f, Qua03f, Dipt00f, Sto00f) erano già corr
 
 ## handoff — contract stacking BaseScheda
 
-Fonte `chat/handoff-contract-stacking-basescheda.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "handoff contract stacking basescheda"
-issues: []
-discussions: []
-title: "handoff — contract stacking BaseScheda"
-type: handoff
-module: Ptv
-status: completed
-completed: 2026-06-15
-related:
-  - ../wiki/rules/contract-interface-stacking.md
-  - ../wiki/rules/module-hierarchy-inheritance-pattern.md
-~~~
-
-</details>
+Fonte `chat/handoff-contract-stacking-basescheda.md` · stato completed
 
 # Handoff — Contract stacking su BaseScheda
 
@@ -6755,28 +4800,7 @@ bash bashscripts/tools/audit-scheda-contract-inheritance.sh
 
 ## handoff — DateRangeFieldsContract naming
 
-Fonte `chat/handoff-daterange-fields-contract-naming.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "handoff daterange fields contract naming"
-issues: []
-discussions: []
-title: "handoff — DateRangeFieldsContract naming"
-type: handoff
-module: Sigma
-status: completed
-completed: 2026-06-15
-related:
-  - ../../../../../docs/wiki/rules/contract-naming-suffix.md
-  - ../wiki/rules/model-contracts-placement.md
-~~~
-
-</details>
+Fonte `chat/handoff-daterange-fields-contract-naming.md` · stato completed
 
 # Handoff — `DateRangeFieldsContract`
 
@@ -6816,28 +4840,7 @@ Implementazione diretta dei tre metodi su `BaseScheda` è **corretta**.
 
 ## Handoff — matrField / enteField
 
-Fonte `chat/handoff-matr-ente-field-abstraction.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "handoff matr ente field abstraction"
-issues: []
-discussions: []
-title: "Handoff — matrField / enteField"
-type: handoff
-module: Sigma
-status: completed
-completed: 2026-06-15
-related:
-  - ../wiki/rules/model-owned-ente-matr-fields.md
-  - ../../laravel/Modules/Sigma/docs/wiki/concepts/ente-matr-field-ownership.md
-~~~
-
-</details>
+Fonte `chat/handoff-matr-ente-field-abstraction.md` · stato completed
 
 # Handoff: matrField() / enteField() — completato
 
@@ -6862,27 +4865,7 @@ Unico hit atteso: `Rep00f.php` (eccezione).
 
 ## Handoff — Sigma Model Inheritance
 
-Fonte `chat/handoff-sigma-model-inheritance.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-tags: [documentation]
-created: 2026-09-26
-qmd: "handoff sigma model inheritance"
-issues: []
-discussions: []
-title: "Handoff — Sigma Model Inheritance"
-type: handoff
-module: Sigma
-status: completed
-updated: 2026-06-15
-related:
-  - ../wiki/rules/eloquent-basemodel-hierarchy.md
-  - ../../laravel/Modules/Sigma/docs/wiki/concepts/sigma-model-inheritance.md
-~~~
-
-</details>
+Fonte `chat/handoff-sigma-model-inheritance.md` · stato completed
 
 # Handoff: Sigma Model Inheritance — completato
 
@@ -6914,26 +4897,6 @@ Audit: `bash bashscripts/tools/audit-eloquent-basemodel-hierarchy.sh`
 ## sto00f basedaterangemodel
 
 Fonte `chat/sto00f-basedaterangemodel.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "sto00f basedaterangemodel"
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "sto00f basedaterangemodel"
-issues: []
-discussions: []
-agent: opencode
-type: session-summary
-module: Sigma
-topic: Sto00f -> BaseDateRangeModel
-date: 2026-06-15
-status: draft
-~~~
-
-</details>
 
 # Sto00f — refactoring su BaseDateRangeModel
 
@@ -6980,337 +4943,27 @@ Tutti i modelli Sigma con campi dal/al/ann devono estendere `BaseDateRangeModel`
 
 Fonte `class-not-found-errors.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "class not found errors"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "class not found errors"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# PHPStan Class Not Found Errors - Legacy Module References
-
-## Problema
-
-PHPStan segnala errori per classi non trovate, tipicamente riferimenti a moduli legacy o rimossi:
-
-```
-PHPDoc tag @property for property Modules\Geo\Models\Location::$creator contains unknown class Modules\Fixcity\Models\Profile.
-PHPDoc tag @property for property Modules\Geo\Models\Place::$creator contains unknown class Modules\Fixcity\Models\Profile.
-```
-
-## Causa Root
-
-1. **Moduli Legacy**: Riferimenti a moduli che sono stati rimossi o rinominati
-2. **Refactoring Incompleto**: Documentazione PHPDoc non aggiornata dopo modifiche architetturali
-3. **Dipendenze Obsolete**: Classi che esistevano in versioni precedenti del progetto
-
-## Analisi del Caso Specifico
-
-### Modules\Fixcity\Models\Profile
-
-Questo riferimento indica che:
-- Il modulo `Fixcity` esisteva precedentemente nel progetto
-- È stato rimosso o rinominato
-- I modelli `Location` e `Place` mantengono riferimenti obsoleti
-
-## Soluzioni
-
-### 1. Sostituzione con Classe Corretta
-
-Se esiste una classe equivalente nel progetto attuale:
-
-```php
-// ❌ ERRATO - Riferimento a modulo legacy
-/**
- * @property-read \Modules\Fixcity\Models\Profile|null $creator
- * @property-read \Modules\Fixcity\Models\Profile|null $updater
- */
-
-// ✅ CORRETTO - Riferimento a classe esistente
-/**
- * @property-read \Modules\User\Models\User|null $creator
- * @property-read \Modules\User\Models\User|null $updater
- */
-```
-
-### 2. Rimozione di Proprietà Obsolete
-
-Se le proprietà non sono più utilizzate:
-
-```php
-// ❌ ERRATO - Proprietà obsolete
-/**
- * @property-read \Modules\Fixcity\Models\Profile|null $creator
- * @property-read \Modules\Fixcity\Models\Profile|null $updater
- */
-
-// ✅ CORRETTO - Proprietà rimosse
-/**
- * Class Location.
- *
- * @property int $id
- * @property string $name
- * @property float $latitude
- * @property float $longitude
- */
-```
-
-### 3. Creazione di Stub Class (Temporaneo)
-
-Per compatibilità temporanea durante refactoring:
-
-```php
-// Modules/Fixcity/Models/Profile.php (stub temporaneo)
-<?php
-
-declare(strict_types=1);
-
-namespace Modules\Fixcity\Models;
-
-/**
- * @deprecated Use \Modules\User\Models\User instead
- */
-class Profile
-{
-    // Stub class for backward compatibility
-}
-```
-
-## Pattern di Correzione
-
-### Identificazione delle Classi Mancanti
-
-```bash
-
-# Trova tutti i riferimenti a classi non esistenti
-grep -r "Modules\\\\Fixcity" Modules/*/app/Models/ --include="*.php"
-```
-
-### Script di Sostituzione Automatica
-
-```bash
-#!/bin/bash
-
-# Replace legacy class references
-
-find Modules -name "*.php" -type f -exec sed -i 's/\\Modules\\Fixcity\\Models\\Profile/\\Modules\\User\\Models\\User/g' {} \;
-```
-
-### Validazione Post-Correzione
-
-```bash
-./vendor/bin/phpstan analyze Modules/Geo --level=9 --no-progress
-```
-
-## Implementazione per Location e Place
-
-### Location.php - Correzione
-
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Modules\Geo\Models;
-
-/**
- * Class Location.
- *
- * @property int $id
- * @property string $name
- * @property float $latitude
- * @property float $longitude
- * @property string|null $address
- * @property \Carbon\Carbon|null $created_at
- * @property \Carbon\Carbon|null $updated_at
- * @property-read \Modules\User\Models\User|null $creator
- * @property-read \Modules\User\Models\User|null $updater
- */
-class Location extends BaseModel
-{
-    // Implementation
-}
-```
-
-### Place.php - Correzione
-
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Modules\Geo\Models;
-
-/**
- * Class Place.
- *
- * @property int $id
- * @property string $name
- * @property string|null $description
- * @property float|null $latitude
- * @property float|null $longitude
- * @property \Carbon\Carbon|null $created_at
- * @property \Carbon\Carbon|null $updated_at
- * @property-read \Modules\User\Models\User|null $creator
- * @property-read \Modules\User\Models\User|null $updater
- */
-class Place extends BaseModel
-{
-    // Implementation
-}
-```
-
-## Best Practices
-
-### 1. Audit Periodico
-
-Eseguire controlli regolari per identificare riferimenti obsoleti:
-
-```bash
-
-# Script di audit per classi non esistenti
-./vendor/bin/phpstan analyze --level=9 --error-format=json | jq '.files[].messages[] | select(.message | contains("unknown class"))'
-```
-
-### 2. Documentazione delle Migrazioni
-
-Mantenere un log delle classi rimosse/rinominate:
-
-```markdown
-
-## Changelog Classi
-
-### [DATE]
-- `Modules\Fixcity\Models\Profile` → `Modules\User\Models\User`
-- Motivo: Consolidamento moduli utente
-```
-
-### 3. Refactoring Graduale
-
-Per progetti grandi, implementare la sostituzione gradualmente:
-
-1. Identificare tutti i riferimenti
-2. Creare mapping delle sostituzioni
-3. Applicare le modifiche modulo per modulo
-4. Validare con PHPStan dopo ogni modulo
-
-## Prevenzione
-
-### 1. IDE Configuration
-
-Configurare l'IDE per segnalare classi non esistenti:
-
-```json
-// .vscode/settings.json
-{
-    "php.validate.enable": true,
-    "php.suggest.basic": false
-}
-```
-
-### 2. CI/CD Integration
-
-Includere controlli PHPStan nella pipeline:
-
-```yaml
-
-# .github/workflows/phpstan.yml
-- name: Run PHPStan
-  run: ./vendor/bin/phpstan analyze --level=9 --error-format=github
-```
-
-### 3. Pre-commit Hooks
-
-```bash
-#!/bin/sh
-
-# .git/hooks/pre-commit
-./vendor/bin/phpstan analyze --level=9 --no-progress --quiet
-```
-
-## Note Tecniche
-
-1. **Namespace Resolution**: PHP risolve i namespace al runtime, PHPStan li analizza staticamente
-2. **Autoloading**: Classi non caricate dall'autoloader generano errori PHPStan
-3. **Composer Dump**: Dopo modifiche ai namespace, eseguire `composer dump-autoload`
-
-## Riferimenti
-
-- [PHPStan Class Discovery](https://phpstan.org/user-guide/discovering-symbols)
-- [Laravel Autoloading](https://laravel.com/project_docs/structure#autoloading)
-- [Modules/Geo/project_docs/README.md](../../README.md)
-
-## Backlink
-
-- [Root PHPStan Rules](../../../../docs/project/phpstan_rules.md)
-- [Geo Module Structure](raccolta-funzionalita-parte-c.md#structure-762facfb81)
-- [Employee PHPStan Covariance](../../employee/project_docs/phpstan_covariance_issues.md)
+Testo uguale o quasi a [class not found errors](raccolta-diagnostica.md#class-not-found-errors-337d3a45c1). Originale: `git cat-file -p 164231395fcf5770ffe676a7b01a78f6a6f09bcf`. Pagina prima della riduzione: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-architettura.md`.
 
 
 <a id="class-not-founds-b07820a973"></a>
 
 ## class not founds
 
-Fonte `class-not-founds.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "class not founds"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "class not founds"
-issues: []
-discussions: []
-module: theme
-topic: class-not-founds
-canonical: ../../../Themes/docs/shared-components/class-not-found-errors.md
-status: stub
-~~~
-
-</details>
+Fonte `class-not-founds.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/class-not-found-errors.md
 
 
 <a id="readme-dff67a834e"></a>
 
-## README
+## Critical Architecture Rules
 
-Fonte `claude/architecture/README.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "README"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "README"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Critical Architecture Rules
+Fonte `claude/architecture/README.md` · stato draft
 
 These rules are **MANDATORY** and violations will break the system.
 
-## 1. NEVER Extend Filament Classes Directly
+#### 1. NEVER Extend Filament Classes Directly
 
 ```php
 // ❌ WRONG
@@ -7330,7 +4983,7 @@ class MyPage extends Modules\Xot\Filament\Pages\XotBasePage
 - Migrations → `XotBaseMigration`
 - Service Providers → `XotBaseServiceProvider`
 
-## 2. NEVER Use Hardcoded Labels/Translations
+#### 2. NEVER Use Hardcoded Labels/Translations
 
 ```php
 // ❌ WRONG
@@ -7345,7 +4998,7 @@ Action::make('edit')
 
 **Why:** The `LangServiceProvider` automatically translates all Filament components using translation files. Hardcoded labels break this system.
 
-## 3. NEVER Use property_exists() with Eloquent Models
+#### 3. NEVER Use property_exists() with Eloquent Models
 
 ```php
 // ❌ WRONG
@@ -7360,7 +5013,7 @@ $value = $model->email ?? 'default@example.com';
 
 **Why:** Eloquent uses magic methods (`__get`/`__set`) and `property_exists()` doesn't detect dynamic properties, causing un<nome progetto>able bugs.
 
-## 4. NEVER Use Services - Always Use Actions
+#### 4. NEVER Use Services - Always Use Actions
 
 ```php
 // ❌ WRONG
@@ -7385,7 +5038,7 @@ class CreateUserAction
 
 **Why:** Actions provide single responsibility, easy testing, and queueable execution.
 
-## 5. Models Must Extend Module BaseModel
+#### 5. Models Must Extend Module BaseModel
 
 ```php
 // ❌ WRONG
@@ -7411,7 +5064,7 @@ Module BaseModel (Modules\User\Models\BaseModel)
 Domain Models (User, Post, etc.)
 ```
 
-## 6. Migration Rules
+#### 6. Migration Rules
 
 ```php
 // ✅ CORRECT Migration Structure
@@ -7452,7 +5105,7 @@ return new class extends XotBaseMigration
 - Always use `hasTable()` and `hasColumn()` checks
 - Migrations must be idempotent
 
-## 7. Namespace Structure
+#### 7. Namespace Structure
 
 ```php
 // ✅ CORRECT - No 'app' segment in namespace
@@ -7465,7 +5118,7 @@ namespace Modules\User\App\Models;
 namespace Modules\User\App\Datas;
 ```
 
-## 8. Strict Typing Required
+#### 8. Strict Typing Required
 
 ```php
 // ✅ CORRECT - Every PHP file must start with
@@ -7491,7 +5144,7 @@ class ExampleClass
 }
 ```
 
-## 9. PTVX Architecture Pattern - Module Extension
+#### 9. PTVX Architecture Pattern - Module Extension
 
 I moduli specifici (es. IndennitaResponsabilita) devono estendere le classi corrispondenti del modulo PTV quando esistono:
 
@@ -7519,19 +5172,27 @@ Il modulo PTV funziona come base/core da cui altri moduli specifici ereditano fu
 
 ---
 
-## 📚 Documentation Structure
+title: "README"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "README"
+issues: []
+discussions: []
+#### 📚 Documentation Structure
 
-### 🛡️ Critical Rules
+##### 🛡️ Critical Rules
 - **[Filament Extension Rules](raccolta-interfaccia.md#critical-filament-rules-8f4d2ab042)** - ABSOLUTELY FORBIDDEN direct Filament extensions
 - Module inheritance and extension patterns
 - Override attribute usage rules
 
-### 🏗️ Patterns
+##### 🏗️ Patterns
 - Resource vs Page class separation
 - Base class extension patterns
 - Dependency injection guidelines
 
-### 🎯 Principles
+##### 🎯 Principles
 - SOLID principles application
 - DRY/KISS practical implementation
 - Architectural boundaries and isolation
@@ -7542,22 +5203,6 @@ Il modulo PTV funziona come base/core da cui altri moduli specifici ereditano fu
 ## guidelines
 
 Fonte `claude/architecture/guidelines.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "guidelines"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "guidelines"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # PTVX Architecture Guidelines
 
@@ -7678,33 +5323,15 @@ class MyAction  // ✅ Corretto
 
 <a id="architecture-rules-ac19b1d122"></a>
 
-## architecture rules
+## Architecture Rules
 
-Fonte `claude/architecture-rules.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "architecture rules"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "architecture rules"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Architecture Rules
+Fonte `claude/architecture-rules.md` · stato draft
 
 > **⚠️ CRITICAL**: These are the most important rules that must always be followed.
 
-## 🚨 Critical Architecture Rules
+#### 🚨 Critical Architecture Rules
 
-### 1. NEVER Extend Filament Classes Directly
+##### 1. NEVER Extend Filament Classes Directly
 
 ```php
 // ❌ WRONG
@@ -7714,7 +5341,7 @@ class MyPage extends Filament\Pages\Page
 class MyPage extends Modules\Xot\Filament\Pages\XotBasePage
 ```
 
-### 2. NEVER Use Hardcoded Labels
+##### 2. NEVER Use Hardcoded Labels
 
 ```php
 // ❌ WRONG
@@ -7724,7 +5351,7 @@ TextInput::make('name')->label('Nome')
 TextInput::make('name') // Translation handled automatically
 ```
 
-### 3. NEVER Use Services Directly - Always Use Actions
+##### 3. NEVER Use Services Directly - Always Use Actions
 
 ```php
 // ❌ WRONG
@@ -7734,7 +5361,7 @@ class UserService { ... }
 class CreateUserAction { use QueueableAction; ... }
 ```
 
-### 4. NEVER Use property_exists() with Eloquent Models
+##### 4. NEVER Use property_exists() with Eloquent Models
 
 ```php
 // ❌ WRONG
@@ -7744,9 +5371,9 @@ if (property_exists($model, 'email')) { ... }
 if (isset($model->email)) { ... }
 ```
 
-## 🔧 Module Architecture
+#### 🔧 Module Architecture
 
-### Namespace Structure
+##### Namespace Structure
 
 ```php
 // ✅ CORRECT - Module namespaces
@@ -7757,7 +5384,7 @@ namespace Modules\Ptv\Filament\Resources;
 namespace Modules\User\App\Models;
 ```
 
-### Required Extensions
+##### Required Extensions
 
 ```php
 // ✅ CORRECT - Service Provider
@@ -7773,7 +5400,7 @@ class User extends BaseModel  // BaseModel from the specific module
 class UserResource extends XotBaseResource
 ```
 
-## 📋 Critical Checklist
+#### 📋 Critical Checklist
 
 Before every commit, verify:
 - [ ] Code extends XotBase classes appropriately
@@ -7785,73 +5412,63 @@ Before every commit, verify:
 
 ---
 
-**Version**: 2.0 (Refactor DRY + KISS)
+title: "architecture rules"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "architecture rules"
+issues: []
+discussions: []
+**Version**: 2.0 (Refactor DRY + KISS)  
 **File**: architecture-rules.md - Critical architecture rules
 
 
 <a id="readme-6cb123bf5b"></a>
 
-## README
+## Code Patterns
 
-Fonte `claude/patterns/README.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "README"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "README"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Code Patterns
+Fonte `claude/patterns/README.md` · stato draft
 
 This section contains proven patterns and solutions for common development challenges in the PTVX Laraxot project.
 
-## DRY (Don't Repeat Yourself)
+#### DRY (Don't Repeat Yourself)
 
-### [Helper Methods](raccolta-architettura.md#helper-methods-797e7fe137)
+##### [Helper Methods](raccolta-architettura.md#helper-methods-797e7fe137)
 - Extract method pattern for eliminating code duplication
 - Business logic consolidation
 - Testable, maintainable helper methods
 
-### [Consolidation](raccolta-architettura.md#consolidation-edebaf48f7)
+##### [Consolidation](raccolta-architettura.md#consolidation-edebaf48f7)
 - Date handling normalization
 - Type casting standardization
 - Collection processing patterns
 
-## KISS (Keep It Simple, Stupid)
+#### KISS (Keep It Simple, Stupid)
 
-### [Simplification](raccolta-architettura.md#simplification-b9ac4ef467)
+##### [Simplification](raccolta-architettura.md#simplification-b9ac4ef467)
 - Method complexity reduction
 - View resolution simplification
 - Focused, single-responsibility methods
 
-### [Clean Code](raccolta-architettura.md#clean-code-7848069587)
+##### [Clean Code](raccolta-architettura.md#clean-code-7848069587)
 - Dead code removal
 - Debug code elimination
 - Code formatting standards
 
-## Special Patterns
+#### Special Patterns
 
-### [Magic Numbers](raccolta-architettura.md#magic-numbers-f53fcefb52)
+##### [Magic Numbers](raccolta-architettura.md#magic-numbers-f53fcefb52)
 - Named constants for hardcoded values
 - Configuration-driven values
 - Self-documenting business rules
 
-### [Checklist](raccolta-architettura.md#checklist-858adf5206)
+##### [Checklist](#checklist-858adf5206)
 - Comprehensive refactoring checklist
 - DRY + KISS violation detection
 - Implementation priority guidelines
 
-## Pattern Categories
+#### Pattern Categories
 
 | Category | Purpose | Examples |
 |----------|---------|----------|
@@ -7861,16 +5478,16 @@ This section contains proven patterns and solutions for common development chall
 | **Performance** | Optimize execution | Caching, query optimization |
 | **Security** | Protect applications | Input validation, authorization |
 
-## Implementation Guidelines
+#### Implementation Guidelines
 
-### When to Apply Patterns
+##### When to Apply Patterns
 - **DRY**: Code repeated 3+ times
 - **KISS**: Methods > 30 lines or complex logic
 - **SOLID**: Class with multiple responsibilities
 - **Performance**: Slow operations or N+1 queries
 - **Security**: Any user input or data exposure
 
-### Pattern Selection Process
+##### Pattern Selection Process
 1. **Identify Problem**: What specific issue are you solving?
 2. **Assess Complexity**: How complex is the current implementation?
 3. **Choose Pattern**: Select the most appropriate pattern
@@ -7878,25 +5495,33 @@ This section contains proven patterns and solutions for common development chall
 5. **Test Thoroughly**: Ensure the pattern works correctly
 6. **Document Usage**: Add examples to this documentation
 
-## Benefits
+#### Benefits
 
-### Code Quality
+##### Code Quality
 - **Maintainability**: Easier to modify and extend
 - **Readability**: Clear intent and structure
 - **Testability**: Isolated, focused units
 
-### Developer Experience
+##### Developer Experience
 - **Consistency**: <nome progetto>able code patterns
 - **Productivity**: Faster development with proven solutions
 - **Onboarding**: Easier for new developers to understand
 
-### Business Value
+##### Business Value
 - **Reliability**: Fewer bugs from complexity
 - **Scalability**: Patterns support growth
 - **Maintainability**: Long-term cost reduction
 
 ---
 
+title: "README"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "README"
+issues: []
+discussions: []
 **Version**: 4.0
 **Last Updated**: December 2025
 **Focus**: Proven patterns for clean, maintainable code
@@ -7904,13 +5529,171 @@ This section contains proven patterns and solutions for common development chall
 
 <a id="checklist-858adf5206"></a>
 
-## checklist
+## DRY + KISS Refactoring Checklist
 
-Fonte `claude/patterns/checklist.md`
+Fonte `claude/patterns/checklist.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+#### DRY (Don't Repeat Yourself) Violations
 
-~~~yaml
+##### Code Duplication
+- [ ] **Same code pattern** repeated 3+ times → Extract to helper method
+- [ ] **Database queries** duplicated → Create repository/query scope
+- [ ] **Validation rules** repeated → Extract to form request class
+- [ ] **Business logic** scattered → Create service/action class
+- [ ] **API responses** formatted multiple ways → Use API resource class
+
+##### Data Transformation
+- [ ] **Date formatting** repeated → Create date helper
+- [ ] **Type casting** repeated → Create casting helper
+- [ ] **Array manipulation** repeated → Create collection helper
+- [ ] **String formatting** repeated → Create formatting helper
+
+##### Configuration
+- [ ] **Hardcoded values** in multiple places → Move to config file
+- [ ] **Magic numbers** scattered → Create named constants
+- [ ] **Email templates** inline → Extract to blade templates
+- [ ] **SQL snippets** repeated → Create query builder methods
+
+#### KISS (Keep It Simple, Stupid) Violations
+
+##### Method Complexity
+- [ ] **Methods > 30 lines** → Split into smaller methods
+- [ ] **Cyclomatic complexity > 10** → Simplify conditional logic
+- [ ] **Nested if/else > 3 levels** → Use early returns or polymorphism
+- [ ] **Multiple responsibilities** in one method → Extract to separate methods
+- [ ] **Complex algorithms** → Delegate to dedicated classes
+
+##### Class Complexity
+- [ ] **Classes > 300 lines** → Split into smaller classes
+- [ ] **Too many dependencies** → Apply dependency injection principles
+- [ ] **God classes** with everything → Separate concerns
+- [ ] **Mixed responsibilities** → Apply single responsibility principle
+
+##### Code Clarity
+- [ ] **Unclear variable names** → Use descriptive names
+- [ ] **Complex expressions** → Break into intermediate variables
+- [ ] **Magic numbers** → Replace with named constants
+- [ ] **Long parameter lists** → Use data objects or parameter objects
+- [ ] **Confusing logic** → Add explanatory comments or extract methods
+
+#### Clean Code Violations
+
+##### Dead Code
+- [ ] **Commented-out code** → Delete (use Git for history)
+- [ ] **Unused imports** → Remove
+- [ ] **Unused variables** → Remove
+- [ ] **Unused private methods** → Remove
+- [ ] **Empty catch blocks** → Add proper error handling
+
+##### Debug Code
+- [ ] **dd()/var_dump()** statements → Remove
+- [ ] **console.log()** in production → Remove
+- [ ] **Temporary logging** → Remove or make conditional
+- [ ] **Development-only code** → Remove or make environment-specific
+
+##### Code Formatting
+- [ ] **Inconsistent indentation** → Use PSR-12
+- [ ] **Missing spaces** around operators → Fix formatting
+- [ ] **Long lines** (>120 chars) → Break into multiple lines
+- [ ] **Inconsistent brace placement** → Follow PSR-12
+
+#### SOLID Principles Check
+
+##### Single Responsibility
+- [ ] **Classes doing too many things** → Split responsibilities
+- [ ] **Methods with multiple purposes** → Extract focused methods
+- [ ] **Mixed concerns** → Separate into different classes
+
+##### Open/Closed
+- [ ] **Modifying existing code for new features** → Use inheritance/extension
+- [ ] **Hardcoded conditionals** → Use polymorphism
+- [ ] **Switch statements for types** → Use strategy pattern
+
+##### Liskov Substitution
+- [ ] **Subclasses breaking parent contracts** → Fix method signatures
+- [ ] **Inconsistent behavior** in inheritance hierarchies → Align behavior
+- [ ] **Type violations** in subtypes → Ensure compatibility
+
+##### Interface Segregation
+- [ ] **Fat interfaces** → Split into smaller interfaces
+- [ ] **Unused interface methods** → Create specific interfaces
+- [ ] **Forced implementations** → Use role interfaces
+
+##### Dependency Inversion
+- [ ] **Direct class instantiations** → Use dependency injection
+- [ ] **Tight coupling** → Depend on abstractions
+- [ ] **Concrete dependencies** → Use interfaces/contracts
+
+#### Performance Issues
+
+##### N+1 Queries
+- [ ] **Missing eager loading** → Add `with()` clauses
+- [ ] **Looping queries** → Use eager loading or batch operations
+- [ ] **Individual record updates** → Use batch updates
+
+##### Memory Usage
+- [ ] **Large collections in memory** → Use chunking/pagination
+- [ ] **Unnecessary data loading** → Select only needed columns
+- [ ] **Memory leaks** → Properly dispose resources
+
+##### Caching Opportunities
+- [ ] **Expensive operations** not cached → Add caching layer
+- [ ] **Repeated computations** → Cache results
+- [ ] **Database calls** → Cache query results
+
+#### Security Issues
+
+##### Input Validation
+- [ ] **Missing validation** → Add comprehensive validation
+- [ ] **Weak validation rules** → Strengthen rules
+- [ ] **Mass assignment** vulnerabilities → Use fillable/guarded
+
+##### Authentication & Authorization
+- [ ] **Missing authorization checks** → Add proper gates/policies
+- [ ] **Insecure direct object references** → Use authorization
+- [ ] **Session fixation** → Implement proper session handling
+
+##### Data Exposure
+- [ ] **Sensitive data in logs** → Sanitize log data
+- [ ] **API responses** with sensitive data → Use API resources
+- [ ] **Debug information** in production → Disable debug mode
+
+#### Testing Gaps
+
+##### Unit Tests
+- [ ] **Untested business logic** → Add unit tests
+- [ ] **Untested helper methods** → Test utilities
+- [ ] **Untested validation rules** → Test custom rules
+
+##### Feature Tests
+- [ ] **Untested user flows** → Add feature tests
+- [ ] **Untested API endpoints** → Test API responses
+- [ ] **Untested form submissions** → Test form handling
+
+##### Integration Tests
+- [ ] **Untested module interactions** → Add integration tests
+- [ ] **Untested database operations** → Test data persistence
+- [ ] **Untested external service calls** → Mock and test
+
+#### Documentation Needs
+
+##### Code Documentation
+- [ ] **Missing PHPDoc** → Add comprehensive documentation
+- [ ] **Outdated comments** → Update to reflect current code
+- [ ] **Missing parameter descriptions** → Document all parameters
+
+##### API Documentation
+- [ ] **Undocumented endpoints** → Add OpenAPI/Swagger docs
+- [ ] **Missing response schemas** → Document response formats
+- [ ] **Unclear error responses** → Document error codes
+
+##### User Documentation
+- [ ] **Missing user guides** → Create usage documentation
+- [ ] **Outdated screenshots** → Update visual documentation
+- [ ] **Incomplete feature docs** → Document all features
+
+---
+
 title: "checklist"
 type: note
 tags: [documentation]
@@ -7919,195 +5702,27 @@ updated: 2026-09-26
 qmd: "checklist"
 issues: []
 discussions: []
-status: draft
-~~~
+#### Implementation Priority
 
-</details>
-
-# DRY + KISS Refactoring Checklist
-
-## DRY (Don't Repeat Yourself) Violations
-
-### Code Duplication
-- [ ] **Same code pattern** repeated 3+ times → Extract to helper method
-- [ ] **Database queries** duplicated → Create repository/query scope
-- [ ] **Validation rules** repeated → Extract to form request class
-- [ ] **Business logic** scattered → Create service/action class
-- [ ] **API responses** formatted multiple ways → Use API resource class
-
-### Data Transformation
-- [ ] **Date formatting** repeated → Create date helper
-- [ ] **Type casting** repeated → Create casting helper
-- [ ] **Array manipulation** repeated → Create collection helper
-- [ ] **String formatting** repeated → Create formatting helper
-
-### Configuration
-- [ ] **Hardcoded values** in multiple places → Move to config file
-- [ ] **Magic numbers** scattered → Create named constants
-- [ ] **Email templates** inline → Extract to blade templates
-- [ ] **SQL snippets** repeated → Create query builder methods
-
-## KISS (Keep It Simple, Stupid) Violations
-
-### Method Complexity
-- [ ] **Methods > 30 lines** → Split into smaller methods
-- [ ] **Cyclomatic complexity > 10** → Simplify conditional logic
-- [ ] **Nested if/else > 3 levels** → Use early returns or polymorphism
-- [ ] **Multiple responsibilities** in one method → Extract to separate methods
-- [ ] **Complex algorithms** → Delegate to dedicated classes
-
-### Class Complexity
-- [ ] **Classes > 300 lines** → Split into smaller classes
-- [ ] **Too many dependencies** → Apply dependency injection principles
-- [ ] **God classes** with everything → Separate concerns
-- [ ] **Mixed responsibilities** → Apply single responsibility principle
-
-### Code Clarity
-- [ ] **Unclear variable names** → Use descriptive names
-- [ ] **Complex expressions** → Break into intermediate variables
-- [ ] **Magic numbers** → Replace with named constants
-- [ ] **Long parameter lists** → Use data objects or parameter objects
-- [ ] **Confusing logic** → Add explanatory comments or extract methods
-
-## Clean Code Violations
-
-### Dead Code
-- [ ] **Commented-out code** → Delete (use Git for history)
-- [ ] **Unused imports** → Remove
-- [ ] **Unused variables** → Remove
-- [ ] **Unused private methods** → Remove
-- [ ] **Empty catch blocks** → Add proper error handling
-
-### Debug Code
-- [ ] **dd()/var_dump()** statements → Remove
-- [ ] **console.log()** in production → Remove
-- [ ] **Temporary logging** → Remove or make conditional
-- [ ] **Development-only code** → Remove or make environment-specific
-
-### Code Formatting
-- [ ] **Inconsistent indentation** → Use PSR-12
-- [ ] **Missing spaces** around operators → Fix formatting
-- [ ] **Long lines** (>120 chars) → Break into multiple lines
-- [ ] **Inconsistent brace placement** → Follow PSR-12
-
-## SOLID Principles Check
-
-### Single Responsibility
-- [ ] **Classes doing too many things** → Split responsibilities
-- [ ] **Methods with multiple purposes** → Extract focused methods
-- [ ] **Mixed concerns** → Separate into different classes
-
-### Open/Closed
-- [ ] **Modifying existing code for new features** → Use inheritance/extension
-- [ ] **Hardcoded conditionals** → Use polymorphism
-- [ ] **Switch statements for types** → Use strategy pattern
-
-### Liskov Substitution
-- [ ] **Subclasses breaking parent contracts** → Fix method signatures
-- [ ] **Inconsistent behavior** in inheritance hierarchies → Align behavior
-- [ ] **Type violations** in subtypes → Ensure compatibility
-
-### Interface Segregation
-- [ ] **Fat interfaces** → Split into smaller interfaces
-- [ ] **Unused interface methods** → Create specific interfaces
-- [ ] **Forced implementations** → Use role interfaces
-
-### Dependency Inversion
-- [ ] **Direct class instantiations** → Use dependency injection
-- [ ] **Tight coupling** → Depend on abstractions
-- [ ] **Concrete dependencies** → Use interfaces/contracts
-
-## Performance Issues
-
-### N+1 Queries
-- [ ] **Missing eager loading** → Add `with()` clauses
-- [ ] **Looping queries** → Use eager loading or batch operations
-- [ ] **Individual record updates** → Use batch updates
-
-### Memory Usage
-- [ ] **Large collections in memory** → Use chunking/pagination
-- [ ] **Unnecessary data loading** → Select only needed columns
-- [ ] **Memory leaks** → Properly dispose resources
-
-### Caching Opportunities
-- [ ] **Expensive operations** not cached → Add caching layer
-- [ ] **Repeated computations** → Cache results
-- [ ] **Database calls** → Cache query results
-
-## Security Issues
-
-### Input Validation
-- [ ] **Missing validation** → Add comprehensive validation
-- [ ] **Weak validation rules** → Strengthen rules
-- [ ] **Mass assignment** vulnerabilities → Use fillable/guarded
-
-### Authentication & Authorization
-- [ ] **Missing authorization checks** → Add proper gates/policies
-- [ ] **Insecure direct object references** → Use authorization
-- [ ] **Session fixation** → Implement proper session handling
-
-### Data Exposure
-- [ ] **Sensitive data in logs** → Sanitize log data
-- [ ] **API responses** with sensitive data → Use API resources
-- [ ] **Debug information** in production → Disable debug mode
-
-## Testing Gaps
-
-### Unit Tests
-- [ ] **Untested business logic** → Add unit tests
-- [ ] **Untested helper methods** → Test utilities
-- [ ] **Untested validation rules** → Test custom rules
-
-### Feature Tests
-- [ ] **Untested user flows** → Add feature tests
-- [ ] **Untested API endpoints** → Test API responses
-- [ ] **Untested form submissions** → Test form handling
-
-### Integration Tests
-- [ ] **Untested module interactions** → Add integration tests
-- [ ] **Untested database operations** → Test data persistence
-- [ ] **Untested external service calls** → Mock and test
-
-## Documentation Needs
-
-### Code Documentation
-- [ ] **Missing PHPDoc** → Add comprehensive documentation
-- [ ] **Outdated comments** → Update to reflect current code
-- [ ] **Missing parameter descriptions** → Document all parameters
-
-### API Documentation
-- [ ] **Undocumented endpoints** → Add OpenAPI/Swagger docs
-- [ ] **Missing response schemas** → Document response formats
-- [ ] **Unclear error responses** → Document error codes
-
-### User Documentation
-- [ ] **Missing user guides** → Create usage documentation
-- [ ] **Outdated screenshots** → Update visual documentation
-- [ ] **Incomplete feature docs** → Document all features
-
----
-
-## Implementation Priority
-
-### 🚨 Critical (Fix Immediately)
+##### 🚨 Critical (Fix Immediately)
 - Security vulnerabilities
 - Data corruption bugs
 - Performance bottlenecks affecting production
 - Breaking API changes
 
-### ⚠️ High Priority (Fix This Sprint)
+##### ⚠️ High Priority (Fix This Sprint)
 - Code duplication affecting maintenance
 - Missing critical tests
 - Complex methods blocking development
 - Database performance issues
 
-### 📋 Medium Priority (Fix When Possible)
+##### 📋 Medium Priority (Fix When Possible)
 - Code style inconsistencies
 - Missing non-critical documentation
 - Minor performance optimizations
 - Test coverage gaps
 
-### 📝 Low Priority (Technical Debt)
+##### 📝 Low Priority (Technical Debt)
 - Old TODO comments
 - Minor code style issues
 - Optimization opportunities
@@ -8124,22 +5739,6 @@ status: draft
 ## consolidation
 
 Fonte `claude/patterns/dry/consolidation.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "consolidation"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "consolidation"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # DRY Patterns - Consolidation
 
@@ -8314,22 +5913,6 @@ $statusCounts = $this->groupAndCount($users, 'status');
 
 Fonte `claude/patterns/dry/helper-methods.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "helper methods"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "helper methods"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # DRY Patterns - Helper Methods
 
 ## Extract Method Pattern
@@ -8439,22 +6022,6 @@ private function buildBaseQuery(): Builder
 ## clean code
 
 Fonte `claude/patterns/kiss/clean-code.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "clean code"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "clean code"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # KISS Patterns - Clean Code
 
@@ -8752,22 +6319,6 @@ public function processItems(array $items): array
 
 Fonte `claude/patterns/kiss/simplification.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "simplification"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "simplification"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # KISS Patterns - Simplification
 
 ## Method Complexity Reduction
@@ -8994,22 +6545,6 @@ Delegate complex logic to dedicated classes.
 
 Fonte `claude/patterns/magic-numbers.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "magic numbers"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "magic numbers"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Magic Numbers Pattern
 
 ## Problem: Hardcoded Values Without Context
@@ -9223,26 +6758,7 @@ $filename = $this->generateInvoiceFilename($id, time());
 
 ## complete models factory seeder
 
-Fonte `complete-models-factory-seeder.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "complete models factory seeder"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "complete models factory seeder"
-issues: []
-discussions: []
-module: theme
-topic: complete-models-factory-seeder
-canonical: ../../../Themes/docs/shared-components/analisi-completa-modelli-factory-seeder.md
-status: stub
-~~~
-
-</details>
+Fonte `complete-models-factory-seeder.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/analisi-completa-modelli-factory-seeder.md
 
@@ -9252,22 +6768,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/analisi-comp
 ## comune model
 
 Fonte `comune-model.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "comune model"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "comune model"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Modello Comune
 
@@ -9422,7 +6922,7 @@ Comune::clearCache();
 ## Link Correlati
 
 - [GeoJsonModel](../../geo-json-model.md)
-- [Struttura Dati Geografici](raccolta-funzionalita-parte-a.md#geo-entities-5055ce5ba8)
+- [Struttura Dati Geografici](raccolta-funzionalita.md#geo-entities-5055ce5ba8)
 - [Guida alla Migrazione](raccolta-architettura-parte-a.md#migration-guide-aefb327874)
 
 
@@ -9431,22 +6931,6 @@ Comune::clearCache();
 ## comune sushi implementation 1
 
 Fonte `comune-sushi-implementation-implementazione-modello.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "comune sushi implementation 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "comune sushi implementation 1"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Implementazione Sushi per il Modello Comune
 
@@ -9624,7 +7108,7 @@ class Comune extends Model
 - Aggiornamento dati tramite deploy dei file JSON
 
 ### Collegamenti
-- Vedi anche: [sushi-to-jsons-analysis.md](raccolta-funzionalita-parte-c.md#sushi-to-jsons-analysis-958ed8f7ef), [laravel-sushi-analysis.md](raccolta-funzionalita-parte-b.md#laravel-sushi-analysis-ef49e11ada)
+- Vedi anche: [sushi-to-jsons-analysis.md](raccolta-funzionalita-parte-a.md#sushi-to-jsons-analysis-958ed8f7ef), [laravel-sushi-analysis.md](raccolta-funzionalita-parte-a.md#laravel-sushi-analysis-ef49e11ada)
 
 ## Regola: evitare trait inutili e non riusabili
 Non ha senso creare un trait come ComuneSushiTrait se viene usato solo in un modello. I trait vanno creati solo se riutilizzati in più classi. Se la logica è specifica di un solo modello, va implementata direttamente nella classe. Motivazione: semplicità, KISS, manutenibilità, evitare complessità inutile. Collegamento a docs/structure.md e best practices.
@@ -9634,7 +7118,7 @@ Non ha senso creare un trait come ComuneSushiTrait se viene usato solo in un mod
 
 ## comune model
 
-Fonte `comune_model.md`
+Fonte `comune_model.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -9653,168 +7137,14 @@ superseded_by: comune-model.md
 
 </details>
 
-# Modello Comune
-
-## Introduzione
-
-Il modello `Comune` è il punto di accesso unificato per tutti i dati geografici del sistema. Sostituisce i precedenti modelli separati per Regioni, Province, Città e CAP, offrendo un'interfaccia più coerente e performante.
-
-## Caratteristiche Principali
-
-- **Dati Unificati**: Tutte le informazioni geografiche in un unico modello
-- **Performance Ottimizzate**: Cache integrata per le query più comuni
-- **API Semplice**: Metodi chiari e intuitivi per accedere ai dati
-- **Tipo Forte**: PHPStan e analisi statica di alto livello
-- **Documentazione Completa**: Ogni metodo è ben documentato
-
-## Utilizzo di Base
-
-### Ottenere Tutti i Comuni
-
-```php
-use Modules\Geo\Models\Comune;
-
-$comuni = Comune::all();
-```
-
-### Ricerca per Regione
-
-```php
-// Per codice regione (es. '05' per Veneto)
-$comuni = Comune::byRegion('05');
-
-// Per nome regione
-$regione = Comune::allRegions()->search('Veneto');
-$comuni = Comune::byRegion($regione);
-```
-
-### Ricerca per Provincia
-
-```php
-// Per codice provincia (es. '028' per Padova)
-$comuni = Comune::byProvince('028');
-```
-
-### Ricerca per Nome Comune
-
-```php
-// Ricerca case-insensitive con corrispondenza parziale
-$risultati = Comune::searchByName('pad');
-```
-
-### Ricerca per CAP
-
-```php
-$comuni = Comune::byCap('35121');
-```
-
-## Metodi Utili
-
-### Elenco di Tutte le Regioni
-
-```php
-$regioni = Comune::allRegions();
-// Restituisce Collection di [codice => nome]
-```
-
-### Elenco di Tutte le Province
-
-```php
-$province = Comune::allProvinces();
-// Restituisce Collection di [codice => nome]
-```
-
-### Province per Regione
-
-```php
-$province = Comune::getProvincesByRegion('05');
-// Restituisce Collection di [codice => nome] per la regione specificata
-```
-
-### CAP per Comune
-
-```php
-$cap = Comune::getCapsByCity('Padova');
-// Restituisce Collection di CAP per il comune specificato
-```
-
-## Gestione della Cache
-
-Tutte le query sono memorizzate nella cache per 7 giorni. Per svuotare manualmente la cache:
-
-```php
-Comune::clearCache();
-```
-
-## Best Practices
-
-1. **Utilizzare i Metodi di Ricerca** invece di filtrare manualmente le collezioni
-2. **Sfruttare la Cache** - I risultati sono già ottimizzati
-3. **Ordinamento** - I risultati sono già ordinati per nome
-4. **Tipo Forte** - Utilizzare i tipi corretti per i codici
-
-## Esempio Completo
-
-```php
-use Modules\Geo\Models\Comune;
-
-// 1. Ottieni tutte le regioni
-$regioni = Comune::allRegions();
-
-// 2. Seleziona una regione
-$codiceRegione = '05'; // Veneto
-
-// 3. Ottieni le province della regione
-$province = Comune::getProvincesByRegion($codiceRegione);
-
-// 4. Seleziona una provincia
-$codiceProvincia = '028'; // Padova
-
-// 5. Ottieni i comuni della provincia
-$comuni = Comune::byProvince($codiceProvincia);
-
-// 6. Cerca un comune specifico
-$risultati = Comune::searchByName('padova');
-```
-
-## Note sulla Performance
-
-- Le query più comuni sono memorizzate nella cache
-- I dati sono caricati in modo lazy
-- Le operazioni di filtraggio sono ottimizzate
-
-## Aggiornamento Dati
-
-Per aggiornare i dati geografici, sostituire il file `resources/json/comuni.json` ed eseguire:
-
-```php
-Comune::clearCache();
-```
-
-## Requisiti
-
-- PHP 8.1+
-- Laravel 10.x+
-- Estensione JSON di PHP abilitata
-
-## Sicurezza
-
-- Tutti i metodi sono `readonly`
-- I dati in input vengono validati
-- Le query sono protette da injection SQL (usando collezioni)
-
-## Link Correlati
-
-- [GeoJsonModel](../../geo-json-model.md)
-- [Struttura Dati Geografici](raccolta-funzionalita-parte-a.md#geo-entities-5055ce5ba8)
-- [Guida alla Migrazione](raccolta-architettura-parte-a.md#migration-guide-aefb327874)
+Testo uguale o quasi a [comune model](#comune-model-63df37f9a6). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-architettura.md`.
 
 
 <a id="consolidamento-modelli-geografici-e9de69d2cd"></a>
 
 ## consolidamento modelli geografici
 
-Fonte `consolidamento_modelli_geografici.md`
+Fonte `consolidamento_modelli_geografici.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -9833,273 +7163,7 @@ superseded_by: geographic-models-consolidation.md
 
 </details>
 
-# Analisi del Consolidamento dei Modelli Geografici
-
-## Panoramica
-
-Questo documento analizza la possibilità di consolidare i modelli geografici attualmente separati (`Region`, `Province`, `City`, `Cap`) in un unico modello `Comune`. L'obiettivo è valutare vantaggi, svantaggi e implicazioni di tale consolidamento nel contesto specifico dell'applicazione <main module>.
-
-## Struttura Attuale
-
-Attualmente, il modulo Geo implementa quattro modelli distinti che estendono la classe base `GeoJsonModel`:
-
-```
-GeoJsonModel
-  ├── Region
-  ├── Province
-  ├── City
-  └── Cap
-```
-
-Ogni modello è specializzato per un livello specifico della gerarchia geografica italiana e fornisce metodi dedicati:
-
-- `Region::all()`: restituisce tutte le regioni
-- `Province::byRegion(string $region)`: restituisce le province di una regione
-- `City::byProvince(string $province)`: restituisce le città di una provincia
-- `Cap::byCity(string $city)`: restituisce i CAP di una città
-
-Tutti questi modelli condividono la stessa fonte dati (`resources/json/comuni.json`) ma operano su parti diverse della struttura dati.
-
-## Proposta di Consolidamento
-
-La proposta prevede di consolidare questi quattro modelli in un unico modello `Comune` che gestisca tutti i livelli della gerarchia geografica.
-
-### Implementazione Potenziale
-
-```php
-class Comune extends GeoJsonModel
-{
-    // Recupera tutte le regioni
-    public static function getRegioni(): Collection
-    {
-        return static::loadData()->pluck('regione')->unique()->values();
-    }
-
-    // Recupera le province di una regione
-    public static function getProvince(string $codiceRegione): Collection
-    {
-        return static::loadData()
-            ->where('regione.codice', $codiceRegione)
-            ->pluck('provincia')
-            ->unique()
-            ->values();
-    }
-
-    // Recupera le città di una provincia
-    public static function getCitta(string $codiceProvincia): Collection
-    {
-        return static::loadData()
-            ->where('provincia.codice', $codiceProvincia)
-            ->pluck('comune')
-            ->unique()
-            ->values();
-    }
-
-    // Recupera i CAP di una città
-    public static function getCap(string $codiceCitta): Collection
-    {
-        return static::loadData()
-            ->where('comune.codice', $codiceCitta)
-            ->pluck('cap')
-            ->unique()
-            ->values();
-    }
-
-    // Cerca comuni per nome (funzionalità aggiuntiva)
-    public static function cercaPerNome(string $nome): Collection
-    {
-        return static::loadData()
-            ->filter(fn($item) => str_contains(
-                strtolower($item['comune']['nome']),
-                strtolower($nome)
-            ));
-    }
-}
-```
-
-## Analisi
-
-### Vantaggi del Consolidamento (40% favorevole)
-
-1. **Coesione concettuale (85%)**: Un comune italiano rappresenta un'entità geografica completa che include implicitamente regione, provincia e CAP.
-
-2. **Riduzione della frammentazione del codice (80%)**: Centralizzare la logica in un unico modello riduce la necessità di navigare tra file diversi.
-
-3. **Punto di accesso unificato (75%)**: Un singolo namespace e classe per tutte le operazioni geografiche.
-
-4. **Coerenza della nomenclatura (70%)**: La terminologia "Comune" è più allineata con il contesto italiano rispetto a "City".
-
-5. **Possibilità di aggiungere funzionalità trasversali (65%)**: Metodi come `cercaPerNome()` che operano a livello globale sono più naturali in un modello unificato.
-
-### Svantaggi del Consolidamento (60% sfavorevole)
-
-1. **Violazione del principio di responsabilità singola (95%)**: Il modello consolidato avrebbe troppe responsabilità diverse.
-
-2. **Aumento della complessità interna (90%)**: Un singolo modello con molti metodi diventa più difficile da mantenere.
-
-3. **Riduzione della specializzazione (85%)**: I modelli attuali sono altamente specializzati e ottimizzati per il loro dominio specifico.
-
-4. **Impatto sulla leggibilità del codice cliente (80%)**: `Comune::getRegioni()` è meno intuitivo di `Region::all()`.
-
-5. **Costo di refactoring (75%)**: Richiede modifiche a tutti i punti del codice che utilizzano i modelli attuali.
-
-6. **Potenziale confusione terminologica (70%)**: "Comune" in italiano si riferisce specificamente ai comuni (città), non alle regioni o province.
-
-## Implicazioni Tecniche
-
-### Prestazioni (Neutrale - 50%)
-
-- **Consumo di memoria**: Invariato, poiché entrambe le soluzioni utilizzano lo stesso file JSON e meccanismo di cache.
-- **Velocità di esecuzione**: Nessuna differenza significativa, le operazioni di filtro sulle collezioni rimangono le stesse.
-
-### Manutenibilità (Consolidamento sfavorevole - 30%)
-
-- L'attuale separazione dei modelli segue il principio di alta coesione e basso accoppiamento.
-- Un modello consolidato diventerebbe un potenziale "God Object" con troppe responsabilità.
-- Le modifiche future sarebbero più rischiose poiché interesserebbero più aspetti contemporaneamente.
-
-### Usabilità per gli sviluppatori (Consolidamento sfavorevole - 25%)
-
-- L'API attuale è più intuitiva grazie alla corrispondenza diretta tra entità del dominio e classi.
-- Il completamento automatico dell'IDE è più efficace con classi distinte e ben nominate.
-- La navigazione nel codice è facilitata dalla separazione dei concetti.
-
-## Casi d'Uso Specifici nel Progetto <main module>
-
-### 1. Widget di Ricerca Geografica (Consolidamento sfavorevole - 20%)
-
-```php
-// Implementazione attuale
-Select::make('region')
-    ->options(fn () => Region::all()->pluck('nome', 'codice'))
-    ->afterStateUpdated(fn (Set $set) => $set('province', null)),
-
-Select::make('province')
-    ->options(fn (Get $get) =>
-        Province::byRegion($get('region'))->pluck('nome', 'codice'))
-    ->visible(fn (Get $get) => filled($get('region'))),
-```
-
-```php
-// Con modello consolidato
-Select::make('region')
-    ->options(fn () => Comune::getRegioni()->pluck('nome', 'codice'))
-    ->afterStateUpdated(fn (Set $set) => $set('province', null)),
-
-Select::make('province')
-    ->options(fn (Get $get) =>
-        Comune::getProvince($get('region'))->pluck('nome', 'codice'))
-    ->visible(fn (Get $get) => filled($get('region'))),
-```
-
-L'implementazione con modello consolidato risulta meno intuitiva e richiede più digitazione senza offrire vantaggi significativi.
-
-### 2. API Geografica (Consolidamento favorevole - 60%)
-
-```php
-// Endpoint /api/geo/{region}/provinces
-public function getProvinces(string $region)
-{
-    return Province::byRegion($region);
-}
-```
-
-```php
-// Con modello consolidato
-public function getProvinces(string $region)
-{
-    return Comune::getProvince($region);
-}
-```
-
-Per un'API, il modello consolidato potrebbe offrire un'interfaccia più coerente, specialmente se esposta come servizio.
-
-## Considerazioni Filosofiche
-
-### Principi SOLID (Consolidamento sfavorevole - 15%)
-
-Il consolidamento violerebbe il principio di responsabilità singola (SRP) e il principio di segregazione delle interfacce (ISP), due pilastri fondamentali della programmazione orientata agli oggetti.
-
-### Filosofia Zen della Programmazione (Consolidamento sfavorevole - 10%)
-
-> "Meglio semplice che complesso. Meglio complesso che complicato." - Tim Peters, Lo Zen di Python
-
-La struttura attuale con modelli separati è concettualmente più semplice e diretta, aderendo meglio a questo principio.
-
-## Stato Attuale dell'Implementazione
-
-Dall'analisi del codice esistente, emerge che **il consolidamento è già stato implementato** attraverso il modello `Comune.php`, che agisce come una Facade per tutti i dati geografici. Questo modello è ben progettato e offre numerosi vantaggi rispetto alla precedente struttura con modelli separati.
-
-### Caratteristiche principali dell'implementazione esistente:
-
-1. **Ottimizzazione della cache (95%)**: Utilizzo di `Cache::remember` con TTL configurabile per ogni tipo di query.
-
-2. **API coerente e ben documentata (90%)**: I metodi sono chiari, con nomi esplicativi e PHPDoc dettagliata.
-
-3. **Organizzazione logica (85%)**: I metodi sono raggruppati per tipo di entità (regioni, province, comuni, CAP).
-
-4. **Performance ottimizzate (85%)**: Caching a più livelli per minimizzare l'accesso al file JSON.
-
-5. **Tipizzazione forte (80%)**: Uso estensivo di PHPDoc per migliorare l'autocompletamento dell'IDE.
-
-### Suggerimenti per Ulteriori Miglioramenti
-
-L'implementazione attuale è già molto solida, ma potrebbero essere considerati i seguenti miglioramenti:
-
-1. **Metodi di geocoding inverso (95% raccomandato)**:
-   ```php
-   /**
-    * Trova il comune più vicino a coordinate geografiche
-    */
-   public static function findByCoordinates(float $lat, float $lng, int $radius = 5): ?array
-   {
-       // Implementazione con algoritmo di calcolo della distanza
-   }
-   ```
-
-2. **Integrazione con validazione dei form (90% raccomandato)**:
-   ```php
-   /**
-    * Restituisce regole di validazione per form geografici
-    */
-   public static function getValidationRules(): array
-   {
-       return [
-           'regione' => ['required', 'string', 'exists:...'],
-           'provincia' => ['required', 'string', 'exists:...'],
-           // ...
-       ];
-   }
-   ```
-
-3. **Metodi per l'internazionalizzazione (85% raccomandato)**:
-   ```php
-   /**
-    * Restituisce il nome internazionalizzato di una regione
-    */
-   public static function getRegioneName(string $codice, string $locale = null): string
-   {
-       // Implementazione con traduzioni
-   }
-   ```
-
-Questi approcci manterrebbero i vantaggi della struttura attuale migliorando al contempo l'esperienza degli sviluppatori per casi d'uso specifici.
-
-## Conclusione
-
-L'implementazione attuale con il modello consolidato `Comune` rappresenta un eccellente esempio di applicazione del pattern Facade, offrendo un equilibrio ottimale tra semplicità d'uso, performance e manutenibilità. L'analisi evidenzia che la scelta di consolidare i modelli geografici è stata corretta per questo specifico caso d'uso.
-
-L'implementazione esistente:
-
-1. **Rispetta i principi DRY e KISS (95%)**: Elimina la duplicazione di codice e semplifica l'API.
-2. **Ottimizza le performance (90%)**: Implementa un sistema di caching multilivello intelligente.
-3. **Facilita l'uso e la manutenzione (85%)**: Offre un'API intuitiva e ben documentata.
-4. **È estensibile (80%)**: Permette facilmente l'aggiunta di nuove funzionalità.
-
-In sintesi, il modello `Comune` implementato rappresenta un caso di studio positivo di come il consolidamento di modelli strettamente correlati possa, in determinati contesti, portare a un codice più pulito, performante e facile da utilizzare.
-
----
-*Documento creato il: 27/05/2025*
+Testo uguale o quasi a [geographic models consolidation](raccolta-architettura-parte-a.md#geographic-models-consolidation-d2a155f34f). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-architettura.md`.
 
 
 <a id="contracts-naming-8570a3aea6"></a>
@@ -10107,24 +7171,6 @@ In sintesi, il modello `Comune` implementato rappresenta un caso di studio posit
 ## Contracts Naming & Placement
 
 Fonte `contracts-naming.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "contracts naming"
-issues: []
-discussions: []
-title: "Contracts Naming & Placement"
-type: concept
-created: 2026-07-12
-updated: 2026-07-12
-tags: [contract, naming, architecture, laraxot, geo]
-related:
-  - ../../../../docs/wiki/rules/module-contracts-naming-placement.md
-status: draft
-~~~
-
-</details>
 
 # Contracts Naming & Placement in Geo
 
@@ -10156,22 +7202,6 @@ See the project rule for full rationale: `docs/wiki/rules/module-contracts-namin
 ## data objects
 
 Fonte `data/data-objects.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "data objects"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "data objects"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Data Objects in Laraxot
 
@@ -10249,26 +7279,7 @@ Questa correzione garantisce che quando il metodo viene ereditato da classi figl
 
 ## Geo Module - Data Classes Consolidation Completed
 
-Fonte `data-consolidation-geo-module-classes-completed.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "DATA CONSOLIDATION 2026 06 30"
-issues: []
-discussions: []
-title: Geo Module - Data Classes Consolidation Completed
-date: 2026-06-30
-status: COMPLETED
-scope: Data structure reorganization
-severity: REFACTOR
-~~~
-
-</details>
+Fonte `data-consolidation-geo-module-classes-completed.md` · stato COMPLETED
 
 # Geo Module - Data Consolidation Report
 
@@ -10385,131 +7396,9 @@ use Modules\Geo\Datas\Location\CoordinatesData;
 
 ## Geo Module - Data Classes Consolidation Completed
 
-Fonte `data-consolidation.md`
+Fonte `data-consolidation.md` · stato COMPLETED
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "data consolidation 2026 06 30"
-issues: []
-discussions: []
-title: Geo Module - Data Classes Consolidation Completed
-date: 2026-06-30
-status: COMPLETED
-scope: Data structure reorganization
-severity: REFACTOR
-~~~
-
-</details>
-
-# Geo Module - Data Consolidation Report
-
-## Summary
-
-✅ **Status**: Completed
-**Date**: 2026-06-30
-**Impact**: 12 files moved + 55+ files updated
-**Strategy**: Option A - Domain-based folders
-
----
-
-## What Was Done
-
-### File Reorganization
-
-**Created 5 new domain-focused folders:**
-
-| Folder | Files | Purpose |
-|--------|-------|---------|
-| `Geocoding/` | 3 | Address lookup, geocoding API integration |
-| `Location/` | 3 | Geographic location/coordinate data |
-| `Elevation/` | 2 | Elevation and terrain data |
-| `Routing/` | 2 | Route planning and travel time |
-| `MapPlatforms/` | 2 | Map platform-specific (Bing, Mapbox) |
-
-**Files moved:**
-```
-Root (15) → Domain folders (12) + Root kept (3)
-
-Moved 12 files:
-✅ Geocoding/AddressData.php
-✅ Geocoding/GeocodingData.php
-✅ Geocoding/PlaceData.php
-✅ Location/CoordinatesData.php
-✅ Location/IPLocationData.php
-✅ Location/LocationData.php
-✅ Elevation/ElevationData.php
-✅ Elevation/ElevationResultDTO.php
-✅ Routing/RouteData.php
-✅ Routing/TravelTimeData.php
-✅ MapPlatforms/BingMapData.php
-✅ MapPlatforms/MapboxMapData.php
-
-Unchanged (kept in root):
-- GeoData.php (generic geo container)
-- TimeZoneData.php (timezone utilities)
-- UpdateCoordinatesResult.php (operation result)
-```
-
-### Import Updates
-
-- **55+ files updated** with new namespace imports
-- **0 syntax errors** confirmed via PHP lint
-- **All Actions/Tests** now reference correct domain-based namespaces
-
----
-
-## Files Untouched (Pre-existing Organization)
-
-These folders maintained existing structure (no changes needed):
-- `GoogleMaps/` (7 files - vendor-specific)
-- `Map/` (6 files - widget-related)
-- `Photon/` (4 files - Photon API)
-- `HereMap/` (1 file - Here map provider)
-
----
-
-## Quality Assurance
-
-✅ **PHP Syntax Check**: All files pass
-🔄 **PHPStan Analysis**: Running (full codebase scan)
-⏳ **PHPMD**: Pending
-⏳ **PHPInsights**: Pending
-⏳ **Pest Tests**: Pending
-
----
-
-## Benefits
-
-1. **Improved discoverability** - Related data classes grouped by domain
-2. **Reduced cognitive load** - Clear folder structure mirrors API/service domains
-3. **Easier navigation** - From 15 root files → organized into 5 domain folders
-4. **Future-proof** - New geolocation features can follow existing pattern
-
----
-
-## Migration Example
-
-**Before:**
-```php
-use Modules\Geo\Datas\LocationData;
-use Modules\Geo\Datas\CoordinatesData;
-```
-
-**After:**
-```php
-use Modules\Geo\Datas\Location\LocationData;
-use Modules\Geo\Datas\Location\CoordinatesData;
-```
-
----
-
-**Commit**: 82de5f0a5
-**Next Steps**: Await final QA verification (PHPStan, PHPMD, PHPInsights, Pest)
+Testo uguale o quasi a [Geo Module - Data Classes Consolidation Completed](#data-consolidation-geo-module-classes-completed-e5cce8f3f0). Originale: `git cat-file -p fd6d7f715fe22da382f74b0f6222742d545e6ed5`.
 
 
 <a id="migrations-philosophy-d9c42275f7"></a>
@@ -10517,22 +7406,6 @@ use Modules\Geo\Datas\Location\CoordinatesData;
 ## migrations philosophy
 
 Fonte `database/migrations-philosophy.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "migrations philosophy"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "migrations philosophy"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Migration Philosophy — 1 Migrazione per Modello
 
@@ -10647,22 +7520,6 @@ Se trovi questi file nel progetto, sono un errore storico da correggere consolid
 ## produzione migration checklist
 
 Fonte `database/produzione-migration-checklist.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "produzione migration checklist"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "produzione migration checklist"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # 📋 Produzione Migration Checklist
 
@@ -11011,19 +7868,19 @@ Grazie,
 
 <a id="produzione-migration-checklist-62b28e9f9c"></a>
 
-## produzione migration checklist
+## 📋 Produzione Migration Checklist
 
-Fonte `database/produzione_migration_checklist.md`
+Fonte `database/produzione_migration_checklist.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
-title: "produzione migration checklist"
+title: "Produzione Migration Checklist"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
-qmd: "produzione migration checklist"
+updated: 2026-11-23
+qmd: "Produzione Migration Checklist"
 issues: []
 discussions: []
 status: superseded
@@ -11032,349 +7889,15 @@ superseded_by: produzione-migration-checklist.md
 
 </details>
 
-# 📋 Produzione Migration Checklist
+Testo uguale o quasi a [produzione migration checklist](#produzione-migration-checklist-58d8c4cdb5), [Modulo Geo](../argomenti/architettura.md#module-geo-1-31f1def846). Originale: `git cat-file -p b1cb464de2dd4d4fd16522e5197627962747b618`.
 
-## Prima di Eseguire Migration in Produzione
+Righe presenti solo qui:
 
-### ✅ Pre-Flight Checklist
 
-```
-[ ] 1. Migration testata in LOCALE
-[ ] 2. Migration testata in STAGING
-[ ] 3. Backup del database pianificato
-[ ] 4. Maintenance mode preparato
-[ ] 5. Rollback plan testato
-[ ] 6. Team notificato (se necessario)
-[ ] 7. Monitoring attivo
-```
+**✅ Pre-Flight Checklist**
 
----
-
-## Procedura Step-by-Step
-
-### Step 1: Test in Locale
-
-```bash
-# Verifica che la migration funzioni
-php artisan migrate --path=Modules/Activity/database/migrations/2026_03_24_120000_add_batch_uuid_and_event_to_activity_table.php
-
-# Verifica le colonne
-php artisan tinker
->>> Schema::hasColumn('activity_log', 'batch_uuid')
->>> Schema::hasColumn('activity_log', 'event')
-
-# Rollback test (opzionale, solo in locale)
-php artisan migrate:rollback --step=1
-```
-
-### Step 2: Test in Staging
-
-```bash
-# SSH in staging
-ssh user@staging.ptvx.local
-
-# Esegui migration
-php artisan migrate --path=Modules/Activity/database/migrations/2026_03_24_120000_add_batch_uuid_and_event_to_activity_table.php
-
-# Verifica
-php artisan tinker --execute="echo Schema::hasColumn('activity_log', 'batch_uuid')"
-
-# Test applicazione
-# ... esegui test manuali o automatici ...
-```
-
-### Step 3: Produzione
-
-#### 3.1 Backup (OBBLIGATORIO)
-
-```bash
-# SSH in produzione
-ssh user@production
-
-# Backup completo
-mysqldump -u $DB_USER -p$DB_PASS --single-transaction \
-  --routines --triggers \
-  $DB_DATABASE > backup_$(date +%Y%m%d_%H%M%S).sql
-
-# Verifica backup
-ls -lh backup_*.sql
-```
-
-#### 3.2 Maintenance Mode
-
-```bash
-# Metti in maintenance
-php artisan down
-
-# Verifica maintenance
-curl http://ptvx.local
-# Dovrebbe restituire 503 Service Unavailable
-```
-
-#### 3.3 Esegui Migration (SENZA --force!)
-
-```bash
-# Esegui migration
-php artisan migrate --path=Modules/Activity/database/migrations/2026_03_24_120000_add_batch_uuid_and_event_to_activity_table.php
-
-# > Do you really wish to run this command in production? [yes|No]
-# Digita: yes
-```
-
-#### 3.4 Verifica
-
-```bash
-# Verifica colonne
-php artisan tinker --execute="
-  echo 'batch_uuid: ' . (Schema::hasColumn('activity_log', 'batch_uuid') ? 'OK' : 'MISSING');
-  echo ' event: ' . (Schema::hasColumn('activity_log', 'event') ? 'OK' : 'MISSING');
-"
-
-# Verifica migration registrate
-php artisan migrate:status | grep 2026_03_24_120000
-```
-
-#### 3.5 Riattiva Applicazione
-
-```bash
-# Riattiva
-php artisan up
-
-# Verifica applicazione
-curl http://ptvx.local
-# Dovrebbe restituire 200 OK
-```
-
----
-
-## Script Automatizzato (Consigliato)
-
-Crea uno script `deploy-migration.sh`:
-
-```bash
-#!/bin/bash
-# deploy-migration.sh
-
-set -e  # Exit on error
-
-MIGRATION_PATH=$1
-DB_USER=$2
-DB_PASS=$3
-DB_NAME=$4
-
-echo "🚀 Produzione Migration Deploy"
-echo "Migration: $MIGRATION_PATH"
-echo "Database: $DB_NAME"
-echo ""
-
-# 1. Backup
-echo "📦 Step 1/5: Backup del database..."
-BACKUP_FILE="backup_$(date +%Y%m%d_%H%M%S).sql"
-mysqldump -u $DB_USER -p$DB_PASS --single-transaction \
-  --routines --triggers \
-  $DB_NAME > $BACKUP_FILE
-
-if [ -f "$BACKUP_FILE" ]; then
-    echo "✅ Backup creato: $BACKUP_FILE"
-    ls -lh $BACKUP_FILE
-else
-    echo "❌ Backup FALLITO!"
-    exit 1
-fi
-
-# 2. Maintenance Mode
-echo ""
-echo "🔧 Step 2/5: Maintenance mode..."
-php artisan down
-
-# 3. Migration
-echo ""
-echo "⚙️  Step 3/5: Esecuzione migration..."
-php artisan migrate --path=$MIGRATION_PATH
-
-if [ $? -eq 0 ]; then
-    echo "✅ Migration completata"
-else
-    echo "❌ Migration FALLITA!"
-    echo "🔄 Ripristino applicazione..."
-    php artisan up
-    exit 1
-fi
-
-# 4. Verifica
-echo ""
-echo "🔍 Step 4/5: Verifica..."
-php artisan tinker --execute="echo 'Migration OK'"
-
-# 5. Riattiva
-echo ""
-echo "🎯 Step 5/5: Riattivazione applicazione..."
-php artisan up
-
-echo ""
-echo "✅ DEPLOY COMPLETATO CON SUCCESSO!"
-echo ""
-echo "Backup: $BACKUP_FILE"
-echo "Conserva questo file per almeno 7 giorni"
-```
-
-Utilizzo:
-
-```bash
-# Rendi eseguibile
-chmod +x deploy-migration.sh
-
-# Esegui
-./deploy-migration.sh \
-  "Modules/Activity/database/migrations/2026_03_24_120000_add_batch_uuid_and_event_to_activity_table.php" \
-  "user" \
-  "password" \
-  "database_name"
-```
-
----
-
-## Rollback di Emergenza
-
-Se qualcosa va storto:
-
-### 1. Ripristina Backup
-
-```bash
-# Ferma applicazione
-php artisan down
-
-# Ripristina backup
-mysql -u $DB_USER -p$DB_PASS $DB_DATABASE < backup_20260324_120000.sql
-
-# Verifica
-php artisan tinker --execute="echo DB::table('activity_log')->count()"
-
-# Riattiva
-php artisan up
-```
-
-### 2. Rollback Migration
-
-```bash
-# Rollback di 1 step
-php artisan migrate:rollback --step=1
-
-# Oppure rollback specifico
-php artisan migrate:rollback --path=Modules/Activity/database/migrations/2026_03_24_120000_add_batch_uuid_and_event_to_activity_table.php
-```
-
----
-
-## Monitoring Post-Migration
-
-Dopo la migration, monitora:
-
-```bash
-# Log errori
-tail -f storage/logs/laravel.log | grep -i error
-
-# Performance database
-mysql -u $DB_USER -p$DB_PASS -e "SHOW PROCESSLIST"
-
-# Health check
-curl http://ptvx.local/api/health
-```
-
----
-
-## Errori Comuni e Soluzioni
-
-### Errore: "Connection refused"
-
-```bash
-# Verifica connessione
-php artisan tinker
->>> DB::connection()->getDatabaseName()
-
-# Se fallisce, controlla .env
-cat .env | grep DB_
-```
-
-### Errore: "Table doesn't exist"
-
-```bash
-# Verifica tabelle esistenti
-php artisan tinker
->>> DB::select('SHOW TABLES')
-
-# Controlla migration precedenti
-php artisan migrate:status
-```
-
-### Errore: "Duplicate column name"
-
-```bash
-# La colonna esiste già
-php artisan tinker
->>> Schema::hasColumn('activity_log', 'batch_uuid')
-
-# Se true, la migration non è necessaria
-```
-
----
-
-## Best Practices
-
-### ✅ DO
-
-- Test SEMPRE in staging prima
-- Backup OBBLIGATORIO
-- Maintenance mode SEMPRE
-- Verifica DOPO la migration
-- Monitora PER almeno 1 ora dopo
-
-### ❌ DON'T
-
-- MAI `migrate --force` manuale
-- MAI skippare il backup
-- MAI eseguire in orario di punta
-- MAI senza rollback plan
-- MAI senza testing preliminare
-
----
-
-## Template Comunicazione Team
-
-Se la migration richiede comunicazione al team:
-
-```
-Oggetto: Maintenance Programmata - Migration Database
-
-Ciao Team,
-
-Il [DATA] alle [ORA] eseguiremo una migration del database.
-
-Durata stimata: [X] minuti
-Impatto: [Servizio non disponibile / Nessun impatto]
-
-Migration: [NOME MIGRATION]
-Backup: ✅ Pianificato
-Rollback Plan: ✅ Pronto
-
-Aggiornamenti: [CANALE COMUNICAZIONE]
-
-Grazie,
-[TUO NOME]
-```
-
----
-
-## Riferimenti
-
-- [MAI FARE migrate:refresh](../Activity/docs/errori/MAI_FARE_MIGRATE_REFRESH.md)
-- [MAI FARE migrate --force](../Activity/docs/errori/MAI_FARE_MIGRATE_FORCE.md)
-- [Forward-Only Philosophy](../Xot/docs/philosophy-complete.md)
-- [Laravel Migration Docs](https://laravel.com/docs/migrations)
-
----
-
-*Documento creato per standardizzare le migration in produzione - Da seguire SEMPRE*
+title: "PRODUZIONE MIGRATION CHECKLIST"
+qmd: "PRODUZIONE MIGRATION CHECKLIST"
 
 
 <a id="quick-start-767ada09cf"></a>
@@ -11382,22 +7905,6 @@ Grazie,
 ## quick start
 
 Fonte `database/seeding/quick-start.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "quick start"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "quick start"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Quick Start per Script di Seeding Database
 
@@ -11497,7 +8004,7 @@ Prima di aggiungere uno script in questa cartella, verificare:
 
 ## quick start
 
-Fonte `database/seeding/quick_start.md`
+Fonte `database/seeding/quick_start.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -11516,98 +8023,7 @@ superseded_by: quick-start.md
 
 </details>
 
-# Quick Start per Script di Seeding Database
-
-## Panoramica
-Questa cartella contiene script di seeding generici che possono essere utilizzati in qualsiasi progetto Laravel con moduli.
-
-## Regole Importanti
-⚠️ **ATTENZIONE**: Nessun file in questa cartella deve riferirsi specificatamente a questo progetto (<nome progetto>).
-
-### ✅ Cosa DEVE essere qui:
-- Script di utilità generale per seeding database
-- Template riutilizzabili per progetti diversi
-- Funzioni helper comuni
-- Script che utilizzano variabili di ambiente o configurazione
-
-### ❌ Cosa NON deve essere qui:
-- Script con nomi specifici del progetto (es. `<nome progetto>-*`, `<nome progetto>-*`)
-- Hardcoded references a moduli specifici
-- Logica business specifica del progetto
-- Dati specifici del dominio sanitario
-
-## Script Generici Disponibili
-Tutti gli script in questa cartella devono essere generici e riutilizzabili.
-
-## Script Specifici del Progetto
-Gli script specifici per <nome progetto> sono stati spostati nelle cartelle appropriate:
-
-### Script <nome progetto>
-- **Posizione**: `laravel/Modules/<nome progetto>/scripts/seeding/`
-- **Contenuto**: Script di seeding specifici per il modulo <nome progetto>
-
-### Script <nome progetto>
-- **Posizione**: `laravel/Modules/<nome progetto>/scripts/seeding/`
-- **Contenuto**: Script di seeding specifici per il modulo <nome progetto>
-
-### Script Generatori
-- **Posizione**: `laravel/Modules/{ModuleName}/scripts/generators/`
-- **Contenuto**: Script per generare factory e seeder specifici del modulo
-
-## Template per Script Generico
-Esempio di come dovrebbe essere strutturato uno script generico:
-
-```php
-<?php
-/**
- * Generic Database Seeding Script
- * Can be used in any Laravel project with modules
- */
-
-// Use environment variables or config for project-specific data
-$moduleName = env('SEEDING_MODULE', 'DefaultModule');
-$recordCount = env('SEEDING_COUNT', 100);
-
-function seedGenericData($module, $count) {
-    // Generic seeding logic that works with any module
-    $modelClass = "\\Modules\\{$module}\\Models\\User";
-
-    if (class_exists($modelClass)) {
-        $modelClass::factory()->count($count)->create();
-    }
-}
-```
-
-## Utilizzo
-Per utilizzare gli script specifici del progetto:
-
-```bash
-# Script <nome progetto>
-php laravel/Modules/<nome progetto>/scripts/seeding/mass-seeding.php
-
-# Script <nome progetto>
-php laravel/Modules/<nome progetto>/scripts/seeding/database-seeding.php
-
-# Generatori
-bash laravel/Modules/<nome progetto>/scripts/generators/generate_factories_and_seeders.sh
-```
-
-## Principi di Organizzazione
-1. **Bashscripts generici**: Script riutilizzabili tra progetti
-2. **Script modulo-specifici**: Nella cartella `scripts/` del modulo
-3. **Nessun riferimento specifico**: I file in bashscripts/ non devono riferirsi a progetti specifici
-4. **Portabilità**: Tutti gli script devono essere portabili tra ambienti
-5. **Configurabilità**: Usare variabili d'ambiente per personalizzazioni
-
-## Controllo di Qualità
-Prima di aggiungere uno script in questa cartella, verificare:
-- [ ] Non contiene riferimenti hardcoded al progetto
-- [ ] Utilizza variabili di configurazione per personalizzazioni
-- [ ] È riutilizzabile in altri progetti
-- [ ] Ha documentazione generica
-- [ ] Non contiene logica business specifica
-
-*Ultimo aggiornamento: Gennaio 2025*
+Testo uguale o quasi a [quick start](#quick-start-767ada09cf). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-architettura.md`.
 
 
 <a id="database-population-guide-f44a9649bf"></a>
@@ -11615,22 +8031,6 @@ Prima di aggiungere uno script in questa cartella, verificare:
 ## database population guide
 
 Fonte `database-population-guide.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "database population guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "database population guide"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Guida al Popolamento Database - Laraxot <nome progetto>
 
@@ -11970,38 +8370,20 @@ php artisan tinker
 
 <a id="database-seeding-e68f15c206"></a>
 
-## database seeding
+## Database Seeding - Moduli <nome modulo> e <nome progetto>
 
-Fonte `database-seeding.md`
+Fonte `database-seeding.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "database seeding"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-11-23
-qmd: "database seeding"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Database Seeding - Moduli <nome modulo> e <nome progetto>
-
-## Panoramica
+#### Panoramica
 
 Questa documentazione descrive il processo di popolamento del database per i moduli <nome modulo> e <nome progetto>, utilizzando i seeder e factory esistenti tramite script organizzati nella cartella `bashscripts`.
-# Database Seeding - Moduli <nome progetto> e <nome progetto>
+### Database Seeding - Moduli <nome progetto> e <nome progetto>
 
-## Panoramica
+#### Panoramica
 
 Questa documentazione descrive il processo di popolamento del database per i moduli <nome progetto> e <nome progetto>, utilizzando i seeder e factory esistenti tramite script organizzati nella cartella `bashscripts`.
 
-## Struttura Script
+#### Struttura Script
 
 Gli script di seeding sono organizzati nella seguente struttura:
 
@@ -12021,10 +8403,10 @@ Gli script di seeding sono organizzati nella seguente struttura:
         └── tinker-20-studios-66010.php       # 🆕 Script Tinker per 20 studi + dottori
 ```
 
-## Script Principale: 1000 Record per Modello
+#### Script Principale: 1000 Record per Modello
 
-### `<nome progetto>-1000-records.php`
-### `<nome progetto>-1000-records.php`
+##### `<nome progetto>-1000-records.php`
+##### `<nome progetto>-1000-records.php`
 
 Script ottimizzato per generare esattamente:
 - **1000 Doctor** (utenti con tipo 'doctor')
@@ -12038,10 +8420,10 @@ Script ottimizzato per generare esattamente:
 - Dati realistici e variati
 - Verifica finale con statistiche complete
 
-## Script Specializzato: 20 Studi con Postal Code 66010
+#### Script Specializzato: 20 Studi con Postal Code 66010
 
-### `<nome progetto>-20-studios-66010.php`
-### `<nome progetto>-20-studios-66010.php`
+##### `<nome progetto>-20-studios-66010.php`
+##### `<nome progetto>-20-studios-66010.php`
 
 Script specifico per creare esattamente **20 studi medici** tutti con `postal_code = '66010'` e **garantire che ogni studio abbia almeno un dottore collegato**.
 
@@ -12065,22 +8447,22 @@ Script specifico per creare esattamente **20 studi medici** tutti con `postal_co
 - Indirizzi, contatti e orari di apertura
 - Relazioni studio-dottore garantite
 
-## Moduli e Factory Disponibili
+#### Moduli e Factory Disponibili
 
-### <nome progetto>
-### <nome progetto>
+##### <nome progetto>
+##### <nome progetto>
 - **UserFactory**: Generazione utenti (Patient, Doctor, Admin)
 - **StudioFactory**: Generazione studi medici
 - **AppointmentFactory**: Generazione appuntamenti
 
-### <nome modulo>
-### <nome progetto>
+##### <nome modulo>
+##### <nome progetto>
 - **UserFactory**: Generazione utenti base
 - **StudioFactory**: Generazione studi base
 
-## Utilizzo degli Script
+#### Utilizzo degli Script
 
-### Esecuzione Diretta
+##### Esecuzione Diretta
 
 ```bash
 # Dalla root del progetto
@@ -12097,7 +8479,7 @@ php bashscripts/database/seeding/<nome progetto>-20-studios-66010.php
 php bashscripts/database/seeding/<nome progetto>-1000-records.php
 ```
 
-### Esecuzione via Tinker
+##### Esecuzione via Tinker
 
 ```bash
 # Dalla directory Laravel
@@ -12110,41 +8492,41 @@ php artisan tinker
 # Lo script si eseguirà automaticamente
 ```
 
-## Caratteristiche degli Script
+#### Caratteristiche degli Script
 
-### Gestione Relazioni
+##### Gestione Relazioni
 - **Studio ↔ Doctor**: Ogni studio ha almeno un dottore
 - **Doctor ↔ Appointment**: Appuntamenti collegati ai dottori
 - **Patient ↔ Appointment**: Pazienti collegati agli appuntamenti
 
-### Dati Realistici
+##### Dati Realistici
 - **Nomi italiani** per dottori e pazienti
 - **Indirizzi reali** nella zona di Chieti
 - **Specializzazioni mediche** specifiche
 - **Contatti e orari** realistici
 
-### Performance
+##### Performance
 - **Creazione in batch** per grandi volumi
 - **Disabilitazione foreign key** durante il seeding
 - **Transazioni ottimizzate** per consistenza
 
-## Verifica e Controllo
+#### Verifica e Controllo
 
-### Controlli Automatici
+##### Controlli Automatici
 - Verifica esistenza moduli e factory
 - Controllo relazioni tra modelli
 - Statistiche finali complete
 - Validazione integrità dati
 
-### Output Dettagliato
+##### Output Dettagliato
 - Progress bar per ogni fase
 - Statistiche in tempo reale
 - Verifica finale con riepilogo
 - Gestione errori completa
 
-## Esempi di Utilizzo
+#### Esempi di Utilizzo
 
-### Creazione Rapida 20 Studi
+##### Creazione Rapida 20 Studi
 
 ```bash
 # Esecuzione diretta
@@ -12158,7 +8540,7 @@ php bashscripts/database/seeding/<nome progetto>-20-studios-66010.php
 # ✅ SUCCESSO: Tutti gli studi hanno almeno un dottore collegato!
 ```
 
-### Popolamento Massivo
+##### Popolamento Massivo
 
 ```bash
 # Esecuzione diretta
@@ -12177,42 +8559,42 @@ php bashscripts/database/seeding/<nome progetto>-1000-records.php
 #   - Appuntamenti totali: 500
 ```
 
-## Troubleshooting
+#### Troubleshooting
 
-### Errori Comuni
+##### Errori Comuni
 1. **Modulo non trovato**: Verificare installazione modulo <nome progetto>
 1. **Modulo non trovato**: Verificare installazione modulo <nome progetto>
 2. **Factory non trovato**: Controllare esistenza factory nel modulo
 3. **Errore database**: Verificare migrazioni e configurazione
 4. **Memoria insufficiente**: Utilizzare script in batch più piccoli
 
-### Soluzioni
+##### Soluzioni
 1. **Eseguire migrazioni**: `php artisan migrate`
 2. **Verificare autoload**: `composer dump-autoload`
 3. **Controllare namespace**: Verificare struttura moduli
 4. **Testare connessione**: Verificare configurazione database
 
-## Best Practices
+#### Best Practices
 
-### Prima dell'Esecuzione
+##### Prima dell'Esecuzione
 - Backup del database esistente
 - Verifica spazio disco disponibile
 - Controllo configurazione ambiente
 - Test su ambiente di sviluppo
 
-### Durante l'Esecuzione
+##### Durante l'Esecuzione
 - Monitorare output e progressi
 - Verificare statistiche intermedie
 - Controllare utilizzo risorse
 - Gestire eventuali errori
 
-### Dopo l'Esecuzione
+##### Dopo l'Esecuzione
 - Verificare integrità relazioni
 - Controllare statistiche finali
 - Testare funzionalità applicazione
 - Documentare modifiche effettuate
 
-## Collegamenti e Riferimenti
+#### Collegamenti e Riferimenti
 
 - [README BashScripts](../../../../../../bashscripts/README.md)
 - [Quick Start Seeding](raccolta-architettura.md#quick-start-767ada09cf)
@@ -12223,6 +8605,14 @@ php bashscripts/database/seeding/<nome progetto>-1000-records.php
 
 ---
 
+title: "database seeding"
+type: note
+tags: [documentation]
+created: 2026-09-26
+updated: 2026-09-26
+qmd: "database seeding"
+issues: []
+discussions: []
 **Versione**: 2.0
 **Compatibilità**: Laravel 10+, Moduli <nome progetto>/<nome modulo>
 **Compatibilità**: Laravel 10+, Moduli <nome progetto>/<nome progetto>
@@ -12234,22 +8624,6 @@ php bashscripts/database/seeding/<nome progetto>-1000-records.php
 
 Fonte `databases.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "databases"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "databases"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 https://github.com/khsing/laravel-world
 
 
@@ -12258,22 +8632,6 @@ https://github.com/khsing/laravel-world
 ## data objects
 
 Fonte `development/data-objects.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "data objects"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "data objects"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Spatie Laravel Data Objects
 
@@ -12526,22 +8884,6 @@ class ValutazioneData extends Data
 
 Fonte `development/queueable-actions.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "queueable actions"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "queueable actions"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Spatie QueueableActions
 
 ## Introduzione
@@ -12742,20 +9084,7 @@ L'utilizzo di Spatie QueueableActions rappresenta un approccio moderno e efficac
 
 ## Mappa di migrazione della radice di docs
 
-Fonte `docs-migration-map.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Mappa di migrazione della radice di docs"
-type: migration-map
-status: proposed
-updated: 2026-10-25
-tags: [docs, migration-map, geo, p4-docs-geo]
-qmd: "geo docs migration map root cleanup"
-~~~
-
-</details>
+Fonte `docs-migration-map.md` · stato proposed
 
 # Mappa di migrazione della radice di `docs/`
 

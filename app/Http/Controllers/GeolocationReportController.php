@@ -12,7 +12,7 @@ use Modules\Geo\Actions\Geolocation\RecordGeolocationReportAction;
  * POST /api/geo/location-reports — esito anonimo di una richiesta di posizione (RecordGeolocationReportAction).
  * Lo manda `navigator.sendBeacon` dal selettore del punto: gruppo `api`, senza sessione ne' CSRF, risposta vuota.
  *
- * @see ../../../docs/contracts/record-geolocation-report-action.md
+ * @see ../../../docs/contracts/operazioni-generali.md
  */
 final class GeolocationReportController
 {

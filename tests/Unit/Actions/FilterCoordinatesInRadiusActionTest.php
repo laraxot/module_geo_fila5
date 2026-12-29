@@ -101,3 +101,18 @@ it('filters exactly at boundary', function (): void {
 
     Assert::assertCount(1, $result);
 });
+
+it('esclude i punti senza percorso anche se la distanza vale zero', function (): void {
+    $stub = new CalculateDistanceMatrixQueueStub([
+        [[['distance' => ['value' => 0], 'duration' => ['value' => 0], 'status' => 'ZERO_RESULTS']]],
+        [[['distance' => ['value' => 0], 'duration' => ['value' => 0], 'status' => 'OK']]],
+    ]);
+    $action = makeFilterCoordinatesInRadiusAction($stub);
+
+    $result = $action->execute(45.4642, 9.1900, [
+        ['latitude' => '39.2238', 'longitude' => '9.1217'],
+        ['latitude' => '45.4642', 'longitude' => '9.1900'],
+    ], 5000);
+
+    Assert::assertSame(['45.4642'], array_column($result, 'latitude'));
+});

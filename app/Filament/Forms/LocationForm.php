@@ -37,7 +37,7 @@ class LocationForm
         return [
             Select::make('region')
                 ->label('geo::fields.region.label')
-                ->placeholder('geo::fields.region.placeholder')
+                ->placeholder(__('geo::fields.region.placeholder'))
                 ->options(ComuneJson::allRegions()->toArray(...))
                 ->searchable()
                 ->required()
@@ -45,7 +45,7 @@ class LocationForm
                 ->afterStateUpdated(fn () => ComuneJson::clearCache(false)),
             Select::make('province')
                 ->label('geo::fields.province.label')
-                ->placeholder('geo::fields.province.placeholder')
+                ->placeholder(__('geo::fields.province.placeholder'))
                 ->options(function (Get $get): array {
                     $region = $get('region');
                     if (! is_string($region) || ! filled($region)) {
@@ -61,7 +61,7 @@ class LocationForm
                 ->visible(fn (Get $get) => filled($get('region'))),
             Select::make('city')
                 ->label('geo::fields.city.label')
-                ->placeholder('geo::fields.city.placeholder')
+                ->placeholder(__('geo::fields.city.placeholder'))
                 ->options(function (Get $get): array {
                     $province = $get('province');
                     if (! is_string($province) || ! filled($province)) {
@@ -80,7 +80,7 @@ class LocationForm
                 ->visible(fn (Get $get) => filled($get('province'))),
             Select::make('cap')
                 ->label('geo::fields.cap.label')
-                ->placeholder('geo::fields.cap.placeholder')
+                ->placeholder(__('geo::fields.cap.placeholder'))
                 ->options(function (Get $get): array {
                     $province = $get('province');
                     $city = $get('city');

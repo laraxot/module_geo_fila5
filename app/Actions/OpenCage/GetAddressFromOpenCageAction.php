@@ -29,7 +29,7 @@ class GetAddressFromOpenCageAction
      */
     public function execute(string $address): ?AddressData
     {
-        $apiKey = config('services.opencage.key');
+        $apiKey = config('geo.config.api_keys.opencage');
 
         if (empty($apiKey)) {
             throw new \Exception('OpenCage API key not configured');
@@ -68,7 +68,7 @@ class GetAddressFromOpenCageAction
             'country' => $components['country'] ?? 'Italia',
             'city' => $components['city'] ?? $components['town'] ?? $components['village'] ?? '',
             'country_code' => $components['country_code'] ?? 'IT',
-            'postal_code' => (int) ($components['postcode'] ?? 0),
+            'postal_code' => $components['postcode'] ?? null,
             'locality' => $components['suburb'] ?? '',
             'county' => $components['county'] ?? '',
             'street' => $components['road'] ?? '',

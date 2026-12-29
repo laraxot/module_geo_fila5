@@ -13,7 +13,7 @@ return [
             'description' => '',
         ],
         'name' => [
-            'label' => 'Nome Indirizzo',
+            'label' => 'Nome indirizzo',
             'placeholder' => 'Inserisci un nome identificativo',
             'help' => 'Nome descrittivo per identificare facilmente l\'indirizzo (es. Casa, Ufficio, Studio]',
             'tooltip' => '',
@@ -21,7 +21,7 @@ return [
             'description' => '',
         ],
         'is_primary' => [
-            'label' => 'Indirizzo Principale',
+            'label' => 'Indirizzo principale',
             'placeholder' => 'Seleziona se questo è l\'indirizzo principale',
             'help' => 'Indica se questo è l\'indirizzo principale tra tutti quelli registrati',
             'tooltip' => '',
@@ -44,13 +44,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Addresses Field',
+            'label' => 'Crea addresses field',
         ],
         'edit' => [
-            'label' => 'Modifica Addresses Field',
+            'label' => 'Modifica addresses field',
         ],
         'delete' => [
-            'label' => 'Elimina Addresses Field',
+            'label' => 'Elimina addresses field',
         ],
     ],
 ];

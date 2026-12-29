@@ -30,7 +30,8 @@ final class GeoMapDataset
 
     public function __construct(
         private readonly string $path,
-    ) {}
+    ) {
+    }
 
     /**
      * @return GeoDataset

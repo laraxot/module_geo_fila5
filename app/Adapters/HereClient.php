@@ -20,7 +20,7 @@ class HereClient
      */
     public function getDurationAndLength(float $lat1, float $lon1, float $lat2, float $lon2): ?array
     {
-        $api_key = app(GetTenantConfigValueAction::class)->execute('services.here.api_key');
+        $api_key = app(GetTenantConfigValueAction::class)->execute('geo.config.api_keys.here');
 
         $data = [
             'transportMode' => 'car',

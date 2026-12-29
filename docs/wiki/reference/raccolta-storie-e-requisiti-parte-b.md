@@ -3,196 +3,197 @@ title: "Geo · Storie e requisiti parte b"
 type: reference
 qmd: "Geo Storie e requisiti parte b indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Geo · Storie e requisiti parte b
 
 Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vanno confrontate con le decisioni e i contratti correnti.
 
-- [performance migration update](#performance-migration-update-5b432c41b4) · `raw/history/performance-migration-update.md`
-- [performance optimization](#performance-optimization-895ac7bb78) · `raw/history/performance-optimization.md`
-- [performance organizzativa colonne](#performance-organizzativa-colonne-1491957131) · `raw/history/performance-organizzativa-colonne.md`
-- [performance organizzativa valutatore id](#performance-organizzativa-valutatore-id-51a0965d86) · `raw/history/performance-organizzativa-valutatore-id.md`
-- [php strict types](#php-strict-types-7bf60ecf71) · `raw/history/php-strict-types.md`
+- [phpmd results 20251118 221520](#phpmd-results-storico-2-e983fba1cd) · `raw/history/phpmd_results-storico-2.md`
 
-<a id="performance-migration-update-5b432c41b4"></a>
+<a id="phpmd-results-storico-2-e983fba1cd"></a>
 
-## performance migration update
+## phpmd results 20251118 221520
 
-Fonte `raw/history/performance-migration-update.md`
+Fonte `raw/history/phpmd_results-storico-2.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [phpmd results 20251119 104557](raccolta-storie-e-requisiti-parte-c.md#phpmd-results-storico-3-d6523bba7c). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-storie-e-requisiti-parte-b.md`.
 
-~~~yaml
-title: "performance migration update"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "performance migration update"
-issues: []
-discussions: []
-~~~
-
-</details>
+Righe presenti solo qui:
 
 
+**Phpmd Results 20251118 221520**
 
-
-<a id="performance-optimization-895ac7bb78"></a>
-
-## performance optimization
-
-Fonte `raw/history/performance-optimization.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "performance optimization"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "performance optimization"
-issues: []
-discussions: []
-~~~
-
-</details>
-
-
-
-
-<a id="performance-organizzativa-colonne-1491957131"></a>
-
-## performance organizzativa colonne
-
-Fonte `raw/history/performance-organizzativa-colonne.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "performance organizzativa colonne"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "performance organizzativa colonne"
-issues: []
-discussions: []
-~~~
-
-</details>
-
-
-
-
-<a id="performance-organizzativa-valutatore-id-51a0965d86"></a>
-
-## performance organizzativa valutatore id
-
-Fonte `raw/history/performance-organizzativa-valutatore-id.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "performance organizzativa valutatore id"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "performance organizzativa valutatore id"
-issues: []
-discussions: []
-~~~
-
-</details>
-
-
-
-
-<a id="php-strict-types-7bf60ecf71"></a>
-
-## php strict types
-
-Fonte `raw/history/php-strict-types.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "php strict types"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "php strict types"
-issues: []
-discussions: []
-~~~
-
-</details>
-
-# PHP Strict Types Convention
-
-## Regola Generale
-
-Tutti i file PHP del progetto che contengono logica di business DEVONO iniziare con la dichiarazione `declare(strict_types=1);` subito dopo il tag di apertura PHP.
-
-### File che Richiedono strict_types
-- Controllers
-- Models
-- Actions
-- Services
-- Traits
-- Interfaces
-- Tests
-- Helpers
-
-### File che NON Richiedono strict_types
-- File di vista Blade (.blade.php)
-- File di configurazione (config/*.php)
-- File di routing (routes/*.php)
-- File di traduzione (lang/*.php)
-
-## Formato Corretto
-
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Example;
-// ... resto del codice
+```text
+title: "phpmd results 20251118 221520"
+qmd: "phpmd results 20251118 221520"
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/CondizioniLavoro.php:293                                                            UnusedFormalParameter     Avoid unused parameters such as '$value'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/CondizioniLavoro.php:327                                                            UnusedFormalParameter     Avoid unused parameters such as '$value'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/CondizioniLavoro.php:329                                                            CamelCaseVariableName     The variable $qua00f_curr is not named in camelCase.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/CondizioniLavoro.php:338                                                            UnusedFormalParameter     Avoid unused parameters such as '$value'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/CondizioniLavoro.php:340                                                            CamelCaseVariableName     The variable $qua00f_curr is not named in camelCase.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/CondizioniLavoro.php:361                                                            UnusedFormalParameter     Avoid unused parameters such as '$value'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/CondizioniLavoro.php:363                                                            StaticAccess              Avoid using static access to class 'Modules\IndennitaCondizioniLavoro\Models\IndennitaTipo' in method 'getAllIndennitaTipoAttribute'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/CondizioniLavoro.php:401                                                            ShortVariable             Avoid variables with short names like $gg. Configured minimum length is 3.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/CondizioniLavoro.php:432                                                            ShortVariable             Avoid variables with short names like $gg. Configured minimum length is 3.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/CondizioniLavoro.php:454                                                            ShortVariable             Avoid variables with short names like $hh. Configured minimum length is 3.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/CondizioniLavoro.php:518                                                            CyclomaticComplexity      The method populate() has a Cyclomatic Complexity of 34. The configured cyclomatic complexity threshold is 10.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/CondizioniLavoro.php:518                                                            NPathComplexity           The method populate() has an NPath complexity of 37601. The configured NPath complexity threshold is 200.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/CondizioniLavoro.php:518                                                            ExcessiveMethodLength     The method populate() has 133 lines of code. Current threshold is set to 100. Avoid really long methods.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/CondizioniLavoro.php:548                                                            StaticAccess              Avoid using static access to class '\Carbon\Carbon' in method 'populate'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/CondizioniLavoro.php:552                                                            StaticAccess              Avoid using static access to class '\Carbon\Carbon' in method 'populate'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/CondizioniLavoro.php:589                                                            ElseExpression            The method populate uses an else expression. Else clauses are basically not necessary and you can simplify the code by not using them.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/CondizioniLavoro.php:601                                                            CamelCaseVariableName     The variable $al_old is not named in camelCase.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/CondizioniLavoro.php:605                                                            StaticAccess              Avoid using static access to class '\Carbon\Carbon' in method 'populate'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/CondizioniLavoro.php:615                                                            StaticAccess              Avoid using static access to class '\Carbon\Carbon' in method 'populate'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/CondizioniLavoro.php:622                                                            StaticAccess              Avoid using static access to class '\Carbon\Carbon' in method 'populate'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/CondizioniLavoro.php:623                                                            ElseExpression            The method populate uses an else expression. Else clauses are basically not necessary and you can simplify the code by not using them.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/CondizioniLavoro.php:644                                                            UnusedLocalVariable       Avoid unused local variables such as '$conn'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/CondizioniLavoro.php:645                                                            UnusedLocalVariable       Avoid unused local variables such as '$where'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/CondizioniLavoro.php:667                                                            CamelCaseVariableName     The variable $stabi_diri is not named in camelCase.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/CondizioniLavoro.php:672                                                            CamelCaseVariableName     The variable $valutatore_id is not named in camelCase.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/CondizioniLavoro.php:684                                                            StaticAccess              Avoid using static access to class 'Modules\IndennitaCondizioniLavoro\Models\StabiDirigente' in method 'getValutatoreIdAttribute'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/CondizioniLavoro.php:722                                                            StaticAccess              Avoid using static access to class 'Modules\IndennitaCondizioniLavoro\Models\CondizioniLavoro' in method 'getNextQuadrimestre'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/ServizioEsterno.php:387                                                             ShortVariable             Avoid variables with short names like $gg. Configured minimum length is 3.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/ServizioEsterno.php:420                                                             ShortVariable             Avoid variables with short names like $gg. Configured minimum length is 3.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/ServizioEsterno.php:443                                                             ShortVariable             Avoid variables with short names like $hh. Configured minimum length is 3.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/ServizioEsterno.php:514                                                             CyclomaticComplexity      The method populate() has a Cyclomatic Complexity of 42. The configured cyclomatic complexity threshold is 10.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/ServizioEsterno.php:514                                                             NPathComplexity           The method populate() has an NPath complexity of 6586881. The configured NPath complexity threshold is 200.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/ServizioEsterno.php:514                                                             ExcessiveMethodLength     The method populate() has 160 lines of code. Current threshold is set to 100. Avoid really long methods.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/ServizioEsterno.php:553                                                             StaticAccess              Avoid using static access to class '\Carbon\Carbon' in method 'populate'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/ServizioEsterno.php:557                                                             StaticAccess              Avoid using static access to class '\Carbon\Carbon' in method 'populate'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/ServizioEsterno.php:615                                                             ElseExpression            The method populate uses an else expression. Else clauses are basically not necessary and you can simplify the code by not using them.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/ServizioEsterno.php:627                                                             CamelCaseVariableName     The variable $al_old is not named in camelCase.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/ServizioEsterno.php:632                                                             StaticAccess              Avoid using static access to class '\Carbon\Carbon' in method 'populate'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/ServizioEsterno.php:640                                                             CamelCaseVariableName     The variable $qua00f_1 is not named in camelCase.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/ServizioEsterno.php:648                                                             StaticAccess              Avoid using static access to class '\Carbon\Carbon' in method 'populate'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/ServizioEsterno.php:649                                                             ElseExpression            The method populate uses an else expression. Else clauses are basically not necessary and you can simplify the code by not using them.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/ServizioEsterno.php:667                                                             UnusedLocalVariable       Avoid unused local variables such as '$conn'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/ServizioEsterno.php:668                                                             UnusedLocalVariable       Avoid unused local variables such as '$where'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/ServizioEsterno.php:689                                                             StaticAccess              Avoid using static access to class '\Carbon\Carbon' in method 'toCarbonOrNull'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/Traits/MutatorTrait.php:75                                                          CamelCaseParameterName    The parameter $_value is not named in camelCase.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaCondizioniLavoro/app/Models/Traits/MutatorTrait.php:101                                                         CamelCaseParameterName    The parameter $_value is not named in camelCase.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Filament/Resources/IndennitaResponsabilitaResource/Pages/ListIndennitaResponsabilitas.php:45     CouplingBetweenObjects    The class ListIndennitaResponsabilitas has a coupling between objects value of 19. Consider to reduce the number of dependencies under 13.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Filament/Resources/IndennitaResponsabilitaResource/Pages/ListIndennitaResponsabilitas.php:73     StaticAccess              Avoid using static access to class '\Modules\IndennitaResponsabilita\Filament\Resources\IndennitaResponsabilitaResource' in method 'getHeaderActions'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Filament/Resources/IndennitaResponsabilitaResource/Pages/ListIndennitaResponsabilitas.php:87     StaticAccess              Avoid using static access to class '\Modules\Xot\Filament\Actions\Header\ExportXlsAction' in method 'getHeaderActions'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Filament/Resources/IndennitaResponsabilitaResource/Pages/ListIndennitaResponsabilitas.php:127    StaticAccess              Avoid using static access to class '\Modules\Ptv\Filament\Actions\Bulk\ZipSchedeBulkAction' in method 'getTableBulkActions'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Filament/Resources/IndennitaResponsabilitaResource/Pages/ListIndennitaResponsabilitas.php:143    StaticAccess              Avoid using static access to class '\Modules\IndennitaResponsabilita\Filament\Resources\IndennitaResponsabilitaResource' in method 'getTableActions'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Filament/Resources/IndennitaResponsabilitaResource/Pages/ListIndennitaResponsabilitas.php:162    StaticAccess              Avoid using static access to class '\Filament\Actions\EditAction' in method 'getTableActions'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Filament/Resources/IndennitaResponsabilitaResource/Pages/ListIndennitaResponsabilitas.php:165    StaticAccess              Avoid using static access to class '\Modules\Activity\Filament\Actions\ListLogActivitiesAction' in method 'getTableActions'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Filament/Resources/IndennitaResponsabilitaResource/Pages/ListIndennitaResponsabilitas.php:208    UnusedFormalParameter     Avoid unused parameters such as '$set'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Filament/Resources/RatingResource/Pages/ListRatings.php:171                                      StaticAccess              Avoid using static access to class '\Filament\Actions\DeleteBulkAction' in method 'getTableBulkActions'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/LettF.php:26                                                                              ExcessiveClassComplexity  The class LettF has an overall complexity of 53 which is very high. The configured complexity threshold is 50.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/LettF.php:306                                                                             ShortVariable             Avoid variables with short names like $gg. Configured minimum length is 3.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/LettF.php:308                                                                             LongVariable              Avoid excessively long variable names like $valoreEconomicoAttribuito. Keep variable name length under 20.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/LettI.php:321                                                                             StaticAccess              Avoid using static access to class '\Illuminate\Support\Facades\Log' in method 'setDaliAliAttribute'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/LettI.php:331                                                                             StaticAccess              Avoid using static access to class '\Illuminate\Support\Carbon' in method 'setDaliAttribute'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/LettI.php:352                                                                             StaticAccess              Avoid using static access to class '\Illuminate\Support\Carbon' in method 'setAliAttribute'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/LettI.php:394                                                                             CyclomaticComplexity      The method updateFields() has a Cyclomatic Complexity of 22. The configured cyclomatic complexity threshold is 10.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/LettI.php:394                                                                             NPathComplexity           The method updateFields() has an NPath complexity of 19014. The configured NPath complexity threshold is 200.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/LettI.php:394                                                                             ExcessiveMethodLength     The method updateFields() has 147 lines of code. Current threshold is set to 100. Avoid really long methods.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/LettI.php:427                                                                             StaticAccess              Avoid using static access to class '\Illuminate\Support\Carbon' in method 'updateFields'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/LettI.php:431                                                                             StaticAccess              Avoid using static access to class '\Illuminate\Support\Carbon' in method 'updateFields'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/LettI.php:435                                                                             StaticAccess              Avoid using static access to class '\Illuminate\Support\Carbon' in method 'updateFields'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/LettI.php:439                                                                             StaticAccess              Avoid using static access to class '\Illuminate\Support\Carbon' in method 'updateFields'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/LettI.php:476                                                                             ElseExpression            The method updateFields uses an else expression. Else clauses are basically not necessary and you can simplify the code by not using them.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/LettI.php:504                                                                             StaticAccess              Avoid using static access to class '\Illuminate\Support\Carbon' in method 'updateFields'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/LettI.php:512                                                                             StaticAccess              Avoid using static access to class '\Illuminate\Support\Carbon' in method 'updateFields'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/LettI.php:517                                                                             StaticAccess              Avoid using static access to class '\Illuminate\Support\Carbon' in method 'updateFields'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/LettI.php:534                                                                             UnusedLocalVariable       Avoid unused local variables such as '$conn'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/LettI.php:535                                                                             UnusedLocalVariable       Avoid unused local variables such as '$where'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/LettI.php:548                                                                             CamelCaseMethodName       The method content_PDF is not named in camelCase.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/LettI.php:559                                                                             ShortVariable             Avoid variables with short names like $id. Configured minimum length is 3.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/LettI.php:565                                                                             StaticAccess              Avoid using static access to class '\Modules\Xot\Services\HtmlService' in method 'content_PDF'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/Traits/MutatorTrait.php:50                                                                StaticAccess              Avoid using static access to class '\Carbon\Carbon' in method 'getAlAttribute'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/Traits/MutatorTrait.php:50                                                                ShortVariable             Avoid variables with short names like $dt. Configured minimum length is 3.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/Traits/MutatorTrait.php:67                                                                StaticAccess              Avoid using static access to class '\Request' in method 'getGgPresenzaPeriodoAttribute'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/Traits/MutatorTrait.php:82                                                                ShortVariable             Avoid variables with short names like $al. Configured minimum length is 3.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/Traits/MutatorTrait.php:82                                                                ShortVariable             Avoid variables with short names like $al. Configured minimum length is 3.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/Traits/MutatorTrait.php:84                                                                ShortVariable             Avoid variables with short names like $gg. Configured minimum length is 3.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/IndennitaResponsabilita/app/Models/Traits/MutatorTrait.php:84                                                                ShortVariable             Avoid variables with short names like $gg. Configured minimum length is 3.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Lang/app/Models/Post.php:249                                                           CyclomaticComplexity    The method getGuidAttribute() has a Cyclomatic Complexity of 10. The configured cyclomatic complexity threshold is 10.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Lang/app/Models/Post.php:268                                                           StaticAccess            Avoid using static access to class '\Illuminate\Support\Str' in method 'getGuidAttribute'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Filament/Resources/IndividualeResource/Pages/ListIndividuales.php:57                                        CamelCaseVariableName   The variable $fill_class is not named in camelCase.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Filament/Resources/IndividualeResource/Pages/ListIndividuales.php:80                                        StaticAccess            Avoid using static access to class '\Filament\Actions\CreateAction' in method 'getHeaderActions'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Filament/Resources/IndividualeResource/Pages/ListIndividuales.php:81                                        StaticAccess            Avoid using static access to class '\Modules\Ptv\Filament\Actions\Header\CopyFromLastYearAction' in method 'getHeaderActions'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Filament/Resources/IndividualeResource/Pages/ListIndividuales.php:82                                        StaticAccess            Avoid using static access to class '\Modules\Ptv\Filament\Actions\Header\PopulateYearAction' in method 'getHeaderActions'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Filament/Resources/IndividualeResource/Pages/ListIndividuales.php:89                                        StaticAccess            Avoid using static access to class '\Illuminate\Support\Arr' in method 'getHeaderActions'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Filament/Resources/IndividualeResource/Pages/ListIndividuales.php:96                                        StaticAccess            Avoid using static access to class '\Illuminate\Support\Arr' in method 'getHeaderActions'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Filament/Resources/IndividualeResource/Pages/ListIndividuales.php:103                                       StaticAccess            Avoid using static access to class '\Modules\Performance\Models\Individuale' in method 'getHeaderActions'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Filament/Resources/IndividualeResource/Pages/ListIndividuales.php:115                                       UnusedFormalParameter   Avoid unused parameters such as '$livewire'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Filament/Resources/IndividualeResource/Pages/ListIndividuales.php:133                                       StaticAccess            Avoid using static access to class '\Filament\Tables\Columns\TextColumn' in method 'getTableColumns'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Filament/Resources/IndividualeResource/Pages/ListIndividuales.php:134                                       StaticAccess            Avoid using static access to class '\Filament\Tables\Columns\TextColumn' in method 'getTableColumns'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Filament/Resources/IndividualeResource/Pages/ListIndividuales.php:136                                       StaticAccess            Avoid using static access to class '\Modules\Ptv\Filament\Columns\QualificaColumn' in method 'getTableColumns'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Filament/Resources/IndividualeResource/Pages/ListIndividuales.php:137                                       StaticAccess            Avoid using static access to class '\Modules\Ptv\Filament\Columns\RepartoColumn' in method 'getTableColumns'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Filament/Resources/IndividualeResource/Pages/ListIndividuales.php:138                                       StaticAccess            Avoid using static access to class '\Modules\Ptv\Filament\Columns\PeriodoColumn' in method 'getTableColumns'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Filament/Resources/IndividualeResource/Pages/ListIndividuales.php:152                                       StaticAccess            Avoid using static access to class '\Modules\Ptv\Filament\Filters\AnnoValutatoreFilter' in method 'getTableFilters'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Filament/Resources/IndividualeResource/Pages/ListIndividuales.php:182                                       StaticAccess            Avoid using static access to class '\Modules\Performance\Filament\Actions\Bulk\SendMailBulkAction' in method 'getTableBulkActions'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Filament/Resources/IndividualeResource/Pages/ListIndividuales.php:183                                       StaticAccess            Avoid using static access to class '\Modules\Ptv\Filament\Actions\Bulk\ZipSchedeBulkAction' in method 'getTableBulkActions'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Filament/Resources/IndividualeResource/Pages/ListIndividuales.php:193                                       StaticAccess            Avoid using static access to class '\Illuminate\Support\Arr' in method 'getHeaderWidgets'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Filament/Resources/IndividualeResource/Pages/ListIndividuales.php:196                                       StaticAccess            Avoid using static access to class '\Modules\Ptv\Filament\Resources\ReportResource\Widgets\FirmaValutatoreWidget' in method 'getHeaderWidgets'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Filament/Resources/PerformanceFondoResource/Pages/IndividualeMoney.php:46                                   UnusedLocalVariable     Avoid unused local variables such as '$type'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Models/Traits/FunctionTrait.php:264                                                                         StaticAccess            Avoid using static access to class '\Illuminate\Support\Str' in method 'setValutazioneFunc'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Models/Traits/FunctionTrait.php:264                                                                         StaticAccess            Avoid using static access to class '\Illuminate\Support\Str' in method 'setValutazioneFunc'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Models/Traits/FunctionTrait.php:264                                                                         StaticAccess            Avoid using static access to class '\Illuminate\Support\Str' in method 'setValutazioneFunc'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Models/Traits/MutatorTrait.php:78                                                                           CamelCaseVariableName   The variable $lista_tipo_codice_assenze is not named in camelCase.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Models/Traits/MutatorTrait.php:78                                                                           LongVariable            Avoid excessively long variable names like $lista_tipo_codice_assenze. Keep variable name length under 20.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Models/Traits/MutatorTrait.php:80                                                                           UnusedLocalVariable     Avoid unused local variables such as '$aszdur'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Models/Traits/MutatorTrait.php:82                                                                           CamelCaseVariableName   The variable $date_min is not named in camelCase.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Models/Traits/MutatorTrait.php:83                                                                           CamelCaseVariableName   The variable $date_max is not named in camelCase.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Models/Traits/MutatorTrait.php:89                                                                           StaticAccess            Avoid using static access to class '\Illuminate\Support\Arr' in method 'getHhAssenzaDalalAttribute'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Models/Traits/MutatorTrait.php:106                                                                          CamelCaseVariableName   The variable $aszdur_sum is not named in camelCase.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Models/Traits/MutatorTrait.php:108                                                                          CamelCaseVariableName   The variable $float_value is not named in camelCase.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Models/Traits/MutatorTrait.php:109                                                                          ElseExpression          The method getHhAssenzaDalalAttribute uses an else expression. Else clauses are basically not necessary and you can simplify the code by not using them.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Models/Traits/MutatorTrait.php:126                                                                          CamelCaseVariableName   The variable $criteri_valutazione is not named in camelCase.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Models/Traits/MutatorTrait.php:152                                                                          CyclomaticComplexity    The method getTotalePunteggioAttribute() has a Cyclomatic Complexity of 18. The configured cyclomatic complexity threshold is 10.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Models/Traits/MutatorTrait.php:152                                                                          NPathComplexity         The method getTotalePunteggioAttribute() has an NPath complexity of 360. The configured NPath complexity threshold is 200.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Models/Traits/MutatorTrait.php:163                                                                          CamelCaseVariableName   The variable $criteri_valutazione is not named in camelCase.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Models/Traits/MutatorTrait.php:195                                                                          ShortVariable           Avoid variables with short names like $up. Configured minimum length is 3.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Models/Traits/MutatorTrait.php:195                                                                          ShortVariable           Avoid variables with short names like $up. Configured minimum length is 3.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Models/Traits/MutatorTrait.php:306                                                                          CyclomaticComplexity    The method getTypeAttribute() has a Cyclomatic Complexity of 11. The configured cyclomatic complexity threshold is 10.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Performance/app/Models/Traits/MutatorTrait.php:306                                                                          NPathComplexity         The method getTypeAttribute() has an NPath complexity of 324. The configured NPath complexity threshold is 200.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Progressioni/app/Filament/Resources/ProgressioniResource/Pages/ListProgressionis.php:45             CouplingBetweenObjects    The class ListProgressionis has a coupling between objects value of 18. Consider to reduce the number of dependencies under 13.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Progressioni/app/Filament/Resources/ProgressioniResource/Pages/ListProgressionis.php:58             StaticAccess              Avoid using static access to class '\Illuminate\Support\Arr' in method 'getHeaderActions'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Progressioni/app/Filament/Resources/ProgressioniResource/Pages/ListProgressionis.php:60             StaticAccess              Avoid using static access to class '\Illuminate\Support\Arr' in method 'getHeaderActions'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Progressioni/app/Filament/Resources/ProgressioniResource/Pages/ListProgressionis.php:63             UnusedLocalVariable       Avoid unused local variables such as '$rows'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Progressioni/app/Filament/Resources/ProgressioniResource/Pages/ListProgressionis.php:85             StaticAccess              Avoid using static access to class '\Modules\Ptv\Filament\Actions\Header\PopulateYearAction' in method 'getHeaderActions'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Progressioni/app/Filament/Resources/ProgressioniResource/Pages/ListProgressionis.php:86             StaticAccess              Avoid using static access to class '\Modules\Ptv\Filament\Actions\Header\MergeDoubleRowCatecoYearAction' in method 'getHeaderActions'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Progressioni/app/Filament/Resources/ProgressioniResource/Pages/ListProgressionis.php:87             StaticAccess              Avoid using static access to class '\Modules\Xot\Filament\Actions\Header\ExportXlsAction' in method 'getHeaderActions'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Progressioni/app/Filament/Resources/ProgressioniResource/Pages/ListProgressionis.php:88             StaticAccess              Avoid using static access to class '\Modules\Progressioni\Filament\Actions\Header\RicalcolaAction' in method 'getHeaderActions'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Progressioni/app/Filament/Resources/ProgressioniResource/Pages/ListProgressionis.php:98             StaticAccess              Avoid using static access to class '\Filament\Tables\Columns\TextColumn' in method 'getTableColumns'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Progressioni/app/Filament/Resources/ProgressioniResource/Pages/ListProgressionis.php:135            StaticAccess              Avoid using static access to class '\Filament\Tables\Columns\TextColumn' in method 'getTableColumns'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Progressioni/app/Filament/Resources/ProgressioniResource/Pages/ListProgressionis.php:142            StaticAccess              Avoid using static access to class '\Filament\Tables\Columns\TextColumn' in method 'getTableColumns'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Progressioni/app/Filament/Resources/ProgressioniResource/Pages/ListProgressionis.php:153            StaticAccess              Avoid using static access to class '\Filament\Tables\Columns\TextColumn' in method 'getTableColumns'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Progressioni/app/Filament/Resources/ProgressioniResource/Pages/ListProgressionis.php:159            StaticAccess              Avoid using static access to class '\Filament\Tables\Columns\TextColumn' in method 'getTableColumns'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Progressioni/app/Filament/Resources/ProgressioniResource/Pages/ListProgressionis.php:164            StaticAccess              Avoid using static access to class '\Filament\Tables\Columns\TextColumn' in method 'getTableColumns'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Progressioni/app/Filament/Resources/ProgressioniResource/Pages/ListProgressionis.php:186            UnusedFormalParameter     Avoid unused parameters such as '$set'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Progressioni/app/Models/MaxCatecoPosfunAnno.php:125                                                 UnusedFormalParameter     Avoid unused parameters such as '$value'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Progressioni/app/Models/MaxCatecoPosfunAnno.php:132                                                 CamelCaseVariableName     The variable $aventi_diritto_eff is not named in camelCase.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Ptv/app/Actions/CriteriEsclusione/ListaProproPosfun.php:22                                CamelCaseVariableName   The variable $propro_posfun is not named in camelCase.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Ptv/app/Actions/FixValutatoreIdByAnno.php:55                                              CamelCaseVariableName   The variable $rows_invalid is not named in camelCase.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Ptv/app/Actions/FixValutatoreIdByAnno.php:81                                              CamelCaseVariableName   The variable $valutatore_id is not named in camelCase.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Ptv/app/Actions/FixValutatoreIdByAnno.php:83                                              CamelCaseVariableName   The variable $valid_0 is not named in camelCase.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Ptv/app/Actions/GetValutatoriOptions.php:21                                               CyclomaticComplexity    The method execute() has a Cyclomatic Complexity of 22. The configured cyclomatic complexity threshold is 10.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Ptv/app/Actions/GetValutatoriOptions.php:21                                               NPathComplexity         The method execute() has an NPath complexity of 76992. The configured NPath complexity threshold is 200.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Ptv/app/Actions/GetValutatoriOptions.php:23                                               StaticAccess            Avoid using static access to class '\Illuminate\Support\Facades\Auth' in method 'execute'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Ptv/app/Datas/RepQuaYearData.php:42                                                       ShortVariable           Avoid variables with short names like $al. Configured minimum length is 3.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Ptv/app/Datas/RepQuaYearData.php:49                                                       StaticAccess            Avoid using static access to class '\Webmozart\Assert\Assert' in method 'collection'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Ptv/app/Filament/Resources/FinalTests/FinalTestResource.php:29                            StaticAccess            Avoid using static access to class '\Modules\Ptv\Filament\Resources\FinalTests\Schemas\FinalTestForm' in method 'getFormSchema'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Ptv/app/Filament/Resources/FinalTests/FinalTestResource.php:48                            StaticAccess            Avoid using static access to class '\Modules\Ptv\Filament\Resources\FinalTests\Tables\FinalTestsTable' in method 'table'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Ptv/app/Filament/Resources/FinalTests/FinalTestResource.php:61                            StaticAccess            Avoid using static access to class '\Modules\Ptv\Filament\Resources\FinalTests\Pages\ListFinalTests' in method 'getPages'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Ptv/app/Filament/Resources/FinalTests/FinalTestResource.php:62                            StaticAccess            Avoid using static access to class '\Modules\Ptv\Filament\Resources\FinalTests\Pages\CreateFinalTest' in method 'getPages'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Ptv/app/Filament/Resources/FinalTests/FinalTestResource.php:63                            StaticAccess            Avoid using static access to class '\Modules\Ptv\Filament\Resources\FinalTests\Pages\EditFinalTest' in method 'getPages'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Ptv/app/Filament/Resources/FinalTests/Pages/EditFinalTest.php:16                          StaticAccess            Avoid using static access to class '\Filament\Actions\DeleteAction' in method 'getHeaderActions'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Ptv/app/Filament/Resources/FinalTests/Pages/ListFinalTests.php:16                         StaticAccess            Avoid using static access to class '\Filament\Actions\CreateAction' in method 'getHeaderActions'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Ptv/app/Filament/Resources/FinalTests/Tables/FinalTestsTable.php:22                       StaticAccess            Avoid using static access to class '\Filament\Actions\EditAction' in method 'configure'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Ptv/app/Filament/Resources/FinalTests/Tables/FinalTestsTable.php:25                       StaticAccess            Avoid using static access to class '\Filament\Actions\BulkActionGroup' in method 'configure'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Ptv/app/Filament/Resources/FinalTests/Tables/FinalTestsTable.php:26                       StaticAccess            Avoid using static access to class '\Filament\Actions\DeleteBulkAction' in method 'configure'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Ptv/app/Models/StabiDirigente.php:197                                                     UnusedLocalVariable     Avoid unused local variables such as '$conn'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Ptv/app/Models/StabiDirigente.php:222                                                     StaticAccess            Avoid using static access to class '\DB' in method 'getNomeDiriAttribute'.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Rating/app/Models/Traits/RatingTrait.php:154                                                    CamelCaseVariableName   The variable $pivot_avg is not named in camelCase.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Rating/app/Models/Traits/RatingTrait.php:156                                                    CamelCaseVariableName   The variable $pivot_cout is not named in camelCase.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Rating/app/Models/Traits/RatingTrait.php:164                                                    CamelCaseVariableName   The variable $rating_url is not named in camelCase.
+/var/www/_bases/base_ptvx_fila5_mono/laravel/Modules/Rating/app/Models/Traits/RatingTrait.php:176                                                    CamelCaseVariableName   The variable $btn_iframe is not named in camelCase.
 ```
-
-## Motivazione
-
-L'uso di `declare(strict_types=1);` offre diversi vantaggi:
-
-1. **Type Safety**: Forza il type checking rigoroso per:
-   - Parametri delle funzioni
-   - Valori di ritorno delle funzioni
-   - Assegnazioni di proprietà tipizzate
-
-2. **Prevenzione Errori**: Aiuta a catturare errori di tipo in fase di sviluppo invece che in runtime
-
-3. **Codice Più Pulito**: Rende esplicite le intenzioni riguardo ai tipi di dati attesi
-
-4. **Migliore Integrazione con Tools**: Facilita l'analisi statica del codice con strumenti come PHPStan
-
-## Implementazione
-
-- Tutti i nuovi file PHP devono includere questa dichiarazione
-- I file esistenti devono essere aggiornati per includere questa dichiarazione quando vengono modificati
-- La dichiarazione deve essere posizionata immediatamente dopo il tag di apertura PHP e prima di qualsiasi altro codice
-
-## Verifica
-
-È possibile verificare la presenza di questa dichiarazione usando il seguente comando grep:
-
-```bash
-find Modules -name "*.php" -type f -exec grep -L "declare(strict_types=1)" {} \;
-```
-
-Questo comando mostrerà tutti i file PHP che non hanno la dichiarazione `strict_types`.

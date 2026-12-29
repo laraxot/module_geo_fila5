@@ -5,8 +5,8 @@ declare(strict_types=1);
 return [
     'tab' => [
         'index' => 'Lista',
-        'create' => 'Aggiungi Luogo',
-        'edit' => 'Modifica Luogo',
+        'create' => 'Aggiungi luogo',
+        'edit' => 'Modifica luogo',
     ],
     'label' => 'Places',
     'plural_label' => 'Places (Plurale)',
@@ -29,13 +29,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -43,13 +43,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Places',
+            'label' => 'Crea places',
         ],
         'edit' => [
-            'label' => 'Modifica Places',
+            'label' => 'Modifica places',
         ],
         'delete' => [
-            'label' => 'Elimina Places',
+            'label' => 'Elimina places',
         ],
     ],
 ];

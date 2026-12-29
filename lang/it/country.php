@@ -112,13 +112,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Country',
+            'label' => 'Crea country',
         ],
         'edit' => [
-            'label' => 'Modifica Country',
+            'label' => 'Modifica country',
         ],
         'delete' => [
-            'label' => 'Elimina Country',
+            'label' => 'Elimina country',
         ],
     ],
 ];

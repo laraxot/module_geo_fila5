@@ -120,13 +120,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Route',
+            'label' => 'Crea route',
         ],
         'edit' => [
-            'label' => 'Modifica Route',
+            'label' => 'Modifica route',
         ],
         'delete' => [
-            'label' => 'Elimina Route',
+            'label' => 'Elimina route',
         ],
     ],
 ];

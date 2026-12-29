@@ -5,7 +5,7 @@ declare(strict_types=1);
 return [
     'navigation' => [
         'label' => 'GPS coordinates',
-        'group' => 'Territory Management',
+        'group' => 'Territory',
         'icon' => 'heroicon-o-map-pin',
         'sort' => '30',
     ],

@@ -16,14 +16,6 @@ final class ExportMapDataAction
 {
     use QueueableAction;
 
-    public const string FORMAT_JSON = 'json';
-
-    public const string FORMAT_CSV = 'csv';
-
-    public const string FORMAT_GEOJSON = 'geojson';
-
-    public const string FORMAT_KML = 'kml';
-
     /**
      * @param  array<string, mixed>  $filters
      */

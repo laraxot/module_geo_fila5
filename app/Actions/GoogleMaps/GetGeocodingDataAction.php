@@ -24,7 +24,8 @@ class GetGeocodingDataAction
 
     public function __construct(
         private readonly Client $client,
-    ) {}
+    ) {
+    }
 
     /**
      * Ottiene i dati di geocodifica per un indirizzo.

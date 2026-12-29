@@ -149,7 +149,7 @@ class GetAddressFromBingMapsAction
             country: $res['address']['countryRegion'],
             city: $res['address']['locality'],
             country_code: strtoupper($res['address']['countryRegionIso2'] ?? 'IT'),
-            postal_code: (int) ($res['address']['postalCode'] ?? 0),
+            postal_code: $res['address']['postalCode'],
             locality: $res['address']['locality'],
             county: $res['address']['adminDistrict2'],
             street: $res['address']['addressLine'],

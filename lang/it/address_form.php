@@ -14,4 +14,15 @@ return [
         'street_number' => ['label' => 'Numero civico'],
         'is_primary' => ['label' => 'Indirizzo principale'],
     ],
+    'sections' => [
+        'main' => [
+            'heading' => 'Dati principali',
+        ],
+        'address' => [
+            'heading' => 'Indirizzo',
+        ],
+        'position' => [
+            'heading' => 'Posizione',
+        ],
+    ],
 ];

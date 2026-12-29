@@ -9,7 +9,7 @@ updated: 2026-11-24
 related:
   - ../../app/Actions/GetAddressDataFromFullAddressAction.php
   - ../../config/config.php
-  - ../contracts/get-address-data-from-full-address-action.md
+  - ../contracts/operazioni-generali.md
   - ../../tests/Unit/Actions/GetAddressDataFromFullAddressActionTest.php
 superseded_by: ./0002-geocoding-preferred-provider-with-fallback.md
 ---
@@ -56,8 +56,6 @@ Domanda: come scegliere il provider per installazione, senza deploy, mantenendo 
   configurabile.
 - Debito: la `Notification` costruita a fine catena non viene mai inviata (manca `send()`); questa catena non ha cache né
   limite di frequenza, quindi il ramo Nominatim non rispetta la policy come fa il proxy di `QueryNominatimAction`.
-- Debito: il duplicato `app/Actions/FilterCoordinatesInRadius.php` (condizione invertita `>= $raggio`, nessun chiamante;
-  la regola usa `FilterCoordinatesInRadiusAction`) era stato segnato da togliere ma è ancora nel modulo.
 
 ## Verifica
 

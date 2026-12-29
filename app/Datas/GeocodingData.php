@@ -22,7 +22,8 @@ class GeocodingData extends Data
         public readonly ?string $country,
         public readonly ?string $postal_code,
         public readonly ?string $error = null,
-    ) {}
+    ) {
+    }
 
     /**
      * Crea un'istanza di errore.

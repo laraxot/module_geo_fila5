@@ -17,14 +17,15 @@ class AddressData extends Data
         public readonly ?string $country = null,
         public readonly ?string $city = null,
         public readonly ?string $country_code = null,
-        public readonly ?int $postal_code = null,
+        public readonly ?string $postal_code = null,
         public readonly ?string $locality = null,
         public readonly ?string $county = null,
         public readonly ?string $street = null,
         public readonly ?string $street_number = null,
         public readonly ?string $district = null,
         public readonly ?string $state = null,
-    ) {}
+    ) {
+    }
 
     /**
      * Restituisce l'indirizzo formattato.
@@ -53,7 +54,7 @@ class AddressData extends Data
         }
 
         if ($this->postal_code) {
-            $parts[] = (string) $this->postal_code;
+            $parts[] = $this->postal_code;
         }
 
         return implode(', ', $parts);
@@ -74,7 +75,7 @@ class AddressData extends Data
      * locality: $address['locality'] ?? '',
      * street: $address['road'] ?? '',
      * street_number: $address['house_number'] ?? '',
-     * postal_code: (int) ($address['postcode'] ?? 0),
+     * postal_code: $address['postcode'] ?? null,
      * country: $address['country'] ?? 'Italia',
      * country_code: strtoupper($address['country_code'] ?? 'IT'),
      * );

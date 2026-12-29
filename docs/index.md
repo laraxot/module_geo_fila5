@@ -12,33 +12,33 @@ discussions: []
 # Geo Module Documentation Index
 
 <!-- p4-docs-geo: ingresso unico -->
-**Punto d'ingresso unico della documentazione del modulo Geo.** `00-index.md` e `00-index.md` sono superseded da questo file (restano per cronologia, non vengono aggiornati).
+**Punto d'ingresso unico della documentazione del modulo Geo.** `00-index.md` è superseded da questo file (resta per cronologia, non viene aggiornato).
 
 ## Navigazione rapida
 
-- [Mappa di migrazione della radice](./DOCS-MIGRATION-MAP.md) - dove andrebbe ognuno dei 622 file della radice di `docs/` (proposta, nessuno spostamento eseguito)
-- [Story BMAD](./stories/index.md) - cronologia e backlog delle story del modulo
+- [Mappa di migrazione della radice](wiki/reference/raccolta-architettura.md#docs-migration-map-4825e5b72d) - dove andrebbe ognuno dei 622 file della radice di `docs/` (proposta, nessuno spostamento eseguito)
+- [Story BMAD](stories/index.md) - cronologia e backlog delle story del modulo
 - [Wiki del modulo](./wiki/index.md) - concept, regole e troubleshooting; indice dei concept in [wiki/concepts/index.md](./wiki/concepts/index.md)
 - [Log del wiki](./wiki/log.md) - cronologia dei cambiamenti alla conoscenza del modulo
-- [Registro decisioni](./decision-log.md) - decisioni di struttura e di allineamento
+- [Registro decisioni](wiki/reference/raccolta-conoscenza.md#decision-log-bb8b5a454e) - decisioni di struttura e di allineamento
 - [Panoramica del modulo](./README.md)
 
 ## Documentation Structure
 
 ### 📚 Core Documentation
 
-- [**Architecture Overview**](./architecture.md) - Technical architecture and system design
-- [**Component Analysis**](wiki/reference/raccolta-storie-e-requisiti-parte-i.md#story-map-component-analysis-62ab585b76) - Deep dive on map component philosophy and best practices
-- [**Project Strategy**](./product_strategy.md) - Strategic vision and roadmap
-- [**Technical Implementation**](./technical.md) - Technical guidelines and patterns
+- [**Architecture Overview**](wiki/reference/raccolta-architettura.md#architecture-4e03c430fc) - Technical architecture and system design
+- [**Component Analysis**](wiki/reference/raccolta-storie-e-requisiti-parte-f.md#story-map-component-analysis-62ab585b76) - Deep dive on map component philosophy and best practices
+- [**Project Strategy**](wiki/reference/raccolta-funzionalita-parte-a.md#product-strategy-dbd180c124) - Strategic vision and roadmap
+- [**Technical Implementation**](wiki/reference/raccolta-funzionalita-parte-a.md#technical-59a29b69ea) - Technical guidelines and patterns
 
 ### 🚀 Features & Capabilities
 
-- [**Address Implementation**](./address-implementation.md) - Address handling and validation
+- [**Address Implementation**](wiki/reference/raccolta-funzionalita.md#address-implementation-6500a25a36) - Address handling and validation
 - [**Address Autocomplete**](wiki/reference/raccolta-funzionalita.md#address-autocomplete-dd70f0d409) - Smart address suggestions
-- [**Map Components**](wiki/reference/raccolta-funzionalita-parte-b.md#leaflet-marker-map-input-1f7678dadb) - Interactive map components
+- [**Map Components**](wiki/reference/raccolta-funzionalita-parte-a.md#leaflet-marker-map-input-1f7678dadb) - Interactive map components
 - [**Advanced Features**](wiki/reference/raccolta-funzionalita.md#advanced-features-14f53a11a4) - Power user features
-- [**Product Roadmap**](./product_roadmap.md) - Future development plans
+- [**Product Roadmap**](wiki/reference/raccolta-storie-e-requisiti.md#product-roadmap-87926597fc) - Future development plans
 
 ### 🔧 Integration & Usage
 
@@ -65,16 +65,16 @@ discussions: []
 ### 📊 Analysis & Research
 
 - [**Model Analysis**](wiki/reference/raccolta-architettura.md#analisi-modelli-doppi-8e1dd0f0c3) - Duplicate models analysis and recommendations
-- [**Code Quality Analysis**](./analysis/code-quality-analysis.md) - Code quality metrics and improvements
-- [**User Research**](./user_research.md) - User experience research findings
+- [**Code Quality Analysis**](wiki/reference/raccolta-verifiche-parte-b.md#code-quality-analysis-0e66c7d3e4) - Code quality metrics and improvements
+- [**User Research**](wiki/reference/raccolta-funzionalita-parte-a.md#user-research-48c8d57f4a) - User experience research findings
 - [**Domain Research**](./_integration/archive/here-com.md) - Geographic domain research
 
 ### 🛠️ Development & Tools
 
-- [**Sprint Planning**](./sprint_planning.md) - Sprint planning and tracking
-- [**Project Management**](./project.md) - Project management documentation
-- [**PHPStan Fixes**](./phpstanes.md) - Code quality fixes and improvements
-- [**Vite Build Configuration**](./vite-build-configuration.md) - Vite 7.x + Tailwind 4.x setup per moduli
+- [**Sprint Planning**](wiki/reference/raccolta-storie-e-requisiti-parte-f.md#sprint-planning-785295358b) - Sprint planning and tracking
+- [**Project Management**](wiki/reference/raccolta-funzionalita-parte-a.md#project-af6e2053e8) - Project management documentation
+- [**PHPStan Fixes**](wiki/reference/raccolta-verifiche-parte-b.md#phpstanes-ee172355ed) - Code quality fixes and improvements
+- [**Vite Build Configuration**](wiki/reference/raccolta-interfaccia.md#vite-build-configuration-81243c5640) - Vite 7.x + Tailwind 4.x setup per moduli
 - [**Configuration**](../config/config.php) - Module configuration
 
 ### 📁 Stories & Tasks
@@ -86,7 +86,7 @@ discussions: []
 
 - [**Design Rules**](wiki/reference/raccolta-interfaccia.md#filament-extension-rules-7839f03c51) - Filament component design rules
 - [**Consolidation Analysis**](wiki/reference/raccolta-funzionalita.md#analisi-moduli-ottimizzazioni-5b8c64b2ce) - Module consolidation guidelines
-- [**Performance Guidelines**](./technical.md#performance) - Performance optimization patterns
+- [**Performance Guidelines**](wiki/reference/raccolta-funzionalita-parte-a.md#technical-59a29b69ea) - Performance optimization patterns
 
 ### 🔗 Related Modules
 
@@ -99,7 +99,7 @@ discussions: []
 | Topic | File | Status |
 |-------|------|--------|
 | **AddressInput Component** | [address-input-component.md](wiki/reference/raccolta-interfaccia.md#address-input-component-37e71a1d93) | ✅ Active |
-| **Location Spinner UX** | [location-spinner-ux.md](wiki/reference/raccolta-funzionalita-parte-b.md#location-spinner-ux-ed05e1672b) | ✅ Active |
+| **Location Spinner UX** | [location-spinner-ux.md](wiki/reference/raccolta-funzionalita-parte-a.md#location-spinner-ux-ed05e1672b) | ✅ Active |
 | AddressField Component (legacy) | [address-field-component.md](wiki/reference/raccolta-interfaccia.md#address-field-component-d7bfa1a37e) | ⚠️ Legacy |
 | AddressResource | [address-resource.md](wiki/reference/raccolta-interfaccia.md#address-resource-a220b4c29b) | ✅ Active |
 | Module Boundary Philosophy | [../Fixcity/docs/MODULE-BOUNDARY-PHILOSOPHY.md](../../Fixcity/docs/MODULE-BOUNDARY-PHILOSOPHY.md) | ✅ Active |
@@ -111,7 +111,7 @@ discussions: []
 - **AddressInput** — Single address input with geolocation → [address-input-component.md](wiki/reference/raccolta-interfaccia.md#address-input-component-37e71a1d93)
 - **AddressField** (Forms/Components) — Full address section with cascading selects
 - **AddressesField** — Repeater for multiple addresses
-- **LeafletMarkerMapInput** — Interactive map with draggable marker → [story-map-component-analysis.md](wiki/reference/raccolta-storie-e-requisiti-parte-i.md#story-map-component-analysis-62ab585b76)
+- **LeafletMarkerMapInput** — Interactive map with draggable marker → [story-map-component-analysis.md](wiki/reference/raccolta-storie-e-requisiti-parte-f.md#story-map-component-analysis-62ab585b76)
 
 ### Resources
 - **AddressResource** — CRUD for addresses → `./filament/address-resource.md`
@@ -160,8 +160,8 @@ This module has many duplicate files in docs/. Key actions taken:
 
 ### Consolidated Documents
 - ✅ **Model Analysis** - [analisi-modelli-doppi.md](wiki/reference/raccolta-architettura.md#analisi-modelli-doppi-8e1dd0f0c3) - Single source of truth
-- ✅ **Map Component Analysis** - [story-map-component-analysis.md](wiki/reference/raccolta-storie-e-requisiti-parte-i.md#story-map-component-analysis-62ab585b76) - Comprehensive guide
-- ✅ **Technical Guidelines** - [technical.md](./technical.md) - Single reference
+- ✅ **Map Component Analysis** - [story-map-component-analysis.md](wiki/reference/raccolta-storie-e-requisiti-parte-f.md#story-map-component-analysis-62ab585b76) - Comprehensive guide
+- ✅ **Technical Guidelines** - [technical.md](wiki/reference/raccolta-funzionalita-parte-a.md#technical-59a29b69ea) - Single reference
 
 ### Categories to Clean Up
 | Pattern | Count | Action |
@@ -174,8 +174,8 @@ This module has many duplicate files in docs/. Key actions taken:
 
 ### 📖 Quick Start
 
-1. **Architecture**: Start with [architecture overview](./architecture.md)
-2. **Components**: Learn about [address components](./address-implementation.md) and [map components](wiki/reference/raccolta-storie-e-requisiti-parte-i.md#story-map-component-analysis-62ab585b76)
+1. **Architecture**: Start with [architecture overview](wiki/reference/raccolta-architettura.md#architecture-4e03c430fc)
+2. **Components**: Learn about [address components](wiki/reference/raccolta-funzionalita.md#address-implementation-6500a25a36) and [map components](wiki/reference/raccolta-storie-e-requisiti-parte-f.md#story-map-component-analysis-62ab585b76)
 3. **Integration**: Follow [Filament integration guide](wiki/reference/raccolta-interfaccia.md#filament-extension-rules-7839f03c51)
 4. **Examples**: Check [app integration](wiki/reference/raccolta-funzionalita.md#app-integration-6ca8d19f6a)
 
@@ -183,13 +183,13 @@ This module has many duplicate files in docs/. Key actions taken:
 
 - Follow the [BMad methodology](../../../_bmad/README.md) for development
 - Maintain [design system compliance](../../DesignComuni/README.md)
-- Ensure [accessibility standards](./user_research.md#accessibility) are met
-- Run quality checks with [PHPStan](./phpstanes.md)
+- Ensure [accessibility standards](wiki/reference/raccolta-funzionalita-parte-a.md#user-research-48c8d57f4a) are met
+- Run quality checks with [PHPStan](wiki/reference/raccolta-verifiche-parte-b.md#phpstanes-ee172355ed)
 
 ### 📞 Support
 
-- For technical questions: Check [architecture](./architecture.md) and [technical docs](./technical.md)
-- For implementation issues: Review [code quality analysis](./analysis/code-quality-analysis.md)
+- For technical questions: Check [architecture](wiki/reference/raccolta-architettura.md#architecture-4e03c430fc) and [technical docs](wiki/reference/raccolta-funzionalita-parte-a.md#technical-59a29b69ea)
+- For implementation issues: Review [code quality analysis](wiki/reference/raccolta-verifiche-parte-b.md#code-quality-analysis-0e66c7d3e4)
 - For integration help: See [app integration](wiki/reference/raccolta-funzionalita.md#app-integration-6ca8d19f6a) and [Filament rules](wiki/reference/raccolta-interfaccia.md#filament-extension-rules-7839f03c51)
 ---
 
@@ -199,29 +199,25 @@ This module has many duplicate files in docs/. Key actions taken:
 
 ## Altre voci
 
-- **[Getting Started](./getting-started/)** - Setup e primi passi
-- **[Architecture Overview](./architecture/)** - Architettura generale del sistema
-- **[Dependency Management](wiki/reference/raccolta-funzionalita-parte-a.md#dependencies-1bdc56ae5b)** - Gestione dipendenze
+- **[Getting Started](wiki/reference/raccolta-strumenti.md)** - Setup e primi passi
+- **[Architecture Overview](wiki/reference/raccolta-architettura.md)** - Architettura generale del sistema
+- **[Dependency Management](wiki/reference/raccolta-funzionalita.md#dependencies-1bdc56ae5b)** - Gestione dipendenze
 - **[Xot Module](../../Xot/docs/README.md)** - Framework base
 - **[User Module](../../User/docs/README.md)** - Autenticazione e autorizzazione
 - **[UI Module](../../UI/docs/README.md)** - Componenti interfaccia
 - **[Tenant Module](../../Tenant/docs/README.md)** - Multi-tenancy
 - **[Lang Module](../../Lang/docs/README.md)** - Gestione traduzioni
-- **[Event Sourcing](../../Activity/docs/wiki/reference/raccolta-funzionalita-parte-a.md#event-sourcing-af5d5c03b3)** - Event sourcing pattern
-- **[Development Guide](./development/)** - Guida completa sviluppo
-- **[Coding Conventions](./conventions/)** - Convenzioni di codice
-- **[Best Practices](./best-practices/)** - Best practices raccomandate
-- **[Filament](./filament/)** - Admin panel Filament
-- **[UI Components](./ui_components/)** - Componenti UI custom
+- **[Event Sourcing](../../Activity/docs/wiki/reference/raccolta-funzionalita.md#event-sourcing-af5d5c03b3)** - Event sourcing pattern
+- **[Development Guide](qualita/development/)** - Guida completa sviluppo
+- **[Coding Conventions](wiki/reference/raccolta-funzionalita.md)** - Convenzioni di codice
+- **[Best Practices](wiki/reference/raccolta-conoscenza.md)** - Best practices raccomandate
+- **[Filament](wiki/reference/raccolta-interfaccia.md)** - Admin panel Filament
 - **[Relation Managers](wiki/reference/raccolta-interfaccia.md#relation-managers-edbdd95e45)** - Gestione relazioni
 - **[Audit Log](../../Activity/docs/README.md)** - Logging attività
-- **[Testing Strategy](./testing/)** - Strategia generale
+- **[Testing Strategy](qualita/testing/)** - Strategia generale
 - [**Filament Geo Pickers Philosophy**](wiki/reference/raccolta-interfaccia.md#filament-geo-pickers-philosophy-f916c382fd) - Filosofia, visione e regole per i componenti Geo picker
-- **[Performance Optimization](./performance-optimization.md)** - Ottimizzazione generale
-- **[Translation Guidelines](./conventions/translations.md)** - Linee guida traduzioni
+- **[Performance Optimization](wiki/reference/raccolta-interfaccia.md#performance-optimization-8c37e64ed5)** - Ottimizzazione generale
+- **[Translation Guidelines](wiki/reference/raccolta-funzionalita.md#translations-7f9f26778e)** - Linee guida traduzioni
 - **[Common Errors](wiki/reference/raccolta-diagnostica.md#common-errors-8d4b074aba)** - Errori comuni
 - **[Debugging Guide](wiki/reference/raccolta-diagnostica.md#debugging-a0282cadf5)** - Guida al debugging
-- **[Git Conflicts](./git-conflict-resolution.md)** - Conflitti Git
-- **[External Integrations](./integrations/)** - Integrazioni esterne
-- **[OAuth](./oauth/)** - Autenticazione OAuth
-- [Cerca nei moduli](../..)
+- **[Git Conflicts](wiki/reference/raccolta-strumenti.md#git-conflict-resolution-c07f1dea9b)** - Conflitti Git

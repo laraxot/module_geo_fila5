@@ -87,8 +87,9 @@ test('ogni chiave geo.config letta sotto app esiste in config/config.php', funct
  * copia. services.google.maps_api_key / maps.key / maps_key e
  * services.bing.maps_api_key non sono definite da nessun file di
  * configurazione base: tornavano null come le vecchie chiavi corte.
+ * Lo stesso valeva per HERE, Mapbox, OpenCage, LocationIQ e OpenWeather (#1314).
  */
-test('nessuna chiave API Geo si legge da services.google o services.bing', function (): void {
+test('nessuna chiave API Geo si legge da services.*', function (): void {
     $module = dirname(__DIR__, 2);
     $offenders = [];
 
@@ -99,7 +100,7 @@ test('nessuna chiave API Geo si legge da services.google o services.bing', funct
                 continue;
             }
             $contents = file_get_contents($file->getPathname());
-            if (preg_match_all("/config\(\s*['\"]services\.(google|bing)\.maps/", $contents, $m, PREG_OFFSET_CAPTURE) > 0) {
+            if (preg_match_all("/(?:config|execute)\(\s*['\"]services\./", $contents, $m, PREG_OFFSET_CAPTURE) > 0) {
                 foreach ($m[0] as [, $pos]) {
                     $offenders[] = $dir.'/'.substr($file->getPathname(), strlen($module.'/'.$dir) + 1)
                         .':'.(substr_count(substr($contents, 0, $pos), "\n") + 1);
@@ -130,4 +131,14 @@ test('retry.when nomina classi di eccezione esistenti', function (): void {
         Assert::assertTrue(class_exists($class), $class);
         Assert::assertTrue(is_a($class, Throwable::class, true), $class);
     }
+});
+
+test('ogni fornitore con chiave ha la sua voce in geo.config.api_keys', function (): void {
+    $config = require dirname(__DIR__, 2).'/config/config.php';
+    $keys = data_get($config, 'api_keys');
+    Assert::assertIsArray($keys);
+
+    expect(array_keys($keys))->toBe([
+        'google_maps', 'bing_maps', 'mapbox', 'here', 'opencage', 'locationiq', 'openweather',
+    ]);
 });

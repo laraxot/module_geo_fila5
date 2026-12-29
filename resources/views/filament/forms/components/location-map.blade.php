@@ -25,12 +25,12 @@
             style="height: 300px; width: 100%; border-radius: 0.5rem; isolation: isolate;"
         ></div>
         <div class="mt-3 flex flex-wrap gap-2">
-            <a class="fi-btn fi-btn-color-primary fi-btn-size-sm" href="{{ $googleMapsUrl }}" target="_blank" rel="noopener noreferrer">
+            <x-filament::button tag="a" size="sm" :href="$googleMapsUrl" target="_blank" rel="noopener noreferrer">
                 {{ __('geo::coordinates.address_form.map.google_maps') }}
-            </a>
-            <a class="fi-btn fi-btn-color-gray fi-btn-size-sm" href="{{ $viaMichelinUrl }}" target="_blank" rel="noopener noreferrer">
+            </x-filament::button>
+            <x-filament::button tag="a" size="sm" color="gray" :href="$viaMichelinUrl" target="_blank" rel="noopener noreferrer">
                 {{ __('geo::coordinates.address_form.map.viamichelin') }}
-            </a>
+            </x-filament::button>
         </div>
         <p class="mt-2 text-xs text-gray-500">
             {{ number_format((float) $latitude, 6) }}, {{ number_format((float) $longitude, 6) }}
@@ -44,7 +44,7 @@
 
 @if ($hasCoordinates)
     @script
-    <script>
+    <script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
         (() => {
             const mapId = @js($mapId);
             const latitude = @js((float) $latitude);
@@ -58,7 +58,7 @@
                 }
                 element.dataset.ready = '1';
                 const map = L.map(element, { scrollWheelZoom: false }).setView([latitude, longitude], 15);
-                L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                L.tileLayer(@js(\Modules\Geo\Support\OsmTiles::urlTemplate()), {
                     maxZoom: 19,
                     attribution: '&copy; OpenStreetMap contributors',
                 }).addTo(map);

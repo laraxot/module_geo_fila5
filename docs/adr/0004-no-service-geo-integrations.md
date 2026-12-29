@@ -54,7 +54,7 @@ Nel monorepo i riferimenti eseguibili alle quattro classi residue erano confinat
 | Classe rimossa | Contratto disponibile |
 |---|---|
 | `GeoService` | `Distance/CalculateGeoDistanceAction` e `Distance/BuildHaversineSqlAction` ricevono i dati per chiamata, inclusi i nomi delle colonne SQL. Per i poligoni usare `Polygon/IsPointInPolygonAction` con array o `Math/CheckPointInPolygonJsonAction` con JSON. |
-| `GoogleMapsService` | [GoogleMapsHttpAction](../contracts/google-maps-http-action.md) espone le tre operazioni HTTP. Il vecchio `execute()` era vuoto. `GoogleMapsAction` conserva anche i nomi originari dei tre metodi. |
+| `GoogleMapsService` | [GoogleMapsHttpAction](../contracts/google-maps.md#google-maps-http-action-66e8191bf2) espone le tre operazioni HTTP. Il vecchio `execute()` era vuoto. `GoogleMapsAction` conserva anche i nomi originari dei tre metodi. |
 | `GeocodingService` | `Geocoding/GeocodeAddressAction` continua a sollevare un'eccezione di funzionalità non implementata. `GetGeocodingSuggestionsAction` restituisce una lista vuota. |
 | `MapService` | `Map/GetMapMarkersAction` e `Map/GetMapStatsAction` restituiscono array vuoti. `ExportMapDataAction` serializza il risultato vuoto nel formato richiesto. Il vecchio metodo restituiva sempre un array vuoto. |
 

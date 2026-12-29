@@ -43,7 +43,6 @@ class LocationWidget extends XotBaseSchemaWidget
      */
     protected int|string|array $columnSpan = 'full';
 
-
     /**
      * Form per la selezione della località.
      */

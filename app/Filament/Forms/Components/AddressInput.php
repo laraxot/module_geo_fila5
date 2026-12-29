@@ -52,7 +52,7 @@ class AddressInput extends XotBaseField
      * `xra.pub_theme` deve essere una stringa: un valore non stringa lancia InvalidArgumentException invece di
      * produrre un URL senza tema.
      *
-     * @see Modules/Geo/docs/components/index.md componente AddressInput
+     * @see Modules/Geo/docs/dominio/components/index.md componente AddressInput
      * @see Modules/Xot/docs/stories/0193-phpstan-modules-zero-remediation.story.md perche' config()->string()
      */
     public function getSpritePath(): string

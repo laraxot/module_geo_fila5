@@ -29,12 +29,12 @@ return [
     'navigation' => [
         'sort' => 17,
         'label' => 'Indirizzi',
-        'group' => 'Gestione Territorio',
+        'group' => 'Territorio',
         'icon' => 'heroicon-o-map-pin',
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea',
+            'label' => 'Crea indirizzo',
         ],
         'applyFilters' => [
             'label' => 'Applica filtri',
@@ -70,6 +70,6 @@ return [
             'label' => 'Annulla',
         ],
     ],
-    'label' => 'Indirizzo',
+    'label' => 'indirizzo',
     'plural_label' => 'Indirizzi',
 ];

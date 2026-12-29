@@ -296,7 +296,7 @@ class Address extends BaseModel
         $lines = [
             $this->formattedStreetLine(),
             $this->formattedLocalityLine(),
-            self::filledString($this->getAttribute('administrative_area_level_2')),
+            $this->formattedRegionLine(),
             $this->formattedCountryLine(),
         ];
 
@@ -341,8 +341,8 @@ class Address extends BaseModel
             'description' => $this->description,
             'streetAddress' => $this->getStreetAddressAttribute(),
             'addressLocality' => $this->locality,
-            'addressSubregion' => $this->administrative_area_level_3, // Provincia
-            'addressRegion' => $this->administrative_area_level_2, // Regione
+            'addressSubregion' => $this->administrative_area_level_2, // Provincia
+            'addressRegion' => $this->administrative_area_level_1, // Regione
             'addressCountry' => $this->country,
             'postalCode' => $this->postal_code,
         ];
@@ -450,7 +450,7 @@ class Address extends BaseModel
     private function provinceAbbreviation(): ?string
     {
         $isItalianProvince = $this->getAttribute('country') === 'IT'
-            && self::filledString($this->getAttribute('administrative_area_level_3')) !== null;
+            && self::filledString($this->getAttribute('administrative_area_level_2')) !== null;
 
         if (! $isItalianProvince) {
             return null;
@@ -462,19 +462,23 @@ class Address extends BaseModel
     }
 
     /**
-     * Paese in maiuscolo: il nome (`administrative_area_level_1`) se c'e', altrimenti il codice.
+     * Nome della regione. Il form salva il codice ISTAT: un codice non si stampa.
+     */
+    private function formattedRegionLine(): ?string
+    {
+        $region = self::filledString($this->getAttribute('administrative_area_level_1'));
+
+        return $region === null || ctype_digit($region) ? null : $region;
+    }
+
+    /**
+     * Paese in maiuscolo, come e' salvato in `country`.
      */
     private function formattedCountryLine(): ?string
     {
         $country = self::filledString($this->getAttribute('country'));
 
-        if ($country === null) {
-            return null;
-        }
-
-        $countryName = $this->getAttribute('administrative_area_level_1') ?? $country;
-
-        return strtoupper(is_string($countryName) ? $countryName : '');
+        return $country === null ? null : mb_strtoupper($country);
     }
 
     /**

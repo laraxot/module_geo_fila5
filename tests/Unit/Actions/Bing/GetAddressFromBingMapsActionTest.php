@@ -210,7 +210,7 @@ it('returns address data for valid coordinates', function (): void {
 
     Assert::assertSame('Milano', $result->city);
 
-    Assert::assertSame(20100, $result->postal_code);
+    Assert::assertSame('20100', $result->postal_code);
 
     Assert::assertSame('Via Roma 1', $result->street);
 

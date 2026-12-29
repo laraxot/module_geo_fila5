@@ -50,7 +50,7 @@ class GetAddressFromMapboxLatLngAction
 
     private function getApiKey(): string
     {
-        $apiKey = config('services.mapbox.api_key');
+        $apiKey = config('geo.config.api_keys.mapbox');
 
         if (empty($apiKey) || ! is_string($apiKey)) {
             throw InvalidLocationException::invalidData('API key di Mapbox non configurata');
@@ -164,7 +164,7 @@ class GetAddressFromMapboxLatLngAction
             country: $res['context']['country'],
             city: $res['context']['place'],
             country_code: strtoupper($res['context']['country_code'] ?? 'IT'),
-            postal_code: (int) ($res['context']['postcode'] ?? 0),
+            postal_code: $res['context']['postcode'],
             locality: $res['context']['locality'],
             county: $res['context']['region'],
             street: $res['text'],

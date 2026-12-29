@@ -19,7 +19,8 @@ final class CalculateDistanceMatrixActionStub extends CalculateDistanceMatrixAct
     public function __construct(
         private array $response = [],
         private ?\Throwable $exception = null,
-    ) {}
+    ) {
+    }
 
     /**
      * @param  Collection<int, LocationData>  $origins

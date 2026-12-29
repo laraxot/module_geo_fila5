@@ -18,13 +18,13 @@ return [
     'plural_label' => 'Dotswan Map (Plurale)',
     'actions' => [
         'create' => [
-            'label' => 'Crea Dotswan Map',
+            'label' => 'Crea Dotswan map',
         ],
         'edit' => [
-            'label' => 'Modifica Dotswan Map',
+            'label' => 'Modifica Dotswan map',
         ],
         'delete' => [
-            'label' => 'Elimina Dotswan Map',
+            'label' => 'Elimina Dotswan map',
         ],
     ],
 ];

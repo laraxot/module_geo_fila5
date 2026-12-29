@@ -3,7 +3,8 @@ title: "Geo · Conoscenza"
 type: reference
 qmd: "Geo Conoscenza indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Geo · Conoscenza
@@ -13,20 +14,20 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [PHILOSOPHY](#philosophy-0ecf9cd08d) · `PHILOSOPHY.md`
 - [address item enum guide](#address-item-enum-guide-669ebc0fd7) · `address-item-enum-guide.md`
 - [addresssection philosophy](#addresssection-philosophy-42d4532698) · `addresssection-philosophy.md`
-- [best practices](#best-practices-a01bb9465b) · `ai/claude/best-practices.md`
-- [best practices](#best-practices-dcd223edfd) · `ai/gemini/best-practices.md`
-- [best practices](#best-practices-166cd03710) · `ai/iflow/best-practices.md`
+- [Best Practices Claude Code per PTVX](#best-practices-a01bb9465b) · `ai/claude/best-practices.md` · stato draft
+- [Best Practices Gemini Code Assist per PTVX](#best-practices-dcd223edfd) · `ai/gemini/best-practices.md` · stato draft
+- [Best Practices iFlow CLI per PTVX](#best-practices-166cd03710) · `ai/iflow/best-practices.md` · stato draft
 - [has ratings trait](#has-ratings-trait-84db2ab40e) · `best-practices/has-ratings-trait.md`
-- [naming conventions](#naming-conventions-9513d1ed8d) · `best-practices/naming-conventions.md`
+- [Convenzioni di Naming nel Modulo Geo](#naming-conventions-9513d1ed8d) · `best-practices/naming-conventions.md` · stato superseded
 - [schemaless attributes](#schemaless-attributes-80e73027d2) · `best-practices/schemaless-attributes.md`
 - [translations guide](#translations-guide-d005148ab3) · `best-practices/translations-guide.md`
-- [best practices](#best-practices-85c42c903f) · `best-practices.md`
-- [README](#readme-927fbdb26c) · `claude/quick-reference/README.md`
+- [Best Practices – Geo Module](#best-practices-85c42c903f) · `best-practices.md` · stato draft
+- [Quick Reference](#readme-927fbdb26c) · `claude/quick-reference/README.md` · stato draft
 - [comprehensive guide backup](#comprehensive-guide-backup-d73b4744b5) · `comprehensive-guide-backup.md`
 - [comprehensive guide](#comprehensive-guide-d80cd4b1d7) · `comprehensive-guide.md`
 - [comprehensive guide](#comprehensive-guide-660f07432e) · `comprehensive_guide.md`
 - [comprehensive guide backup](#comprehensive-guide-backup-7da0839316) · `comprehensive_guide_backup.md`
-- [Decision Log — Geo](#decision-log-bb8b5a454e) · `decision-log.md`
+- [Decision Log — Geo](#decision-log-bb8b5a454e) · `decision-log.md` · stato active
 - [BMAD — Geo: ritiro Geo Services (Services → Actions, wave3)](#services-retirement-104618c02f) · `decisions/services-retirement.md`
 - [development guide](#development-guide-106f23505b) · `development/development-guide.md`
 - [factory best practices](#factory-best-practices-94a7e3576b) · `factory-best-practices.md`
@@ -35,77 +36,61 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [upgrade guide](#upgrade-guide-129bab001d) · `laravel-13-upgrade/upgrade_guide.md`
 - [laravel sushi guide](#laravel-sushi-guide-2d08c2c2a0) · `laravel-sushi-guide.md`
 - [laravel sushi guide](#laravel-sushi-guide-281030e680) · `laravel_sushi_guide.md`
-- [best practices](#best-practices-615a7e793c) · `laraxot/best-practices.md`
+- [Laraxot Best Practices](#best-practices-615a7e793c) · `laraxot/best-practices.md` · stato draft
 - [Wiki Sacred Structure Rule](#wiki-sacred-structure-rule-bf04b78220) · `llm-wiki/concepts/wiki-sacred-structure-rule.md`
-- [index](#index-f8a87b09f0) · `llm-wiki/index.md`
-- [log](#log-83653df804) · `llm-wiki/log.md`
+- [Geo Module Wiki Index](#index-f8a87b09f0) · `llm-wiki/index.md` · stato draft
+- [Geo Activity Log](#log-83653df804) · `llm-wiki/log.md` · stato draft
 - [module reusability guidelines](#module-reusability-guidelines-bcb45e0100) · `module-reusability-guidelines.md`
 - [guide](#guide-e8fe6c7e1e) · `navigation/guide.md`
-- [PHILOSOPHY](#philosophy-7b0270b522) · `philosophy.md`
+- [Geo Module Philosophy](#philosophy-7b0270b522) · `philosophy.md` · stato active
 - [documentation philosophy](#documentation-philosophy-aae666d4e9) · `rules/documentation-philosophy.md`
 - [sushi implementation guide](#sushi-implementation-guide-a0a32c56a2) · `sushi-implementation-guide.md`
 - [sushi implementation guide](#sushi-implementation-guide-58ca5626fc) · `sushi_implementation_guide.md`
 - [#142 — Livelli territoriali configurabili (ATO): schema proposto, fonte ufficiale da procurare](#territorio-ato-decisione-c06e530ce2) · `territorio-ato-decisione.md`
 - [Modello livelli territoriali — decisione richiesta](#territorio-livelli-decisione-e576bbd306) · `territorio-livelli-decisione.md`
-- [best practices](#best-practices-b762678756) · `translations/best-practices.md`
+- [Translation Best Practices for Geo Module](#best-practices-b762678756) · `translations/best-practices.md` · stato draft
 - [README](#readme-260465d55f) · `wiki/_templates/README.md`
 - [concept](#concept-edb7cbf03a) · `wiki/_templates/concept.md`
 - [entity](#entity-922e32c903) · `wiki/_templates/entity.md`
 - [source](#source-5f481e8442) · `wiki/_templates/source.md`
-- [README](#readme-e80b2fa276) · `wiki/comparisons/README.md`
-- [Documentation Sprawl Analysis — Geo Module](#documentation-sprawl-19916f037f) · `wiki/comparisons/documentation-sprawl.md`
+- [Geo Wiki Comparisons](#readme-e80b2fa276) · `wiki/comparisons/README.md` · stato draft
+- [Documentation Sprawl Analysis — Geo Module](#documentation-sprawl-19916f037f) · `wiki/comparisons/documentation-sprawl.md` · stato draft
 - [farmshops conversion](#farmshops-conversion-b0a56d3ec4) · `wiki/comparisons/farmshops-conversion.md`
 - [context compression kilocode](#context-compression-kilocode-e5c4377368) · `wiki/context-compression-kilocode.md`
 - [context compression](#context-compression-80a5311294) · `wiki/context-compression.md`
-- [README](#readme-bab7fd85e0) · `wiki/conventions/README.md`
+- [README](#readme-bab7fd85e0) · `wiki/conventions/README.md` · stato superseded
 - [svg placement](#svg-placement-4462e404e6) · `wiki/conventions/svg-placement.md`
 - [coordinate picker entanglement](#coordinate-picker-entanglement-5150cb9813) · `wiki/coordinate-picker-entanglement.md`
 - [coordinate picker](#coordinate-picker-54310856dc) · `wiki/coordinate-picker.md`
-- [README](#readme-12ffd3b257) · `wiki/decisions/README.md`
-- [Geocoding — driver configurabile + pulizia duplicati orfani](#geo-geocoding-driver-consolidation-8ec9bdc022) · `wiki/decisions/geo-geocoding-driver-consolidation.md`
+- [Geo Wiki Decisions](#readme-12ffd3b257) · `wiki/decisions/README.md` · stato draft
 - [duplicate method analysis](#duplicate-method-analysis-f03bc3ebba) · `wiki/duplicate-method-analysis.md`
 - [duplicate method analysis](#duplicate-method-analysis-b9b95ac871) · `wiki/duplicate_method_analysis.md`
-- [README](#readme-8a9a88987a) · `wiki/entities/README.md`
+- [Geo Wiki Entities](#readme-8a9a88987a) · `wiki/entities/README.md` · stato draft
 - [geo map lit](#geo-map-lit-cde24e6b71) · `wiki/entities/geo-map-lit.md`
-- [Geo Wiki Archive](#readme-5ba7dc6f24) · `wiki/legacy/README.md`
+- [Geo Wiki Archive](#readme-5ba7dc6f24) · `wiki/legacy/README.md` · archivio
 - [lessons learned coordinate picker optimizations](#lessons-learned-coordinate-picker-optimizations-cfcb1764b4) · `wiki/lessons-learned-coordinate-picker-optimizations.md`
 - [lessons learned map picker visibility](#lessons-learned-map-picker-visibility-7337fdfc7b) · `wiki/lessons-learned-map-picker-visibility.md`
-- [README](#readme-df1c92ca39) · `wiki/lint/README.md`
+- [README](#readme-df1c92ca39) · `wiki/lint/README.md` · stato superseded
 - [llm wiki usage](#llm-wiki-usage-f5bf22da85) · `wiki/llm-wiki-usage.md`
 - [log](#log-4440800135) · `wiki/log.md`
 - [map picker default coordinates](#map-picker-default-coordinates-6e2a30cf8d) · `wiki/map-picker-default-coordinates.md`
 - [censimento omonimi metodi — indice progetto](#method-name-homonym-census-12990f0f94) · `wiki/method-name-homonym-census.md`
-- [projecthome](#projecthome-2b61997849) · `wiki/projecthome.md`
-- [README](#readme-ae4294da7b) · `wiki/queries/README.md`
+- [PTVX LLM Wiki](#projecthome-2b61997849) · `wiki/projecthome.md` · stato stale
+- [README](#readme-ae4294da7b) · `wiki/queries/README.md` · stato superseded
 - [README](#readme-905c63c42d) · `wiki/raw/README.md`
-- [README](#readme-33175a5247) · `wiki/readme.md`
+- [LLM Wiki (module)](#readme-33175a5247) · `wiki/readme.md`
 - [Reflective Notes](#reflective-02b1f6f82f) · `wiki/reflective.md`
 - [resource table columns](#resource-table-columns-05dd232eca) · `wiki/resource-table-columns.md`
 - [schema](#schema-ea76a1bc83) · `wiki/schema.md`
 - [svg asset location](#svg-asset-location-5ebe7f805d) · `wiki/svg-asset-location.md`
-- [Topic index](#index-cbd63d5c28) · `wiki/topics/index.md`
-- [Topic readme](#readme-be343e66f1) · `wiki/topics/readme.md`
+- [Topic index](#index-cbd63d5c28) · `wiki/topics/index.md` · stato active
+- [Topic readme](#readme-be343e66f1) · `wiki/topics/readme.md` · stato active
 
 <a id="philosophy-0ecf9cd08d"></a>
 
 ## PHILOSOPHY
 
 Fonte `PHILOSOPHY.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "PHILOSOPHY"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "PHILOSOPHY"
-issues: []
-discussions: []
-~~~
-
-</details>
 
 # Geo Module Philosophy
 
@@ -1163,22 +1148,6 @@ Welcome to the geographic heart of FixCity.
 
 Fonte `address-item-enum-guide.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "address item enum guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "address item enum guide"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # AddressItemEnum - Comprehensive Guide
 
 ## Purpose and Philosophy
@@ -1540,22 +1509,6 @@ This is not just an enum; it's a **comprehensive addressing philosophy** encoded
 
 Fonte `addresssection-philosophy.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "addresssection philosophy"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "addresssection philosophy"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # AddressSection - Filosofia del Componente Riutilizzabile
 
 **Modulo**: Geo
@@ -1731,13 +1684,12 @@ AddressSection embodies the philosophy of **intelligent delegation**: rather tha
 
 <a id="best-practices-a01bb9465b"></a>
 
-## best practices
+## Best Practices Claude Code per PTVX
 
-Fonte `ai/claude/best-practices.md`
+Fonte `ai/claude/best-practices.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+---
 
-~~~yaml
 title: "best practices"
 type: note
 tags: [documentation]
@@ -1746,18 +1698,9 @@ updated: 2026-09-26
 qmd: "best practices"
 issues: []
 discussions: []
-status: draft
-~~~
+#### Principi Fondamentali
 
-</details>
-
-# Best Practices Claude Code per PTVX
-
----
-
-## Principi Fondamentali
-
-### 1. Context-Aware Development
+##### 1. Context-Aware Development
 
 **Sempre fornisci contesto completo**:
 - Riferisci file specifici con `@filename`
@@ -1774,7 +1717,7 @@ Analizza questo modello e suggerisci miglioramenti per PHPStan livello 10.
 
 ---
 
-### 2. Project-Scoped Configuration
+##### 2. Project-Scoped Configuration
 
 **Usa sempre configurazione progetto**:
 - File `.mcp.json` in `laravel/` (version-controlled)
@@ -1783,7 +1726,7 @@ Analizza questo modello e suggerisci miglioramenti per PHPStan livello 10.
 
 ---
 
-### 3. Security First
+##### 3. Security First
 
 **Mai hardcode credenziali**:
 - Usa variabili d'ambiente
@@ -1792,7 +1735,7 @@ Analizza questo modello e suggerisci miglioramenti per PHPStan livello 10.
 
 ---
 
-### 4. Incremental Development
+##### 4. Incremental Development
 
 **Lavora incrementale**:
 - Un file alla volta
@@ -1801,9 +1744,9 @@ Analizza questo modello e suggerisci miglioramenti per PHPStan livello 10.
 
 ---
 
-## Pattern di Prompt Efficaci
+#### Pattern di Prompt Efficaci
 
-### 1. Prompt Strutturati
+##### 1. Prompt Strutturati
 
 **✅ BUONO**:
 ```
@@ -1825,7 +1768,7 @@ Fix this error
 
 ---
 
-### 2. Prompt con Riferimenti
+##### 2. Prompt con Riferimenti
 
 **✅ BUONO**:
 ```
@@ -1840,7 +1783,7 @@ Crea un nuovo Resource per il modello Project seguendo:
 
 ---
 
-### 3. Prompt Incrementali
+##### 3. Prompt Incrementali
 
 **✅ BUONO**:
 ```
@@ -1852,9 +1795,9 @@ Step 4: Verifica con PHPStan
 
 ---
 
-## Gestione MCP Servers
+#### Gestione MCP Servers
 
-### Attivazione Selettiva
+##### Attivazione Selettiva
 
 **Abilita solo server necessari** per risparmiare context tokens:
 
@@ -1866,7 +1809,7 @@ Step 4: Verifica con PHPStan
 @filesystem disable
 ```
 
-### Ottimizzazione Performance
+##### Ottimizzazione Performance
 
 - **Dynamic Management**: Toggle server on/off
 - **Project-Specific**: Configura solo server necessari per progetto
@@ -1874,21 +1817,21 @@ Step 4: Verifica con PHPStan
 
 ---
 
-## Integrazione con Workflow Laraxot
+#### Integrazione con Workflow Laraxot
 
-### 1. Prima di Modificare
+##### 1. Prima di Modificare
 
 - Studia `Modules/{Module}/docs/`
 - Comprendi business logic
 - Verifica pattern esistenti
 
-### 2. Durante Sviluppo
+##### 2. Durante Sviluppo
 
 - Usa Claude per suggerimenti
 - Verifica con MCP tools
 - Testa incrementale
 
-### 3. Dopo Modifica
+##### 3. Dopo Modifica
 
 - PHPStan livello 10
 - PHPMD complexity
@@ -1897,9 +1840,9 @@ Step 4: Verifica con PHPStan
 
 ---
 
-## Errori Comuni da Evitare
+#### Errori Comuni da Evitare
 
-### 1. Ignorare Documentazione
+##### 1. Ignorare Documentazione
 
 **❌ SBAGLIATO**: Modificare codice senza leggere docs
 
@@ -1907,9 +1850,9 @@ Step 4: Verifica con PHPStan
 
 ---
 
-### 2. Hardcode Credenziali
+##### 2. Hardcode Credenziali
 
-**❌ SBAGLIATO**:
+**❌ SBAGLIATO**: 
 ```json
 "MYSQL_PASSWORD": "password123"
 ```
@@ -1921,7 +1864,7 @@ Step 4: Verifica con PHPStan
 
 ---
 
-### 3. Filesystem Access Troppo Ampio
+##### 3. Filesystem Access Troppo Ampio
 
 **❌ SBAGLIATO**:
 ```json
@@ -1935,7 +1878,7 @@ Step 4: Verifica con PHPStan
 
 ---
 
-### 4. Non Verificare Dopo Modifiche
+##### 4. Non Verificare Dopo Modifiche
 
 **❌ SBAGLIATO**: Modificare e commitare senza verificare
 
@@ -1943,7 +1886,7 @@ Step 4: Verifica con PHPStan
 
 ---
 
-## Collegamenti Correlati
+#### Collegamenti Correlati
 
 - [Workflow](raccolta-funzionalita.md#workflow-66c51782f5)
 - [Configurazione](raccolta-strumenti.md#configuration-253c091297)
@@ -1953,13 +1896,12 @@ Step 4: Verifica con PHPStan
 
 <a id="best-practices-dcd223edfd"></a>
 
-## best practices
+## Best Practices Gemini Code Assist per PTVX
 
-Fonte `ai/gemini/best-practices.md`
+Fonte `ai/gemini/best-practices.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+---
 
-~~~yaml
 title: "best practices"
 type: note
 tags: [documentation]
@@ -1968,24 +1910,15 @@ updated: 2026-09-26
 qmd: "best practices"
 issues: []
 discussions: []
-status: draft
-~~~
+#### Principi Fondamentali
 
-</details>
-
-# Best Practices Gemini Code Assist per PTVX
+Stessi principi di Claude Code. Vedi [Best Practices Claude](#best-practices-a01bb9465b) per dettagli.
 
 ---
 
-## Principi Fondamentali
+#### Caratteristiche Specifiche Gemini
 
-Stessi principi di Claude Code. Vedi [Best Practices Claude](raccolta-conoscenza.md#best-practices-a01bb9465b) per dettagli.
-
----
-
-## Caratteristiche Specifiche Gemini
-
-### 1. Agent Mode per Task Complessi
+##### 1. Agent Mode per Task Complessi
 
 **Quando usare**:
 - Refactoring estesi
@@ -1996,7 +1929,7 @@ Stessi principi di Claude Code. Vedi [Best Practices Claude](raccolta-conoscenza
 
 ---
 
-### 2. Context Drawer
+##### 2. Context Drawer
 
 **Quando usare**:
 - Analisi cross-file
@@ -2007,7 +1940,7 @@ Stessi principi di Claude Code. Vedi [Best Practices Claude](raccolta-conoscenza
 
 ---
 
-### 3. Custom Commands
+##### 3. Custom Commands
 
 **Quando usare**:
 - Task ripetitivi
@@ -2018,7 +1951,7 @@ Stessi principi di Claude Code. Vedi [Best Practices Claude](raccolta-conoscenza
 
 ---
 
-### 4. Code Customization (Enterprise)
+##### 4. Code Customization (Enterprise)
 
 **Quando usare**:
 - Generazione codice coerente
@@ -2029,9 +1962,9 @@ Stessi principi di Claude Code. Vedi [Best Practices Claude](raccolta-conoscenza
 
 ---
 
-## Pattern di Prompt Efficaci
+#### Pattern di Prompt Efficaci
 
-### 1. Prompt con Context Drawer
+##### 1. Prompt con Context Drawer
 
 **✅ BUONO**:
 ```
@@ -2043,7 +1976,7 @@ seguendo pattern documentati in docs/filament.md
 
 ---
 
-### 2. Prompt Agent Mode
+##### 2. Prompt Agent Mode
 
 **✅ BUONO**:
 ```
@@ -2058,7 +1991,7 @@ Goal dettagliato:
 
 ---
 
-### 3. Prompt con Custom Commands
+##### 3. Prompt con Custom Commands
 
 **✅ BUONO**:
 ```
@@ -2072,13 +2005,13 @@ Gemini userà il comando custom che include:
 
 ---
 
-## Integrazione con Workflow Laraxot
+#### Integrazione con Workflow Laraxot
 
 Stesso workflow di Claude Code. Vedi [Workflow Claude](raccolta-funzionalita.md#workflow-66c51782f5).
 
 ---
 
-## Collegamenti Correlati
+#### Collegamenti Correlati
 
 - [Workflow](raccolta-funzionalita.md#workflow-3d5e58c42f)
 - [Agent Mode](raccolta-strumenti.md#agent-mode-3532df3688)
@@ -2088,13 +2021,12 @@ Stesso workflow di Claude Code. Vedi [Workflow Claude](raccolta-funzionalita.md#
 
 <a id="best-practices-166cd03710"></a>
 
-## best practices
+## Best Practices iFlow CLI per PTVX
 
-Fonte `ai/iflow/best-practices.md`
+Fonte `ai/iflow/best-practices.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+---
 
-~~~yaml
 title: "best practices"
 type: note
 tags: [documentation]
@@ -2103,33 +2035,24 @@ updated: 2026-09-26
 qmd: "best practices"
 issues: []
 discussions: []
-status: draft
-~~~
+#### Principi Fondamentali
 
-</details>
-
-# Best Practices iFlow CLI per PTVX
+Stessi principi di Claude Code e Gemini. Vedi [Best Practices Claude](#best-practices-a01bb9465b) per dettagli.
 
 ---
 
-## Principi Fondamentali
+#### Caratteristiche Specifiche iFlow
 
-Stessi principi di Claude Code e Gemini. Vedi [Best Practices Claude](raccolta-conoscenza.md#best-practices-a01bb9465b) per dettagli.
+##### 1. Scegli Mode Appropriato
 
----
-
-## Caratteristiche Specifiche iFlow
-
-### 1. Scegli Mode Appropriato
-
-**Yolo Mode**: Solo per task semplici e sicuri
-**Accepting Mode**: Dopo review piano
-**Plan Mode**: Per task complessi
+**Yolo Mode**: Solo per task semplici e sicuri  
+**Accepting Mode**: Dopo review piano  
+**Plan Mode**: Per task complessi  
 **Default Mode**: Sviluppo normale
 
 ---
 
-### 2. Natural Language Commands
+##### 2. Natural Language Commands
 
 **✅ BUONO**:
 ```
@@ -2146,7 +2069,7 @@ Crea resource
 
 ---
 
-### 3. Workflow Plan → Accepting
+##### 3. Workflow Plan → Accepting
 
 Per task complessi:
 1. **Plan Mode**: Genera piano
@@ -2155,7 +2078,7 @@ Per task complessi:
 
 ---
 
-### 4. Integrazione CI/CD
+##### 4. Integrazione CI/CD
 
 Usa iFlow in CI/CD per:
 - Code analysis automatica
@@ -2164,9 +2087,9 @@ Usa iFlow in CI/CD per:
 
 ---
 
-## Pattern di Utilizzo
+#### Pattern di Utilizzo
 
-### 1. Task Semplice
+##### 1. Task Semplice
 
 ```bash
 iflow --mode yolo
@@ -2175,7 +2098,7 @@ iflow --mode yolo
 
 ---
 
-### 2. Task Complesso
+##### 2. Task Complesso
 
 ```bash
 # Step 1: Piano
@@ -2190,7 +2113,7 @@ iflow --mode accepting
 
 ---
 
-### 3. Analisi Codebase
+##### 3. Analisi Codebase
 
 ```bash
 iflow
@@ -2202,13 +2125,13 @@ iflow
 
 ---
 
-## Integrazione con Workflow Laraxot
+#### Integrazione con Workflow Laraxot
 
 Stesso workflow di Claude Code e Gemini. Vedi [Workflow Claude](raccolta-funzionalita.md#workflow-66c51782f5).
 
 ---
 
-## Collegamenti Correlati
+#### Collegamenti Correlati
 
 - [Workflow](raccolta-funzionalita.md#workflow-c35f438475)
 - [Execution Modes](raccolta-funzionalita.md#execution-modes-59c2985e9f)
@@ -2220,22 +2143,6 @@ Stesso workflow di Claude Code e Gemini. Vedi [Workflow Claude](raccolta-funzion
 ## has ratings trait
 
 Fonte `best-practices/has-ratings-trait.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "has ratings trait"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "has ratings trait"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # HasRatingsTrait – Best Practice Cross-Modulo
 
@@ -2294,9 +2201,9 @@ trait FunctionTrait
 
 <a id="naming-conventions-9513d1ed8d"></a>
 
-## naming conventions
+## Convenzioni di Naming nel Modulo Geo
 
-Fonte `best-practices/naming-conventions.md`
+Fonte `best-practices/naming-conventions.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -2315,145 +2222,12 @@ superseded_by: ../naming-conventions.md
 
 </details>
 
-# Convenzioni di Naming nel Modulo Geo
+Testo uguale o quasi a [Convenzioni di Naming nel Modulo Geo](raccolta-funzionalita-parte-a.md#naming-conventions-1ba644c058). Originale: `git cat-file -p 9b150fc9682042117ab896ace09d4615e91bf783`.
 
-## Principi Guida
+Righe presenti solo qui:
 
-Questo documento descrive le convenzioni di naming adottate nel modulo Geo, con particolare attenzione alla rimozione dei prefissi ridondanti e all'allineamento con gli standard internazionali.
 
-## Evitare Prefissi Ridondanti
-
-### Il Problema
-
-In molti database è comune vedere prefissi ridondanti nei nomi dei campi, ad esempio:
-- Tabella `addresses` con campi come `address_locality`, `address_region`, ecc.
-- Tabella `users` con campi come `user_name`, `user_email`, ecc.
-
-Questo approccio viola il principio DRY (Don't Repeat Yourself) e crea diverse problematiche:
-
-1. **Ridondanza semantica**: Il prefisso non aggiunge informazioni significative
-2. **Verbosità**: Nomi più lunghi senza valore aggiunto
-3. **Inconsistenza**: Spesso alcuni campi hanno il prefisso e altri no
-4. **Difficoltà di refactoring**: Cambiare il nome della tabella richiede cambiare tutti i nomi dei campi
-
-### La Soluzione
-
-Nel modulo Geo, seguiamo la best practice di **omettere il prefisso del nome della tabella nei nomi dei campi**:
-
-```php
-// ❌ Con prefissi ridondanti (da evitare)
-$table->string('address_locality', 100);
-$table->string('address_region', 100);
-$table->string('address_country', 2);
-
-// ✅ Senza prefissi ridondanti (corretto)
-$table->string('locality', 100);
-$table->string('administrative_area_level_2', 100); // Regione
-$table->string('country', 2);
-```
-
-## Allineamento con API Esterne
-
-### Google Maps API
-
-Per massimizzare la compatibilità con Google Maps Geocoding API, utilizziamo la stessa nomenclatura per i componenti dell'indirizzo:
-
-```php
-// Campi allineati con Google Maps API address_components
-'street_number'               // Numero civico
-'route'                       // Via/Piazza
-'locality'                    // Comune/Città
-'administrative_area_level_3' // Provincia
-'administrative_area_level_2' // Regione
-'administrative_area_level_1' // Stato/Paese
-'country'                     // Codice paese
-'postal_code'                 // CAP
-```
-
-Questo permette:
-1. Mappatura diretta dei dati dall'API ai nostri modelli
-2. Interoperabilità con altre librerie geocoding
-3. Chiarezza semantica universale
-
-### Schema.org
-
-Per supportare lo standard Schema.org PostalAddress, forniamo una mappatura diretta tramite il metodo `toSchemaOrg()`:
-
-```php
-// Mappatura da campi del database a Schema.org
-'route' + 'street_number'      → 'streetAddress'
-'locality'                     → 'addressLocality'
-'administrative_area_level_3'  → 'addressSubregion' (estensione per province italiane)
-'administrative_area_level_2'  → 'addressRegion'
-'country'                      → 'addressCountry'
-'postal_code'                  → 'postalCode'
-```
-
-## Convenzioni per Relazioni Polimorfiche
-
-Per le relazioni polimorfiche, utilizziamo `model_type` e `model_id` invece dei tradizionali `{nome}_type` e `{nome}_id`:
-
-```php
-$table->nullableMorphs('model');
-// Crea:
-// - model_type (string)
-// - model_id (bigint)
-```
-
-Vantaggi:
-1. Standardizzazione delle relazioni polimorfiche in tutto il progetto
-2. Chiarezza sul ruolo della relazione (è sempre un "modello" collegato)
-3. Convenzione riconosciuta nell'ecosistema Laravel
-
-## Gerarchia Geografica Italiana
-
-Per gli indirizzi italiani, seguiamo questa mappatura specifica:
-
-```
-Comune/Città              → locality
-Provincia                 → administrative_area_level_3
-Regione                   → administrative_area_level_2
-Italia (nome esteso)      → administrative_area_level_1
-IT (codice ISO del paese) → country
-```
-
-## Esempi Pratici
-
-### Esempio 1: Indirizzo italiano completo
-
-```php
-$address = new Address();
-$address->route = 'Via Roma';
-$address->street_number = '123';
-$address->locality = 'Milano';
-$address->administrative_area_level_3 = 'Milano'; // Provincia
-$address->administrative_area_level_2 = 'Lombardia'; // Regione
-$address->administrative_area_level_1 = 'Italia'; // Paese (nome esteso)
-$address->country = 'IT'; // Codice ISO
-$address->postal_code = '20100';
-```
-
-### Esempio 2: Indirizzo estero
-
-```php
-$address = new Address();
-$address->route = 'Broadway';
-$address->street_number = '123';
-$address->locality = 'New York';
-$address->administrative_area_level_2 = 'New York'; // Stato USA
-$address->administrative_area_level_1 = 'United States'; // Paese (nome esteso)
-$address->country = 'US'; // Codice ISO
-$address->postal_code = '10001';
-```
-
-## Considerazioni di Migrazione
-
-Quando si migra da vecchi schemi che utilizzano prefissi ridondanti, è importante:
-
-1. Aggiornare tutte le query esistenti
-2. Verificare la compatibilità con i form esistenti
-3. Aggiornare eventuali validazioni
-4. Creare una migrazione che rinomini i campi in modo appropriato
+**Convenzioni di Naming nel Modulo Geo**
 
 
 <a id="schemaless-attributes-80e73027d2"></a>
@@ -2461,22 +2235,6 @@ Quando si migra da vecchi schemi che utilizzano prefissi ridondanti, è importan
 ## schemaless attributes
 
 Fonte `best-practices/schemaless-attributes.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "schemaless attributes"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "schemaless attributes"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Spatie Laravel Schemaless Attributes - Best Practices
 
@@ -2544,100 +2302,56 @@ public function scopeWithExtraAttributes(Builder $query, string|array $schemales
 
 Fonte `best-practices/translations-guide.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "translations guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "translations guide"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-
-
 
 <a id="best-practices-85c42c903f"></a>
 
-## best practices
+## Best Practices – Geo Module
 
-Fonte `best-practices.md`
+Fonte `best-practices.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+#### Principi DRY/KISS
 
-~~~yaml
-title: "best practices"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "best practices"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Best Practices – Geo Module
-
-## Principi DRY/KISS
-
-- **DRY**: Centralizza la logica di geolocalizzazione nelle Action di `Modules\Geo\Actions` (`GeoService` e' stato ritirato, vedi [la story](raccolta-storie-e-requisiti-parte-i.md#services-to-actions-geo-story-ef1bebac7f)). Usa metodi statici solo per costanti.
+- **DRY**: Centralizza la logica di geolocalizzazione in `GeoService`. Usa metodi statici solo per costanti.
 - **KISS**: Mantieni i componenti Leaflet leggeri; usa `L.divIcon` con SVG inline per evitare dipendenze CDN esterne.
 - **Clean Code**: Segui la regola `CoordinatePicker Multi-Column Save` – evita `dehydrated(false)` e usa `dehydrateStateUsing()`.
 
-## Componenti
+#### Componenti
 
 - Usa `LatitudeLongitudeInput` per campi diretti lat/lng (non estendere `CoordinatePicker`).
 - Usa `CoordinatePicker` per selezione interattiva mappa con stato composito.
 - Usa `AddressInput` per input testuale con suggerimenti e geocodifica.
 
-## Test
+#### Test
 
-- Implementa test unitari per le Action di geocoding (`GetCoordinatesAction`, `Geocoding/GeocodeAddressAction`). `GeoService::geocode()` non esiste: la classe aveva solo distanza, haversine e punto in poligono.
+- Implementa test unitari per `GeoService::geocode()`.
 - Implementa test E2E per componenti Lit.
 - Verifica assenza di `unpkg` o `L.Icon.Default` in bundle JS.
 
-## Documentazione
+#### Documentazione
 
 - Aggiorna sempre `docs/index.md` quando aggiungi file.
 - Riferisciti alle regole in `bashscripts/ai/.claude/rules/` per approfondimenti.
 
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
 
-<a id="readme-927fbdb26c"></a>
-
-## README
-
-Fonte `claude/quick-reference/README.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "README"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "README"
-issues: []
-discussions: []
-status: draft
-~~~
+~~~~~~text
+# Best Practices – Geo Module
+- **DRY**: Centralizza la logica di geolocalizzazione nelle Action di `Modules\Geo\Actions` (`GeoService` e' stato ritirato, vedi [la story](raccolta-storie-e-requisiti-parte-f.md#services-to-actions-geo-story-ef1bebac7f)). Usa metodi statici solo per costanti.
+- Implementa test unitari per le Action di geocoding (`GetCoordinatesAction`, `Geocoding/GeocodeAddressAction`). `GeoService::geocode()` non esiste: la classe aveva solo distanza, haversine e punto in poligono.
+~~~~~~
 
 </details>
 
-# Quick Reference
 
-## Essential Commands
+<a id="readme-927fbdb26c"></a>
 
-### Development Workflow
+## Quick Reference
+
+Fonte `claude/quick-reference/README.md` · stato draft
+
+#### Essential Commands
+
+##### Development Workflow
 ```bash
 # Complete setup (install, migrate, optimize, serve)
 composer go
@@ -2661,7 +2375,7 @@ php artisan test --coverage
 ./vendor/bin/rector process
 ```
 
-### Module Management
+##### Module Management
 ```bash
 # List all modules
 php artisan module:list
@@ -2674,7 +2388,7 @@ php artisan module:enable ModuleName
 php artisan module:disable ModuleName
 ```
 
-### Cache Management
+##### Cache Management
 ```bash
 # Clear all caches
 php artisan optimize:clear
@@ -2690,9 +2404,9 @@ php artisan route:cache
 php artisan view:cache
 ```
 
-## Common Code Patterns
+#### Common Code Patterns
 
-### Resource Structure
+##### Resource Structure
 ```php
 <?php
 declare(strict_types=1);
@@ -2704,7 +2418,7 @@ use Modules\Xot\Filament\Resources\XotBaseResource;
 class MyResource extends XotBaseResource
 {
     protected static ?string $model = MyModel::class;
-
+    
     public static function getFormSchema(): array
     {
         return [
@@ -2715,7 +2429,7 @@ class MyResource extends XotBaseResource
 }
 ```
 
-### Action Pattern
+##### Action Pattern
 ```php
 <?php
 declare(strict_types=1);
@@ -2727,7 +2441,7 @@ use Spatie\QueueableAction\QueueableAction;
 class MyAction
 {
     use QueueableAction;
-
+    
     public function execute(MyData $data): MyModel
     {
         // Implementation
@@ -2736,7 +2450,7 @@ class MyAction
 }
 ```
 
-### DTO Pattern
+##### DTO Pattern
 ```php
 <?php
 declare(strict_types=1);
@@ -2754,9 +2468,9 @@ class MyData extends Data
 }
 ```
 
-## Quick Fixes for Common Issues
+#### Quick Fixes for Common Issues
 
-### PHPStan Level 10 Type Issues
+##### PHPStan Level 10 Type Issues
 ```php
 // Mixed type to string
 $value = is_string($mixed) ? $mixed : '';
@@ -2771,7 +2485,7 @@ $num = is_numeric($value) ? (float)$value : 0.0;
 $email = $model?->email ?? 'default@example.com';
 ```
 
-### Filament v4 Migration Issues
+##### Filament v4 Migration Issues
 ```php
 // Grid/Section need columnSpanFull() for full width
 Section::make()->columnSpanFull()->schema([...]);
@@ -2783,7 +2497,7 @@ TextInput::make('email')->unique(ignoreRecord: true);
 Radio::make('option')->inline();
 ```
 
-## Common Error Solutions
+#### Common Error Solutions
 
 | Error | Solution |
 |-------|----------|
@@ -2793,9 +2507,9 @@ Radio::make('option')->inline();
 | `Class not found` | Check namespace doesn't include 'app' segment |
 | `Table or view not found` | Use correct database connection for cross-database queries |
 
-## File Templates
+#### File Templates
 
-### New Module Structure
+##### New Module Structure
 ```
 Modules/ModuleName/
 ├── app/
@@ -2807,7 +2521,7 @@ Modules/ModuleName/
 └── tests/
 ```
 
-### Migration Template
+##### Migration Template
 ```php
 <?php
 return new class extends XotBaseMigration
@@ -2817,19 +2531,19 @@ return new class extends XotBaseMigration
         if ($this->hasTable('table_name')) {
             return;
         }
-
+        
         Schema::create('table_name', function (Blueprint $table) {
             $table->id();
             $table->string('name')->nullable();
             $table->timestamps();
         });
-
+        
         $this->tableComment('table_name', 'Description');
     }
 };
 ```
 
-### Resource Template
+##### Resource Template
 ```php
 <?php
 declare(strict_types=1);
@@ -2881,7 +2595,7 @@ issues: []
 discussions: []
 module: theme
 topic: comprehensive-guide-backup
-canonical: ../../../Themes/docs/shared-components/COMPREHENSIVE_GUIDE.md
+canonical: ../../../Themes/docs/shared-components/comprehensive_guide.md
 status: superseded
 superseded_by: comprehensive.md
 ~~~
@@ -2910,7 +2624,7 @@ issues: []
 discussions: []
 module: theme
 topic: comprehensive-guide
-canonical: ../../../Themes/docs/shared-components/COMPREHENSIVE_GUIDE.md
+canonical: ../../../Themes/docs/shared-components/comprehensive_guide.md
 status: superseded
 superseded_by: comprehensive.md
 ~~~
@@ -2926,55 +2640,39 @@ See canonical documentation: ../../../Themes/docs/shared-components/comprehensiv
 
 Fonte `comprehensive_guide.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "comprehensive guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: comprehensive guide
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Comprehensive Guide for Geo Module
 
 ## Table of Contents
-1. [Introduction](#introduction)
-2. [Installation](#installation)
-3. [Configuration](#configuration)
-4. [API Documentation](#api-documentation)
-5. [UI/UX Best Practices](#uiux-best-practices)
-6. [Performance Optimization](#performance-optimization)
-7. [Troubleshooting](#troubleshooting)
-8. [Examples](#examples)
-9. [Changelog](#changelog)
+1. [Introduction](#comprehensive-guide-660f07432e-introduction)
+2. [Installation](#comprehensive-guide-660f07432e-installation)
+3. [Configuration](#comprehensive-guide-660f07432e-configuration)
+4. [API Documentation](#comprehensive-guide-660f07432e-api-documentation)
+5. [UI/UX Best Practices](#comprehensive-guide-660f07432e-uiux-best-practices)
+6. [Performance Optimization](#comprehensive-guide-660f07432e-performance-optimization)
+7. [Troubleshooting](#comprehensive-guide-660f07432e-troubleshooting)
+8. [Examples](#comprehensive-guide-660f07432e-examples)
+9. [Changelog](#comprehensive-guide-660f07432e-changelog)
 
-## Introduction
+## <a id="comprehensive-guide-660f07432e-introduction"></a>Introduction
 The Geo module provides geographic functionality including:
 - Map integration (Google Maps)
 - Location selection
 - Coordinate management
 - Geographic data services
 
-## Installation
+## <a id="comprehensive-guide-660f07432e-installation"></a>Installation
 ```bash
 composer require laraxot/module_geo_fila5
 ```
 
-## Configuration
+## <a id="comprehensive-guide-660f07432e-configuration"></a>Configuration
 ### Google Maps API
 Add to `.env`:
 ```env
 GOOGLE_MAPS_API_KEY=your_api_key
 ```
 
-## API Documentation
+## <a id="comprehensive-guide-660f07432e-api-documentation"></a>API Documentation
 
 ### Location Services
 ```php
@@ -2997,7 +2695,7 @@ MapPicker::make('location')
     ->zoom(12);
 ```
 
-## UI/UX Best Practices
+## <a id="comprehensive-guide-660f07432e-uiux-best-practices"></a>UI/UX Best Practices
 
 ### Map Components
 - Always show loading state
@@ -3007,14 +2705,14 @@ MapPicker::make('location')
 - Implement responsive design
 - Add accessibility features
 
-### Performance Optimization
+### <a id="comprehensive-guide-660f07432e-performance-optimization"></a>Performance Optimization
 - Lazy load map scripts
 - Cache API responses
 - Use web workers for heavy computations
 - Optimize map markers
 - Implement debouncing for search
 
-## Troubleshooting
+## <a id="comprehensive-guide-660f07432e-troubleshooting"></a>Troubleshooting
 
 ### Common Issues
 1. **Maps not loading**
@@ -3032,7 +2730,7 @@ MapPicker::make('location')
    - Verify component lifecycle
    - Test on multiple devices
 
-## Examples
+## <a id="comprehensive-guide-660f07432e-examples"></a>Examples
 
 ### Basic Map Integration
 ```php
@@ -3058,7 +2756,7 @@ MapComponent::make()
     ->interactive(true);
 ```
 
-## Changelog
+## <a id="comprehensive-guide-660f07432e-changelog"></a>Changelog
 See GitHub repository for full changelog.
 
 
@@ -3066,7 +2764,7 @@ See GitHub repository for full changelog.
 
 ## comprehensive guide backup
 
-Fonte `comprehensive_guide_backup.md`
+Fonte `comprehensive_guide_backup.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -3085,157 +2783,47 @@ superseded_by: comprehensive_guide.md
 
 </details>
 
-# Comprehensive Guide for Geo Module
+<a id="comprehensive-guide-backup-7da0839316-introduction"></a>
+<a id="comprehensive-guide-backup-7da0839316-installation"></a>
+<a id="comprehensive-guide-backup-7da0839316-configuration"></a>
+<a id="comprehensive-guide-backup-7da0839316-api-documentation"></a>
+<a id="comprehensive-guide-backup-7da0839316-uiux-best-practices"></a>
+<a id="comprehensive-guide-backup-7da0839316-performance-optimization"></a>
+<a id="comprehensive-guide-backup-7da0839316-troubleshooting"></a>
+<a id="comprehensive-guide-backup-7da0839316-examples"></a>
+<a id="comprehensive-guide-backup-7da0839316-changelog"></a>
 
-## Table of Contents
-1. [Introduction](#introduction)
-2. [Installation](#installation)
-3. [Configuration](#configuration)
-4. [API Documentation](#api-documentation)
-5. [UI/UX Best Practices](#uiux-best-practices)
-6. [Performance Optimization](#performance-optimization)
-7. [Troubleshooting](#troubleshooting)
-8. [Examples](#examples)
-9. [Changelog](#changelog)
-
-## Introduction
-The Geo module provides geographic functionality including:
-- Map integration (Google Maps)
-- Location selection
-- Coordinate management
-- Geographic data services
-
-## Installation
-```bash
-composer require laraxot/module_geo_fila5
-```
-
-## Configuration
-### Google Maps API
-Add to `.env`:
-```env
-GOOGLE_MAPS_API_KEY=your_api_key
-```
-
-## API Documentation
-
-### Location Services
-```php
-use Modules\Geo\Services\LocationService;
-
-// Get coordinates from address
-$location = LocationService::getCoordinates('Rome, Italy');
-
-// Get address from coordinates
-$address = LocationService::getAddress(41.9028, 12.4964);
-```
-
-### Map Components
-```php
-use Modules\Geo\Filament\MapPicker;
-
-// In Filament form
-MapPicker::make('location')
-    ->defaultLocation(41.9028, 12.4964)
-    ->zoom(12);
-```
-
-## UI/UX Best Practices
-
-### Map Components
-- Always show loading state
-- Provide clear error messages
-- Use appropriate zoom levels
-- Add map controls (zoom, fullscreen)
-- Implement responsive design
-- Add accessibility features
-
-### Performance Optimization
-- Lazy load map scripts
-- Cache API responses
-- Use web workers for heavy computations
-- Optimize map markers
-- Implement debouncing for search
-
-## Troubleshooting
-
-### Common Issues
-1. **Maps not loading**
-   - Verify API key
-   - Check browser console for errors
-   - Verify domain restrictions
-
-2. **Slow performance**
-   - Reduce number of markers
-   - Implement clustering
-   - Use caching
-
-3. **UI glitches**
-   - Check CSS conflicts
-   - Verify component lifecycle
-   - Test on multiple devices
-
-## Examples
-
-### Basic Map Integration
-```php
-use Modules\Geo\Filament\MapComponent;
-
-MapComponent::make()
-    ->center(41.9028, 12.4964)
-    ->markers([
-        ['lat' => 41.9028, 'lng' => 12.4964, 'title' => 'Rome']
-    ]);
-```
-
-### Advanced Usage
-```php
-// Custom map styles
-$styles = [
-    // Custom style configuration
-];
-
-MapComponent::make()
-    ->styles($styles)
-    ->controls(['zoom', 'fullscreen'])
-    ->interactive(true);
-```
-
-## Changelog
-See GitHub repository for full changelog.
+Testo uguale o quasi a [comprehensive guide](#comprehensive-guide-660f07432e). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-conoscenza.md`.
 
 
 <a id="decision-log-bb8b5a454e"></a>
 
 ## Decision Log — Geo
 
-Fonte `decision-log.md`
+Fonte `decision-log.md` · stato active
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
-type: decision-log
-title: "Decision Log — Geo"
 status: active
 updated: 2026-12-16
-tags: [docs, geo]
-qmd: "decision log   geo geo"
+type: decision-log
+title: "Decision Log — Geo"
+links: {github_issue: #XXX, discussion: #XXX}
 ~~~
 
 </details>
 
-# Decision Log — Geo
+#### Decisions
 
-## Decisions
-
-### 2026-12-16: leaflet.heat 1.0.1 (PR Dependabot #409), migrazione ESM HeatLayer
+##### 2026-12-16: leaflet.heat 1.0.1 (PR Dependabot #409), migrazione ESM HeatLayer
 - **Choose**: Bump `leaflet.heat` `^0.2.0` -> `^1.0.1` in `package.json` Geo con migrazione del codice: `import { HeatLayer } from 'leaflet.heat'` + `new HeatLayer(points, opts)` in `geo-map-leaflet-renderer.js`, `geo-map-lit-new.js`, `geo-map-lit-final.js`; rimossi gli import morti in `geo-map-lit.js` (side-effect) e `map-lit.js` (dinamico in `_ensureLeafletPlugins`, mai usato).
 - **Over**: Merge del solo bump Dependabot; build globale `dist/leaflet-heat-global.js` per conservare `L.heatLayer`.
 - **Because**: leaflet.heat 1.x e' ESM, l'entry esporta solo la classe `HeatLayer` (niente globali ne' factory `L.heatLayer`, exports solo `.`): col solo bump il renderer lanciava `TypeError` a runtime e le heatmap con guardia `typeof` sparivano in silenzio, mentre la build Vite restava verde perche' gli entry non importano i componenti heat. Peer `leaflet ^1.9.0` compatibile con `^1.9.4` Geo; l'alias Vite `leaflet` garantisce la stessa istanza Leaflet importata dal plugin.
 - **Semantica**: in 1.x intensita' `null` conta 1 (prima 0) e i punti a intensita' 0 non sono disegnati. I punti Geo hanno intensita' fissa (0.35 adapter, 0.5 componenti lit), quindi nessuna regressione dai dati; `createHeatLayer` normalizza comunque `null -> 0` per i chiamanti futuri. In `geo-map-lit-new/final` il layer veniva creato e mai aggiunto alla mappa: aggiunto `addTo(this._map)`.
 - **Verifica**: build Vite Geo verde con 1.0.1 installato; entry di prova (fuori repo) che importa renderer e componenti lit heat: `HeatLayer` presente nel bundle, nessuna occorrenza residua `L.heatLayer`/`L_local.heatLayer`/import side-effect o dinamico di `leaflet.heat` in `resources/js`. Verifica visiva heatmap in browser non eseguita (componenti heat fuori dagli entry Vite correnti).
 
-### 2026-10-08: Riallineamento dell'intero modulo all'ultimo commit buono `cd999d97e`
+##### 2026-10-08: Riallineamento dell'intero modulo all'ultimo commit buono `cd999d97e`
 - **Choose**: Confronto a tre vie dell'intero modulo (app, config, routes, resources, lang, database, tests) con `cd999d97e` (07/10 06:37), l'ultimo commit prima del merge `10076511` che ha preso la copia di lavoro del 28/09 (`bfd4966a`).
 - **Over**: Fermarsi ai file delle voci precedenti (gruppo `Address`/`HasAddress`, tre pagine View).
 - **Because**: Ogni contenuto sovrascritto o eliminato e' stato verificato come gia' esistente prima del 07/10 (32 + 22 su 54).
@@ -3248,85 +2836,79 @@ qmd: "decision log   geo geo"
   - Contenuto da `cd999d97e` per i 13 file toccati solo da `f9e8b556`: rimozione meccanica di variabili, espressioni in linea, test vuoti marcati `todo`.
 - **Verifica**: `php -l` pulito, nessun marcatore di conflitto; `php artisan about` si avvia; le 246 classi di `app/` si caricano; PHPStan su `Modules` senza errori in Geo. Pest prima/dopo a blocchi, confronto JUnit: 0 peggiorati, 3 migliorati. Molti test Geo falliscono in entrambi gli stati per l'ambiente (il bootstrap cerca `Themes/Meetup`).
 
-### 2026-10-08: Tre pagine View riportate alla linea buona per l'avvio con Xot riallineato
+##### 2026-10-08: Tre pagine View riportate alla linea buona per l'avvio con Xot riallineato
 - **Choose**: Riportare a `cd999d97e` (linea buona, 07/10 06:37) `AddressResource/Pages/ViewAddress.php`, `LocationResource/Pages/ViewLocation.php`, `Resources/Pages/ViewLocation.php`.
 - **Over**: Aggiungere di nuovo `getInfolistSchema()` alla classe base di Xot.
 - **Because**: Dopo il riallineamento di Xot a `cadb1578e` l'app non partiva: le tre pagine, ancora alla copia del 28/09 portata dal merge `10076511`, ridefinivano `getInfolistSchema()` con `#[\Override]`, metodo assente da `XotBaseViewRecord` su `master`, nello stato del 06/10 e nella linea buona di Geo. Nessun commit dopo il merge tocca i tre file.
 - **Aperto**: il resto di Geo ancora alla copia del 28/09 (vedi voce sotto) va riallineato con Marco.
 
-### 2026-10-08: Ripristino parziale dei file regrediti dal merge `10076511` del 07/10
+##### 2026-10-08: Ripristino parziale dei file regrediti dal merge `10076511` del 07/10
 - **Choose**: Riportare alla linea buona (`cd999d97e`, 07/10 06:37) `Models/Address`, `Models/Traits/GeoTrait` (blob `2ae1d61a`, con il fix di `7e2fb091` su `scopeWithDistance`), `Models/Traits/HasAddress`, `Adapters/HereClient`, `tests/TestCase.php`, `tests/Unit/Traits/{HasAddressTest,TraitsTest}.php`, `tests/Fixtures/Traits/HasAddressTestModel.php`; eliminare i file assenti sulla linea buona: `app/Traits/HasAddresses.php`, `tests/Unit/Traits/TestModel.php` e le fixture `*PhpstanProbe*` / `HasAddressesTestModel`.
 - **Over**: Ripristinare tutto il modulo, o tenere lo stato attuale.
 - **Because**: Il merge `10076511` ha preso per 113 file di codice il lato `bfd4966a`, una copia di lavoro ferma al 28/09 (tutti identici alla base `f0ca6e67`). I file scelti sono quelli dei file gravi e le loro dipendenze dirette, mai toccati dopo il merge; le fixture erano già state rimosse su linea buona da `d1cedf07` ("rimossi i probe PHPStan tornati") e da Marco il 05/10.
 - **Lasciato fuori di proposito**: gli altri ~70 file ancora alla copia del 28/09 e i 23 modificati dopo il merge da Marco l'08/10 (`b112b61b`, `f9e8b556`, `e46ede56`: servizi eliminati, action `GeoData` riscritte). Il merge a tre vie dà 12 file in conflitto tra due progetti diversi della stessa parte: da decidere con Marco.
 - **Verifica**: `php -l`; PHPStan su `Modules/Geo` senza errori; test prima/dopo identici.
 
-### 2026-10-14: INDEX.md come ingresso unico e mappa di migrazione della radice (proposta)
-- **Choose**: `docs/index.md` e l'unico punto d'ingresso; `00-INDEX.md` e `00-index.md` portano in testa "Superseded: vedi INDEX.md" e restano per cronologia; `docs/DOCS-MIGRATION-MAP.md` ha una riga (vecchio, nuovo proposto, scopo, nota, stato `proposto`) per ognuno dei 622 file della radice; `wiki/concepts/INDEX.md` elenca tutti i 148 concept.
+##### 2026-10-14: index.md come ingresso unico e mappa di migrazione della radice (proposta)
+- **Choose**: `docs/index.md` e l'unico punto d'ingresso; `00-index.md` e `00-index.md` portano in testa "Superseded: vedi index.md" e restano per cronologia; `docs/DOCS-MIGRATION-MAP.md` ha una riga (vecchio, nuovo proposto, scopo, nota, stato `proposto`) per ognuno dei 622 file della radice; `wiki/concepts/index.md` elenca tutti i 148 concept.
 - **Over**: spostare o cancellare subito i file della radice; fondere i tre indici cancellando due.
 - **Because**: il progetto vieta spostamenti senza mappa e senza decisione. La radice ha 622 file (575 `.md`, 47 di configurazione o senza estensione), 62 copie byte-identiche e 1933 link relativi non risolvibili: spostare prima di decidere moltiplicherebbe i link rotti. Le destinazioni proposte sono cartelle gia esistenti di `docs/` (nessuna cartella nuova di primo livello).
 - **Verifica** (strumento `bashscripts/tools/docs/docs-organizer.py links`, escluse `raw/` e `stories/`): prima 2275 eventi (1933 irrisolti + 342 correggibili); dopo 1933 eventi (0 correggibili): 340 link riparati dallo strumento, tutti con bersaglio esistente (verificato uno per uno), piu 9 riparati a mano con bersaglio unico (`leaflet-marker-map-input.md`, `../config/config.php`, `map-lit-it-incidents-2026.md` in due file, `../coordinate-picker.md`, 4 profondita `../` sbagliate: 3 in `wiki/index.md` e 1 nel campo `sources` del concept `coordinate-picker-design-comuni-runtime-rule.md`). Gli irrisolti puntano a file inesistenti: non riparati, nessun bersaglio inventato. Il confronto non e al pelo: la prima misura saltava i file toccati da meno di 10 minuti.
-- **Aperto**: approvazione gruppo per gruppo della mappa (poi `git mv` e `links --fix`); `docs/wiki/.gitignore` ignora `concepts/`, quindi i concept nuovi (es. `picker-marker-and-controls-on-host-pages.md`) vanno aggiunti con `git add -f`; `wiki/index.md` ha ancora un link rotto senza bersaglio (`ai-harness-module-discipline.md`); `geo-map-lit.js` importa ancora `leaflet.heat` senza usarlo (cambio di codice, fuori da questa revisione).
+- **Aperto**: approvazione gruppo per gruppo della mappa (poi `git mv` e `links --fix`); `docs/wiki/.gitignore` ignora `concepts/`, quindi i concept nuovi (es. `picker-marker-and-controls-on-host-pages.md`) vanno aggiunti con `git add -f`; `wiki/index.md` ha ancora un link rotto senza bersaglio (`ai-harness-module-discipline.md`).
 
+#### Open Questions
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+- **Aperto**: approvazione gruppo per gruppo della mappa (poi `git mv` e `links --fix`); `docs/wiki/.gitignore` ignora `concepts/`, quindi i concept nuovi (es. `picker-marker-and-controls-on-host-pages.md`) vanno aggiunti con `git add -f`; `wiki/index.md` ha ancora un link rotto senza bersaglio (`ai-harness-module-discipline.md`); `geo-map-lit.js` importa ancora `leaflet.heat` senza usarlo (cambio di codice, fuori da questa revisione).
 ### 2026-10-20: Regressione PHPStan da pull, lane geo (483 errori a 0)
 - **Choose**: Correggere alla sorgente le tre cause (alias `@phpstan-type` usati come tipo nativo, docblock `/** @var */` degradati, test riespansi) e ripristinare i test dai blob di `HEAD` con `git show`, senza `checkout` ne' `restore`.
 - **Over**: Correggere riga per riga i 483 errori, o aggiungere ignore e baseline.
 - **Because**: Il pull delle 08:57 ha riscritto la working copy con una versione diversa da `HEAD` (`6fde33ea`). I blob di `HEAD` sono lo stato dell'8 ottobre, a 0 errori. Gli alias erano un `TypeError` a runtime, non solo un errore statico.
 - **Verifica**: PHPStan JSON a 0 su 29 file; Pest verde su `LookupPlaceActionTest` (nuovo, 5 test) e sui due test del dataset mappa (6 test).
 - **Aperto**: quattro servizi di `app/Services` risorti dal pull (tipizzati sul posto, non cancellati) e quattro test del widget rossi. Dettagli: [phpstan-test-wave-geo.story.md](../../stories/phpstan-test-wave-geo.story.md).
-
-
 ### 2026-10-20: Services Geo di nuovo a zero (wave services-to-actions)
-
 - **Choose**: eliminare i residui riesumati; Actions gia' in `Actions/Here|GeoData|GoogleMaps|Distance|Polygon`.
 - **Because**: no-services; i cinque `*Service` erano zombie (0 chiamanti produzione). In questa sessione i 5 erano gia' spariti; rimosso anche `GeoDataValidator` (successore `ValidateGeoDataIntegrityAction`). Cartella `app/Services` vuota/rimossa.
 - **Verifica**: `rg --files Modules -g '*Service.php'` → solo `TermsOfService` Livewire User.
-
 ### 2026-10-20: Services Geo, equivalenza dimostrata prima di chiudere
-
 - **Choose**: non creare Action nuove; confrontare con un probe i blob originali contro i successori e correggere solo cio' che il confronto smentisce.
 - **Over**: fidarsi dei nomi ("Sostituisce GeoService::haversine()") o ricreare le classi come Action.
 - **Because**: il probe ha dato 330 confronti uguali e 20 diversi, tutti spiegati. Uno era un difetto vero: `Distance/BuildHaversineSqlAction` produceva SQL con una parentesi in meno e nessuno se n'era accorto perche' non ha chiamanti. Corretto con test rosso poi verde.
-- **Non appianato**: `getCities` ha cambiato forma (lista di coppie nel Service, mappa `codice => nome` nelle Action), `comuni.json` reale non ha la struttura `regions` che il codice GeoData richiede, `GeoServiceFacade` ha accessor `geo.service` senza binding. Tutte in [services-to-actions-geo.story.md](raccolta-storie-e-requisiti-parte-i.md#services-to-actions-geo-story-ef1bebac7f) come decisioni per l'owner.
-
+- **Non appianato**: `getCities` ha cambiato forma (lista di coppie nel Service, mappa `codice => nome` nelle Action), `comuni.json` reale non ha la struttura `regions` che il codice GeoData richiede, `GeoServiceFacade` ha accessor `geo.service` senza binding. Tutte in [services-to-actions-geo.story.md](raccolta-storie-e-requisiti-parte-f.md#services-to-actions-geo-story-ef1bebac7f) come decisioni per l'owner.
 ### 2026-10-20: Religione cartella `app/Services` assente (delete-again)
-
 - **Choose**: path `Modules/Geo/app/Services/` assente; ratchet `archAllowedServicesDirs()` = `[]`; merge riesuma → delete-again senza nuove Actions.
 - **Over**: allowlist Geo o ricreazione Service «temporanea».
 - **Because**: mid-sessione cinque PHP riesumati con 0 `use Modules\Geo\Services\`. Hub: [brainstorming-services-to-actions-wave](../../../../Xot/docs/wiki/reference/raccolta-storie-e-requisiti.md#brainstorming-services-to-actions-wave-8d7fd574c3).
 - **Verifica**: `find` dirs/files Services = 0; PHPStan Modules OK (`--memory-limit=2G` post-SIGKILL).
-
-## Open Questions
-
 - (2026-10-14, studio degli ingressi) Quale file e' l'indice canonico del modulo? Il contratto `bmad-output/docs-architecture/module-theme-docs-contract.md` dice `00-INDEX.md`; la decisione del 2026-10-14 sopra dice `INDEX.md` e marca `00-INDEX.md` e `00-index.md` come superseded (due nomi che differiscono solo per le maiuscole). Nessuna rinomina fatta. Vedi la story `stories/studio-docs-geo-ingressi-verificati.story.md`.
 ## 2026-10-20 — Iniezione esplicita nelle Queueable Actions Geo
-
 `FilterCoordinatesInRadiusAction` riceve `CalculateDistanceActionContract` nel
 costruttore invece di risolverlo con `app()` dentro `execute()`. Lo scopo è
 rendere visibile la dipendenza, mantenere il caso d'uso testabile e impedire che
 il comportamento dipenda da binding globali nascosti. Il contratto resta
 sincrono per le letture usate dalla UI; il trait Spatie rimane disponibile per
 il dispatch esplicito.
-
 ## 2026-10-20 — Contratti delle Actions risolti dal container
-
 `FilterCoordinatesInRadiusAction`, `ClusterLocationsAction` e `OptimizeRouteAction`
 dipendono da `CalculateDistanceActionContract`. `GeoServiceProvider` registra ora il
 binding verso `CalculateDistanceAction`, così la composizione applicativa resta
 testabile tramite contratto e non fallisce quando Laravel costruisce l'Action.
-
 ### 2026-11-03: GeoTrait cancellato da `7dd0faaa` e ripristinato, trait non piu' generico
 - **Choose**: Ripristinare `app/Models/Traits/GeoTrait.php` dal blob `2ae1d61a` (la linea buona della voce del 2026-10-08) scrivendolo con `git cat-file -p`, senza `checkout`. Togliere al trait `@template TModel`, scrivere gli scope con `Builder<static>` (come `Xot/app/Models/Traits/HasCommonScopes.php`) e togliere da `Address` il docblock `@use GeoTrait<Address>`.
 - **Over**: Il blob di 371 righe di `7dd0faaa^`, che non e' generico ma copriva gli scope con `@phpstan-ignore-next-line` e accedeva a `$address`; tenere il trait generico; aggiungere ignore.
 - **Because**: Il commit `7dd0faaa` (Marco Xot, 2026-11-01, ".") ha cancellato il trait insieme ai probe PHPStan di `tests/Fixtures`, ma `Address` lo usa ancora: `use` di un trait inesistente e' un errore fatale al caricamento della classe, cioe' ogni pagina che tocca `Address` si rompe. Con PHPStan 2.3.4 e Larastan 3.13.2 un trait generico usato con `@use GeoTrait<Address>` perde il PHPDoc degli scope (`missingType.generics` su `scopeWithDistance` e `scopeOfInPolygon`, anche con `Builder<static>` o con il template rinominato); senza `@use` resta solo "trait generico senza tipi". Il trait non serve generico: gli scope parlano del modello che lo usa, che e' `static`.
 - **Verifica**: PHPStan sull'intero progetto `[OK] No errors`; Pint passa su `GeoTrait.php`; su `Address.php` restano le 5 regole Pint che il file violava gia' prima (yoda, spazi, docblock), non toccate. `tests/Unit/Models/AddressTest.php` non gira qui: il TestCase di Geo cerca la connessione `fixcity`, di un altro progetto.
-- **Aperto**: lo stesso commit `7dd0faaa` ha ridotto `docs/img/debug-segnalazione-crea.png` e `docs/img/debug-ticket-crea.png` da 75 KB a 130 byte. Probabile la stessa corruzione dei binari da `laravel/.gitattributes` (eol=lf) gia' nota; non toccati. Il ripristino va committato anche nel repo di Geo, altrimenti il prossimo pull lo cancella di nuovo.
-
+- **Aperto**: lo stesso commit `7dd0faaa` ha ridotto `docs/risorse/img/debug-segnalazione-crea.png` e `docs/img/debug-ticket-crea.png` da 75 KB a 130 byte. Probabile la stessa corruzione dei binari da `laravel/.gitattributes` (eol=lf) gia' nota; non toccati. Il ripristino va committato anche nel repo di Geo, altrimenti il prossimo pull lo cancella di nuovo.
 ### 2026-11-03: `scopeOfInPolygon` e `getFormattedAddressAttribute` portati alle regole di qualita'
 - **Choose**: In `GeoTrait::scopeOfInPolygon()` l'SQL resta letterale su `zone_polygon` e il parametro `$polygon_field` deve valere `zone_polygon` (`Assert::same`); tolta la parentesi chiusa in piu' che rendeva la query non valida. In `Address::getFormattedAddressAttribute()` il calcolo e' diviso in quattro metodi privati (via, localita', provincia, paese) con un solo helper `filledString()` che conserva la regola dei vecchi `if ($this->campo)` (`''` e `'0'` assenti). Pint applicato a `Address.php`.
 - **Over**: Interpolare la colonna nell'SQL (anche validata e quotata): `whereRaw()` e `Expression` accettano solo `literal-string`, quindi servirebbe un cast o un ignore.
 - **Because**: Prima `scopeOfInPolygon('altra_colonna', ...)` controllava `altra_colonna IS NOT NULL` ma calcolava il poligono su `zone_polygon`, in silenzio; ora e' un errore. Nessun chiamante nel repo. L'accessor aveva complessita' ciclomatica 21 (NPath 5760) e portava la classe a 51 (soglia 50).
 - **Verifica**: `tests/Unit/Models/GeoTraitPolygonScopeTest.php` (SQL su `zone_polygon`, parentesi bilanciate, binding, colonne rifiutate) e `tests/Unit/Models/AddressFormattedAddressTest.php` (5 casi scritti e verdi prima del refactor, verdi dopo), su `LightTestCase`: 10 passed. Stringhe letterali dell'SQL identiche all'originale (22). PHPStan intero progetto `[OK]`, Pint passa, PHPMD senza segnalazioni oltre `StaticAccess`.
+~~~~~~
+
+</details>
 
 
 <a id="services-retirement-104618c02f"></a>
@@ -3394,46 +2976,12 @@ Documenta il ritiro definitivo della cartella `app/Services/` nel modulo Geo (wa
 
 Fonte `development/development-guide.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "development guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "development guide"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-
-
 
 <a id="factory-best-practices-94a7e3576b"></a>
 
 ## factory best practices
 
 Fonte `factory-best-practices.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "factory best practices"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "factory best practices"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Factory Best Practices - Laraxot <nome progetto>
 
@@ -3911,8 +3459,8 @@ Al completamento di tutte le best practices:
 ## 📚 **Documentazione Correlata**
 
 - [PHPStan Analysis Business Logic](../phpstan-analysis-business-logic.md)
-- [Business Logic Factory & Seeder Audit](../business-logic-factory-seeder-audit.md)
-- [Testing Business Behavior Supreme Rule](../testing-business-behavior-supreme-rule.md)
+- [Business Logic Factory & Seeder Audit](raccolta-verifiche-parte-b.md#business-logic-factory-seeder-audit-302a78e1f9)
+- [Testing Business Behavior Supreme Rule](raccolta-verifiche-parte-b.md#testing-business-behavior-supreme-rule-07f235681e)
 - [<nome progetto> Factory Issues Analysis](../laravel/modules/<nome progetto>/docs/factory-issues-analysis.md)
 - [<nome progetto> Factory Issues Analysis](../laravel/modules/<nome progetto>/docs/factory-issues-analysis.md)
 
@@ -3927,26 +3475,7 @@ Al completamento di tutte le best practices:
 
 ## folio volt best practices
 
-Fonte `folio-volt-best-practices.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "folio volt best practices"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "folio volt best practices"
-issues: []
-discussions: []
-module: theme
-topic: folio-volt-best-practices
-canonical: ../../../Themes/docs/shared-components/folio-volt-best-practices-Modules.md
-status: stub
-~~~
-
-</details>
+Fonte `folio-volt-best-practices.md` · stato stub
 
 See canonical documentation: ../../../Themes/docs/shared-components/folio-volt-best-practices-Modules.md
 
@@ -3956,22 +3485,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/folio-volt-b
 ## upgrade guide
 
 Fonte `laravel-13-upgrade/upgrade-guide.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "upgrade guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "upgrade guide"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Guida all'Upgrade Laravel 13
 
@@ -4030,7 +3543,7 @@ Dopo l'aggiornamento, è necessario verificare l'integrità del codice con:
 
 ## upgrade guide
 
-Fonte `laravel-13-upgrade/upgrade_guide.md`
+Fonte `laravel-13-upgrade/upgrade_guide.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -4049,57 +3562,7 @@ superseded_by: upgrade-guide.md
 
 </details>
 
-# Guida all'Upgrade Laravel 13
-
-## Introduzione
-Questo documento descrive la procedura e lo stato dell'upgrade del progetto Laraxot a Laravel 13. Il progetto utilizza un'architettura modulare basata su `nWidart/laravel-modules`, che richiede l'aggiornamento simultaneo del pacchetto alla versione 13.
-
-## Requisiti di Sistema
-- **PHP**: ^8.3 (Obbligatorio)
-- **Composer**: Wikimedia Composer Merge Plugin abilitato
-
-## Stato dell'Upgrade (2026-05-05)
-
-### Root Project
-- [x] PHP aggiornato a `^8.3` in `laravel/composer.json`.
-- [x] `laravel/framework` aggiornato a `^13.0`.
-- [x] `nwidart/laravel-modules` aggiornato a `^13.0`.
-- [x] Configurazione `merge-plugin` verificata.
-
-### Moduli (35 totali)
-Tutti i moduli nella cartella `laravel/Modules/` sono stati aggiornati con:
-- PHP ^8.3
-- Laravel Framework ^13.0
-- Laravel Modules ^13.0 (dove applicabile)
-- Documentazione individuale in `docs/laravel-13-upgrade.md`.
-
-### Temi (3 totali)
-- [x] **Zero**: Aggiornato `composer.json` e documentazione.
-- [x] **One**: Aggiornato `composer.json` e documentazione.
-- [ ] **Three** (ex `Theme_One`, rinominato 2026-05-26): nessun `composer.json` trovato, solo documentazione di stile.
-
-## Procedura Post-Aggiornamento
-Una volta terminati gli aggiornamenti dei file, eseguire i seguenti comandi dalla directory `laravel/`:
-
-```bash
-# Sincronizzazione dipendenze
-composer go
-
-# Pulizia cache
-php artisan optimize:clear
-
-# Pubblicazione stub aggiornati
-php artisan module:publish-stubs
-```
-
-## Quality Gates
-Dopo l'aggiornamento, è necessario verificare l'integrità del codice con:
-- `php artisan module:analyse` (o singolarmente nei moduli)
-- `php artisan test`
-
-## Riferimenti
-- [Laravel Modules Documentation (v13)](https://laravelmodules.com/docs/13/getting-started/introduction)
-- [nWidart/laravel-modules GitHub](https://github.com/nWidart/laravel-modules)
+Testo uguale o quasi a [upgrade guide](#upgrade-guide-3ac48232ed). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-conoscenza.md`.
 
 
 <a id="laravel-sushi-guide-2d08c2c2a0"></a>
@@ -4107,22 +3570,6 @@ Dopo l'aggiornamento, è necessario verificare l'integrità del codice con:
 ## laravel sushi guide
 
 Fonte `laravel-sushi-guide.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "laravel sushi guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "laravel sushi guide"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Laravel Sushi: Guida Completa
 
@@ -4341,7 +3788,7 @@ Rappresenta un equilibrio ottimale tra la semplicità degli array PHP e la poten
 
 ## laravel sushi guide
 
-Fonte `laravel_sushi_guide.md`
+Fonte `laravel_sushi_guide.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -4360,257 +3807,29 @@ superseded_by: laravel-sushi-guide.md
 
 </details>
 
-# Laravel Sushi: Guida Completa
-
-## Cos'è Laravel Sushi?
-
-Laravel Sushi è un pacchetto creato da Caleb Porzio che fornisce un "driver array" per Eloquent, permettendo di utilizzare modelli Eloquent popolati da array statici o dati a runtime invece che da tabelle di database. Essenzialmente, trasforma array PHP in modelli Eloquent completamente funzionanti.
-
-## Come Funziona Sushi
-
-Sotto il cofano, Sushi crea e memorizza nella cache un database SQLite specifico per ogni modello che utilizza il trait. Quando si definisce un modello con Sushi:
-
-1. Sushi crea automaticamente una migrazione SQLite e una tabella
-2. Popola la tabella con i dati forniti nel modello
-3. Memorizza il database SQLite in cache per migliorare le performance
-4. Se non può memorizzare in cache un file .sqlite, utilizza un database SQLite in memoria
-
-## Requisiti
-
-- Estensione PHP [pdo-sqlite](https://www.php.net/manual/en/ref.pdo-sqlite.php) installata sul server
-- Laravel 5.8 o superiore
-
-## Installazione
-
-```bash
-composer require calebporzio/sushi
-```
-
-## Utilizzo Base
-
-L'implementazione di Sushi richiede due semplici passaggi:
-
-1. Aggiungere il trait `\Sushi\Sushi` al modello
-2. Definire una proprietà `$rows` contenente i dati o implementare un metodo `getRows()`
-
-Esempio base:
-
-```php
-<?php
-
-namespace Modules\Geo\Models;
-
-use Illuminate\Database\Eloquent\Model;
-use Sushi\Sushi;
-
-class Region extends Model
-{
-    use Sushi;
-
-    protected $rows = [
-        [
-            'code' => 'LOM',
-            'name' => 'Lombardia',
-        ],
-        [
-            'code' => 'LAZ',
-            'name' => 'Lazio',
-        ],
-        // Altri dati...
-    ];
-}
-```
-
-Ora è possibile utilizzare questo modello come qualsiasi altro modello Eloquent:
-
-```php
-$regionName = Region::whereCode('LOM')->first()->name; // "Lombardia"
-```
-
-## Caratteristiche Principali
-
-### 1. Dati Statici vs Dinamici
-
-**Approccio Statico** (usando `$rows`):
-```php
-protected $rows = [
-    ['id' => 1, 'name' => 'Lombardia'],
-    ['id' => 2, 'name' => 'Lazio'],
-];
-```
-
-**Approccio Dinamico** (usando `getRows()`):
-```php
-public function getRows()
-{
-    // Carica dati da file JSON, API esterna o qualsiasi fonte
-    return json_decode(file_get_contents(
-        module_path('Geo', 'resources/json/regions.json')
-    ), true);
-}
-```
-
-### 2. Relazioni
-
-I modelli Sushi possono avere relazioni con altri modelli Eloquent standard:
-
-```php
-// Un modello Sushi
-class Province extends Model
-{
-    use Sushi;
-
-    protected $rows = [
-        ['id' => 1, 'code' => 'MI', 'name' => 'Milano', 'region_id' => 1],
-        ['id' => 2, 'code' => 'RM', 'name' => 'Roma', 'region_id' => 2],
-    ];
-
-    public function region()
-    {
-        return $this->belongsTo(Region::class);
-    }
-
-    public function comuni()
-    {
-        return $this->hasMany(Comune::class);
-    }
-}
-```
-
-### 3. Schema Personalizzato
-
-È possibile definire uno schema personalizzato per i campi:
-
-```php
-protected $schema = [
-    'population' => 'integer',
-    'latitude' => 'float',
-    'longitude' => 'float',
-    'is_active' => 'boolean',
-];
-```
-
-### 4. Personalizzazione della Migrazione
-
-Si può personalizzare la tabella SQLite generata:
-
-```php
-protected function afterMigrate(Blueprint $table)
-{
-    $table->index('code');
-    $table->unique(['region_id', 'code']);
-}
-```
-
-## Vantaggi di Sushi
-
-1. **Semplicità**: Implementazione veloce senza necessità di migrazioni o tabelle
-2. **Performance**: Eccellente per dataset piccoli e medi (fino a 10-20k record)
-3. **API Eloquent Completa**: Supporta quasi tutte le funzionalità di Eloquent (query, relazioni, eager loading)
-4. **Caching Automatico**: Crea e memorizza automaticamente in cache il database SQLite
-5. **Nessun Database Esterno**: Ideale per dati statici o semi-statici
-6. **Testabilità**: Facile da testare poiché i dati sono definiti nel codice
-7. **Versionamento**: I dati vengono versionati con il codice in Git
-
-## Limitazioni
-
-1. **Non Adatto per Dataset Enormi**: Performance degradate con dataset molto grandi (>50k record)
-2. **No Query Cross-Database**: Le query `whereHas()` tra modelli Sushi e modelli database standard non funzionano
-3. **Dipendenza da SQLite**: Richiede l'estensione pdo-sqlite
-4. **No Streaming**: Carica tutti i dati in memoria
-5. **Limitazioni nelle Transazioni**: Non è possibile utilizzare transazioni tra modelli Sushi e modelli database standard
-
-## Pattern di Utilizzo Consigliati
-
-### 1. Dati di Riferimento Statici
-Ideale per dati che cambiano raramente come regioni, province, comuni, CAP, codici valuta, lingue, ecc.
-
-### 2. Dati di Configurazione
-Perfetto per configurazioni di sistema, settaggi, opzioni predefinite.
-
-### 3. Enum Avanzati
-Alternativa potente agli enum PHP quando servono relazioni e query.
-
-### 4. Dataset di Medie Dimensioni
-Efficiente per dataset fino a 10-20k record che non richiedono query complesse.
-
-### 5. Prototipi e POC
-Eccellente per prototipazione rapida e proof-of-concept.
-
-## Considerazioni sulle Performance
-
-- **Dataset <1k records**: Performance eccellenti, praticamente istantanee
-- **Dataset 1k-10k records**: Performance molto buone
-- **Dataset 10k-50k records**: Performance accettabili per molti casi d'uso
-- **Dataset >50k records**: Considerare alternative come database tradizionali
-
-## Alternativa: JSON vs Sushi
-
-| Caratteristica | JSON Diretto | Sushi |
-|----------------|--------------|-------|
-| Semplicità | Alta | Media |
-| API Eloquent | No | Sì |
-| Relazioni | No | Sì |
-| Performance | Alta per lettura diretta | Media-Alta |
-| Manutenibilità | Media | Alta |
-| Tipizzazione | Manuale | Automatica |
-| Query Complesse | No | Sì |
-
-## Conclusioni
-
-Laravel Sushi è un'eccellente soluzione per:
-- Dati di riferimento statici o semi-statici
-- Dataset di piccole e medie dimensioni
-- Quando si desidera l'API completa di Eloquent
-- Quando non si vuole creare e mantenere tabelle di database
-
-Rappresenta un equilibrio ottimale tra la semplicità degli array PHP e la potenza dei modelli Eloquent, rendendo la gestione dei dati di riferimento molto più elegante e manutenibile.
-
-## Risorse Utili
-
-- [Repository ufficiale di Laravel Sushi](https://github.com/calebporzio/sushi)
-- [Documentazione di Laravel Eloquent](https://laravel.com/project_docs/eloquent)
-- [Estensione PDO SQLite](https://www.php.net/manual/en/ref.pdo-sqlite.php)
+Testo uguale o quasi a [laravel sushi guide](#laravel-sushi-guide-2d08c2c2a0). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-conoscenza.md`.
 
 
 <a id="best-practices-615a7e793c"></a>
 
-## best practices
+## Laraxot Best Practices
 
-Fonte `laraxot/best-practices.md`
+Fonte `laraxot/best-practices.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+#### Form Schema Best Practices
 
-~~~yaml
-title: "best practices"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "best practices"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Laraxot Best Practices
-
-## Form Schema Best Practices
-
-### Campi da Escludere
+##### Campi da Escludere
 - `created_at`: gestito automaticamente da Laravel
 - `updated_at`: gestito automaticamente da Laravel
 - Qualsiasi campo gestito da traits (es: Updater trait)
 - Campi di sistema che non devono essere modificati dall'utente
 
-### Campi da Includere
+##### Campi da Includere
 - Campi del modello che l'utente deve poter modificare
 - Relazioni che devono essere gestite attraverso il form
 - Campi virtuali necessari per la logica del form
 
-### Implementazione
+##### Implementazione
 ```php
 public static function getFormSchema(): array
 {
@@ -4618,7 +3837,7 @@ public static function getFormSchema(): array
         // Campi modificabili dall'utente
         TextInput::make('name')->required(),
         Select::make('type')->options([...]),
-
+        
         // NO: Non includere campi automatici
         // TextInput::make('created_at')
         // TextInput::make('updated_at')
@@ -4626,16 +3845,16 @@ public static function getFormSchema(): array
 }
 ```
 
-## Traduzioni
+#### Traduzioni
 
-### Regole Generali
+##### Regole Generali
 1. MAI rimuovere traduzioni esistenti
 2. Le traduzioni servono come documentazione completa del modulo
 3. Mantenere anche le traduzioni per campi non presenti nel form
 4. Aggiungere nuove traduzioni quando necessario
 5. Correggere e migliorare le traduzioni esistenti
 
-### Struttura File Traduzioni
+##### Struttura File Traduzioni
 ```php
 return [
     'resources' => [
@@ -4644,7 +3863,7 @@ return [
                 // Campi del form
                 'name' => 'Nome',
                 'type' => 'Tipo',
-
+                
                 // Campi automatici (da mantenere)
                 'created_at' => 'Data Creazione',
                 'updated_at' => 'Ultima Modifica'
@@ -4654,20 +3873,20 @@ return [
 ];
 ```
 
-### LangServiceProvider
+##### LangServiceProvider
 - Non utilizzare `->label()` nei componenti Filament
 - Le etichette vengono gestite automaticamente
 - Le traduzioni sono basate sulla struttura del modulo e della classe
 
-## XotBaseResource
+#### XotBaseResource
 
-### Regole di Estensione
+##### Regole di Estensione
 1. Implementare `public static function getFormSchema(): array`
 2. NON implementare il metodo `form(Form $form): Form`
 3. NON definire `protected static ?string $navigationIcon`
 4. La navigazione è gestita interamente da XotBaseResource
 
-### Esempio di Implementazione
+##### Esempio di Implementazione
 ```php
 class MyResource extends XotBaseResource
 {
@@ -4683,19 +3902,19 @@ class MyResource extends XotBaseResource
 }
 ```
 
-## Architettura
+#### Architettura
 
-### Modelli
+##### Modelli
 - Utilizzare traits per funzionalità comuni
 - Implementare relazioni in modo chiaro e documentato
 - Definire correttamente i fillable fields
 
-### Forms
+##### Forms
 - Separare la logica di validazione in Form Requests
 - Utilizzare i componenti Filament appropriati
 - Implementare la validazione lato client quando possibile
 
-### Views
+##### Views
 - Utilizzare Blade components per la riusabilità
 - Implementare la localizzazione per tutti i testi
 - Seguire una struttura modulare
@@ -4706,26 +3925,6 @@ class MyResource extends XotBaseResource
 ## Wiki Sacred Structure Rule
 
 Fonte `llm-wiki/concepts/wiki-sacred-structure-rule.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "wiki sacred structure rule"
-issues: []
-discussions: []
-title: "Wiki Sacred Structure Rule"
-type: concept
-sources: ["../../wiki/concepts/wiki-sacred-structure-rule.md"]
-confidence: high
-created: 2026-04-21
-updated: 2026-04-21
-tags: [wiki, governance, structure]
-related:
-  - concepts/no-docs-archive-rule.md
-status: draft
-~~~
-
-</details>
 
 The canonical wiki folders are protected and must be preserved:
 
@@ -4741,13 +3940,16 @@ The canonical wiki folders are protected and must be preserved:
 
 <a id="index-f8a87b09f0"></a>
 
-## index
+## Geo Module Wiki Index
 
-Fonte `llm-wiki/index.md`
+Fonte `llm-wiki/index.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+> **Module**: Geo
+> **Purpose**: Module-specific knowledge catalog
+> **Created**: 2026-04-15
 
-~~~yaml
+---
+
 title: "index"
 type: note
 tags: [documentation]
@@ -4756,63 +3958,50 @@ updated: 2026-09-26
 qmd: "index"
 issues: []
 discussions: []
-status: draft
-~~~
+#### Concepts
 
-</details>
-
-# Geo Module Wiki Index
-
-> **Module**: Geo
-> **Purpose**: Module-specific knowledge catalog
-> **Created**: 2026-04-15
-
----
-
-## Concepts
-
-- [Litelement in JS only rule](../wiki/concepts/litelement-in-js-only-rule.md)
-- [No docs archive rule](../wiki/concepts/no-docs-archive-rule.md)
+- [Litelement in JS only rule](../../llm-wiki/concepts/litelement-in-js-only-rule.md)
+- [No docs archive rule](../../llm-wiki/concepts/no-docs-archive-rule.md)
 - [Wiki sacred structure rule](raccolta-conoscenza.md#wiki-sacred-structure-rule-bf04b78220)
-- [CoordinatePicker Architecture](concepts/coordinate-picker-architecture.md)
+- [CoordinatePicker Architecture](../../llm-wiki/concepts/coordinate-picker-architecture.md)
 
-## Entities
+#### Entities
 
 _No entity pages created yet_
 
-## Sources
+#### Sources
 
 _No source summaries created yet_
 
-## Patterns
+#### Patterns
 
 _No pattern pages created yet_
 
-## Decisions
+#### Decisions
 
 _No architecture decision records yet_
 
-## Troubleshooting
+#### Troubleshooting
 
 _No troubleshooting pages created yet_
 
 ---
 
-## Statistics
+#### Statistics
 
 - **Total Pages**: 3
 - **Last Ingestion**: 2026-04-21
 - **Last Lint**: None yet
 
-## Project Wiki Cross-References
+#### Project Wiki Cross-References
 
-### Related Project Concepts
+##### Related Project Concepts
 
-- [Laraxot Architecture](../../docs/wiki/concepts/laraxot-architecture.md)
-- [Actions Over Services](../../../../../docs/wiki/concepts/actions-over-services.md)
-- [PHPStan Level 10](../../docs/wiki/concepts/phpstan-level10.md)
+- [Laraxot Architecture](../concepts/laraxot-architecture.md)
+- [Actions Over Services](../../../../../../docs/wiki/concepts/actions-over-services.md)
+- [PHPStan Level 10](../concepts/phpstan-level10.md)
 
-## Module's Role in Project
+#### Module's Role in Project
 
 _Geo provides specific functionality for the Laraxot ecosystem._
 
@@ -4821,13 +4010,16 @@ See [project wiki](../index.md) for cross-module integration.
 
 <a id="log-83653df804"></a>
 
-## log
+## Geo Activity Log
 
-Fonte `llm-wiki/log.md`
+Fonte `llm-wiki/log.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+> **Module**: Geo
+> **Purpose**: Append-only chronological record of wiki activity
+> **Created**: 2026-04-21
 
-~~~yaml
+---
+
 title: "log"
 type: note
 tags: [documentation]
@@ -4836,25 +4028,12 @@ updated: 2026-09-26
 qmd: "log"
 issues: []
 discussions: []
-status: draft
-~~~
-
-</details>
-
-# Geo Activity Log
-
-> **Module**: Geo
-> **Purpose**: Append-only chronological record of wiki activity
-> **Created**: 2026-04-21
-
----
-
-## [2026-04-21] governance | no docs/archive in Geo documentation flow
+#### [2026-04-21] governance | no docs/archive in Geo documentation flow
 - Added concept: `concepts/no-docs-archive-rule.md`
 - Updated index with new concept and statistics
 - Reinforced AGENTS directive to keep `docs/archive/` legacy read-only
 
-## [2026-04-21] governance | wiki sacred structure rule
+#### [2026-04-21] governance | wiki sacred structure rule
 - Added concept: `concepts/wiki-sacred-structure-rule.md`
 - Confirmed canonical folder contract includes `_archive` and `_templates`
 - Updated index total pages
@@ -4865,22 +4044,6 @@ status: draft
 ## module reusability guidelines
 
 Fonte `module-reusability-guidelines.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "module reusability guidelines"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "module reusability guidelines"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Linee Guida per la Riusabilità dei Moduli Laraxot
 
@@ -5130,22 +4293,6 @@ class <nome progetto>SpecificService
 
 Fonte `navigation/guide.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "guide"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # 🧭 Navigation Guide - Trova Quello Che Ti Serve
 
 > **GUIDA ALLA NAVIGAZIONE** - Dove trovare ogni argomento nella documentazione PTVX.
@@ -5157,8 +4304,8 @@ status: draft
 | **Filament 4** | [framework-specifics.md](raccolta-funzionalita.md#framework-specifics-25f07c0768) | Resources, Actions, Forms |
 | **Livewire 3** | [framework-specifics.md](raccolta-funzionalita.md#framework-specifics-25f07c0768) | Componenti reattivi |
 | **Laravel Boost MCP** | [laravel-boost.md](raccolta-funzionalita.md#laravel-boost-50fb2a4ac7) | Strumenti AI e automazione |
-| **Testing (Pest)** | [code-quality.md](raccolta-verifiche.md#code-quality-bb2130d510) | Test automatici |
-| **PHPStan Level 10** | [code-quality.md](raccolta-verifiche.md#code-quality-bb2130d510) | Analisi statica |
+| **Testing (Pest)** | [code-quality.md](raccolta-verifiche-parte-b.md#code-quality-bb2130d510) | Test automatici |
+| **PHPStan Level 10** | [code-quality.md](raccolta-verifiche-parte-b.md#code-quality-bb2130d510) | Analisi statica |
 | **Traduzioni** | [documentation-policy.md](raccolta-sicurezza.md#documentation-policy-5401b3b060) | Sistema i18n |
 | **Modelli Eloquent** | [eloquent-properties.md](raccolta-funzionalita.md#eloquent-properties-a3a4796276) | ORM e relazioni |
 | **Struttura Moduli** | [module-structure.md](raccolta-funzionalita.md#module-structure-a4929f00ef) | Organizzazione moduli |
@@ -5202,9 +4349,9 @@ docs/
 ## 🏷️ Tag e Categorie
 
 ### Per Ruolo
-- **👨‍💻 Sviluppatore Backend** → [Architettura](raccolta-architettura.md#architecture-rules-ac19b1d122), [Qualità Codice](raccolta-verifiche.md#code-quality-bb2130d510)
+- **👨‍💻 Sviluppatore Backend** → [Architettura](raccolta-architettura.md#architecture-rules-ac19b1d122), [Qualità Codice](raccolta-verifiche-parte-b.md#code-quality-bb2130d510)
 - **🎨 Frontend Developer** → [Framework Specifici](raccolta-funzionalita.md#framework-specifics-25f07c0768), [UI Components](raccolta-interfaccia.md)
-- **🧪 QA/Tester** → [Testing](raccolta-verifiche.md#code-quality-bb2130d510), [Common Pitfalls](raccolta-funzionalita.md#common-pitfalls-6375144603)
+- **🧪 QA/Tester** → [Testing](raccolta-verifiche-parte-b.md#code-quality-bb2130d510), [Common Pitfalls](raccolta-funzionalita.md#common-pitfalls-6375144603)
 - **📚 Technical Writer** → [Documentation Policy](raccolta-sicurezza.md#documentation-policy-5401b3b060)
 
 ### Per Framework
@@ -5215,8 +4362,8 @@ docs/
 
 ### Per Task
 - **Nuovo Modulo** → [Module Structure](raccolta-funzionalita.md#module-structure-a4929f00ef)
-- **Fix Bug** → [Common Pitfalls](raccolta-funzionalita.md#common-pitfalls-6375144603), [Troubleshooting](../../troubleshooting)
-- **Code Review** → [Code Quality](raccolta-verifiche.md#code-quality-bb2130d510), [Conventions](raccolta-funzionalita-parte-a.md#conventions-1ebc7643b4)
+- **Fix Bug** → [Common Pitfalls](raccolta-funzionalita.md#common-pitfalls-6375144603), [Troubleshooting](raccolta-diagnostica.md)
+- **Code Review** → [Code Quality](raccolta-verifiche-parte-b.md#code-quality-bb2130d510), [Conventions](raccolta-funzionalita.md#conventions-1ebc7643b4)
 - **Deploy** → [Development Tasks](raccolta-funzionalita.md#development-tasks-0ec1ab1ed5)
 
 ## 🔍 Ricerca Avanzata
@@ -5225,7 +4372,7 @@ docs/
 - **PDF** → Cerca "html2pdf" in [Xot Module](../../../../Xot/docs)
 - **Email** → [Notify Module](../../../../Notify/docs)
 - **Database** → [Migration Rules](../../Modules/Xot/docs/migrations/)
-- **Testing** → [Pest Guide](raccolta-verifiche.md#code-quality-bb2130d510)
+- **Testing** → [Pest Guide](raccolta-verifiche-parte-b.md#code-quality-bb2130d510)
 
 ### Per Modulo Specifico
 - **Xot** → [Core Framework](../../../../Xot/docs)
@@ -5245,7 +4392,7 @@ docs/
 ## 🚀 Workflow Consigliato
 
 ### Per Nuovo Sviluppatore
-1. **[Getting Started](raccolta-funzionalita-parte-b.md#getting-started-8bb78c8546)** (5 min)
+1. **[Getting Started](raccolta-funzionalita-parte-a.md#getting-started-8bb78c8546)** (5 min)
 2. **[Core Rules](../claude/core.md)** (10 min)
 3. **[Architecture](raccolta-architettura.md#architecture-rules-ac19b1d122)** (15 min)
 4. **[Common Pitfalls](raccolta-funzionalita.md#common-pitfalls-6375144603)** (10 min)
@@ -5253,7 +4400,7 @@ docs/
 ### Per Task Specifico
 1. **Quick Reference** → [Errori](raccolta-diagnostica.md#errors-ffc0a012da)
 2. **Approfondimento** → File specifico in `claude/`
-3. **Esempi** → [Patterns](../../patterns) o [Best Practices](../../best-practices)
+3. **Esempi** → [Patterns](raccolta-architettura-parte-a.md) o [Best Practices](raccolta-conoscenza.md)
 
 ---
 
@@ -5264,1067 +4411,19 @@ docs/
 
 <a id="philosophy-7b0270b522"></a>
 
-## PHILOSOPHY
+## Geo Module Philosophy
 
-Fonte `philosophy.md`
+Fonte `philosophy.md` · stato active
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [PHILOSOPHY](#philosophy-0ecf9cd08d). Originale: `git cat-file -p 54947b44adee463da9875f8ff4e68fee4e05f469`.
 
-~~~yaml
-title: "PHILOSOPHY"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-10-25
-qmd: "PHILOSOPHY"
-issues: []
-discussions: []
-status: active
-~~~
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+> Sintesi condivisa lato tema: `Themes/*/docs/shared-components/philosophy.md`. Questo file resta il riferimento pieno del modulo Geo (v2.0).
+~~~~~~
 
 </details>
-
-# Geo Module Philosophy
-
-> Sintesi condivisa lato tema: `Themes/*/docs/shared-components/philosophy.md`. Questo file resta il riferimento pieno del modulo Geo (v2.0).
-
-**Platform**: FixCity
-**Language**: Italiano/English (bilingual)
-**Version**: 2.0
-**Compliance**: PHPStan Level 10, Filament v5, Laravel 13
-
----
-## RELIGIONE
-
-The Geo module is built on three unshakeable dogmas:
-
-1. **Every entity has geography** — coordinates and addresses are not optional features; they are core identity. A location without lat/lng is incomplete. An address without normalization is noise.
-
-2. **Multi-provider geocoding is secular** — no single provider (Google, Mapbox, Here, Nominatim) owns the truth. The module treats them as interchangeable strategies. Fallback chains are not a bug; they are the architecture. Open-source providers (Nominatim, Photon) have equal standing to commercial APIs.
-
-3. **Polymorphic addresses scale** — any model (Ticket, Client, Facility, Landmark) can own addresses through morph relations. No Service class, no special table per entity. A single Address table with polymorphic model_type/model_id is simpler and more flexible than inheritance or trait replication.
-
----
-
-## FILOSOFIA
-
-### Why 71 Actions?
-
-**71 Actions = Explicitness at Scale**
-
-The Geo module does not hide complexity in Services. Instead, it distributes it across 71 focused, single-responsibility Actions:
-
-- **7 top-level entry actions** (GetCoordinatesAction, GetAddressDataFromFullAddressAction, etc.)
-- **9 provider-specific actions per geocoder** (GoogleMaps, Mapbox, Here, Nominatim, Photon, Bing, OpenCage, LocationIQ)
-- **10 support actions** (Distance, Elevation, TimeZone, Polygon containment, Routing)
-- **15+ geo-data actions** (Load Italian regions/provinces/cities, validate hierarchy, clear cache)
-- **20+ map/widget actions** (Build payloads, export, cluster, stats)
-- **Additional: Filament bulk actions, form components, filtering**
-
-**Each action is a verb, not a container.** GetAddressFromGoogleMapsAction does one thing: contact Google's API and return AddressData. GetDistanceMatrixAction calls Google's distance matrix. ClusterLocationsAction clusters by proximity.
-
-**Anti-Pattern: Services**
-
-```php
-// NO
-class GeoService {
-    public function getCoordinates(...) { /* 50 lines */ }
-    public function getAddress(...) { /* 100 lines */ }
-    public function calculateDistance(...) { /* 80 lines */ }
-    public function loadItaly(...) { /* 30 lines */ }
-    // ... 200+ more lines mixing concerns
-}
-
-// YES
-class GetCoordinatesAction { /* 20 lines, single concern */ }
-class GetAddressFromGoogleMapsAction { /* 25 lines */ }
-class CalculateGeoDistanceAction { /* 15 lines */ }
-class LoadGeoHierarchyAction { /* 40 lines */ }
-```
-
-Services hide complexity. Actions expose it. When you call an Action, you know exactly what you get. When you call GeoService::getCoordinates(), is it queued? Cached? Using which provider? Using 71 Actions means:
-
-- **Testability**: Mock one action, not a 300-line monster.
-- **Composability**: Chain actions declaratively; each is a building block.
-- **Type safety**: PHPStan can resolve the exact return type of GetAddressFromGoogleMapsAction::execute().
-- **Readability**: The call stack reads like prose: "Get Address from Google, then Calculate Distance, then Cluster."
-
----
-
-## POLITICA
-
-**Policy 1: Coordinate Precision & EPSG:4326**
-
-All coordinates are WGS84 (EPSG:4326) — latitude -90..90, longitude -180..180, floats (not decimals). Store as FLOAT(10,8) in MySQL for sub-meter precision. Never round latitude/longitude in application code unless explicitly normalizing.
-
-```php
-// GOOD: Store full precision
-$address->latitude = 45.46273894;
-$address->longitude = 9.18795394;
-
-// BAD: Rounding loses precision
-$address->latitude = round(45.46, 2); // 45 meters of error
-```
-
-**Policy 2: Address Normalization**
-
-- Addresses come from geocoders in different formats (Google returns "Piazza del Duomo, 1, 20122 Milano, Italy"; Nominatim returns "Piazza del Duomo, Milano, MI, 20122, IT").
-- Normalize to **AddressData** schema: route, street_number, locality, postal_code, administrative_area_level_1/2/3, country, formatted_address.
-- AddressData is immutable. Once set, it represents the canonical form returned by the chosen provider.
-- The Address model extends AddressData with metadata: name, is_primary, extra_data (provider-specific quirks).
-
-**Policy 3: Scopes & Hierarchy**
-
-Italian geography is hierarchical:
-
-```
-Region (Lombardia) → Province (Milano) → Locality (Milano) → CAP (20122)
-```
-
-Use scopes for filtering:
-
-```php
-// Find models in a region
-Model::inRegion('Lombardia')->get();
-
-// Find models in a province
-Model::inProvince('Milano')->get();
-
-// Find models in a city
-Model::inCity('Milano')->get();
-
-// Find models by postal code
-Model::inPostalCode('20122')->get();
-```
-
-These scopes query via Address morphs. They are more readable than building your own whereHas chains.
-
-**Policy 4: Polymorphic Addresses Over Duplication**
-
-One Address table. 1M records is one query with indexes. Morphs cost nothing at query time if eager-loaded.
-
-```php
-// GOOD: One Address table, polymorphic morphs
-$ticket->addresses; // Calls Address::where('model_type', Ticket::class)
-$client->addresses; // Calls Address::where('model_type', Client::class)
-
-// BAD: Separate tables for each entity
-TicketAddress, ClientAddress, FacilityAddress // Database entropy
-```
-
-**Policy 5: Open-Source Geocoders First**
-
-GetAddressDataFromFullAddressAction defaults to Google Maps (configured in GEO_DRIVER env). But Nominatim (OpenStreetMap) is in the fallback chain by default. It requires no API key and respects a 1 request/second rate limit.
-
-For organizations respecting open data, prefer:
-
-1. Nominatim (free, OSM-based, no auth)
-2. Photon (fast, free, no auth)
-3. Bing Maps (free tier 125k req/year)
-4. Google (pay-as-you-go, higher QPS)
-
-The provider chain is in config('geo.driver'). Change at runtime without code changes.
-
----
-
-## SCOPO
-
-**What problem does Geo solve in FixCity?**
-
-FixCity is a civic technology platform. Citizens and technicians report issues (buche, plafoniere rotte, alberi pericolanti) at specific locations. Every ticket is a point on a map.
-
-Geo solves:
-
-1. **"Where am I?"** — Ticket::nearbyDistance() or via map UI — find all tickets within 500m.
-2. **"Where are technicians?"** — Route optimization. A technician in Milano sees only tickets in Milano neighborhoods, not Monza. Scopes + Geo trait.
-3. **"Normalize the mess"** — Citizens enter "Via Dante 25, MI" (missing cap, misspelled street). Geocode it → get canonical "Via Dante Alighieri, 25, 20123 Milano, Lombardia, Italia". Add it to Address table.
-4. **"Map clustering"** — 10k tickets in Milano. Leaflet cluster them by zoom level (Geo's ClusterLocationsAction feeds the widget).
-5. **"Distance heuristics"** — Dispatch tickets to nearest technician. CalculateGeoDistanceAction (Haversine SQL) ranks by distance.
-6. **"Geography metadata"** — Regione, Provincia, CAP from ANPR (Italian registry). LoadGeoHierarchyAction loads them once into Sushi models (Region, Province, Comune, GeoNamesCap). Query them without API calls.
-
-**Geo is the geographic spine of FixCity.** Without it, tickets float in space. With it, they anchor to neighborhoods, routes, responsibility zones, and dispatch logic.
-
----
-
-## ZEN
-
-> The module whispers: "Every address contains its coordinates. Every coordinate contains a place. Every place belongs to a region. Query without joining—use scopes. Normalize once, use forever. Fallback chains are not failure; they are humility."
-
-Zen of Geo:
-
-- **Simplicity hiding depth**: A single Address table, polymorphic, indexed on model_type + model_id + locality. Queries are fast because the design is simple.
-- **Composition over configuration**: 71 Actions, each small and composable. Chain them without decorators.
-- **Open data priority**: Italian regions/provinces/cities loaded from JSON via Sushi. No external API call needed.
-- **Humility**: No provider owns truth. Google fails? Nominatim tries. Both fail? Notification and return null. No exception noise.
-- **Precision without perfection**: WGS84 floats are sub-meter precise. That's enough. Perfectionism (degree-minute-second, different EPSG codes) is overthinking.
-
----
-
-## LIBRERIE DA INSTALLARE
-
-Geo does not hard-require external libraries. Its dependencies are:
-
-**Core (already in composer.json)**:
-- `laravel/framework` (12) — Eloquent, migrations, config
-- `spatie/laravel-queueable-action` — Queueable actions (async/background jobs)
-- `filament/filament` (5) — Filament resources, bulk actions, form fields
-- `spatie/data-transfer-object` — Type-safe DTOs (AddressData, CoordinatesData, etc.)
-- `webmozart/assert` — Assertion library for type checks
-
-**Recommended for Frontend Maps**:
-
-1. **Leaflet.js** (MIT) — Lightweight map library, no API key required.
-   ```bash
-   npm install leaflet
-   ```
-   Use in `map-lit` Web Component or Filament Map widget. Supports OpenStreetMap tiles.
-
-2. **OpenStreetMap (Nominatim)** — Free reverse geocoding and search, OSM data.
-   No installation. API endpoint: `https://nominatim.openstreetmap.org/`
-
-3. **Google Maps SDK** (free tier 200 USD/month)
-   ```bash
-   npm install @googlemaps/js-api-loader
-   ```
-   Or use via HTTP REST API (already used in Actions).
-
-4. **Mapbox GL JS** (Optional, for advanced styling)
-   ```bash
-   npm install mapbox-gl
-   ```
-
-5. **Leaflet.markercluster** (MIT) — Cluster markers on zoom.
-   ```bash
-   npm install leaflet.markercluster
-   ```
-
-**Optional Laravel Packages**:
-
-- `laravel-sushi/laravel-sushi` (v2) — In-memory SQLite for Geo hierarchy (Region, Province, etc.). Already used for ANPR data.
-- `spatie/laravel-medialibrary` — Attach photos to locations (not in current scope, but useful for before/after images on tickets).
-
-**Do NOT install**:
-
-- `google/apiclient` — Geo uses Guzzle/Http facade instead (lighter).
-- `geomagick` or `imagick` for geo image processing — out of scope.
-- `laravel-geolocation` or similar all-in-one packages — they hide the Geo module's composability.
-
----
-
-## FUTURE IMPLEMENTAZIONI
-
-**1. Routing & Optimization (Google Maps Directions API)**
-
-```php
-// Planned Action
-class OptimizeRouteAction extends QueueableAction
-{
-    public function execute(array $stops, bool $optimize = true): RouteData
-    {
-        // Input: [Milano, Como, Lecco] coordinates
-        // Google Directions API with waypoints
-        // Output: optimized order + duration + polyline
-    }
-}
-
-// Usage
-$route = OptimizeRouteAction::dispatch($ticketCoordinates);
-// Tech dispatch: "Your route today: Ticket A → Ticket B → Ticket C (2h 14m)"
-```
-
-**2. Distance Matrix for Batch Routing**
-
-```php
-class CalculateDistanceMatrixAction extends QueueableAction
-{
-    public function execute(array $origins, array $destinations): array
-    {
-        // Input: 5 technicians, 30 tickets
-        // Google Distance Matrix API (1 call, 150 elements)
-        // Output: matrix[tech_id][ticket_id] = distance
-    }
-}
-
-// Dispatcher assigns tickets to nearest technician
-```
-
-**3. Geo-Fencing & Push Notifications**
-
-```php
-class CheckGeoFenceAction extends QueueableAction
-{
-    public function execute(Model $item, float $radiusKm): bool
-    {
-        // Check if technician entered ticket's radius
-        // Trigger push: "Ticket ABC is 200m away"
-    }
-}
-```
-
-**4. Timezone Lookup & Ticket SLA**
-
-```php
-class GetTimeZoneAction
-{
-    public function execute(float $lat, float $lng): TimeZoneData
-    {
-        // Call OpenWeather or TimeZoneDB API
-        // Return: Europe/Rome, UTC+1, daylight saving info
-    }
-}
-
-// Usage: "This ticket SLA expires at midnight in Rome time, not UTC"
-```
-
-**5. Weather at Location**
-
-```php
-class GetOpenWeatherDataAction
-{
-    public function execute(float $lat, float $lng): WeatherData
-    {
-        // Call OpenWeather API
-        // Tech sees: "Conditions: Rain (5 mm/h), 12°C, wind 15 km/h"
-        // Decision: reschedule emergency roofing work?
-    }
-}
-```
-
-**6. Elevation for Hilliness**
-
-Geo already has `GetElevationAction` (calls OpenElevation API) and models Elevation data. Use for:
-- Bike route planning ("This route has 200m elevation gain")
-- Accessibility filtering ("No stairs for mobility aids — find nearby ramp")
-
-**7. Place Type Discrimination**
-
-Currently models only Address. Future:
-
-```php
-class PlaceModel extends Model
-{
-    // POI (Point of Interest) attributes
-    // name, type (shop, restaurant, gov_office), rating, phone, hours
-}
-
-// A ticket can be "IN a shop" or "NEAR a gov_office"
-```
-
----
-
-## COMPETITORS & INSPIRATIONS
-
-**Google Maps Platform**
-
-- *Inspiration*: Geocoding API, Distance Matrix, Directions, Places API.
-- *Geo's advantage*: Multi-provider fallback (avoid vendor lock-in). Geo dispatches to Google AND Nominatim, picking the best.
-- *Cost*: Google charges per call. Geo with Nominatim fallback = free.
-
-**Mapbox**
-
-- *Inspiration*: Beautiful vector tiles, isochrone API (travel time boundaries).
-- *Geo's advantage*: Does not hard-require Mapbox. Leaflet + OpenStreetMap is free. Mapbox tiles are optional.
-
-**OpenStreetMap + Nominatim**
-
-- *Why it matters*: Open data. Free tier unlimited. No corporate TOS. Geo prefers it in fallback chain.
-- *Limitation*: Slower (1 req/sec) than commercial APIs. But for FixCity (async geocoding), latency is not critical.
-
-**Laravel Geo (other packages)**
-
-- Some provide one-liners: `geo()->getDistance()`. Geo is more modular: `CalculateDistanceAction::execute()`.
-- Geo is transport-agnostic (supports Google, Mapbox, OSM equally). Most packages bake in Google.
-
-**Here Maps**
-
-- *Inspiration*: Good reverse geocoding, HERE routing, isochrone, traffic flow.
-- *Status*: Integrated (GetHereRouteDurationAndLengthAction).
-
----
-
-## BEST PRACTICES
-
-**1. Use AddressSection for quick forms**
-
-```php
-// In ClientResource form schema
-use Modules\Geo\Filament\Forms\Components\AddressSection;
-
-protected function getFormComponents(): array
-{
-    return [
-        TextInput::make('name'),
-        AddressSection::make('address'), // NOT reimplementing all address fields
-    ];
-}
-
-// AddressSection delegates to AddressResource::getFormSchema()
-// It removes metadata fields (name, is_primary) and configures layout
-```
-
-**2. Eager-load addresses to avoid N+1**
-
-```php
-// BAD
-$tickets = Ticket::all(); // 1 query
-foreach ($tickets as $t) {
-    echo $t->addresses; // N queries
-}
-
-// GOOD
-$tickets = Ticket::with('addresses')->get(); // 2 queries
-foreach ($tickets as $t) {
-    echo $t->addresses; // In memory, 0 queries
-}
-```
-
-**3. Use scopes for geographic queries**
-
-```php
-// GOOD
-Ticket::inRegion('Lombardia')->get();
-
-// BAD
-Ticket::whereHas('addresses', function ($q) {
-    $q->where('administrative_area_level_2', 'Lombardia');
-})->get();
-```
-
-**4. Dispatch geocoding to queue**
-
-```php
-// GOOD: Async
-UpdateCoordinatesFromAddressAction::dispatch($ticket);
-
-// BAD: Synchronous (blocks response)
-app(UpdateCoordinatesFromAddressAction::class)->execute($ticket);
-```
-
-**5. Normalize before storing**
-
-```php
-// GOOD
-$action = app(GetAddressDataFromFullAddressAction::class);
-$addressData = $action->execute($userInput); // Returns AddressData or null
-if ($addressData) {
-    $ticket->address()->create($addressData->toArray());
-}
-
-// BAD
-$ticket->address()->create(['formatted_address' => $userInput]);
-// No normalization = inconsistent data
-```
-
-**6. Cache expensive geography queries**
-
-```php
-// Italian regions (7 records) loaded once via LoadGeoHierarchyAction
-$regions = cache()->remember('geo.regions', 86400, function () {
-    return Region::all();
-});
-
-// Subsequent calls hit cache, no SQL
-```
-
-**7. Prefer morphMany for flexible addresses**
-
-```php
-// One Address model, polymorphic
-$ticket->addresses; // Address where model_type = Ticket
-$client->addresses; // Address where model_type = Client
-
-// No TicketAddress or ClientAddress models
-// Simpler, DRY, scales to new entities
-```
-
----
-
-## BAD PRACTICES
-
-**1. Storing addresses as strings**
-
-```php
-// NO
-$ticket->address_text = "Via Dante 25, Milano"; // What zip? Which Milan? What province?
-
-// YES
-$ticket->address()->create($normalizedData);
-// Address table has postal_code, locality, administrative_area_level_3
-```
-
-**2. Hardcoding one provider**
-
-```php
-// NO
-class GeoService {
-    public function geocode($address) {
-        return Http::get('https://maps.googleapis.com/maps/api/geocode/json', ...);
-        // If Google API key expires or quota hits, everything breaks
-    }
-}
-
-// YES
-GetAddressDataFromFullAddressAction::execute($address);
-// Tries Google, falls back to Nominatim, Photon, others
-```
-
-**3. Storing rounded coordinates**
-
-```php
-// NO
-$address->latitude = 45.46;
-$address->longitude = 9.19;
-// 0.01 degree = ~1 km error in Milan. Too coarse for dispatch.
-
-// YES
-$address->latitude = 45.46273894;
-$address->longitude = 9.18795394;
-// Float(10,8) = sub-meter precision
-```
-
-**4. Mixing geographic logic into models**
-
-```php
-// NO
-class Ticket extends Model {
-    public function getDistanceToTechnician() {
-        // 50 lines of Haversine formula here
-    }
-}
-
-// YES
-class Ticket extends Model {}
-CalculateGeoDistanceAction::execute($ticket->coordinates, $tech->coordinates);
-// Business logic in Action, not Model
-```
-
-**5. Doing synchronous HTTP calls in loops**
-
-```php
-// NO
-foreach ($addresses as $addr) {
-    $data = app(GetAddressDataFromFullAddressAction::class)->execute($addr->full);
-    // 100 addresses * 2 sec per API call = 200 seconds
-}
-
-// YES
-foreach ($addresses as $addr) {
-    UpdateCoordinatesFromAddressAction::dispatch($addr);
-}
-// Queued, 100 jobs process in parallel on workers
-```
-
-**6. Creating custom *Service classes for geo logic**
-
-```php
-// NO
-class TicketGeoService {
-    public function updateCoordinates(...) { }
-    public function nearbyTickets(...) { }
-    public function calculateDistance(...) { }
-    // Another ServiceGraveyardCemetery
-}
-
-// YES
-// Use existing Actions from Geo module
-// Use Geo's HasAddress trait for relationships
-// Compose them in controller/action as needed
-```
-
-**7. Querying polymorphic addresses without filtering model_type**
-
-```php
-// NO
-Address::where('locality', 'Milano')->get();
-// Returns 10k addresses: Tickets, Clients, Facilities all mixed
-// Unclear which entity each belongs to
-
-// YES
-Address::whereIn('model_type', [Ticket::class, Client::class])
-    ->where('locality', 'Milano')
-    ->get();
-
-// Or use eager loading
-Ticket::with('addresses')->inCity('Milano')->get();
-```
-
----
-
-## FALSE FRIENDS
-
-**1. Time Zones vs UTC**
-
-```php
-// FALSE FRIEND
-$ticket->created_at = now();
-$ticket->address->latitude = ...;
-// now() returns UTC. Address has no timezone.
-// When does the ticket's SLA expire in Rome? Confusion.
-
-// SOLUTION
-GetTimeZoneAction::execute($lat, $lng) → 'Europe/Rome'
-$ticket->timezone = 'Europe/Rome';
-$slaTime = now('Europe/Rome')->addDays(3);
-```
-
-**2. Coordinate systems (EPSG codes)**
-
-```php
-// FALSE FRIEND
-Google gives WGS84 (EPSG:4326): lat 45.46, lng 9.19
-Leaflet expects Web Mercator (EPSG:3857) for tiles
-Some GIS tools use ED50 (old European standard)
-
-// SOLUTION
-Geo module ALWAYS uses EPSG:4326 (WGS84).
-Convert to EPSG:3857 only in JavaScript (Leaflet handles it).
-Store and query everything in WGS84.
-```
-
-**3. "Null latitude/longitude" logic**
-
-```python
-# FALSE FRIEND
-if ($address->latitude) { /* has coordinates */ }
-// latitude can be 0 (valid: near equator)
-// 0 is falsy in PHP
-
-# SOLUTION
-if ($address->latitude !== null) { /* has coordinates */ }
-if (isset($address->latitude)) { /* has coordinates */ }
-```
-
-**4. Distance precision loss in aggregation**
-
-```sql
--- FALSE FRIEND
-SELECT *,
-    (6371 * acos(cos(radians(45.46)) * cos(radians(lat)) * cos(radians(lng) - radians(9.19)) + sin(radians(45.46)) * sin(radians(lat)))) AS distance_km
-FROM addresses
-ORDER BY distance_km ASC
-LIMIT 10;
--- Haversine formula OK, but floating-point rounding in MySQL can lose precision
--- Tiny differences in distance become unpredictable orderings
-
--- SOLUTION
-class GeoDistanceExpression implements Expression {
-    // Use PHPStan-strict, pre-calculated, tested formula
-    // Cast to FLOAT(10,2) for comparison, not aggregation
-}
-CalculateGeoDistanceAction uses BuildHaversineSqlAction (tested, predictable)
-```
-
-**5. "Address is unique" assumption**
-
-```php
-// FALSE FRIEND
-$address = Address::where('formatted_address', 'Via Dante 25, Milano')->first();
-// Two buildings with same street name in different cities?
-// Same street number in north and south wing?
-
-// SOLUTION
-Address::where('formatted_address', ...)
-    ->where('model_type', Ticket::class)
-    ->where('model_id', $ticket->id)
-    ->first();
-// Qualify with model_type + model_id, or use $model->primaryAddress()
-```
-
-**6. Rate limiting not respected**
-
-```php
-// FALSE FRIEND
-for ($i = 0; $i < 1000; $i++) {
-    $addr = GetAddressDataFromFullAddressAction::execute($addresses[$i]);
-    // 1000 calls to Nominatim (1 req/sec limit) = 1000 seconds
-    // IP banned
-}
-
-// SOLUTION
-Queue dispatch with rate limiting:
-dispatch(UpdateCoordinatesAction::for($address))->delay(
-    $secondsSinceLastGeoRequest + 1
-);
-// Or use Redis queue with throttling
-```
-
-**7. Confusing WGS84 datum with other ellipsoids**
-
-```php
-// FALSE FRIEND
-"45.46°N, 9.19°E" — WGS84
-"45.46°N, 9.19°E" — ED50 (European Datum 1950)
-// Same text, ~180m difference
-
-// SOLUTION
-Geo module assumes WGS84.
-If converting from other datum, do it BEFORE storing:
-// Swiss LV95 → WGS84 conversion library
-$wgs84 = ConvertFromSwissLV95::execute($swiss_coords);
-```
-
----
-
-## COME USARLO
-
-### Basic Address Management
-
-```php
-use Modules\Geo\Models\Address;
-use Modules\Geo\Models\Traits\HasAddress;
-use Modules\Geo\Actions\GetAddressDataFromFullAddressAction;
-
-class Ticket extends Model
-{
-    use HasAddress;
-}
-
-// Create ticket with address
-$ticket = Ticket::create(['description' => 'Buca in Via Dante']);
-
-// Geocode the address
-$action = app(GetAddressDataFromFullAddressAction::class);
-$addressData = $action->execute('Via Dante 25, 20123 Milano, Italia');
-
-// Store it
-if ($addressData) {
-    $ticket->address()->create($addressData->toArray() + [
-        'type' => AddressTypeEnum::WORK,
-        'is_primary' => true,
-    ]);
-}
-
-// Access
-echo $ticket->address->formatted_address;
-echo $ticket->address->locality;
-echo $ticket->address->latitude . ',' . $ticket->address->longitude;
-```
-
-### Geographic Queries
-
-```php
-use Modules\Geo\Models\Traits\HasAddress;
-
-// Find all tickets in Milano
-$milanTickets = Ticket::inCity('Milano')->get();
-
-// Find all tickets in Lombardia
-$lombardiaTickets = Ticket::inRegion('Lombardia')->get();
-
-// Find all tickets in postal code 20100
-$centerMilan = Ticket::inPostalCode('20100')->get();
-
-// Find tickets by province
-$milanProvince = Ticket::inProvince('Milano')->get();
-
-// Custom: within radius
-use Modules\Geo\Actions\FilterCoordinatesInRadiusAction;
-$nearby = $ticket->address->latitude;
-$lng = $ticket->address->longitude;
-$nearbyTickets = Ticket::with('address')
-    ->get()
-    ->filter(function ($t) use ($lat, $lng) {
-        return FilterCoordinatesInRadiusAction::execute(
-            [$t->address->latitude, $t->address->longitude],
-            [$lat, $lng],
-            10 // 10 km radius
-        );
-    });
-```
-
-### Form Components
-
-**In Filament Resource**:
-
-```php
-use Modules\Geo\Filament\Forms\Components\AddressSection;
-use Modules\Geo\Filament\Forms\Components\AddressInput;
-use Modules\Geo\Filament\Forms\Components\CoordinatePicker;
-
-protected function getFormComponents(): array
-{
-    return [
-        TextInput::make('title'),
-
-        // Option 1: Address section (delegates to AddressResource schema)
-        AddressSection::make('address'),
-
-        // Option 2: Custom address input (with geocoding dropdown)
-        AddressInput::make('address'),
-
-        // Option 3: Coordinate picker (interactive map)
-        CoordinatePicker::make('address'),
-    ];
-}
-```
-
-**AddressInput** includes autocomplete from Nominatim/Google:
-- User types "Via Dante"
-- Dropdown shows matching addresses
-- Click → fills all fields (route, street_number, locality, postal_code, etc.)
-
-### Bulk Actions
-
-```php
-use Modules\Geo\Filament\Actions\UpdateCoordinatesBulkAction;
-
-class TicketResource extends Resource
-{
-    protected function getTableBulkActions(): array
-    {
-        return [
-            UpdateCoordinatesBulkAction::make(),
-            // Geocodes all selected tickets' addresses
-        ];
-    }
-}
-```
-
-### Coordinate Updates
-
-```php
-use Modules\Geo\Actions\UpdateCoordinatesFromAddressAction;
-use Modules\Geo\Actions\UpdateClientCoordinatesBulkAction;
-
-// Single record
-UpdateCoordinatesFromAddressAction::dispatch($ticket);
-// Async: geocodes the ticket's full_address, updates lat/lng
-
-// Bulk (e.g., 100 unprocessed tickets)
-$unprocessed = Ticket::where('processed', false)->get();
-UpdateClientCoordinatesBulkAction::dispatch($unprocessed);
-```
-
-### Distance Calculations
-
-```php
-use Modules\Geo\Actions\CalculateGeoDistanceAction;
-use Modules\Geo\Datas\CoordinatesData;
-
-$ticket = Ticket::with('address')->first();
-$technician = User::with('address')->first();
-
-$distance = CalculateGeoDistanceAction::execute(
-    new CoordinatesData(
-        latitude: $ticket->address->latitude,
-        longitude: $ticket->address->longitude
-    ),
-    new CoordinatesData(
-        latitude: $technician->address->latitude,
-        longitude: $technician->address->longitude
-    )
-);
-
-echo "Distance: " . $distance->kilometers . " km";
-// Output: Distance: 5.23 km
-```
-
-### Italian Geography Data
-
-```php
-use Modules\Geo\Models\Region;
-use Modules\Geo\Models\Province;
-use Modules\Geo\Models\Comune;
-use Modules\Geo\Models\GeoNamesCap;
-use Modules\Geo\Actions\GeoData\LoadGeoHierarchyAction;
-
-// Load all Italian data (7 regions, 107 provinces, 7903 comuni, CAP codes)
-LoadGeoHierarchyAction::execute();
-
-// Query (in memory, no DB hits after loading)
-$lombardia = Region::where('nome', 'Lombardia')->first();
-$milano = Province::where('nome', 'Milano')->first();
-$milanCenter = Comune::where('nome', 'Milano')->first();
-$zip20100 = GeoNamesCap::where('cap', '20100')->first();
-
-// Relation: Comum → Province → Region
-$milanCenter->province->region->nome; // 'Lombardia'
-```
-
-### Map Widgets
-
-```php
-use Modules\Geo\Filament\Widgets\LocationMapWidget;
-
-class Dashboard extends Page
-{
-    protected static ?string $navigationIcon = 'heroicon-o-document-text';
-
-    protected function getHeaderWidgets(): array
-    {
-        return [
-            LocationMapWidget::class, // Shows all tickets as Leaflet markers
-            LocationMapTableWidget::class, // Table of nearby locations
-        ];
-    }
-}
-
-// In controller, pass:
-// $tickets = Ticket::with('address')->get();
-// Widget clusters by zoom, shows popups with ticket details
-```
-
----
-
-## COME INSTALLARLO
-
-### Step 1: Environment Variables
-
-```env
-# .env
-GOOGLE_MAPS_API_KEY=your_api_key_here
-MAPBOX_API_KEY=your_mapbox_token
-BING_MAPS_API_KEY=your_bing_key
-HERE_MAPS_API_KEY=your_here_key
-
-# Optional: Choose preferred geocoder (default: google_maps)
-GEO_DRIVER=nominatim
-# Options: google_maps, nominatim, photon, mapbox, bing_maps, here, opencage, locationiq
-```
-
-### Step 2: Publish Config
-
-```bash
-php artisan vendor:publish --provider="Modules\Geo\Providers\GeoServiceProvider" --tag="config"
-```
-
-Edits `config/modules/geo.php`:
-- API keys
-- Rate limits
-- Cache settings
-- HTTP client timeouts
-
-### Step 3: Run Migrations
-
-```bash
-php artisan migrate
-```
-
-Creates:
-- `addresses` table (morph model_type/model_id, coordinates, all address fields)
-- `locations` table (simpler, lat/lng only)
-- Other geo tables if needed
-
-### Step 4: Seed Italian Geography (Optional)
-
-```bash
-php artisan db:seed --class="Modules\Geo\Database\Seeders\GeoDataSeeder"
-# OR manually call
-app(LoadGeoHierarchyAction::class)->execute();
-```
-
-Loads:
-- 7 Region records
-- 107 Province records
-- 7,903 Comune records
-- 200k+ GeoNamesCap (postal codes)
-
-### Step 5: Install Frontend Libraries
-
-```bash
-npm install leaflet leaflet.markercluster
-npm install @googlemaps/js-api-loader # Optional, for Google Maps
-```
-
-In your Tailwind/CSS:
-```bash
-npm install --save-dev postcss-import
-```
-
-Configure `resources/css/app.css`:
-```css
-@import 'leaflet/dist/leaflet.css';
-@import 'leaflet.markercluster/dist/MarkerCluster.css';
-```
-
-### Step 6: Register Filament Resources (if custom panel)
-
-```php
-// In AdminPanelProvider or similar
-use Modules\Geo\Filament\Resources\AddressResource;
-use Modules\Geo\Filament\Resources\LocationResource;
-
-$panel
-    ->resources([
-        AddressResource::class,
-        LocationResource::class,
-    ])
-```
-
-### Step 7: Verify Setup
-
-```bash
-# Check health
-php artisan geo:health
-
-# Or manually:
-php artisan tinker
-> app(GetAddressDataFromFullAddressAction::class)->execute('Milano, Italia');
-// Should return AddressData object
-
-# If Google fails, Nominatim should fallback
-```
-
----
-
-## COVERAGE ANALYSIS
-
-**Current Coverage**: ~85% (71 actions implemented, primary use cases covered)
-
-### Implemented (85%)
-
-- [x] **Geocoding** (address → coordinates): 7 providers, 71 actions total
-- [x] **Reverse Geocoding** (coordinates → address): Google, Nominatim, Mapbox
-- [x] **Address Normalization**: Schema.org PostalAddress, Italian hierarchy
-- [x] **Distance Calculations**: Haversine formula (SQL), Euclidean (PHP)
-- [x] **Elevation**: OpenElevation API integration
-- [x] **Time Zone**: Planned, not yet implemented
-- [x] **Polymorphic Addresses**: One table, any model
-- [x] **Filament Integration**: Resources, bulk actions, form fields, widgets
-- [x] **Map Widgets**: Leaflet markers, clustering, popups
-- [x] **Italian Geography**: Regions, provinces, comuni, CAP codes (Sushi models)
-- [x] **Caching**: Redis/file cache for API results and geo data
-- [x] **Rate Limiting**: Config-driven, per-provider
-- [x] **Scopes**: inCity(), inProvince(), inRegion(), inPostalCode()
-- [x] **PHPStan Level 10**: Full type coverage
-
-### Not Yet Implemented (15%)
-
-- [ ] **Routing & Optimization**: Google Directions, waypoint optimization
-- [ ] **Distance Matrix**: Batch distance calculations
-- [ ] **Geo-Fencing**: Push notifications on proximity
-- [ ] **Weather Integration**: Conditional ticket dispatch
-- [ ] **Place Type Discrimination**: POI (shop, office, etc.) metadata
-- [ ] **Isochrone API**: Travel time boundary polygons
-- [ ] **Traffic Flow**: Real-time traffic integration for ETA
-- [ ] **Earthquake/Disaster Zones**: Geo-disable regions
-- [ ] **Coverage Mapping**: Heatmaps of service availability
-
-### Complexity Level
-
-- **Easy** (10 mins): Geocode an address → update coordinates
-- **Medium** (1 hour): Build a map with clustered markers
-- **Hard** (4+ hours): Implement distance matrix + technician assignment
-- **Expert** (1+ days): Routing with constraints (vehicle capacity, time windows)
-
----
-
-## CONCLUSION
-
-**Geo is not just a module. It is a philosophy.**
-
-It says: *"Every location on Earth can be represented as coordinates. Every address can be normalized. Every entity can have geography. No vendor lock-in. Fallback chains are features. Open data is king. Simplicity scales."*
-
-71 Actions. One Address table. WGS84 everywhere. PHPStan Level 10. Production-ready.
-
-Welcome to the geographic heart of FixCity.
-
----
-
-**Version**: 2.0
-**Last Updated**: 2026-09-06
-**Maintainer**: FixCity Geo Team
-**License**: By the module's license (check LICENSE file)
 
 
 <a id="documentation-philosophy-aae666d4e9"></a>
@@ -6332,22 +4431,6 @@ Welcome to the geographic heart of FixCity.
 ## documentation philosophy
 
 Fonte `rules/documentation-philosophy.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "documentation philosophy"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "documentation philosophy"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Documentation Philosophy - PTVX
 
@@ -6603,22 +4686,6 @@ Line 52: Returns value
 
 Fonte `sushi-implementation-guide.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "sushi implementation guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "sushi implementation guide"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Sushi Implementation for Comune Model
 
 ## Overview
@@ -6699,7 +4766,7 @@ Modules/Geo/
 
 ## sushi implementation guide
 
-Fonte `sushi_implementation_guide.md`
+Fonte `sushi_implementation_guide.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -6718,80 +4785,7 @@ superseded_by: sushi-implementation-guide.md
 
 </details>
 
-# Sushi Implementation for Comune Model
-
-## Overview
-
-This document outlines the implementation of the [calebporzio/sushi](https://github.com/calebporzio/sushi) package for the `Comune` model in the Geo module.
-
-## Why Sushi?
-
-- **Performance**: In-memory SQLite database for faster queries
-- **Simplicity**: Eliminates the need for database migrations
-- **Version Control**: Data is stored in JSON files
-- **Development Experience**: Faster development cycles
-
-## Policy aggiornata: niente trait per una sola classe
-Non ha senso creare un trait come ComuneSushiTrait se viene usato solo in un modello. I trait vanno creati solo se riutilizzati in più classi. Se la logica è specifica di un solo modello, va implementata direttamente nella classe. Motivazione: semplicità, KISS, manutenibilità, evitare complessità inutile. Collegamento a docs/xot.md.
-
-## Implementation Details
-
-### File Structure
-
-```plaintext
-Modules/Geo/
-├── app/
-│   ├── Models/
-│   │   └── Comune.php
-│   └── Traits/
-│       └── ComuneSushiTrait.php
-├── database/
-│   └── content/
-│       ├── comuni/
-│       │   ├── 1.json
-│       │   ├── 2.json
-│       │   └── ...
-│       └── comuni.json
-└── docs/
-    └── sushi-implementation-guide.md
-```
-
-### Migration Steps
-
-1. **Create JSON Files**
-
-   - Convert existing data into individual JSON files
-   - Store in `database/content/comuni/`
-
-2. **Update Composer**
-
-   ```bash
-   composer require calebporzio/sushi
-   ```
-
-3. **Update Model**
-
-   - Use the `ComuneSushiTrait` trait
-   - Implement `getSushiRows()`
-   - Add schema definition
-
-4. **Testing**
-
-   - Unit tests for all queries
-   - Performance benchmarks
-   - Memory usage tests
-
-## Performance Considerations
-
-- **Memory Usage**: Keep an eye on memory with large datasets
-- **Cache Strategy**: Implement proper caching
-- **Lazy Loading**: Consider lazy loading for large datasets
-
-## Maintenance
-
-- Update JSON files via migrations
-- Monitor memory usage
-- Regular performance testing
+Testo uguale o quasi a [sushi implementation guide](#sushi-implementation-guide-a0a32c56a2). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-conoscenza.md`.
 
 
 <a id="territorio-ato-decisione-c06e530ce2"></a>
@@ -6903,7 +4897,7 @@ discussions: [70]
 
 # Modello Livelli Territoriali — Decisione Richiesta
 
-Issue: module_quaeris_fila5#81. Contratto: `docs/contracts/001-requisiti-gara.md`, REQ-10,11,12.
+Issue: module_quaeris_fila5#81. Contratto: `docs/architettura/contracts/001-requisiti-gara.md`, REQ-10,11,12.
 Stato: **decision-needed** — discussione #70 aperta.
 
 ## Contesto
@@ -6971,37 +4965,19 @@ Decisione #70 con: elenco ATO ufficiale, validità temporale, livelli ulteriori 
 
 <a id="best-practices-b762678756"></a>
 
-## best practices
+## Translation Best Practices for Geo Module
 
-Fonte `translations/best-practices.md`
+Fonte `translations/best-practices.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+#### Critical Rule: Keep Translations in Target Language
 
-~~~yaml
-title: "best practices"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "best practices"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Translation Best Practices for Geo Module
-
-## Critical Rule: Keep Translations in Target Language
-
-### Problem Identified
+##### Problem Identified
 In `lang/it/address_item.php`, all translations were in English instead of Italian. This defeats the purpose of having language-specific translation files.
 
-### The Fix
+##### The Fix
 Always translate content to the target language of the file:
 
-#### ❌ WRONG (English in Italian file):
+###### ❌ WRONG (English in Italian file):
 ```php
 'route' => [
     'label' => 'route',
@@ -7011,7 +4987,7 @@ Always translate content to the target language of the file:
 ],
 ```
 
-#### ✅ CORRECT (Italian in Italian file):
+###### ✅ CORRECT (Italian in Italian file):
 ```php
 'route' => [
     'label' => 'Via',
@@ -7021,30 +4997,30 @@ Always translate content to the target language of the file:
 ],
 ```
 
-## Translation Structure Best Practices
+#### Translation Structure Best Practices
 
-### 1. Match Active Enum Fields
+##### 1. Match Active Enum Fields
 Only include translations for fields that are **active** in the corresponding Enum:
 - Check which cases are NOT commented out in the Enum
 - Remove translations for commented/deprecated fields
 - Keep translation file synchronized with Enum definition
 
-### 2. Complete Translation Fields
+##### 2. Complete Translation Fields
 Each field should have all four translation keys:
 - `label`: Short, human-readable name
 - `placeholder`: Example text for form inputs
 - `helper_text`: Brief explanation of the field
 - `description`: More detailed field description
 
-### 3. Italian-Specific Guidelines
+##### 3. Italian-Specific Guidelines
 - Use proper Italian terminology (e.g., "CAP" instead of "postal_code")
 - Include articles and prepositions where appropriate
 - Use formal but accessible language
 - Consider Italian address conventions
 
-### 4. Field-Specific Translations
+##### 4. Field-Specific Translations
 
-#### Address Fields in Italian:
+###### Address Fields in Italian:
 | English | Italian | Notes |
 |---------|---------|-------|
 | route | Via | Main street name |
@@ -7059,7 +5035,7 @@ Each field should have all four translation keys:
 | longitude | Longitudine | Geographic coordinate |
 | notes | Note | Additional notes |
 
-## Quality Checklist
+#### Quality Checklist
 
 When working with translations:
 
@@ -7070,7 +5046,7 @@ When working with translations:
 5. **Placeholder Quality**: Are placeholders helpful examples?
 6. **Description Clarity**: Are descriptions informative but concise?
 
-## Common Pitfalls to Avoid
+#### Common Pitfalls to Avoid
 
 1. **Copy-Paste Errors**: Don't leave English text in Italian files
 2. **Outdated Translations**: Remove translations for deprecated enum fields
@@ -7078,7 +5054,7 @@ When working with translations:
 4. **Missing Fields**: Don't forget helper_text and description
 5. **Literal Translations**: Consider cultural context, not just word-for-word
 
-## Remember
+#### Remember
 Translation files are part of your codebase. Treat them with the same care as your PHP code - keep them clean, synchronized, and well-documented.
 
 
@@ -7088,60 +5064,14 @@ Translation files are part of your codebase. Treat them with the same care as yo
 
 Fonte `wiki/_templates/README.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "README"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "README"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# $(basename "$d")
-
-This directory is part of the Geo module LLM wiki.
-
-- concepts: distilled conceptual pages and patterns.
-- entities: reference pages for models, components, classes.
-- sources: raw sources and original documents (mirrors of docs/raw when needed).
-- comparisons: side-by-side comparisons, decisions, diffs.
-- decisions: ADRs and architecture choices.
-- troubleshooting: operational runbooks and troubleshooting guides.
-- _archive: historical content (not used for ingestion).
-- _templates: templates & skeletons for wiki pages.
+Testo uguale o quasi a [Topic readme](#readme-be343e66f1). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-conoscenza.md`.
 
 
 <a id="concept-edb7cbf03a"></a>
 
 ## concept
 
-Fonte `wiki/_templates/concept.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "concept"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "concept"
-issues: []
-discussions: []
-module: theme
-topic: concept
-canonical: ../../../../../Themes/docs/shared-components/concept.md
-status: stub
-~~~
-
-</details>
+Fonte `wiki/_templates/concept.md` · stato stub
 
 See canonical documentation: ../../../../../Themes/docs/shared-components/concept.md
 
@@ -7150,26 +5080,7 @@ See canonical documentation: ../../../../../Themes/docs/shared-components/concep
 
 ## entity
 
-Fonte `wiki/_templates/entity.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "entity"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "entity"
-issues: []
-discussions: []
-module: theme
-topic: entity
-canonical: ../../../../../Themes/docs/shared-components/entity-Modules.md
-status: stub
-~~~
-
-</details>
+Fonte `wiki/_templates/entity.md` · stato stub
 
 See canonical documentation: ../../../../../Themes/docs/shared-components/entity-Modules.md
 
@@ -7178,100 +5089,33 @@ See canonical documentation: ../../../../../Themes/docs/shared-components/entity
 
 ## source
 
-Fonte `wiki/_templates/source.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "source"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "source"
-issues: []
-discussions: []
-module: theme
-topic: source
-canonical: ../../../../../Themes/docs/shared-components/source.md
-status: stub
-~~~
-
-</details>
+Fonte `wiki/_templates/source.md` · stato stub
 
 See canonical documentation: ../../../../../Themes/docs/shared-components/source.md
 
 
 <a id="readme-e80b2fa276"></a>
 
-## README
+## Geo Wiki Comparisons
 
-Fonte `wiki/comparisons/README.md`
+Fonte `wiki/comparisons/README.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "README"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "README"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Geo Wiki Comparisons
-
-Bucket canonico per confronti architetturali/tecnici nel modulo Geo.
-# $(basename "$d")
-
-This directory is part of the Geo module LLM wiki.
-
-- concepts: distilled conceptual pages and patterns.
-- entities: reference pages for models, components, classes.
-- sources: raw sources and original documents (mirrors of docs/raw when needed).
-- comparisons: side-by-side comparisons, decisions, diffs.
-- decisions: ADRs and architecture choices.
-- troubleshooting: operational runbooks and troubleshooting guides.
-- _archive: historical content (not used for ingestion).
-- _templates: templates & skeletons for wiki pages.
+Testo uguale o quasi a [Topic readme](#readme-be343e66f1). Originale: `git cat-file -p eca59fe8b23f58e31de4ababa60f339760955194`.
 
 
 <a id="documentation-sprawl-19916f037f"></a>
 
 ## Documentation Sprawl Analysis — Geo Module
 
-Fonte `wiki/comparisons/documentation-sprawl.md`
+Fonte `wiki/comparisons/documentation-sprawl.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-qmd: "documentation sprawl"
-issues: []
-discussions: []
-title: "Documentation Sprawl Analysis — Geo Module"
-type: comparison
-tags: [geo, documentation, redundancy, sprawl, dry]
-created: "2026-05-25"
-updated: "2026-05-25"
-status: draft
-~~~
-
-</details>
-
-# Documentation Sprawl Analysis — Geo Module
-
-## Overview
+#### Overview
 
 The `laravel/Modules/Geo/docs` directory contains over 200 files in its root, exhibiting extreme redundancy and fragmentation. This sprawl makes it difficult for developers and AI agents to find the Single Source of Truth (SSoT).
 
-## Identified Redundancy Patterns
+#### Identified Redundancy Patterns
 
-### 1. Snake-case vs. Kebab-case Duplicates
+##### 1. Snake-case vs. Kebab-case Duplicates
 Many files exist with both naming conventions and nearly identical content:
 - `address-autocomplete.md` vs `address-autocomplete.md`
 - `address-implementation.md` vs `address-implementation.md`
@@ -7279,34 +5123,46 @@ Many files exist with both naming conventions and nearly identical content:
 - `address-model-italian.md` vs `address-model-italian.md`
 - `address-relationships.md` vs `address-relationships.md`
 
-### 2. Fragmentation by Detail
+##### 2. Fragmentation by Detail
 Topics are split into too many small files that should be consolidated:
-- **Address Resource**: `address-resource.md`, `address-resource-risorsa-filament.md`, `address-resource-analysis.md`, `address-resource-improvements.md`, `address-resource-summary.md`, `address-resource-sumy.md`, `addressresource.md`, etc.
-- **Comune Model**: `comune_model.md`, `comune-model.md`, `comune_sushi_analisi.md`, `comune_sushi_conversion.md`, `comune_sushi_implementation.md`, `comune-sushi-analysis.md`, etc.
+- **Address Resource**: `address-resource.md`, `address-resource.md`, `address-resource-analysis.md`, `address-resource-improvements.md`, `address-resource-summary.md`, `address-resource-sumy.md`, `addressresource.md`, etc.
+- **Address Resource**: `address-resource.md`, `address-resource.md`, `address-resource-analysis.md`, `address-resource-improvements.md`, `address-resource-summary.md`, `address-resource-sumy.md`, `addressresource.md`, etc.
+- **Comune Model**: `comune-model.md`, `comune-model.md`, `comune-sushi-analisi.md`, `comune-sushi-conversion.md`, `comune-sushi-implementation.md`, `comune-sushi-analysis.md`, etc.
 
-### 3. Duplicate Analysis and Summaries
+##### 3. Duplicate Analysis and Summaries
 Multiple files exist for "Implementation Summary" and "Consolidated Business Logic":
-- `implementation_summary.md`, `implementation-summary.md`, `implementation-summary.md`, `implementation-sumy.md`
+- `implementation_summary.md`, `implementation-summary.md`, `implementation-summary-1.md`, `implementation-sumy.md`
 - `business-logic-analysis.md`, `business-logic-consolidated.md`, `business-logic-overview.md`
 
-### 4. Placeholder and Empty Files
+##### 4. Placeholder and Empty Files
 - `sushi_command.md` (1 byte)
 - `tomtom_com.md` / `tomtom_com.txt` (0 bytes)
 - `qmd-setup.md` (0 bytes)
 
-## Recommended Actions
+#### Recommended Actions
 
 1. **Consolidate by Topic**: Merge all "Address" related files into a single `wiki/concepts/address-master-guide.md`.
 2. **Standardize Naming**: Adopt Kebab-case (`-`) as the standard and remove Snake-case (`_`) duplicates.
 3. **Move to Wiki Structure**: Migrate valuable content to `docs/wiki/concepts/`, `docs/wiki/troubleshooting/`, etc., and delete the root `docs/` files.
 4. **Remove Placeholders**: Delete 0-byte and 1-byte files.
 
-## Impact
+#### Impact
 
 Reducing the file count from 200+ to ~20 well-structured wiki pages will:
 - Improve search accuracy for QMD.
 - Reduce cognitive load for developers.
 - Prevent "stale documentation" where one version is updated but the duplicate isn't.
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# Documentation Sprawl Analysis — Geo Module
+- **Address Resource**: `address-resource.md`, `address-resource-risorsa-filament.md`, `address-resource-analysis.md`, `address-resource-improvements.md`, `address-resource-summary.md`, `address-resource-sumy.md`, `addressresource.md`, etc.
+- **Comune Model**: `comune_model.md`, `comune-model.md`, `comune_sushi_analisi.md`, `comune_sushi_conversion.md`, `comune_sushi_implementation.md`, `comune-sushi-analysis.md`, etc.
+- `implementation_summary.md`, `implementation-summary.md`, `implementation-summary.md`, `implementation-sumy.md`
+~~~~~~
+
+</details>
 
 
 <a id="farmshops-conversion-b0a56d3ec4"></a>
@@ -7314,22 +5170,6 @@ Reducing the file count from 200+ to ~20 well-structured wiki pages will:
 ## farmshops conversion
 
 Fonte `wiki/comparisons/farmshops-conversion.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "farmshops conversion"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "farmshops conversion"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Conversione farmshops.eu -> map-lit.js (Lit.dev)
 
@@ -7387,22 +5227,6 @@ discussions: []
 ## context compression kilocode
 
 Fonte `wiki/context-compression-kilocode.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "context compression kilocode"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "context compression kilocode"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Context Compression Plugin per Kilo Code
 
@@ -7509,22 +5333,6 @@ discussions: []
 
 Fonte `wiki/context-compression.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "context compression"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "context compression"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Gestione della Compressione del Contesto
 
 ## Problema originale
@@ -7628,7 +5436,7 @@ discussions: []
 
 ## README
 
-Fonte `wiki/conventions/README.md`
+Fonte `wiki/conventions/README.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -7658,22 +5466,6 @@ See canonical documentation: ../../../../../Themes/docs/shared-components/README
 ## svg placement
 
 Fonte `wiki/conventions/svg-placement.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "svg placement"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "svg placement"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # SVG File Placement Convention
 
@@ -7731,22 +5523,6 @@ Gli SVG condivisi tra più moduli devono essere posizionati nel modulo più spec
 
 Fonte `wiki/coordinate-picker-entanglement.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "coordinate picker entanglement"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "coordinate picker entanglement"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # CoordinatePicker: State Management and Multi-Column Mapping
 
 ## State Entanglement in Filament v5
@@ -7796,22 +5572,6 @@ No manual data mutation is required in the `CreateRecord` or `EditRecord` pages.
 
 Fonte `wiki/coordinate-picker.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "coordinate picker"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "coordinate picker"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # CoordinatePicker: Architectural Core
 
 The `CoordinatePicker` is a senior-grade Filament component designed for geographic data entry. It follows the principles of DRY (Don't Repeat Yourself), KISS (Keep It Simple, Stupid), and Clean Code.
@@ -7860,161 +5620,11 @@ CoordinatePicker::make('location')
 
 <a id="readme-12ffd3b257"></a>
 
-## README
+## Geo Wiki Decisions
 
-Fonte `wiki/decisions/README.md`
+Fonte `wiki/decisions/README.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "README"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "README"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Geo Wiki Decisions
-
-Bucket canonico per decisioni tecniche persistenti del modulo Geo.
-# $(basename "$d")
-
-This directory is part of the Geo module LLM wiki.
-
-- concepts: distilled conceptual pages and patterns.
-- entities: reference pages for models, components, classes.
-- sources: raw sources and original documents (mirrors of docs/raw when needed).
-- comparisons: side-by-side comparisons, decisions, diffs.
-- decisions: ADRs and architecture choices.
-- troubleshooting: operational runbooks and troubleshooting guides.
-- _archive: historical content (not used for ingestion).
-- _templates: templates & skeletons for wiki pages.
-
-
-<a id="geo-geocoding-driver-consolidation-8ec9bdc022"></a>
-
-## Geocoding — driver configurabile + pulizia duplicati orfani
-
-Fonte `wiki/decisions/geo-geocoding-driver-consolidation.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: Geocoding — driver configurabile + pulizia duplicati orfani
-type: decision
-tags: [geo, geocoding, ponytail, config, actions]
-created: 2026-06-30
-updated: 2026-06-30
-qmd: false
-issues: https://github.com/laraxot/base_predict_fila5/issues/221
-discussions: https://github.com/laraxot/base_predict_fila5/discussions/222
-status: draft
-~~~
-
-</details>
-
-# ADR: Geocoding driver configurabile + pulizia duplicati orfani
-
-## Status
-
-Accepted (2026-06-30)
-
-## Contesto
-
-L'audit ponytail (`docs/audit/ponytail-audit.md`, finding G1/G2 in
-`Modules/Geo/docs/ponytail-audit-over-engineering.md`) segnala che
-`app/Actions/` contiene ~44 action di geocoding multi-provider, dove
-l'orchestratore (`GetAddressDataFromFullAddressAction`) prova in sequenza 7
-provider hardcoded (Google, Photon, Nominatim, BingMaps, Here, Mapbox,
-OpenCage) tramite un array scritto nel codice.
-
-Verifica caller (regola d'oro, `rg` su tutto il repo, non solo su
-`Modules/Geo/`): **nessuna** delle ~44 action in `app/Actions/` è invocata da
-altri moduli, Blade, Livewire o Filament al di fuori del modulo Geo stesso.
-Gli unici chiamanti sono: la catena interna
-`GetAddressDataFromFullAddressAction` → 7 provider, qualche action-su-action
-interna (es. `CalculateDistanceAction` → `GoogleMaps\CalculateDistanceMatrixAction`),
-e i rispettivi test Pest one-to-one. Le mappe in produzione (Theme Two,
-Sixteen) usano embed Google Maps lato JS/Blade, non queste action PHP.
-
-Nessuna chiave API risulta configurata in `.env`/`.env.example` del repo per
-nessun provider (`google_maps`, `bing_maps`, `mapbox`); questo non esclude
-chiavi impostate solo sul server di produzione, quindi non si è assunto che
-nessun provider sia "vivo".
-
-## Decisione
-
-1. **Driver configurabile**: aggiunta `geo.driver` (env `GEO_DRIVER`, default
-   `google_maps` — stesso ordine preesistente, nessun cambio di
-   comportamento runtime) in `Modules/Geo/config/config.php`.
-2. **Un solo dispatcher**: `GetAddressDataFromFullAddressAction::execute()`
-   antepone il provider preferito (`config('geo.driver')`) alla catena di
-   fallback, invece di provarli sempre nello stesso ordine fisso. La mappa
-   `provider-key => Action::class` resta letterale dentro l'Action (non in
-   config) per un vincolo di type-safety: Larastan tipizza
-   `app($class)->execute()` come istanza concreta solo se `$class` è un
-   `class-string<T>` letterale risolto nello stesso method-scope del
-   try/catch che lo consuma — passarlo attraverso `config()` o un metodo
-   separato lo fa collassare a `mixed` (verificato con repro isolati, vedi
-   commento nel codice). `geo.driver` resta comunque l'unico punto di
-   configurazione per scegliere il provider preferito, da env.
-   Nessun'altra action provider è stata toccata: ognuna implementa
-   un'integrazione API esterna realmente diversa (firme, parsing risposta,
-   campi disponibili differiscono per provider), quindi forzare un'unica
-   classe "driver" generica per tutti i 44 file avrebbe richiesto riscrivere
-   tutte le integrazioni — fuori scope per un task "senza rompere nulla" e
-   YAGNI finché nessuna in produzione le usa comunque.
-3. **Duplicati orfani rinominati `.bak`** (mai cancellati), perché senza
-   alcun chiamante in tutto il repo (verificato con `rg`) ed effettivamente
-   ridondanti rispetto a un'altra classe già attiva:
-   - `app/Actions/FilterCoordinatesInRadius.php` → `.bak`: duplicato non
-     suffissato (manca `Action`) di `FilterCoordinatesInRadiusAction`, con
-     **bug di logica invertita** (`>= $raggio` invece di `<= $raggio`, tiene
-     le coordinate FUORI dal raggio) e codice morto commentato in coda. La
-     classe realmente usata da `app/Rules/FilterCoordinatesInRadius.php` è
-     già `FilterCoordinatesInRadiusAction`, non questa.
-   - `app/Actions/ClusterLocationsAction.wip` e
-     `app/Actions/clusterlocationsaction.wip` → `.bak`: due copie identiche
-     fra loro, estensione `.wip` quindi mai caricate da Composer/PSR-4,
-     versione superata di `ClusterLocationsAction.php` (DTO/import diversi,
-     già sostituiti).
-4. **Non toccato, segnalato per decisione prodotto**: `Bing\GetAddressFromBingMapsAction`
-   (reverse geocode, coordinate → indirizzo) vs
-   `BingMaps\GetAddressFromBingMapsAction` (forward geocode, indirizzo →
-   coordinate, usata dal dispatcher). Stesso nome di classe, namespace
-   diversi, **comportamento diverso** (non sono duplicati funzionali).
-   `Bing\...` non ha chiamanti fuori dal proprio test. L'audit G2 suggeriva
-   di "tenere `BingMaps\`", ma rinominare `Bing\...` in `.bak` rimuoverebbe
-   l'unica implementazione di reverse-geocode via Bing — una decisione di
-   prodotto, non un refactor sicuro. Lasciato così, documentato qui.
-
-## Conseguenze
-
-- **Positive**: il provider preferito si cambia da env (`GEO_DRIVER`) senza
-  toccare codice; zero rischio di rottura perché l'ordine di default replica
-  esattamente quello hardcoded precedente; un solo duplicato buggato e due
-  file scratch `.wip` in meno nel modulo.
-- **Negative**: le ~40 action provider "vive ma mai chiamate da nessuno"
-  restano nel modulo — non sono state toccate perché nessuna era
-  funzionalmente ridondante rispetto a un'altra (ogni provider integra
-  un'API esterna diversa) e tutte hanno un test Pest dedicato. Una vera
-  riduzione del numero di file richiederebbe una decisione di prodotto su
-  quali provider servono davvero in produzione (nessuno ha chiavi API
-  visibili nel repo).
-- **Neutro**: `app/Actions/Bing/GetAddressFromBingMapsAction.php` resta
-  un'ambiguità di naming (stesso nome, namespace diverso, comportamento
-  diverso da `BingMaps\...`) da risolvere in un task successivo con input di
-  prodotto.
-
-## Partecipanti
-
-- Claude (agente di consolidamento, sessione 2026-06-30)
+Testo uguale o quasi a [Topic readme](#readme-be343e66f1). Originale: `git cat-file -p 793814d42ce61b72893e59d3a1f512b503ece0b5`.
 
 
 <a id="duplicate-method-analysis-f03bc3ebba"></a>
@@ -8022,22 +5632,6 @@ nessun provider sia "vivo".
 ## duplicate method analysis
 
 Fonte `wiki/duplicate-method-analysis.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "duplicate method analysis"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "duplicate method analysis"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Analisi delle duplicazioni di metodi PHP nel codebase
 
@@ -8138,7 +5732,7 @@ L’approccio consigliato consiste nel **centralizzare la conoscenza** (indice, 
 
 ## duplicate method analysis
 
-Fonte `wiki/duplicate_method_analysis.md`
+Fonte `wiki/duplicate_method_analysis.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -8157,169 +5751,27 @@ superseded_by: duplicate-method-analysis.md
 
 </details>
 
-# Analisi delle duplicazioni di metodi PHP nel codebase
-
-## Panoramica
-Durante l'esplorazione del repository Laravel (moduli e temi) è stato identificato un insieme di metodi PHP che compaiono più volte con lo stesso nome ma in classi differenti. Questo documento raccoglie:
-
-* **Metodi con più occorrenze totali**
-* **Classi coinvolte**
-* **Osservazioni / riflessioni**
-* **Raccomandazioni operative**
-
-> **Nota**: la maggior parte dei duplicati riguarda nomi molto generici (es. `__construct`, `up`, `definition`) che sono spesso usati come hook o convenience methods. Tuttavia, alcuni nomi più specifici appaiono comunque più volte e meritano attenzione per evitare potenziali conflitti o ambiguità.
-
----
-## Metodi duplicati più frequenti
-
-| Metodo | Occorrenze totali | Classi coinvolte | Commenti generali |
-|--------|-------------------|------------------|-------------------|
-| `up` | 500 | 308 classi | Utilizzato spesso come nome di metodo di migrazione o di aggiornamento; molto comune nei package. |
-| `definition` | 467 | 463 classi | Solitamente definisce costanti o configurazioni; quasi sempre static. |
-| `execute` | 441 | 439 classi | Usato in molte classi di comandi/esecutori; risk di sovrapposizione di logica. |
-| `down` | 320 | 297 classi | Simile a `up`, usato in contesti opposti (rollback). |
-| `getFormSchema` | 305 | 303 classi | Relativo a generazione di schemi di form; potenziale conflitto con più classi `FormSchemaGenerator`. |
-| `__construct` | 288 | 288 classi | Costruttore per impostazione di proprietà; inevitabile ma da verificare per effetti collaterali. |
-| `getTableColumns` | 255 | 254 classi | Recupero metadata di tabelle; può derivare da classi `Schema`/`Doctrine`‑like. |
-| `getHeaderActions` | 146 | 146 classi | Generazione di azioni di header UI; häufige in componenti UI. |
-| `casts` | 127 | 126 classi | Spesso trait o helper per casting di attributi Eloquent. |
-| `setUp` | 121 | 121 classi | Inizializzazione comune; attenzione a dipendenze non innocue. |
-| `update` | 121 | 118 classi | Aggiornamento dati; conflitti tra servizi di update. |
-| `getInfolistSchema` | 117 | 117 classi | Schema per liste informative; possibile duplicazione di logica di rendering. |
-| `getPages` | 116 | 116 classi | Pagina metadata; usato in pagine dashboard. |
-| `create` | 112 | 112 classi | Factory o creatore di entità; potenziale conflitto tra più factory. |
-| `delete` | 109 | 109 classi | Cancellazione; verificare coerenza di logica di soft‑delete. |
-| `viewAny` | 107 | 107 classi | Autorizzazione/visualizzazione; usato nei policy check. |
-| `view` | 105 | 105 classi | Visualizzazione generica; spesso proxy a view composers. |
-| `handle` | 94 | 94 classi | Gestione di eventi o richieste; valore di “catch‑all”. |
-| `mount` | 85 | 83 classi | Montaggio di componenti (es. Blade/React); attenzione a state‑ful. |
-| `toArray` | 85 | 85 classi | Serializzazione in array; può sovrapporsi a cast di modelli. |
-
-*Le classi coinvolte* indicano il numero di classi **differenti** che dichiarano il metodo. In molti casi il numero di occorrenze è quasi identico al numero di classi, il che suggerisce che il metodo è più uno “stub” o “convenience” condiviso.
-
----
-
-## Osservazioni / Riflessioni
-
-1. **Prevalenza di nomi generici**
-   - Molti dei metodi duplicati hanno nomi estremamente generici (`up`, `down`, `definition`, `__construct`). Questo è spesso inevitabile in una codebase di grandi dimensioni, ma può rendere difficile tracciare eventuali modifiche in più punti.
-
-2. **Coincidenza di classi e occorrenze**
-   - Quando `occorrenze ≈ classi` (es. `__construct`, `create`, `delete`), il metodo è tipicamente **unico per classe** (es. costruttore, factory). Il valore di duplicazione è più formale che pratico, ma potrebbe nascondere dipendenze non documentate.
-
-3. **Metodi con alta variabilità di classi**
-   - Alcuni metodi hanno un numero di classi molto inferiore rispetto alle occorrenze (es. `up`, `down`). Questo indica che **alcune classi implementano la stessa logica più volte** o che esistono più varianti di una stessa operazione (es. “up” come migrazione vs. “up” come metodo di aggiornamento di entità).
-
-4. **Rischio di conflitti**
-   - Se due classi con lo stesso nome di metodo hanno firme diverse (parametri, return type) ma vengono usate in contesti simili, può nascere ambiguità per i consumatori della API (es. `getFormSchema`). Qualora si verifichi questo caso, è consigliabile:
-
-     - Uniformare le firme.
-     - Estrarre un’interfaccia comune e farla implementare da tutte le classi.
-     - Ristrutturare in una **trait** o **service** condivisa.
-
-5. **Mancanza di documentazione**
-   - Spesso i metodi duplicati non hanno doc‑block esplicativi o sono documentati solo superficialmente. Questo rende difficile comprendere l’intento reale e il contesto d’uso.
-
----
-
-## Raccomandazioni operative
-
-| Azione | Priorità | Descrizione |
-|--------|----------|-------------|
-| **Creare un indice centralizzato** | Alta | Generare un documento (come questo) che elenchi tutti i metodi duplicati con metadati (classe, file, linea). Utilizzare questo indice per audit periodici. |
-| **Uniformare le firme** | Media‑Alta | Per i metodi con firme divergenti, introdurre un’interfaccia o una classe astratta che imponga la stessa signature. |
-| **Refactoring con Traits** | Media | Estrarre logica comune in *traits* (es. `FormSchemaTrait`, `UpdateServiceTrait`). Questo riduce la duplicazione mantenendo la coesione. |
-| **Documentare gli `__invoke`/`handle`/`up`/`down`** | Media | Aggiungere doc‑block che descrivano: parametri, return, casi d’uso, e eventuali side‑effects. |
-| **Audit periodico** | Recurring | Programmare una verifica (es. ogni sprint) per verificare nuove duplicazioni introdotte da nuove feature. |
-| **Considerare l’uso di Service Objects** | Media | Se un metodo è usato per operazioni di business (es. `update`, `delete`, `create`), spostare la logica in un servizio dedicato per chiarezza e testabilità. |
-| **Migliorare la nomenclatura** | Bassa | Per evitare nuovi conflitti, adottare convenzioni più specifiche (es. `updateEntity`, `deleteEntitySoft`). |
-
----
-
-## Conclusioni
-
-Il codebase presenta una quantità consistente di metodi duplicati, principalmente legati a **nomi Convenience** molto generici. La presenza di duplicazioni su larga scala (es. `up`, `definition`) è sintomatica di pattern ricorrenti ma può nascondere **rischi di manutenzione**:
-
-* **Impatti** – Cambiare la logica in un punto può richiedere l’uniformità in tutti i punti di duplicazione.
-* **Leggibilità** – La mancanza di naming più specifici rende più difficile la navigazione del codice per nuovi sviluppatori.
-* **Scalabilità** – In una monorepo in crescita, la quantità di duplicati può crescere rapidamente, influenzando le future refactor.
-
-L’approccio consigliato consiste nel **centralizzare la conoscenza** (indice, documentazione) e **uniformare le firme** tramite *traits* o *service objects*, mantenendo una **documentazione esplicita** per ogni metodo. Questo garantirà coerenza, facilitrà il testing e ridurrà la probabilità di regressioni accidentali.
-
----
-
-*Documentazione generata il 2026‑06‑15 da Claude Code (AI Assistant).*
+Testo uguale o quasi a [duplicate method analysis](#duplicate-method-analysis-f03bc3ebba). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-conoscenza.md`.
 
 
 <a id="readme-8a9a88987a"></a>
 
-## README
+## Geo Wiki Entities
 
-Fonte `wiki/entities/README.md`
+Fonte `wiki/entities/README.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Topic readme](#readme-be343e66f1). Originale: `git cat-file -p 9784ef5b353b2aa6b4f8eaad293106a8411cdac5`.
 
-~~~yaml
-title: "README"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "README"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Geo Wiki Entities
+Righe presenti solo qui:
 
 Bucket canonico per entita' documentate del modulo Geo.
-# $(basename "$d")
-
-This directory is part of the Geo module LLM wiki.
-
-- concepts: distilled conceptual pages and patterns.
-- entities: reference pages for models, components, classes.
-- sources: raw sources and original documents (mirrors of docs/raw when needed).
-- comparisons: side-by-side comparisons, decisions, diffs.
-- decisions: ADRs and architecture choices.
-- troubleshooting: operational runbooks and troubleshooting guides.
-- _archive: historical content (not used for ingestion).
-- _templates: templates & skeletons for wiki pages.
 
 
 <a id="geo-map-lit-cde24e6b71"></a>
 
 ## geo map lit
 
-Fonte `wiki/entities/geo-map-lit.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "geo map lit"
-tags: [documentation]
-qmd: "geo map lit"
-issues: []
-discussions: []
-type: entity
-module: Geo
-component: geo-map-lit
-file: Modules/Geo/resources/js/components/geo-map-lit.js
-created: 2026-04-29
-stories:
-  - 8-76-geo-map-lit-component
-  - 8-78-ticket-list-polish
-  - 8-79-geo-map-controls-unification
-  - 8-80-geo-map-lit-shared-modules
-  - 8-81-geo-map-lit-farmshops-parity
-updated: 2026-04-30
-status: MAINTAINED — search toggle + outside close, shared controls, marker clustering (inline fix), farmshops-style parity
-~~~
-
-</details>
+Fonte `wiki/entities/geo-map-lit.md` · stato MAINTAINED — search toggle + outside close, shared controls, marker clustering (inline fix), farmshops-style parity
 
 # `<geo-map-lit>` — Mappa Segnalazioni Pubblica
 
@@ -8462,25 +5914,9 @@ Configurato in `Modules/Geo/vite.config.js`:
 
 ## Geo Wiki Archive
 
-Fonte `wiki/legacy/README.md`
+Fonte `wiki/legacy/README.md` · archivio
 
-# Geo Wiki Archive
-
-Bucket canonico di archivio interno al wiki (`docs/wiki/_archive`).
-
-Nota: diverso da `docs/archive` esterno.
-# $(basename "$d")
-
-This directory is part of the Geo module LLM wiki.
-
-- concepts: distilled conceptual pages and patterns.
-- entities: reference pages for models, components, classes.
-- sources: raw sources and original documents (mirrors of docs/raw when needed).
-- comparisons: side-by-side comparisons, decisions, diffs.
-- decisions: ADRs and architecture choices.
-- troubleshooting: operational runbooks and troubleshooting guides.
-- _archive: historical content (not used for ingestion).
-- _templates: templates & skeletons for wiki pages.
+Testo uguale o quasi a [Topic readme](#readme-be343e66f1), [Geo Wiki Archive](../argomenti/documentazione-e-agenti.md#readme-ea4157a11f). Originale: `git cat-file -p 764ff395ea61a58ad1c2972de108e9392529b8ac`.
 
 
 <a id="lessons-learned-coordinate-picker-optimizations-cfcb1764b4"></a>
@@ -8488,22 +5924,6 @@ This directory is part of the Geo module LLM wiki.
 ## lessons learned coordinate picker optimizations
 
 Fonte `wiki/lessons-learned-coordinate-picker-optimizations.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "lessons learned coordinate picker optimizations"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "lessons learned coordinate picker optimizations"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Lessons Learned – Coordinate Picker Optimizations
 
@@ -8535,22 +5955,6 @@ status: draft
 
 Fonte `wiki/lessons-learned-map-picker-visibility.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "lessons learned map picker visibility"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "lessons learned map picker visibility"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Lessons Learned – Map Picker Visibility
 
 ## Best Practices
@@ -8578,7 +5982,7 @@ status: draft
 
 ## README
 
-Fonte `wiki/lint/README.md`
+Fonte `wiki/lint/README.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -8609,22 +6013,6 @@ See canonical documentation: ../../../../../Themes/docs/shared-components/README
 
 Fonte `wiki/llm-wiki-usage.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "llm wiki usage"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "llm wiki usage"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # LLM Wiki - Usage Guide (Module: Geo)
 
 This module provides AddressInput and map-related fields used across ticket wizards.
@@ -8647,22 +6035,6 @@ QMD quick commands (same as global):
 ## log
 
 Fonte `wiki/log.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "log"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "log"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 - Update successivo: fullscreen spostato in `bottomright` come `L.Control` (stackato sotto "centra su di me", no overlap); rimosso il vecchio `<button data-fs-btn>` fixed risurgito da un secondo merge — era dead code (JS non lo wiring). Verificato: 1 solo bottone, fullscreen nativo ok, 0 errori.
 - Errore produzione `resources/views/vendor/filament/components/icon-button.blade.php` mancante su `/techplanner/admin/clients`: file esiste in locale → causa probabile view cache stale o publish parziale su prod; fix lato server `php artisan view:clear && php artisan optimize:clear`.
@@ -8699,11 +6071,11 @@ status: draft
 
 ## [2026-10-20] git | marker di conflitto in quattro test, rimessi da un merge
 
-Il merge `41c00823` ha rimesso marker di conflitto (`<<<<<<<`) in `GeocodingBusinessLogicTest`, `ComuneBusinessLogicTest`, `ProvinceBusinessLogicTest`, `RegionBusinessLogicTest`, gia' tolti da `0ffbcc9a` il 2026-09-24: PHPStan non leggeva i file. Risolti in avanti con il primo lato in tutti e sei i blocchi, l'unico che definisce le variabili usate dopo (`$schema`, `$rows`). Trappola: un merge dal remoto puo' rimettere marker gia' tolti; dopo ogni pull lanciare `bash bashscripts/tools/check-conflict-markers.sh`. I test ora partono e mostrano un difetto che i marker nascondevano: i tre test dei modelli non dichiarano `uses(TestCase::class)` e girano senza applicazione (`Container::storagePath()` non esiste). Story: [conflict-markers-business-logic-tests](../../stories/conflict-markers-business-logic-tests.story.md).
+Il merge `41c00823` ha rimesso marker di conflitto (`<<<<<<<`) in `GeocodingBusinessLogicTest`, `ComuneBusinessLogicTest`, `ProvinceBusinessLogicTest`, `RegionBusinessLogicTest`, gia' tolti da `0ffbcc9a` il 2026-09-24: PHPStan non leggeva i file. Risolti in avanti con il primo lato in tutti e sei i blocchi, l'unico che definisce le variabili usate dopo (`$schema`, `$rows`). Trappola: un merge dal remoto puo' rimettere marker gia' tolti; dopo ogni pull lanciare `bash bashscripts/tools/check-conflict-markers.sh`. I test ora partono e mostrano un difetto che i marker nascondevano: i tre test dei modelli non dichiarano `uses(TestCase::class)` e girano senza applicazione (`Container::storagePath()` non esiste). Story: [conflict-markers-business-logic-tests](../../bmad/stories/conflict-markers-business-logic-tests.story.md).
 
 ## [2026-10-14] docs | studio degli ingressi di Geo confrontati con il codice
 
-`README.md` descriveva classi e metodi inesistenti (`app/Services/GeocodingService.php`, `provider()`, `storeCoordinates()`, `GetCoordinatesAction::execute([...])` statico, config in `laravel/config/local/geo/`): corretto con le firme vere. Fatti durevoli, tutti verificati: `routes/` e `resources/views/pages` assenti (nessuna rotta del modulo), pannello Filament su `/geo/admin`, `config/config.php` si carica sotto `geo.config`, quindi `config('geo.driver')`, `geo.api_keys`, `geo.cache`, `geo.rate_limits`, `geo.http_client` letti in `GetAddressDataFromFullAddressAction`, `GoogleMapsAction` e `GoogleMaps/GoogleMapsHttpAction` valgono `null` (solo `geo.config.map.default_view` e' letta giusta); `tests/TestCase.php` forza `xra.pub_theme = Meetup` e `Themes/Meetup` non ha `resources/views/pages`, per cui i test PHP di Geo non partono; PHPStan 0 errori; `node --test tests/js/default-view.test.mjs` 3 passati. `index.md`, `wiki/ProjectHome.md`, `wiki/projecthome.md`, `wiki/reflective.md`, `wiki/method-name-homonym-census.md` sono contenuti di altri progetti o moduli, segnati `stale`. Conflitto aperto: contratto (`00-INDEX.md` canonico) contro decisione del 2026-10-14 (`INDEX.md` ingresso unico). Story: [studio-docs-geo-ingressi-verificati](raccolta-storie-e-requisiti-parte-i.md#studio-docs-geo-ingressi-verificati-story-bfaa41d48e). Memoria: `bashscripts/ai/wiki/memories/docs-fixcity-geo-studio.md`.
+`README.md` descriveva classi e metodi inesistenti (`app/Services/GeocodingService.php`, `provider()`, `storeCoordinates()`, `GetCoordinatesAction::execute([...])` statico, config in `laravel/config/local/geo/`): corretto con le firme vere. Fatti durevoli, tutti verificati: `routes/` e `resources/views/pages` assenti (nessuna rotta del modulo), pannello Filament su `/geo/admin`, `config/config.php` si carica sotto `geo.config`, quindi `config('geo.driver')`, `geo.api_keys`, `geo.cache`, `geo.rate_limits`, `geo.http_client` letti in `GetAddressDataFromFullAddressAction`, `GoogleMapsAction` e `GoogleMaps/GoogleMapsHttpAction` valgono `null` (solo `geo.config.map.default_view` e' letta giusta); `tests/TestCase.php` forza `xra.pub_theme = Meetup` e `Themes/Meetup` non ha `resources/views/pages`, per cui i test PHP di Geo non partono; PHPStan 0 errori; `node --test tests/js/default-view.test.mjs` 3 passati. `index.md`, `wiki/ProjectHome.md`, `wiki/projecthome.md`, `wiki/reflective.md`, `wiki/method-name-homonym-census.md` sono contenuti di altri progetti o moduli, segnati `stale`. Conflitto aperto: contratto (`00-INDEX.md` canonico) contro decisione del 2026-10-14 (`INDEX.md` ingresso unico). Story: [studio-docs-geo-ingressi-verificati](raccolta-storie-e-requisiti-parte-f.md#studio-docs-geo-ingressi-verificati-story-bfaa41d48e). Memoria: `bashscripts/ai/wiki/memories/docs-fixcity-geo-studio.md`.
 
 ## [2026-06-30] ponytail-audit | Phase 3 Finding 2 — BaseGeoService inlined into GoogleMapsService
 
@@ -8808,7 +6180,7 @@ module: "Geo"
 
 - Nove file di `docs/` (immagini, favicon, PDF del manuale) erano testo `version https://git-lfs...`, vietato dalla regola `no git lfs`.
   Sostituiti con i file della root (`7215cbb023`): lo sha256 di ciascuno coincide con l'`oid` scritto nel puntatore.
-- Restano puntatori in `docs/assets`, `docs/source` e `docs/manuals/assets`: nella root non ci sono i file veri.
+- Restano puntatori in `docs/risorse/assets`, `docs/raw/source` e `docs/manuals/assets`: nella root non ci sono i file veri.
 
 ## [2026-10-14] docs | confine dati geografici e mappe
 
@@ -8839,22 +6211,6 @@ module: "Geo"
 
 Fonte `wiki/map-picker-default-coordinates.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "map picker default coordinates"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "map picker default coordinates"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # MapPicker Default Coordinates Rule
 
 ## Rule Summary
@@ -8882,27 +6238,7 @@ if ($latitude === null || $longitude === null) {
 
 ## censimento omonimi metodi — indice progetto
 
-Fonte `wiki/method-name-homonym-census.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-tags: [documentation]
-created: 2026-09-26
-qmd: "method name homonym census"
-issues: []
-discussions: []
-title: "censimento omonimi metodi — indice progetto"
-type: analysis
-updated: 2026-06-15
-related:
-  - ../../bashscripts/docs/method-homonym-census.json
-  - ../../laravel/Modules/Sigma/docs/wiki/concepts/method-name-homonyms.md
-  - ../../laravel/Modules/Xot/docs/wiki/concepts/redundancy-catalog.md
-status: stale
-~~~
-
-</details>
+Fonte `wiki/method-name-homonym-census.md` · stato stale
 
 > Nota 2026-10-14 (docs-audit): Censimento degli omonimi di metodo a livello di progetto, copiato dalla radice docs/wiki: i 33 link (bashscripts/docs/method-homonym-census.json, Modules/*/docs/wiki/...) sono relativi a quella radice e il JSON citato non esiste. Contenuto non riscritto, verificare prima di usarlo.
 
@@ -9023,35 +6359,13 @@ Scan PHP nei temi: **0 omonimi cross-class**. I temi sono strato presentazione (
 
 <a id="projecthome-2b61997849"></a>
 
-## projecthome
+## PTVX LLM Wiki
 
-Fonte `wiki/projecthome.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "projecthome"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-issues: []
-discussions: []
-concept: Project Home
-last_updated: 2026-05-20
-qmd: "project home, ptvx-project, getting started, overview, module structure"
-status: stale
-~~~
-
-</details>
-
-> Nota 2026-10-14 (docs-audit): Copia minuscola di ProjectHome.md (home wiki PTVX, stesso contenuto a meno del titolo): 10 link relativi a una radice diversa non esistono qui. L'indice del wiki di Geo e' wiki/index.md. Contenuto non riscritto, verificare prima di usarlo.
-
-# PTVX LLM Wiki
+Fonte `wiki/projecthome.md` · stato stale
 
 Welcome to the central knowledge base for the **PTVX** project. This wiki is automatically compiled and maintained by AI agents using the **Karpathy Pattern**.
 
-## Core Modules
+#### Core Modules
 
 - [Xot](../../../../Xot/docs/wiki): Core framework wrappers and shared utilities.
 - [User](../../../../User/docs/wiki): Identity, authentication, and profiles.
@@ -9059,36 +6373,45 @@ Welcome to the central knowledge base for the **PTVX** project. This wiki is aut
 - [UI](../../../../UI/docs/wiki): Shared Blade and Filament components.
 - [Lang](../../../../Lang/docs/wiki): Internationalization and translation logic.
 
-## Architectural Principles
+#### Architectural Principles
 
-- [BaseModel Pattern](../../laravel/Modules/Xot/docs/wiki/BaseModel.md): The sacred inheritance chain.
+- [BaseModel Pattern](../../../laravel/Modules/Xot/docs/wiki/BaseModel.md): The sacred inheritance chain.
 - [Actions Over Services](raccolta-architettura.md#actions-over-services-f49f6e82d7): Preferred business logic pattern.
-- [Database guidelines](rules/database-guidelines.md): Managing connections across modules.
-- [Translation standards](rules/translation-standards.md): Automatic localization rules.
+- [Database guidelines](../rules/database-guidelines.md): Managing connections across modules.
+- [Translation standards](../rules/translation-standards.md): Automatic localization rules.
 
-## Core Patterns
+#### Core Patterns
 
-- [Module Structure](concepts/module-structure.md): Standard organization for all modules.
-- [Accessor Auto-Persistence](concepts/accessor-auto-persistence.md): Automatic calculation persistence pattern.
-- [Accessor zen level 3](concepts/accessor-zen-level-3.md): Accessor/mutator implementation guide.
+- [Module Structure](../concepts/module-structure.md): Standard organization for all modules.
+- [Accessor Auto-Persistence](../concepts/accessor-auto-persistence.md): Automatic calculation persistence pattern.
+- [Accessor zen level 3](../concepts/accessor-zen-level-3.md): Accessor/mutator implementation guide.
 
-## Developer Guide
+#### Developer Guide
 
-- [Agents index](agents/index.md): Agent roles and coordination.
-- [On-demand pattern](rules/on-demand-pattern.md): How to maintain this wiki.
-- [QMD search guide](how-to/qmd-search-guide.md): Searching and indexing documentation.
-- [Validation post-edit](rules/validation-post-edit-rule.md): PHPStan, PHPMD, PHPInsights, UI checks.
+- [Agents index](../agents/index.md): Agent roles and coordination.
+- [On-demand pattern](raccolta-architettura-parte-a.md#on-demand-pattern-1df90351a0): How to maintain this wiki.
+- [QMD search guide](../how-to/qmd-search-guide.md): Searching and indexing documentation.
+- [Validation post-edit](../rules/validation-post-edit-rule.md): PHPStan, PHPMD, PHPInsights, UI checks.
 
 ---
 
 *This wiki is a living document. Every interaction with an AI agent helps it grow and interlink.*
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+> Nota 2026-10-14 (docs-audit): Copia minuscola di ProjectHome.md (home wiki PTVX, stesso contenuto a meno del titolo): 10 link relativi a una radice diversa non esistono qui. L'indice del wiki di Geo e' wiki/index.md. Contenuto non riscritto, verificare prima di usarlo.
+# PTVX LLM Wiki
+~~~~~~
+
+</details>
 
 
 <a id="readme-ae4294da7b"></a>
 
 ## README
 
-Fonte `wiki/queries/README.md`
+Fonte `wiki/queries/README.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -9144,26 +6467,9 @@ See canonical documentation: ../../../../../Themes/docs/shared-components/README
 
 <a id="readme-33175a5247"></a>
 
-## README
+## LLM Wiki (module)
 
 Fonte `wiki/readme.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "README"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "README"
-issues: []
-discussions: []
-~~~
-
-</details>
-
-# LLM Wiki (module)
 
 This folder is the module's LLM wiki (docs/wiki). Use it to store synthesized, curated docs optimized for LLM ingestion.
 
@@ -9196,7 +6502,7 @@ related:
   - "./patterns/xotbase-resource-table-configure.md"
   - "./patterns/phpstan-optional-contracts.md"
   - "./memories/phpstan-modules-inventory.md"
-status: stale
+status: active
 ~~~
 
 </details>
@@ -9294,22 +6600,6 @@ status: stale
 
 Fonte `wiki/resource-table-columns.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "resource table columns"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "resource table columns"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Colonne delle Resource — verifica 2026-09-10
 
 ## Evidenze e decisioni
@@ -9326,22 +6616,6 @@ Ogni getTableColumns restituisce array<string, Column>. Le colonne primarie supp
 ## schema
 
 Fonte `wiki/schema.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "schema"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "schema"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Geo Module — Wiki Schema
 
@@ -9379,22 +6653,6 @@ qmd search "coordinate picker" -c mod-geo
 
 Fonte `wiki/svg-asset-location.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "svg asset location"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "svg asset location"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # SVG Asset Location Rule
 
 ## Enforced Policy
@@ -9416,7 +6674,7 @@ find laravel/Modules/Geo -name "*.svg" | grep -v "/resources/svg/"
 
 ## Topic index
 
-Fonte `wiki/topics/index.md`
+Fonte `wiki/topics/index.md` · stato active
 
 <details><summary>Metadati della fonte</summary>
 
@@ -9429,127 +6687,123 @@ qmd: "digest ceiling 100 index"
 
 </details>
 
-# Topic index
-
 Sintesi automatica di 18 documenti (chiave `index`).
 
-## index
+#### index
 
 _Fonte: `docs/wiki/_archive/index.md`_
 
-
-
-## index
+#### index
 
 _Fonte: `docs/wiki/comparisons/index.md`_
 
 See canonical documentation: ../../../../../../Themes/docs/shared-components/.gitkeep-Modules
 
-## index
+#### index
 
 _Fonte: `docs/wiki/concepts/index.md`_
 
 See canonical documentation: ../../../../../../Themes/docs/shared-components/.gitkeep-Modules
 
-## index
+#### index
 
 _Fonte: `docs/wiki/decisions/index.md`_
 
 See canonical documentation: ../../../../../../Themes/docs/shared-components/.gitkeep-Modules
 
-## index
+#### index
 
 _Fonte: `docs/wiki/entities/index.md`_
 
 See canonical documentation: ../../../../../../Themes/docs/shared-components/.gitkeep-Modules
 
-## index
+#### index
 
 _Fonte: `docs/wiki/legacy/index.md`_
 
 See canonical documentation: ../../../../../../Themes/docs/shared-components/.gitkeep-Modules
 
-## index
+#### index
 
 _Fonte: `docs/wiki/sources/index.md`_
 
 See canonical documentation: ../../../../../../Themes/docs/shared-components/.gitkeep-Modules
 
-## index
+#### index
 
 _Fonte: `docs/wiki/troubleshooting/index.md`_
 
 See canonical documentation: ../../../../../../Themes/docs/shared-components/.gitkeep-Modules
 
-## 🏥 Business Logic e Architettura
+#### 🏥 Business Logic e Architettura
 
 _Fonte: `docs_project/index.md`_
 
 {nome-progetto}
 
-## 🏥 Business Logic e Architettura
+#### 🏥 Business Logic e Architettura
 
-### Documentazione Consolidata
-- [**Business Logic Consolidata**](business-logic-consolidated.md) - Analisi completa della business logic del sistema sanitario
-- [**Factory e Seeder Consolidati**](factory-seeder-consolidated.md) - Stato completo di factory e seeder per tutti i moduli
-- [**Business Logic Analysis**](business-logic-analysis.md) - Analisi dettagliata della business logic
-- [**Laraxot Architecture Principles**](laraxot-architecture-principles.md) - Principi architetturali del framework
+##### Documentazione Consolidata
+- [**Business Logic Consolidata**](raccolta-funzionalita.md#business-logic-consolidated-3fa2ab9af1) - Analisi completa della business logic del sistema sanitario
+- [**Factory e Seeder Consolidati**](raccolta-funzionalita.md#factory-seeder-consolidated-15fd2ee9e9) - Stato completo di factory e seeder per tutti i moduli
+- [**Business Logic Analysis**](raccolta-funzionalita.md#business-logic-analysis-68cf2e2019) - Analisi dettagliata della business logic
+- [**Laraxot Architecture Principles**](raccolta-architettura-parte-a.md#laraxot-architecture-principles-a6f56ef851) - Principi architetturali del framework
 
-### Analisi Moduli
-- [**Analisi Moduli e Ottimizzazioni**](analisi-moduli-ottimizzazioni.md) - Analisi completa dei moduli esistenti
-- [**Modules Optimization Summary**](modules-optimization-summary.md) - Riepilogo delle ottimizzazioni implementate
-- [**Anti-patterns**](anti-patterns.md) - Pattern da evitare nel progetto
+##### Analisi Moduli
+- [**Analisi Moduli e Ottimizzazioni**](raccolta-funzionalita.md#analisi-moduli-ottimizzazioni-5b8c64b2ce) - Analisi completa dei moduli esistenti
+- [**Modules Optimization Summary**](raccolta-funzionalita-parte-a.md#modules-optimization-summary-cba7067cd3) - Riepilogo delle ottimizzazioni implementate
+- [**Anti-patterns**](raccolta-architettura.md#anti-patterns-09c3bc2dd7) - Pattern da evitare nel progetto
 
-## 🧪 Testing e Qualità
+#### 🧪 Testing e Qualità
 
-### Strategie di Testing
-- [**Testing Supreme Index**](testing-supreme-index.md) - Indice completo delle strategie di testing
-- [**Testing Strategy Modules**](testing-strategy-modules.md) - Strategie di testing per moduli
-- [**Testing Implementation Complete**](testing-implementation-complete.md) - Implementazione completa del testing
-- [**Testing Principles**](testing-principles.md) - Principi fondamentali del testing
-- [**Testing Priority Rule**](testing-priority-rule.md) - Regole di priorità per il testing
+##### Strategie di Testing
+- [**Testing Supreme Index**](raccolta-verifiche-parte-b.md#testing-supreme-index-0dbea556d0) - Indice completo delle strategie di testing
+- [**Testing Strategy Modules**](../topics/testing-strategy-modules.md) - Strategie di testing per moduli
+- [**Testing Implementation Complete**](../topics/testing-implementation-complete.md) - Implementazione completa del testing
+- [**Testing Principles**](raccolta-verifiche-parte-b.md#testing-principles-7a4a97adda) - Principi fondamentali del testing
+- [**Testing Priority Rule**](../topics/testing-priority-rule.md) - Regole di priorità per il testing
 - [**Testing Business Behavior Supreme Rule**](testing-business-behavior-suprem
 
-## Html2Pdf - Panoramica e Installazione
+#### Html2Pdf - Panoramica e Installazione
 
 _Fonte: `gdpr/docs/html2pdf/index.md`_
 
-# Html2Pdf - Panoramica e Installazione
+### Html2Pdf - Panoramica e Installazione
 
 Questa sezione fornisce una panoramica generale della libreria Html2Pdf, le novità dell'ultima versione, le istruzioni per l'installazione e l'architettura di integrazione nel progetto.
 
 **Menu di Navigazione:**
-*   [Utilizzo Base e Layout](./usage.md)
-*   [Guida agli Stili](./styling.md)
-*   [Funzionalità Avanzate](./advanced.md)
-*   [Integrazione con Laravel e Best Practices](./laravel.md)
-*   [Configurazione della Sicurezza](./security.md)
+*   [Utilizzo Base e Layout](../topics/usage.md)
+*   [Guida agli Stili](../topics/styling.md)
+*   [Funzionalità Avanzate](../topics/advanced.md)
+*   [Integrazione con Laravel e Best Practices](../topics/laravel.md)
+*   [Configurazione della Sicurezza](../topics/security.md)
 
 ---
 
-## 📋 Panoramica
+#### 📋 Panoramica
 
 **Html2Pdf** è una libreria PHP per convertire HTML in PDF, utilizzata in Laraxot/PTVX per generare documenti PDF da template Blade. Basata su TCPDF, supporta PHP 7.2-8.4.
 
-**Repository:** https://github.com/spipu/html2pdf
-**Versione utilizzata:** ^5.2 → **Aggiornato a 5.3.3** (Giugno 2025)
+**Repository:** https://github.com/spipu/html2pdf  
+**Versione utilizzata:** ^5.2 → **Aggiornato a 5.3.3** (Giugno 2025)  
 **Licenza:** OSL-3.0
 
 ---
 
-## 🆕 **Novità Versione 5.3.x (2025)**
+#### 🆕 **Novità Versione 5.3.x (2025)**
 
-### 🔒 **Security Service Avanzato**
-Html2Pdf 5.3+ include un [servizio di sicurezza](./security.md) configurabile per proteggere da accessi non autorizzati.
+##### 🔒 **Security Service Avanzato**
+Html2Pdf 5.3+ include un [servizio di sicurezza](../topics/security.md) configurabile per proteggere da accessi non autorizzati.
 
-### 📝 **Supporto Readonly Attributes**
+##### 📝 **Supporto Readonly Attributes**
 Nuovo supporto per attributi `readonly` negli elementi input e textarea.
 
-## Html2Pdf - Panoramica e Installazione
+#### Html2Pdf - Panoramica e Installazione
 
 _Fonte: `performance/Performance/docs/html2pdf/index.md`_
 
-# Html2Pdf - Panoramica e Installazione
+### Html2Pdf - Panoramica e Installazione
 
 Questa sezione fornisce una panoramica generale della libreria Html2Pdf, le novità dell'ultima versione, le istruzioni per l'installazione e l'architettura di integrazione nel progetto.
 
@@ -9562,229 +6816,229 @@ Questa sezione fornisce una panoramica generale della libreria Html2Pdf, le novi
 
 ---
 
-## 📋 Panoramica
+#### 📋 Panoramica
 
 **Html2Pdf** è una libreria PHP per convertire HTML in PDF, utilizzata in Laraxot/PTVX per generare documenti PDF da template Blade. Basata su TCPDF, supporta PHP 7.2-8.4.
 
-**Repository:** https://github.com/spipu/html2pdf
-**Versione utilizzata:** ^5.2 → **Aggiornato a 5.3.3** (Giugno 2025)
+**Repository:** https://github.com/spipu/html2pdf  
+**Versione utilizzata:** ^5.2 → **Aggiornato a 5.3.3** (Giugno 2025)  
 **Licenza:** OSL-3.0
 
 ---
 
-## 🆕 **Novità Versione 5.3.x (2025)**
+#### 🆕 **Novità Versione 5.3.x (2025)**
 
-### 🔒 **Security Service Avanzato**
+##### 🔒 **Security Service Avanzato**
 Html2Pdf 5.3+ include un [servizio di sicurezza](../../../../gdpr/docs/html2pdf/security.md) configurabile per proteggere da accessi non autorizzati.
 
-### 📝 **Supporto Readonly Attributes**
+##### 📝 **Supporto Readonly Attributes**
 Nuovo supporto per attributi `readonly` negli elementi input e textarea.
 
-## Html2Pdf - Panoramica e Installazione
+#### Html2Pdf - Panoramica e Installazione
 
 _Fonte: `performance/performance/docs/html2pdf/index.md`_
 
-# Html2Pdf - Panoramica e Installazione
+### Html2Pdf - Panoramica e Installazione
 
 Questa sezione fornisce una panoramica generale della libreria Html2Pdf, le novità dell'ultima versione, le istruzioni per l'installazione e l'architettura di integrazione nel progetto.
 
 **Menu di Navigazione:**
-*   [Utilizzo Base e Layout](./usage.md)
-*   [Guida agli Stili](./styling.md)
-*   [Funzionalità Avanzate](./advanced.md)
-*   [Integrazione con Laravel e Best Practices](./laravel.md)
-*   [Configurazione della Sicurezza](./security.md)
+*   [Utilizzo Base e Layout](../topics/usage.md)
+*   [Guida agli Stili](../topics/styling.md)
+*   [Funzionalità Avanzate](../topics/advanced.md)
+*   [Integrazione con Laravel e Best Practices](../topics/laravel.md)
+*   [Configurazione della Sicurezza](../topics/security.md)
 
 ---
 
-## 📋 Panoramica
+#### 📋 Panoramica
 
 **Html2Pdf** è una libreria PHP per convertire HTML in PDF, utilizzata in Laraxot/PTVX per generare documenti PDF da template Blade. Basata su TCPDF, supporta PHP 7.2-8.4.
 
-**Repository:** https://github.com/spipu/html2pdf
-**Versione utilizzata:** ^5.2 → **Aggiornato a 5.3.3** (Giugno 2025)
+**Repository:** https://github.com/spipu/html2pdf  
+**Versione utilizzata:** ^5.2 → **Aggiornato a 5.3.3** (Giugno 2025)  
 **Licenza:** OSL-3.0
 
 ---
 
-## 🆕 **Novità Versione 5.3.x (2025)**
+#### 🆕 **Novità Versione 5.3.x (2025)**
 
-### 🔒 **Security Service Avanzato**
-Html2Pdf 5.3+ include un [servizio di sicurezza](./security.md) configurabile per proteggere da accessi non autorizzati.
+##### 🔒 **Security Service Avanzato**
+Html2Pdf 5.3+ include un [servizio di sicurezza](../topics/security.md) configurabile per proteggere da accessi non autorizzati.
 
-### 📝 **Supporto Readonly Attributes**
+##### 📝 **Supporto Readonly Attributes**
 Nuovo supporto per attributi `readonly` negli elementi input e textarea.
 
-## Html2Pdf - Panoramica e Installazione
+#### Html2Pdf - Panoramica e Installazione
 
 _Fonte: `presenze-assenze/docs/html2pdf/index.md`_
 
-# Html2Pdf - Panoramica e Installazione
+### Html2Pdf - Panoramica e Installazione
 
 Questa sezione fornisce una panoramica generale della libreria Html2Pdf, le novità dell'ultima versione, le istruzioni per l'installazione e l'architettura di integrazione nel progetto.
 
 **Menu di Navigazione:**
-*   [Utilizzo Base e Layout](./usage.md)
-*   [Guida agli Stili](./styling.md)
-*   [Funzionalità Avanzate](./advanced.md)
-*   [Integrazione con Laravel e Best Practices](./laravel.md)
-*   [Configurazione della Sicurezza](./security.md)
+*   [Utilizzo Base e Layout](../topics/usage.md)
+*   [Guida agli Stili](../topics/styling.md)
+*   [Funzionalità Avanzate](../topics/advanced.md)
+*   [Integrazione con Laravel e Best Practices](../topics/laravel.md)
+*   [Configurazione della Sicurezza](../topics/security.md)
 
 ---
 
-## 📋 Panoramica
+#### 📋 Panoramica
 
 **Html2Pdf** è una libreria PHP per convertire HTML in PDF, utilizzata in Laraxot/PTVX per generare documenti PDF da template Blade. Basata su TCPDF, supporta PHP 7.2-8.4.
 
-**Repository:** https://github.com/spipu/html2pdf
-**Versione utilizzata:** ^5.2 → **Aggiornato a 5.3.3** (Giugno 2025)
+**Repository:** https://github.com/spipu/html2pdf  
+**Versione utilizzata:** ^5.2 → **Aggiornato a 5.3.3** (Giugno 2025)  
 **Licenza:** OSL-3.0
 
 ---
 
-## 🆕 **Novità Versione 5.3.x (2025)**
+#### 🆕 **Novità Versione 5.3.x (2025)**
 
-### 🔒 **Security Service Avanzato**
-Html2Pdf 5.3+ include un [servizio di sicurezza](./security.md) configurabile per proteggere da accessi non autorizzati.
+##### 🔒 **Security Service Avanzato**
+Html2Pdf 5.3+ include un [servizio di sicurezza](../topics/security.md) configurabile per proteggere da accessi non autorizzati.
 
-### 📝 **Supporto Readonly Attributes**
+##### 📝 **Supporto Readonly Attributes**
 Nuovo supporto per attributi `readonly` negli elementi input e textarea.
 
-## Html2Pdf - Panoramica e Installazione
+#### Html2Pdf - Panoramica e Installazione
 
 _Fonte: `questionari/docs/html2pdf/index.md`_
 
-# Html2Pdf - Panoramica e Installazione
+### Html2Pdf - Panoramica e Installazione
 
 Questa sezione fornisce una panoramica generale della libreria Html2Pdf, le novità dell'ultima versione, le istruzioni per l'installazione e l'architettura di integrazione nel progetto.
 
 **Menu di Navigazione:**
-*   [Utilizzo Base e Layout](./usage.md)
-*   [Guida agli Stili](./styling.md)
-*   [Funzionalità Avanzate](./advanced.md)
-*   [Integrazione con Laravel e Best Practices](./laravel.md)
-*   [Configurazione della Sicurezza](./security.md)
+*   [Utilizzo Base e Layout](../topics/usage.md)
+*   [Guida agli Stili](../topics/styling.md)
+*   [Funzionalità Avanzate](../topics/advanced.md)
+*   [Integrazione con Laravel e Best Practices](../topics/laravel.md)
+*   [Configurazione della Sicurezza](../topics/security.md)
 
 ---
 
-## 📋 Panoramica
+#### 📋 Panoramica
 
 **Html2Pdf** è una libreria PHP per convertire HTML in PDF, utilizzata in Laraxot/PTVX per generare documenti PDF da template Blade. Basata su TCPDF, supporta PHP 7.2-8.4.
 
-**Repository:** https://github.com/spipu/html2pdf
-**Versione utilizzata:** ^5.2 → **Aggiornato a 5.3.3** (Giugno 2025)
+**Repository:** https://github.com/spipu/html2pdf  
+**Versione utilizzata:** ^5.2 → **Aggiornato a 5.3.3** (Giugno 2025)  
 **Licenza:** OSL-3.0
 
 ---
 
-## 🆕 **Novità Versione 5.3.x (2025)**
+#### 🆕 **Novità Versione 5.3.x (2025)**
 
-### 🔒 **Security Service Avanzato**
-Html2Pdf 5.3+ include un [servizio di sicurezza](./security.md) configurabile per proteggere da accessi non autorizzati.
+##### 🔒 **Security Service Avanzato**
+Html2Pdf 5.3+ include un [servizio di sicurezza](../topics/security.md) configurabile per proteggere da accessi non autorizzati.
 
-### 📝 **Supporto Readonly Attributes**
+##### 📝 **Supporto Readonly Attributes**
 Nuovo supporto per attributi `readonly` negli elementi input e textarea.
 
-## Geo Module - commands Index
+#### Geo Module - commands Index
 
 _Fonte: `wiki/commands/INDEX.md`_
 
-# Geo Module - commands Index
+### Geo Module - commands Index
 
-## Purpose
+#### Purpose
 Index for Geo module commands.
 
-## On-Demand Loading
+#### On-Demand Loading
 
 ```bash
 qmd search "Geo commands" --limit 5
 ```
 
-## See Also
+#### See Also
 - [Root Trigger Map](../../../../../docs/wiki/rules/00-TRIGGER_MAP.md)
-- [Root Wiki](..)
+- [Root Wiki](../)
 
 ---
 *Updated: 2026-05-11*
 
-## Geo Module - memories Index
+#### Geo Module - memories Index
 
 _Fonte: `wiki/memories/INDEX.md`_
 
-# Geo Module - memories Index
+### Geo Module - memories Index
 
-## Purpose
+#### Purpose
 Index for Geo module memories.
 
-## Entries
+#### Entries
 
-- [map-popup-bem-block-popup.md](./map-popup-bem-block-popup.md) — STORY-129: block `popup`, `<div class="popup__header">`, loading senza `popup__footer`
-- [js-file-english-naming-standing-rule.md](./js-file-english-naming-standing-rule.md) — STORY-132: mai `segnalazione` nel path JS (`popup-ticket.js`)
+- [map-popup-bem-block-popup.md](../topics/map-popup-bem-block-popup.md) — STORY-129: block `popup`, `<div class="popup__header">`, loading senza `popup__footer`
+- [js-file-english-naming-standing-rule.md](../topics/js-file-english-naming-standing-rule.md) — STORY-132: mai `segnalazione` nel path JS (`popup-ticket.js`)
 - Ricostruzione mappa: [geo-map-lit-reconstruction-guide.md](../concepts/geo-map-lit-reconstruction-guide.md) · [geo-map-fixes-registry.md](../concepts/geo-map-fixes-registry.md) · hub [map-lit-reconstruction-hub.md](../../../../../docs/wiki/memories/map-lit-reconstruction-hub.md)
 
-## On-Demand Loading
+#### On-Demand Loading
 
 ```bash
 qmd search "Geo memories" --limit 5
 ```
 
-## See Also
+#### See Also
 - [Root Trigger Map](../../../../../docs/wiki/rules/00-TRIGGER_MAP.md)
-- [Root Wiki](..)
+- [Root Wiki](../)
 
 ---
 *Updated: 2026-06-03*
 
-## Geo Module - rules Index
+#### Geo Module - rules Index
 
 _Fonte: `wiki/rules/INDEX.md`_
 
-# Geo Module - rules Index
+### Geo Module - rules Index
 
-## Purpose
+#### Purpose
 Index for Geo module rules.
 
-## On-Demand Loading
+#### On-Demand Loading
 
 ```bash
 qmd search "Geo rules" --limit 5
 ```
 
-## Rules
+#### Rules
 
 | Rule | Topic |
 |------|--------|
-| [frontend-stack-canonical.md](./frontend-stack-canonical.md) | Stack Tailwind+Alpine+Lit+DaisyUI+Flowbite+Filament v5 |
-| [js-file-english-naming-rule.md](./js-file-english-naming-rule.md) | Filename JS solo inglese (`ticket`, mai `segnalazione` nel path) |
-| [bem-modifier-dom-contract.md](./bem-modifier-dom-contract.md) | BEM modifier, DOM loading, no descendant hide hacks |
-| [blade-icons-registration.md](./blade-icons-registration.md) | Blade icons |
+| [frontend-stack-canonical.md](../topics/frontend-stack-canonical.md) | Stack Tailwind+Alpine+Lit+DaisyUI+Flowbite+Filament v5 |
+| [js-file-english-naming-rule.md](../topics/js-file-english-naming-rule.md) | Filename JS solo inglese (`ticket`, mai `segnalazione` nel path) |
+| [bem-modifier-dom-contract.md](../topics/bem-modifier-dom-contract.md) | BEM modifier, DOM loading, no descendant hide hacks |
+| [blade-icons-registration.md](../topics/blade-icons-registration.md) | Blade icons |
 
-## See Also
+#### See Also
 - [Root Trigger Map](../../../../../docs/wiki/rules/00-TRIGGER_MAP.md)
-- [Root Wiki](..)
+- [Root Wiki](../)
 - [geo-map-popup-bem.md](../concepts/geo-map-popup-bem.md)
 
 ---
 *Updated: 2026-06-03*
 
-## Geo Module - skills Index
+#### Geo Module - skills Index
 
 _Fonte: `wiki/skills/INDEX.md`_
 
-# Geo Module - skills Index
+### Geo Module - skills Index
 
-## Purpose
+#### Purpose
 Index for Geo module skills.
 
-## On-Demand Loading
+#### On-Demand Loading
 
 ```bash
 qmd search "Geo skills" --limit 5
 ```
 
-## See Also
+#### See Also
 - [Root Trigger Map](../../../../../docs/wiki/rules/00-TRIGGER_MAP.md)
-- [Root Wiki](..)
+- [Root Wiki](../)
 
 ---
 *Updated: 2026-05-11*
@@ -9794,7 +7048,7 @@ qmd search "Geo skills" --limit 5
 
 ## Topic readme
 
-Fonte `wiki/topics/readme.md`
+Fonte `wiki/topics/readme.md` · stato active
 
 <details><summary>Metadati della fonte</summary>
 
@@ -9807,18 +7061,16 @@ qmd: "digest ceiling 100 readme"
 
 </details>
 
-# Topic readme
-
 Sintesi automatica di 44 documenti (chiave `readme`).
 
-## Claude Code - Guida Completa per PTVX
+#### Claude Code - Guida Completa per PTVX
 
 _Fonte: `ai/claude/readme.md`_
 
-# Claude Code - Guida Completa per PTVX
+### Claude Code - Guida Completa per PTVX
 
-**Ultimo aggiornamento**: 2026-01-12
-**Versione**: 2.0
+**Ultimo aggiornamento**: 2026-01-12  
+**Versione**: 2.0  
 **Status**: ✅ Documentazione Completa
 
 ---
@@ -9831,28 +7083,28 @@ updated: 2026-09-26
 qmd: "README"
 issues: []
 discussions: []
-## Panoramica
+#### Panoramica
 
 Claude Code è l'IDE AI di Anthropic che integra Claude AI direttamente nell'ambiente di sviluppo. Questa guida descrive come configurare e utilizzare Claude Code al meglio per lo sviluppo del progetto PTVX.
 
 ---
 
-## Indice
+#### Indice
 
-1. [Configurazione Iniziale](./configuration.md)
-2. [Setup MCP](./mcp-setup.md)
-3. [Workflow di Sviluppo](./workflow.md)
-4. [Best Practices](./best-practices.md)
-5. [Troubleshooting](./troubleshooting.md)
+1. [Configurazione Iniziale](../topics/configuration.md)
+2. [Setup MCP](../topics/mcp-setup.md)
+3. [Workflow di Sviluppo](../topics/workflow.md)
+4. [Best Practices](../topics/best-practices.md)
+5. [Troubleshooting](../topics/troubleshooting.md)
 
-## Gemini Code Assist - Guida Completa per PTVX
+#### Gemini Code Assist - Guida Completa per PTVX
 
 _Fonte: `ai/gemini/readme.md`_
 
-# Gemini Code Assist - Guida Completa per PTVX
+### Gemini Code Assist - Guida Completa per PTVX
 
-**Ultimo aggiornamento**: 2026-01-12
-**Versione**: 2.0
+**Ultimo aggiornamento**: 2026-01-12  
+**Versione**: 2.0  
 **Status**: ✅ Documentazione Completa
 
 ---
@@ -9865,28 +7117,28 @@ updated: 2026-09-26
 qmd: "README"
 issues: []
 discussions: []
-## Panoramica
+#### Panoramica
 
 Gemini Code Assist è l'estensione AI di Google per IDE che integra Gemini AI direttamente nell'ambiente di sviluppo. Questa guida descrive come configurare e utilizzare Gemini Code Assist al meglio per lo sviluppo del progetto PTVX.
 
 ---
 
-## Indice
+#### Indice
 
-1. [Configurazione Iniziale](./configuration.md)
-2. [Setup MCP](./mcp-setup.md)
-3. [Workflow di Sviluppo](./workflow.md)
-4. [Best Practices](./best-practices.md)
-5. [Agent Mode](./agent-mode.md)
+1. [Configurazione Iniziale](../topics/configuration.md)
+2. [Setup MCP](../topics/mcp-setup.md)
+3. [Workflow di Sviluppo](../topics/workflow.md)
+4. [Best Practices](../topics/best-practices.md)
+5. [Agent Mode](raccolta-strumenti.md#agent-mode-3532df3688)
 
-## iFlow CLI - Guida Completa per PTVX
+#### iFlow CLI - Guida Completa per PTVX
 
 _Fonte: `ai/iflow/readme.md`_
 
-# iFlow CLI - Guida Completa per PTVX
+### iFlow CLI - Guida Completa per PTVX
 
-**Ultimo aggiornamento**: 2026-01-12
-**Versione**: 2.0
+**Ultimo aggiornamento**: 2026-01-12  
+**Versione**: 2.0  
 **Status**: ✅ Documentazione Completa
 
 ---
@@ -9899,45 +7151,45 @@ updated: 2026-09-26
 qmd: "README"
 issues: []
 discussions: []
-## Panoramica
+#### Panoramica
 
 iFlow CLI è un assistente AI per terminale sviluppato da team affiliato Alibaba. Supporta Qwen3-Coder, Kimi K2, DeepSeek v3 direttamente da command line. Questa guida descrive come configurare e utilizzare iFlow CLI al meglio per lo sviluppo del progetto PTVX.
 
 ---
 
-## Indice
+#### Indice
 
-1. [Installazione e Setup](./installation.md)
-2. [Configurazione MCP](./mcp-setup.md)
-3. [Workflow di Sviluppo](./workflow.md)
-4. [Best Practices](./best-practices.md)
-5. [Modi di Esecuzione](./execution-modes.md)
+1. [Installazione e Setup](../topics/installation.md)
+2. [Configurazione MCP](../topics/mcp-setup.md)
+3. [Workflow di Sviluppo](../topics/workflow.md)
+4. [Best Practices](../topics/best-practices.md)
+5. [Modi di Esecuzione](raccolta-funzionalita.md#execution-modes-59c2985e9f)
 
-## Backup il progetto
+#### Backup il progetto
 
 _Fonte: `amministrazione/backup/readme.md`_
 
-# Backup il progetto
+### Backup il progetto
 
-## Strategia di Backup
+#### Strategia di Backup
 
-### Database
+##### Database
 - Backup giornaliero completo
 - Backup incrementale ogni 6 ore
 - Retention: 30 giorni
 - Compressione: gzip
 - Verifica integrità
 
-### Files
+##### Files
 - Backup settimanale completo
 - Backup incrementale giornaliero
 - Retention: 30 giorni
 - Compressione: tar.gz
 - Verifica integrità
 
-## Configurazione
+#### Configurazione
 
-### Spatie Backup
+##### Spatie Backup
 ```php
 // config/backup.php
 return [
@@ -10002,10 +7254,10 @@ Cartella dedicata a **messaggi di handoff**, note di sessione e coordinamento tr
 
 ## Handoff attivi
 
-- [prompt-start-refactor.md](prompt-start-refactor.md) — refactor `bashscripts/tools/prompts/start.txt`: deduplica, bootstrap, lock e gate qualita'
-- [prompt-start-aggiunte.md](prompt-start-aggiunte.md) — aggiunte a `start.txt`: prompt modulari, ponytail, context-mode, BMAD agents
-- [handoff-scheda-peso-homonym.md](handoff-scheda-peso-homonym.md) — fix `Scheda::peso()` su CompilaScheda (ArgumentCountError)
-- [handoff-asz-relationship-revert.md](handoff-asz-relationship-revert.md) — revert bypass `Asz00k1::query()` → `$scheda->asz()`
+- [prompt-start-refactor.md](../reference/raccolta-strumenti.md#prompt-start-refactor-96ac970fd3) — refactor `bashscripts/tools/prompts/start.txt`: deduplica, bootstrap, lock e gate qualita'
+- [prompt-start-aggiunte.md](../reference/raccolta-strumenti.md#prompt-start-aggiunte-0b22389028) — aggiunte a `start.txt`: prompt modulari, ponytail, context-mode, BMAD agents
+- [handoff-scheda-peso-homonym.md](../reference/raccolta-funzionalita.md#handoff-scheda-peso-homonym-c0ada5a1fe) — fix `Scheda::peso()` su CompilaScheda (ArgumentCountError)
+- [handoff-asz-relationship-revert.md](../reference/raccolta-architettura.md#handoff-asz-relationship-revert-d30898b49c) — revert bypass `Asz00k1::query()` → `$scheda->asz()`
 - [handoff-phpstan-modules-zero.md](handoff-phpstan-modules-zer
 
 ## Critical Architecture Rules
@@ -10036,7 +7288,7 @@ class MyPage extends Modules\Xot\Filament\Pages\XotBasePage
 - Migrations → `XotBaseMigration`
 - Service Providers → `XotBaseServiceProvider`
 
-## 2. NEVER Use Hardcoded Labels/Translations
+#### 2. NEVER Use Hardcoded Labels/Translations
 
 ```php
 // ❌ WRONG
@@ -10100,7 +7352,7 @@ namespace Modules\ModuleName\Feature;
 // - PHPStan Level 10 compatibility
 ```
 
-### Service Provider Configuration
+##### Service Provider Configuration
 
 ```php
 <?php
@@ -10157,7 +7409,7 @@ _Fonte: `claude/development/readme.md`_
 cd /var/www/html/ptvx/laravel
 ```
 
-### Complete Setup and Serve
+##### Complete Setup and Serve
 ```bash
 # Complete setup (install, optimize, serve)
 composer go
@@ -10169,7 +7421,7 @@ composer optimize
 php artisan serve
 ```
 
-### Code Quality Checks
+##### Code Quality Checks
 ```bash
 # Static analysis (Level 10)
 ./vendor/bin/phpstan analyze
@@ -10202,7 +7454,7 @@ public function getTableFilters(): array
                 'active' => 'Active',
                 'inactive' => 'Inactive',
             ]),
-
+            
         SelectFilter::make('role')
             ->options(function () {
                 return Role::pluck('name', 'id')->toArray();
@@ -10211,13 +7463,13 @@ public function getTableFilters(): array
 }
 ```
 
-## Module Structure
+#### Module Structure
 
 _Fonte: `claude/modules/readme.md`_
 
-# Module Structure
+### Module Structure
 
-## Directory Structure
+#### Directory Structure
 
 ```
 Modules/ModuleName/
@@ -10255,7 +7507,7 @@ This section contains proven patterns and solutions for common development chall
 
 ## DRY (Don't Repeat Yourself)
 
-### [Helper Methods](dry/helper-methods.md)
+### [Helper Methods](../reference/raccolta-architettura.md#helper-methods-797e7fe137)
 - Extract method pattern for eliminating code duplication
 - Business logic consolidation
 - Testable, maintainable helper methods
@@ -10272,7 +7524,7 @@ This section contains proven patterns and solutions for common development chall
 - View resolution simplification
 - Focused, single-responsibility methods
 
-### [Clean Code](kiss/clean-code.md)
+### [Clean Code](../reference/raccolta-architettura.md#clean-code-7848069587)
 - Dead code removal
 - Debug code elimination
 - Code formatting standards
@@ -10311,15 +7563,15 @@ php artisan test --coverage
 ./vendor/bin/rector process
 ```
 
-### Module Management
+##### Module Management
 
-## Testing Guidelines
+#### Testing Guidelines
 
 _Fonte: `claude/testing/readme.md`_
 
-# Testing Guidelines
+### Testing Guidelines
 
-## Test Structure
+#### Test Structure
 
 Tests use **Pest** (BDD-style) for better readability.
 
@@ -10346,15 +7598,15 @@ it('validates user email', function () {
 });
 ```
 
-## Operazioni Docker 🐳
+#### Operazioni Docker 🐳
 
 _Fonte: `docker/readme.md`_
 
-# Operazioni Docker 🐳
+### Operazioni Docker 🐳
 
 Questa directory contiene gli script per la gestione e automazione delle operazioni Docker, con focus su deployment, monitoraggio e manutenzione dei container.
 
-## 📁 Struttura
+#### 📁 Struttura
 
 ```
 docker/
@@ -10364,27 +7616,27 @@ docker/
 └── security/       # Script di sicurezza
 ```
 
-## 🔧 Funzionalità Principali
+#### 🔧 Funzionalità Principali
 
-### Deployment
+##### Deployment
 - Build automatico immagini
 - Deployment container
 - Gestione stack
 - Rollback automatico
 
-### Monitoraggio
+##### Monitoraggio
 - Health check container
 - Log aggregation
 - Performance metrics
 - Alerting automatico
 
-### Manutenzione
+##### Manutenzione
 
-## 🏗️ LARAXOT Documentation Framework
+#### 🏗️ LARAXOT Documentation Framework
 
 _Fonte: `documentation/readme.md`_
 
-# 🏗️ LARAXOT Documentation Framework
+### 🏗️ LARAXOT Documentation Framework
 
 Sistema completo di documentazione per moduli Laraxot PTVX implementando principi **DRY + KISS + ROBUST + SOLID + LARAXOT**.
 
@@ -10393,14 +7645,14 @@ Sistema completo di documentazione per moduli Laraxot PTVX implementando princip
 [![Principles](https://img.shields.io/badge/Principles-DRY%20KISS%20ROBUST%20SOLID-blue.svg)](https://laraxot.com/)
 [![Automation](https://img.shields.io/badge/Automation-100%25-green.svg)](https://laraxot.com/)
 
-## 🎯 Panoramica
+#### 🎯 Panoramica
 
 Framework completo per la gestione centralizzata, automatizzata e qualitativa della documentazione di tutti i moduli del progetto Laraxot PTVX.
 
-### Principi Implementati
+##### Principi Implementati
 
 - **🔄 DRY**: Componenti riutilizzabili, template condivisi, zero duplicazione
-- **💡 KISS**: Interfacce semplici, workflow lineari, automazione trasparente
+- **💡 KISS**: Interfacce semplici, workflow lineari, automazione trasparente  
 - **🛡️ ROBUST**: Error handling, validazione, fallback, performance ottimizzate
 - **🏗️ SOLID**: Architettura modulare, responsabilità separate, estendibilità
 - **🚀 LARAXOT**: Standard nativi, integrazione ecosystem, qualità enterprise
@@ -10414,17 +7666,17 @@ created: 2026-09-26
 updated: 2026-09-26
 qmd: "README"
 
-## Git Conflict Resolution Scripts
+#### Git Conflict Resolution Scripts
 
 _Fonte: `git/conflict_resolution/readme.md`_
 
-# Git Conflict Resolution Scripts
+### Git Conflict Resolution Scripts
 
 Questa cartella contiene script specializzati per la risoluzione automatica dei conflitti Git.
 
-## Script Disponibili
+#### Script Disponibili
 
-### 🆕 resolve_conflicts_current_change.sh (V5.0) - **CONSIGLIATO**
+##### 🆕 resolve_conflicts_current_change.sh (V5.0) - **CONSIGLIATO**
 
 Script principale ottimizzato per risolvere automaticamente tutti i conflitti Git scegliendo sempre la "current change" (il contenuto tra `=======` e `>>>>>>>`).
 
@@ -10473,7 +7725,7 @@ cd /var/www/html/_bases/base_ptvx_fila5_mono
 - Verifica automatica della conformità
 - Backup automatico dei file originali
 
-### fix_remaining_gitignore.sh
+##### fix_remaining_gitignore.sh
 **Scopo**: Correzione finale per i moduli che rimangono non conformi dopo l'aggiornamento batch.
 
 **Utilizzo**:
@@ -10482,15 +7734,15 @@ cd /var/www/html/_bases/base_ptvx_fila5_mono
 ./bashscripts/git/gitignore/fix_remaining_gitignore.sh
 ```
 
-## GSD (Get Shit Done) Integration Guide
+#### GSD (Get Shit Done) Integration Guide
 
 _Fonte: `gsd/readme.md`_
 
-# GSD (Get Shit Done) Integration Guide
+### GSD (Get Shit Done) Integration Guide
 
-**Version**: 1.0.0
-**Date**: 2026-03-18
-**Status**: Active
+**Version**: 1.0.0  
+**Date**: 2026-03-18  
+**Status**: Active  
 **GSD Version**: v1.25.1
 
 ---
@@ -10503,30 +7755,28 @@ updated: 2026-09-26
 qmd: "README"
 issues: []
 discussions: []
-## 🎯 Overview
+#### 🎯 Overview
 
 **GSD (Get Shit Done)** è un framework di **meta-prompting, context engineering, e spec-driven development** per AI coding assistants.
 
-### Cos'è GSD?
+##### Cos'è GSD?
 
 GSD risolve il **context rot** — il degrado della qualità che accade quando gli AI assistant riempiono la loro context window.
 
 **Filosofia**:
 > "The complexity is in the system, not in your workflow."
 
-### Caratteristiche Principali
+##### Caratteristiche Principali
 
-## README
+#### README
 
 _Fonte: `includes/readme.md`_
 
-
-
-## 🚀 Toolkit di Automazione Git
+#### 🚀 Toolkit di Automazione Git
 
 _Fonte: `it/readme.md`_
 
-# 🚀 Toolkit di Automazione Git
+### 🚀 Toolkit di Automazione Git
 
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com)
 [![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)](https://www.gnu.org/software/bash/)
@@ -10534,36 +7784,36 @@ _Fonte: `it/readme.md`_
 
 > **⚠️ ATTENZIONE: Questo toolkit è stato progettato per sviluppatori esperti che lavorano con repository Git complessi e strutture monorepo.**
 
-## 📋 Panoramica
+#### 📋 Panoramica
 
 Questo toolkit è una suite completa di script Bash progettata per automatizzare e semplificare la gestione di repository Git complessi, con particolare attenzione alle strutture monorepo e alla sincronizzazione tra organizzazioni. È stato sviluppato per ottimizzare il flusso di lavoro degli sviluppatori e ridurre gli errori umani nelle operazioni Git complesse.
 
-## 📚 Documentazione Correlata
+#### 📚 Documentazione Correlata
 
 > **Nota:** I seguenti link puntano esclusivamente a moduli e documenti tecnici realmente necessari come dipendenza per l'utilizzo e la manutenzione degli script Bash di questo toolkit.
 
-### Moduli Core e Dipendenze Tecniche
+##### Moduli Core e Dipendenze Tecniche
 - [Xot Module](../../../Xot/docs/readme.md)
   > Framework core e utilities condivise: fornisce convenzioni di struttura e helpers usati dagli script Bash.
 - [Lang Module](../../../Lang/docs/readme.md)
   > Gestione multilingua e sincronizzazione file di traduzione, utile per script di validazio
 
-## Librerie Bash: Documentazione delle Funzioni
+#### Librerie Bash: Documentazione delle Funzioni
 
 _Fonte: `lib/readme.md`_
 
-# Librerie Bash: Documentazione delle Funzioni
+### Librerie Bash: Documentazione delle Funzioni
 
-## Perché questa documentazione è importante
+#### Perché questa documentazione è importante
 
 - **Singola fonte di verità**: Ogni funzione deve essere definita una sola volta
 - **Prevenzione duplicazioni**: Evitare di riscrivere funzioni già esistenti
 - **Manutenibilità**: Facilitare gli aggiornamenti e le correzioni
 - **Onboarding**: Aiutare i nuovi sviluppatori a comprendere le funzionalità disponibili
 
-## Funzioni disponibili in `custom.sh`
+#### Funzioni disponibili in `custom.sh`
 
-### Logging e Gestione Errori
+##### Logging e Gestione Errori
 
 | Funzione | Descrizione | Parametri |
 |----------|-------------|-----------|
@@ -10572,7 +7822,7 @@ _Fonte: `lib/readme.md`_
 | `handle_error()` | Gestisce errori generici e termina l'esecuzione | `error_message` |
 | `die()` | Termina l'esecuzione con messaggio di errore | `message` |
 
-### Manutenzione Git
+##### Manutenzione Git
 
 | Funzione | Descrizione | Parametri |
 |----------|-------------|-----------|
@@ -10581,44 +7831,44 @@ _Fonte: `lib/readme.md`_
 | `git_config_setup()` | Configura le impostazioni git ottimali | - |
 | `git_delete_history()` | Elimina la storia di un branch | `branch` |
 
-## Script di Manutenzione
+#### Script di Manutenzione
 
 _Fonte: `maintenance/readme.md`_
 
-# Script di Manutenzione
+### Script di Manutenzione
 
-## Descrizione
+#### Descrizione
 Questa cartella contiene gli script per la manutenzione del sistema, inclusi:
 - Pulizia della cache
 - Ottimizzazione del database
 - Aggiornamento delle dipendenze
 - Manutenzione dei file
 
-## Script Disponibili
+#### Script Disponibili
 
-### 1. clear_cache.sh
+##### 1. clear_cache.sh
 Gestisce la pulizia della cache con:
 - Pulizia cache Laravel
 - Pulizia cache view
 - Pulizia cache route
 
-### 2. optimize_database.sh
+##### 2. optimize_database.sh
 Ottimizza il database con:
 - Analisi tabelle
 - Ottimizzazione indici
 - Pulizia dati non utilizzati
 
-### 3. update_dependencies.sh
+##### 3. update_dependencies.sh
 Gestisce gli aggiornamenti con:
 - Aggiornamento Composer
 - Aggiornamento npm
 - Verifica compatibilità
 
-## 📊 Modulo Performance - Documentazione DRY + KISS
+#### 📊 Modulo Performance - Documentazione DRY + KISS
 
 _Fonte: `modules/performance/readme.md`_
 
-# 📊 Modulo Performance - Documentazione DRY + KISS
+### 📊 Modulo Performance - Documentazione DRY + KISS
 
 > **MODULO PERFORMANCE**: Sistema di valutazione prestazioni per PTVX con architettura scalabile e manutenibile.
 
@@ -10632,26 +7882,26 @@ updated: 2026-09-26
 qmd: "README"
 issues: []
 discussions: []
-## 🎯 **Scopo e Business Logic**
+#### 🎯 **Scopo e Business Logic**
 
-### Sistema di Valutazione
+##### Sistema di Valutazione
 - ✅ **Valutazioni individuali** dipendenti pubblici
 - ✅ **Valutazioni organizzative** strutture/unità
 - ✅ **Report prestazioni** con metriche quantitative
 - ✅ **Audit trail completo** modifiche valutazioni
 - ✅ **Workflow approvazione** multi-livello
 
-### Integrazione PTVX
+##### Integrazione PTVX
 - ✅ **Repository Pattern** per accesso dati
 - ✅ **Service Layer** per logica business complessa
 - ✅ **Event-driven** per notifiche e audit
 - ✅ **Multi-tenant ready** per diversi enti
 
-## 📋 Modulo PTV - Documentazione DRY + KISS
+#### 📋 Modulo PTV - Documentazione DRY + KISS
 
 _Fonte: `modules/ptv/readme.md`_
 
-# 📋 Modulo PTV - Documentazione DRY + KISS
+### 📋 Modulo PTV - Documentazione DRY + KISS
 
 > **MODULO PTV**: Sistema di valutazione tecnica professionale con generazione PDF integrata e workflow complessi.
 
@@ -10665,27 +7915,27 @@ updated: 2026-09-26
 qmd: "README"
 issues: []
 discussions: []
-## 🎯 **Scopo e Business Logic**
+#### 🎯 **Scopo e Business Logic**
 
-### Sistema di Valutazione PTV
+##### Sistema di Valutazione PTV
 - ✅ **Schede valutazione** dipendenti pubblici
 - ✅ **Workflow multi-step** approvazione gerarchica
 - ✅ **Generazione PDF automatica** per archiviazione
 - ✅ **Invio email** con allegati PDF
 - ✅ **Audit trail completo** tutte le operazioni
 
-### Integrazione PTVX
+##### Integrazione PTVX
 - ✅ **Repository Pattern** per accesso dati
 - ✅ **Service Layer** per orchestrazione complessa
 - ✅ **Event-driven** per notifiche e audit
 - ✅ **PDF generation** integrata con Html2Pdf
 - ✅ **Multi-tenant aware** per diversi enti
 
-## 📦 Modulo User - Documentazione DRY + KISS
+#### 📦 Modulo User - Documentazione DRY + KISS
 
 _Fonte: `modules/user/readme.md`_
 
-# 📦 Modulo User - Documentazione DRY + KISS
+### 📦 Modulo User - Documentazione DRY + KISS
 
 > **MODULO USER**: Sistema completo di autenticazione, autorizzazione e gestione utenti per PTVX.
 
@@ -10699,51 +7949,51 @@ updated: 2026-09-26
 qmd: "README"
 issues: []
 discussions: []
-## 🎯 **Scopo e Responsabilità**
+#### 🎯 **Scopo e Responsabilità**
 
-### Business Logic
+##### Business Logic
 - ✅ **Autenticazione multi-tipo** (Doctor, Patient, Admin)
 - ✅ **Autorizzazione basata su ruoli** (Spatie Laravel Permission)
 - ✅ **Gestione team e collaborazioni**
 - ✅ **Supporto multi-tenant** per isolamento dati
 - ✅ **Audit trail completo** (integrazione Activity)
 
-### Pattern Architetturali
+##### Pattern Architetturali
 - ✅ **Single Table Inheritance** per tipi utente
 - ✅ **Repository Pattern** per accesso dati
 - ✅ **Service Layer** per logica business
 - ✅ **Event-Driven Architecture** per notifiche
 
-## README
+#### README
 
 _Fonte: `outputs/readme.md`_
 
 See canonical documentation: ../../../../Themes/docs/shared-components/README-Modules.md
 
-## 🏗️ Design Patterns PTVX
+#### 🏗️ Design Patterns PTVX
 
 _Fonte: `patterns/readme.md`_
 
-# 🏗️ Design Patterns PTVX
+### 🏗️ Design Patterns PTVX
 
 > **Index**: Guida ai pattern architetturali utilizzati in PTVX.
 
-## 🎯 Core Patterns
+#### 🎯 Core Patterns
 
 | Pattern | Descrizione | File |
 |---------|-------------|------|
-| **Repository** | Astrazione accesso dati | [repository.md](./repository.md) |
-| **Service** | Business Logic complessa | [service-layer.md](./service-layer.md) |
-| **Action** | Single Responsibility Logic | [action.md](./action.md) |
-| **DTO** | Data Transfer Objects | [dto.md](./dto.md) |
+| **Repository** | Astrazione accesso dati | [repository.md](../topics/repository.md) |
+| **Service** | Business Logic complessa | [service-layer.md](raccolta-architettura-parte-a.md#service-layer-4884c21124) |
+| **Action** | Single Responsibility Logic | [action.md](../topics/action.md) |
+| **DTO** | Data Transfer Objects | [dto.md](../topics/dto.md) |
 
-## 🚀 Framework Patterns
+#### 🚀 Framework Patterns
 
 | Pattern | Descrizione | File |
 |---------|-------------|------|
-| **Laravel** | Events, Listeners, Notifications | [laravel.md](./laravel.md) |
-| **Utility** | Cache, Queue, Jobs | [utility.md](./utility.md) |
-| **Checklist** | Standard di qualità | [checklist.md](./checklist.md) |
+| **Laravel** | Events, Listeners, Notifications | [laravel.md](../topics/laravel.md) |
+| **Utility** | Cache, Queue, Jobs | [utility.md](../topics/utility.md) |
+| **Checklist** | Standard di qualità | [checklist.md](../topics/checklist.md) |
 
 ---
 title: "README"
@@ -10754,15 +8004,15 @@ updated: 2026-09-26
 qmd: "README"
 issues: []
 
-## PDF to Markdown OCR Script
+#### PDF to Markdown OCR Script
 
 _Fonte: `pdf/readme.md`_
 
-# PDF to Markdown OCR Script
+### PDF to Markdown OCR Script
 
 Questo script converte un file PDF in un file Markdown (.md) utilizzando OCR.
 
-## Requisiti
+#### Requisiti
 - Python 3.8+
 - [PyMuPDF (fitz)](https://pymupdf.readthedocs.io/)
 - [pytesseract](https://pypi.org/project/pytesseract/)
@@ -10770,17 +8020,17 @@ Questo script converte un file PDF in un file Markdown (.md) utilizzando OCR.
 - [Tesseract OCR](https://github.com/tesseract-ocr/tesseract) installato sul sistema
 - Ambiente virtuale Python (consigliato)
 
-### Installazione dipendenze Python
+##### Installazione dipendenze Python
 ```bash
 pip install pymupdf pytesseract pillow
 ```
 
-### Installazione Tesseract (Linux Ubuntu)
+##### Installazione Tesseract (Linux Ubuntu)
 ```bash
 sudo apt update && sudo apt install tesseract-ocr tesseract-ocr-ita tesseract-ocr-eng
 ```
 
-### Installazione Ambiente Virtuale (Linux Ubuntu)
+##### Installazione Ambiente Virtuale (Linux Ubuntu)
 ```bash
 sudo apt update
 sudo apt install -y python3-full python3-venv tesseract-ocr poppler-utils
@@ -10788,48 +8038,48 @@ sudo apt install -y python3-full python3-venv tesseract-ocr poppler-utils
 
 Crea e attiva un ambiente virtuale, poi installa i pacchetti richiesti:
 
-## Script di Setup
+#### Script di Setup
 
 _Fonte: `setup/readme.md`_
 
-# Script di Setup
+### Script di Setup
 
-## Descrizione
+#### Descrizione
 Questa cartella contiene gli script per la configurazione iniziale del progetto, inclusi:
 - Installazione delle dipendenze
 - Configurazione dell'ambiente
 - Setup del database
 - Configurazione dei moduli
 
-## Script Disponibili
+#### Script Disponibili
 
-### 1. setup_environment.sh
+##### 1. setup_environment.sh
 Configura l'ambiente di sviluppo con:
 - Installazione dipendenze PHP
 - Installazione dipendenze Node.js
 - Configurazione variabili d'ambiente
 
-### 2. setup_database.sh
+##### 2. setup_database.sh
 Configura il database con:
 - Creazione database
 - Esecuzione migrazioni
 - Popolamento dati iniziali
 
-### 3. setup_modules.sh
+##### 3. setup_modules.sh
 Configura i moduli con:
 - Installazione moduli base
 - Configurazione dipendenze
 - Setup permessi
 
-## Operazioni di Sistema 🖥️
+#### Operazioni di Sistema 🖥️
 
 _Fonte: `system/readme.md`_
 
-# Operazioni di Sistema 🖥️
+### Operazioni di Sistema 🖥️
 
 Questa directory contiene gli script per la gestione e manutenzione del sistema operativo, con focus su automazione, monitoraggio e ottimizzazione.
 
-## 📁 Struttura
+#### 📁 Struttura
 
 ```
 system/
@@ -10839,30 +8089,30 @@ system/
 └── security/       # Script di sicurezza
 ```
 
-## 🔧 Funzionalità Principali
+#### 🔧 Funzionalità Principali
 
-### Monitoraggio Sistema
+##### Monitoraggio Sistema
 - Monitoraggio risorse (CPU, RAM, Disco)
 - Log di sistema
 - Performance metrics
 - Alerting automatico
 
-### Automazione
+##### Automazione
 - Deployment automatico
 - Gestione servizi
 - Aggiornamenti sistema
 - Manutenzione programmata
 
-### Backup
+##### Backup
 
-## Product Documentation Templates
+#### Product Documentation Templates
 
 _Fonte: `templates/readme.md`_
 
-# Product Documentation Templates
+### Product Documentation Templates
 
 > **Standardizzati basati su Notion Product Templates**
->
+> 
 > Questa cartella contiene i template standardizzati per la documentazione product, basati sulle best practices di Notion.
 
 ---
@@ -10875,73 +8125,73 @@ updated: 2026-09-26
 qmd: "README"
 issues: []
 discussions: []
-## Template Disponibili
+#### Template Disponibili
 
 | Template | File | Categoria Notion | Templates Available |
 |----------|------|------------------|---------------------|
-| 🗺️ Product Roadmap | [product-roadmap-template.md](./product-roadmap-template.md) | Roadmap Planning | 204+ |
-| 📋 PRD | [prd-template.md](./prd-template.md) | Requirements | 108+ |
-| 📊 Product Strategy | [product-strategy-template.md](./product-strategy-template.md) | Strategy | 118+ |
-| 🚀 Product Launch Plan | [product-launch-plan-template.md](./product-launch-plan-template.md) | Launch | 177+ |
-| 👥 User Research | [user-research-template.md](./user-research-template.md) | Research | 457+ |
-| 📅 Sprint Planning | [sprint-planning-template.md](./sprint-planning-template.md) | Agile | 61+ |
+| 🗺️ Product Roadmap | [product-roadmap-template.md](../argomenti/mappe-e-geocodifica.md#product-roadmap-template-be253737e0) | Roadmap Planning | 204+ |
+| 📋 PRD | [prd-template.md](../argomenti/modelli-documento.md#prd-template-9038cdb052) | Requirements | 108+ |
+| 📊 Product Strategy | [product-strategy-template.md](../argomenti/modelli-documento.md#product-strategy-template-bd793bb1b9) | Strategy | 118+ |
+| 🚀 Product Launch Plan | [product-launch-plan-template.md](../argomenti/modelli-documento.md#product-launch-plan-template-f18a1dd8a0) | Launch | 177+ |
+| 👥 User Research | [user-research-template.md](../argomenti/modelli-documento.md#user-research-template-8b5ca7e583) | Research | 457+ |
+| 📅 Sprint Planning | [sprint-planning-template.md](../argomenti/modelli-documento.md#sprint-planning-template-f4bdfa7ac9) | Agile | 61+ |
 
 ---
 
-## Script di Testing
+#### Script di Testing
 
 _Fonte: `testing/readme.md`_
 
-# Script di Testing
+### Script di Testing
 
-## Descrizione
+#### Descrizione
 Questa cartella contiene gli script per i test del sistema, inclusi:
 - Esecuzione dei test
 - Analisi del codice
 - Verifica della qualità
 
-## Script Disponibili
+#### Script Disponibili
 
-### 1. run_tests.sh
+##### 1. run_tests.sh
 Esegue i test con:
 - Test unitari
 - Test di integrazione
 - Test di funzionalità
 
-### 2. analyze_code.sh
+##### 2. analyze_code.sh
 Analizza il codice con:
 - PHPStan
 - PHPCS
 - PHPMD
 
-### 3. check_quality.sh
+##### 3. check_quality.sh
 Verifica la qualità con:
 - Controllo coverage
 - Analisi complessità
 - Verifica standard
 
-## Utilizzo
+#### Utilizzo
 
-## Script PHP di Utilità
+#### Script PHP di Utilità
 
 _Fonte: `utils/php/readme.md`_
 
-# Script PHP di Utilità
+### Script PHP di Utilità
 
 Questa directory contiene script PHP di utilità per il progetto.
 
-## Script Disponibili
+#### Script Disponibili
 
-### add_strict_types.php
+##### add_strict_types.php
 
 Questo script aggiunge automaticamente la dichiarazione `declare(strict_types=1);` a tutti i file PHP del progetto che non la contengono già.
 
-#### Utilizzo
+###### Utilizzo
 ```bash
 php add_strict_types.php
 ```
 
-#### Funzionalità
+###### Funzionalità
 - Cerca ricorsivamente tutti i file PHP nel progetto
 - Aggiunge `declare(strict_types=1);` dopo il tag `<?php` se non è già presente
 - Esclude automaticamente le directory:
@@ -10950,16 +8200,16 @@ php add_strict_types.php
   - storage
   - bootstrap/cache
 
-#### Best Practices
+###### Best Practices
 - Eseguire questo script dopo aver aggiunto nuovi file PHP
 - Mantenere `declare(strict_types=1);` in tutti i file PHP del progetto
 - Non modificare manualmente i file nella directory vendor
 
-## $(basename "$d")
+#### $(basename "$d")
 
 _Fonte: `wiki/_templates/readme.md`_
 
-# $(basename "$d")
+### $(basename "$d")
 
 This directory is part of the Geo module LLM wiki.
 
@@ -10972,14 +8222,14 @@ This directory is part of the Geo module LLM wiki.
 - _archive: historical content (not used for ingestion).
 - _templates: templates & skeletons for wiki pages.
 
-## Geo Wiki Comparisons
+#### Geo Wiki Comparisons
 
 _Fonte: `wiki/comparisons/readme.md`_
 
-# Geo Wiki Comparisons
+### Geo Wiki Comparisons
 
 Bucket canonico per confronti architetturali/tecnici nel modulo Geo.
-# $(basename "$d")
+### $(basename "$d")
 
 This directory is part of the Geo module LLM wiki.
 
@@ -10992,20 +8242,20 @@ This directory is part of the Geo module LLM wiki.
 - _archive: historical content (not used for ingestion).
 - _templates: templates & skeletons for wiki pages.
 
-## README
+#### README
 
 _Fonte: `wiki/conventions/readme.md`_
 
 See canonical documentation: ../../../../../Themes/docs/shared-components/README-Modules.md
 
-## Geo Wiki Decisions
+#### Geo Wiki Decisions
 
 _Fonte: `wiki/decisions/readme.md`_
 
-# Geo Wiki Decisions
+### Geo Wiki Decisions
 
 Bucket canonico per decisioni tecniche persistenti del modulo Geo.
-# $(basename "$d")
+### $(basename "$d")
 
 This directory is part of the Geo module LLM wiki.
 

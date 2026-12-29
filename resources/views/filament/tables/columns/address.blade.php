@@ -25,7 +25,7 @@ declare(strict_types=1);
 
 <div class="flex flex-col text-sm leading-tight">
     @if (count($parts) === 0)
-        <br/><span class="text-gray-400">-</span>
+        <br/><span class="text-gray-600 dark:text-gray-400">-</span>
     @else
         <span>{!! implode(', ', $parts) !!}</span>
     @endif

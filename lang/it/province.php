@@ -97,13 +97,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Province',
+            'label' => 'Crea province',
         ],
         'edit' => [
-            'label' => 'Modifica Province',
+            'label' => 'Modifica province',
         ],
         'delete' => [
-            'label' => 'Elimina Province',
+            'label' => 'Elimina province',
         ],
     ],
 ];

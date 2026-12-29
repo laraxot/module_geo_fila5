@@ -23,7 +23,7 @@ class GetOpenWeatherDataAction
             $response = Http::get(self::ENDPOINT, [
                 'lat' => $latitude,
                 'lon' => $longitude,
-                'appid' => config('services.openweather.api_key'),
+                'appid' => config('geo.config.api_keys.openweather'),
                 'units' => 'metric',
                 'lang' => 'it',
             ]);

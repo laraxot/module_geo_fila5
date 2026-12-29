@@ -44,7 +44,7 @@
 </div>
 
 {{-- Geolocation script — scoped to this component --}}
-<script>
+<script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
 function useMyLocation() {
     if (!navigator.geolocation) {
         alert('{{ __('geo::address.geolocation.not_supported') }}');

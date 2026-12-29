@@ -5,7 +5,7 @@ declare(strict_types=1);
 return [
     'navigation' => [
         'label' => 'Mappa Webbingbrasil',
-        'group' => 'Gestione Territorio',
+        'group' => 'Gestione territorio',
         'icon' => 'heroicon-o-map',
         'sort' => 60,
     ],
@@ -37,13 +37,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -51,13 +51,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Webbingbrasil Map',
+            'label' => 'Crea Webbingbrasil map',
         ],
         'edit' => [
-            'label' => 'Modifica Webbingbrasil Map',
+            'label' => 'Modifica Webbingbrasil map',
         ],
         'delete' => [
-            'label' => 'Elimina Webbingbrasil Map',
+            'label' => 'Elimina Webbingbrasil map',
         ],
     ],
     'sections' => [

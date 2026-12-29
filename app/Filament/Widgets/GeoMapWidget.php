@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Modules\Geo\Filament\Widgets;
 
+use Illuminate\Support\Str;
 use Modules\Geo\Actions\Maps\GetGeoMapDatasetCategoriesAction;
 use Modules\Geo\Actions\Maps\GetGeoMapDatasetStatsAction;
 use Modules\Geo\Actions\Maps\LoadGeoMapDatasetAction;
@@ -64,6 +65,21 @@ final class GeoMapWidget extends XotBaseWidget
     public function getCategories(): array
     {
         return app(GetGeoMapDatasetCategoriesAction::class)->execute($this->getDatasetPath());
+    }
+
+    /**
+     * Categorie per il riquadro: il dataset usa i codici di OpenStreetMap («vending_machine»).
+     *
+     * @return list<string>
+     */
+    public function getCategoryLabels(): array
+    {
+        return array_map(static function (string $category): string {
+            $key = 'geo::geo_map_widget.categories.'.$category;
+            $label = trans($key);
+
+            return \is_string($label) && $label !== $key ? $label : Str::headline($category);
+        }, $this->getCategories());
     }
 
     /**

@@ -124,13 +124,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Geolocation',
+            'label' => 'Crea geolocation',
         ],
         'edit' => [
-            'label' => 'Modifica Geolocation',
+            'label' => 'Modifica geolocation',
         ],
         'delete' => [
-            'label' => 'Elimina Geolocation',
+            'label' => 'Elimina geolocation',
         ],
     ],
 ];

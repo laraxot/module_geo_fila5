@@ -17,17 +17,22 @@ class LocationForm extends XotBaseResourceForm
     public function getFormSchema(): array
     {
         return [
-            'main' => Section::make()
+            'main' => Section::make('main')
                 ->schema([
-                    TextInput::make('name')->required()->maxLength(255),
-                    TextInput::make('latitude')->required()->numeric(),
-                    TextInput::make('longitude')->required()->numeric(),
+                    TextInput::make('name')->required()->maxLength(255)->columnSpanFull(),
+                    TextInput::make('lat')->required()->numeric()->minValue(-90)->maxValue(90),
+                    TextInput::make('lng')->required()->numeric()->minValue(-180)->maxValue(180),
+                ])
+                ->columns(2),
+            'address' => Section::make('address')
+                ->schema([
                     TextInput::make('street')->maxLength(255),
                     TextInput::make('city')->maxLength(255),
                     TextInput::make('state')->maxLength(255),
                     TextInput::make('zip')->maxLength(255),
-                    TextInput::make('formatted_address')->maxLength(1024),
-                ]),
+                    TextInput::make('formatted_address')->maxLength(1024)->columnSpanFull(),
+                ])
+                ->columns(2),
         ];
     }
 }

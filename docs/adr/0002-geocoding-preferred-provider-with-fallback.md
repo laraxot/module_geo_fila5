@@ -11,7 +11,7 @@ related:
   - ../../app/Actions/GetAddressDataFromFullAddressAction.php
   - ../../config/config.php
   - ../wiki/reference/raccolta-strumenti.md#chiavi-di-configurazione-2873a9acad
-  - ../contracts/get-address-data-from-full-address-action.md
+  - ../contracts/operazioni-generali.md
   - ../../tests/Unit/Actions/GetAddressDataFromFullAddressActionTest.php
 ---
 
@@ -59,17 +59,15 @@ Domanda: come scegliere il provider per installazione, senza deploy, mantenendo 
 - Pro: provider scelto da env, nessun cambio di comportamento per chi non imposta `GEO_DRIVER`; il codice resta tipizzato.
 - Contro: aggiungere un provider vuol dire toccare la mappa nel metodo (e questo ADR); l'ordine dei fallback non è
   configurabile.
-- Debito: la `Notification` costruita a fine catena non viene mai inviata (manca `send()`); questa catena non ha cache né
+- Debito: questa catena non ha cache né
   limite di frequenza, quindi il ramo Nominatim non rispetta la policy come fa il proxy di `QueryNominatimAction`.
-- Debito: il duplicato `app/Actions/FilterCoordinatesInRadius.php` (condizione invertita `>= $raggio`, nessun chiamante;
-  la regola usa `FilterCoordinatesInRadiusAction`) era stato segnato da togliere ma è ancora nel modulo.
 
 ## Conferma
 
 - `cd laravel && vendor/bin/pest Modules/Geo/tests/Unit/Actions/GetAddressDataFromFullAddressActionTest.php` (o
   `--group=GEO-GEOCODE-INV-<N>`): `GEO-GEOCODE-INV-1` prova che con `geo.config.driver = photon` risponde Photon e Google non viene
   interrogato; `GEO-GEOCODE-INV-2` che un provider che lancia non ferma la catena; `GEO-GEOCODE-INV-3` che, se falliscono tutti,
-  il risultato e' `null`. Contratto: [GetAddressDataFromFullAddressAction](../contracts/get-address-data-from-full-address-action.md).
+  il risultato e' `null`. Contratto: [GetAddressDataFromFullAddressAction](../contracts/operazioni-generali.md#get-address-data-from-full-address-action-83663e6be2).
 - `cd laravel && ./vendor/bin/phpstan analyse Modules/Geo` fallisce se la mappa viene spostata fuori dal metodo senza ritipizzarla.
 - Solo revisione: l'ordine di fallback (`GEO-GEOCODE-INV-4`) e il fatto che un provider che risponde `null` non sia un errore
   (`GEO-GEOCODE-INV-5`) non hanno un test.
@@ -78,8 +76,7 @@ Domanda: come scegliere il provider per installazione, senza deploy, mantenendo 
 
 Misurato il 2026-11-26. La scelta del provider da `geo.config.driver` vale solo per `GetAddressDataFromFullAddressAction`. Esiste un secondo
 dispatcher che la ignora: `GetCoordinatesByAddressAction` prova Google, Bing, OpenCage, Nominatim e Open-Meteo in ordine fisso
-(`app/Actions/GetCoordinatesByAddressAction.php:34-38`) e legge la chiave OpenCage da `services.opencage.api_key` (riga 228), mentre
-`app/Actions/OpenCage/GetAddressFromOpenCageAction.php:32` legge `services.opencage.key`. Non ha chiamanti di produzione
+(`app/Actions/GetCoordinatesByAddressAction.php:34-38`). Non ha chiamanti di produzione
 (`rg -l GetCoordinatesByAddressAction Modules Themes app`, esclusi test e docs, non trova nulla); contratto:
-[get-coordinates-by-address-action](../contracts/get-coordinates-by-address-action.md). Decisione che serve (non presa qui, il codice non e'
+[get-coordinates-by-address-action](../contracts/operazioni-generali.md#get-coordinates-by-address-action-9d2358e6d0). Decisione che serve (non presa qui, il codice non e'
 stato toccato): toglierlo oppure farlo passare dal dispatcher.

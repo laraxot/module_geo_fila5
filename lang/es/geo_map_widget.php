@@ -35,4 +35,10 @@ return [
         'probably_closed' => 'Probablemente cerrado ahora',
         'place' => 'Lugar',
     ],
+    'categories' => [
+        'beekeeper' => 'Apicultores',
+        'farm' => 'Granjas',
+        'marketplace' => 'Mercados',
+        'vending_machine' => 'Máquinas expendedoras',
+    ],
 ];

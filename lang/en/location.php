@@ -7,7 +7,7 @@ return [
         'name' => 'Locations',
         'plural' => 'Locations',
         'group' => [
-            'name' => 'Geo',
+            'name' => 'Territory',
             'description' => 'Manage locations and geographic positions',
         ],
         'label' => 'Locations',
@@ -91,7 +91,7 @@ return [
         'get_directions' => 'Get Directions',
         'copy_coordinates' => 'Copy Coordinates',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
-    'title' => 'All locations',
+    'label' => 'location',
+    'plural_label' => 'Locations',
+    'title' => 'Locations',
 ];

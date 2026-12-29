@@ -192,13 +192,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Pagination',
+            'label' => 'Crea pagination',
         ],
         'edit' => [
-            'label' => 'Modifica Pagination',
+            'label' => 'Modifica pagination',
         ],
         'delete' => [
-            'label' => 'Elimina Pagination',
+            'label' => 'Elimina pagination',
         ],
     ],
 ];

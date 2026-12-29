@@ -119,7 +119,7 @@ it('returns address data for valid address', function (): void {
 
     Assert::assertSame('IT', $result->country_code);
 
-    Assert::assertSame(20100, $result->postal_code);
+    Assert::assertSame('20100', $result->postal_code);
 
     Assert::assertSame('Milano', $result->locality);
 

@@ -17,13 +17,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -31,13 +31,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Location Map',
+            'label' => 'Crea location map',
         ],
         'edit' => [
-            'label' => 'Modifica Location Map',
+            'label' => 'Modifica location map',
         ],
         'delete' => [
-            'label' => 'Elimina Location Map',
+            'label' => 'Elimina location map',
         ],
     ],
 ];

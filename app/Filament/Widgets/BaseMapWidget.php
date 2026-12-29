@@ -32,7 +32,6 @@ use Modules\Xot\Filament\Widgets\XotBaseWidget;
  */
 abstract class BaseMapWidget extends XotBaseWidget
 {
-
     protected int|string|array $columnSpan = 'full';
 
     protected int $maxMarkers = 500;

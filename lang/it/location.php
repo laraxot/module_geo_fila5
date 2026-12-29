@@ -7,7 +7,7 @@ return [
         'name' => 'Località',
         'plural' => 'Località',
         'group' => [
-            'name' => 'Geo',
+            'name' => 'Territorio',
             'description' => 'Gestione delle località e posizioni geografiche',
         ],
         'label' => 'Località',
@@ -83,20 +83,20 @@ return [
         'landmark' => 'Punto di Riferimento',
     ],
     'actions' => [
-        'view_map' => 'Visualizza Mappa',
+        'view_map' => 'Visualizza mappa',
         'get_directions' => 'Ottieni Indicazioni',
-        'copy_coordinates' => 'Copia Coordinate',
+        'copy_coordinates' => 'Copia coordinate',
         'create' => [
-            'label' => 'create',
+            'label' => 'Crea località',
         ],
         'createAnother' => [
-            'label' => 'createAnother',
+            'label' => 'Crea e aggiungi un altro',
         ],
         'cancel' => [
-            'label' => 'cancel',
+            'label' => 'Annulla',
         ],
     ],
-    'label' => 'Location',
-    'plural_label' => 'Location (Plurale)',
-    'title' => 'Tutte le località',
+    'label' => 'località',
+    'plural_label' => 'Località',
+    'title' => 'Località',
 ];

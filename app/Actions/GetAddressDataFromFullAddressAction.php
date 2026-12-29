@@ -4,8 +4,8 @@ declare(strict_types=1);
 
 namespace Modules\Geo\Actions;
 
-use Filament\Notifications\Notification;
 use Illuminate\Support\Collection;
+use Illuminate\Support\Str;
 use Modules\Geo\Actions\BingMaps\GetAddressFromBingMapsAction;
 use Modules\Geo\Actions\GoogleMaps\GetAddressFromGoogleMapsAction;
 use Modules\Geo\Actions\Here\GetAddressFromHereMapsAction;
@@ -14,14 +14,15 @@ use Modules\Geo\Actions\Nominatim\GetAddressFromNominatimAction;
 use Modules\Geo\Actions\OpenCage\GetAddressFromOpenCageAction;
 use Modules\Geo\Actions\Photon\GetAddressFromPhotonAction;
 use Modules\Geo\Datas\Geocoding\AddressData;
+use Modules\Geo\Datas\GeoConfigData;
 use Spatie\QueueableAction\QueueableAction;
 
 /**
  * Classe per ottenere i dati dell'indirizzo utilizzando diversi servizi di geocoding.
  *
- * @see docs/contracts/get-address-data-from-full-address-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/get-address-data-from-full-address-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class GetAddressDataFromFullAddressAction
 {
@@ -33,6 +34,11 @@ class GetAddressDataFromFullAddressAction
     public function __construct()
     {
         $this->errors = new Collection;
+
+        // Spento da SettingPage Geo (config tenant): nessun provider viene chiamato.
+        if (! GeoConfigData::make()->enabled) {
+            return;
+        }
     }
 
     /**
@@ -86,17 +92,10 @@ class GetAddressDataFromFullAddressAction
                     return $result;
                 }
             } catch (\Exception $e) {
-                // Logga l'errore o gestiscilo in altro modo
-                $this->errors->push($e->getMessage());
+                // Finisce a schermo: Guzzle scrive nel messaggio l'URL intero, e la query porta la chiave API.
+                $this->errors->push(Str::of($e->getMessage())->replaceMatches('/\?\S+/', '?…')->toString());
             }
         }
-        $message = 'Nessun servizio di geocoding ha restituito un risultato valido.';
-        // throw new \RuntimeException('Nessun servizio di geocoding ha restituito un risultato valido.');
-        Notification::make()
-            ->title('Error')
-            ->body($message)
-            ->danger()
-            ->persistent();
 
         return null;
     }

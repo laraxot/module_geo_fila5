@@ -10,7 +10,6 @@ use Illuminate\Support\Facades\Http;
 use Modules\Geo\Datas\Geocoding\AddressData;
 use Modules\Geo\Datas\HereMap\HereMapResponseData;
 use Modules\Xot\Actions\Cast\SafeFloatCastAction;
-use Modules\Xot\Actions\Cast\SafeIntCastAction;
 use Spatie\QueueableAction\QueueableAction;
 
 class GetAddressFromHereMapsAction
@@ -21,7 +20,7 @@ class GetAddressFromHereMapsAction
 
     public function execute(string $address): ?AddressData
     {
-        $apiKey = config('services.here.key');
+        $apiKey = config('geo.config.api_keys.here');
 
         if (empty($apiKey)) {
             throw new \Exception('Here Maps API key not configured');
@@ -54,7 +53,7 @@ class GetAddressFromHereMapsAction
             'longitude' => SafeFloatCastAction::cast($responseData->position['lng'] ?? 0),
             'country' => $responseData->address['countryName'] ?? 'Italia',
             'city' => $responseData->address['city'] ?? '',
-            'postal_code' => SafeIntCastAction::cast($responseData->address['postalCode'] ?? 0),
+            'postal_code' => $responseData->address['postalCode'] ?? null,
             'street' => $responseData->address['street'] ?? '',
             'street_number' => $responseData->address['houseNumber'] ?? '',
         ]);

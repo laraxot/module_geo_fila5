@@ -9,7 +9,8 @@ use Modules\Geo\Tests\LightTestCase;
 use PHPUnit\Framework\Assert;
 
 uses(LightTestCase::class);
-test('geo map widget extends filament widget', function (): void {})->todo();
+test('geo map widget extends filament widget', function (): void {
+})->todo();
 
 test('geo map widget exposes expected view', function (): void {
     $widget = new GeoMapWidget;

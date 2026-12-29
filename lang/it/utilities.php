@@ -178,13 +178,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Utilities',
+            'label' => 'Crea utilities',
         ],
         'edit' => [
-            'label' => 'Modifica Utilities',
+            'label' => 'Modifica utilities',
         ],
         'delete' => [
-            'label' => 'Elimina Utilities',
+            'label' => 'Elimina utilities',
         ],
     ],
 ];

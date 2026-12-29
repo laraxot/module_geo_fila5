@@ -60,7 +60,7 @@
     </div>
 </x-dynamic-component>
 
-<script>
+<script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
 /**
  * getLocation — Geolocation with visible spinner (Alpine v3 inline component).
  *

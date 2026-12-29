@@ -22,7 +22,7 @@ aggiungerne uno, scrivere o copiare un componente mappa JS, aggiungere una class
 Scrivere un ADR solo per una scelta difficile da invertire, sorprendente o fondata su un trade-off reale; non e' un diario ne'
 una spiegazione retroattiva inventata. Le decisioni si verificano contro codice e test correnti. Una modifica sostanziale crea
 un nuovo ADR e segna il precedente `superseded` o `deprecated`. Se il codice di oggi contraddice la decisione, l'ADR non si
-riscrive: si aggiunge `## Stato attuale` con la prova (file e riga). Regole: [action-behavioral-contract](../../../Xot/docs/rules/action-behavioral-contract.md)
+riscrive: si aggiunge `## Stato attuale` con la prova (file e riga). Regole: [action-behavioral-contract](../../../Xot/docs/adr/rules/action-behavioral-contract.md)
 e [ADR di Xot](../../../Xot/docs/adr/README.md).
 
 ## Formato
@@ -75,8 +75,8 @@ Frontmatter: `title`, `type: decision`, `status`, `module`, `decision-makers`, `
 
 ## Decisioni precedenti (formato libero, non ancora ADR)
 
-- [geo-geocoding-driver-consolidation](../wiki/reference/raccolta-conoscenza.md#geo-geocoding-driver-consolidation-8ec9bdc022)
-- [standardized-geo-architecture](../wiki/reference/raccolta-architettura-parte-a.md#standardized-geo-architecture-24ce81b854)
+- [geo-geocoding-driver-consolidation](../wiki/argomenti/mappe-e-geocodifica.md#geo-geocoding-driver-consolidation-2d5ce3a0f9)
+- [standardized-geo-architecture](../wiki/argomenti/documentazione-e-agenti.md#standardized-geo-architecture-40421f2697)
 
 <!-- harness:owner-map:v1 -->
 

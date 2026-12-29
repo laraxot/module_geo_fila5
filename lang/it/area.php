@@ -136,13 +136,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Area',
+            'label' => 'Crea area',
         ],
         'edit' => [
-            'label' => 'Modifica Area',
+            'label' => 'Modifica area',
         ],
         'delete' => [
-            'label' => 'Elimina Area',
+            'label' => 'Elimina area',
         ],
     ],
 ];

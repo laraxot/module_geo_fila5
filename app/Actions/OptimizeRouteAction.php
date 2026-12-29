@@ -18,7 +18,8 @@ class OptimizeRouteAction
 
     public function __construct(
         private readonly CalculateDistanceActionContract $calculateDistance,
-    ) {}
+    ) {
+    }
 
     /**
      * Ottimizza l'ordine dei punti minimizzando la distanza totale.
@@ -71,10 +72,10 @@ class OptimizeRouteAction
                 destination: $location,
             );
 
-            // Estrai il valore numerico della distanza
-            $distance = (float) ($distanceResult['distance']['value'] ?? PHP_FLOAT_MAX);
+            // Un punto senza percorso (distanza 0) vale come il piu' lontano: resta nel giro, in fondo.
+            $distance = $distanceResult['status'] === 'OK' ? (float) $distanceResult['distance']['value'] : PHP_FLOAT_MAX;
 
-            if ($distance < $shortestDistance) {
+            if ($nearestLocation === null || $distance < $shortestDistance) {
                 $shortestDistance = $distance;
                 $nearestLocation = $location;
             }

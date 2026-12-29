@@ -17,7 +17,7 @@ Geo propongono tre schemi diversi e nessuno e' stato scelto: un albero con `pare
 valid_from)` (`territorio-livelli-decisione.md`), `territory_levels` piu' pivot `locality_levels` senza validita' sul
 pivot (`territorio-ato-decisione.md`), un registro `geo_catalog_versions` con validita' su regioni e province
 ([0007](0007-validita-temporale-catalogo-geografico.md), `proposed`). Intanto il resolver sul ramo `dev`
-(`ResolvePerimeterAtDateAction`, `AggregateRespondentsByTerritoryAction`) usa `TerritorialLevel` e
+(`GetPerimeterAtDateAction`, `AggregateRespondentsByTerritoryAction`) usa `TerritorialLevel` e
 `TerritorialLevelMember`, che non esistevano: 24 errori PHPStan e codice non eseguibile. Quale schema?
 
 ## Decision Drivers
@@ -73,5 +73,5 @@ meta' anno senza cambiare il passato.
 
 PHPStan sui file dei livelli, sul resolver, sull'aggregazione Quaeris e sui loro test: zero errori (erano 24).
 `php -l` e Pint puliti. Test Pest NON eseguiti (girano sul database di sviluppo): `ValidityPeriodTest`,
-`TerritorialCsvTest`, `TerritorialRowsValidatorTest` sono sul passo puro; `ResolvePerimeterAtDateActionTest` usa
+`TerritorialCsvTest`, `TerritorialRowsValidatorTest` sono sul passo puro; `GetPerimeterAtDateActionTest` usa
 cataloghi sintetici. Le migrazioni sono idempotenti (`tableCreate` con `hasTable`) e non sono state eseguite.

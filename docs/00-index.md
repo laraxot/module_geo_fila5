@@ -36,8 +36,8 @@ discussions: []
 | Documento | Scopo |
 |-----------|--------|
 | [ponytail-audit-over-engineering.md](wiki/reference/raccolta-verifiche-parte-b.md#ponytail-audit-over-engineering-3b0962b141) | Findings Ponytail Geo (multi-provider, Bing duplicato) |
-| [ADR: driver geocoding configurabile + pulizia duplicati orfani](wiki/reference/raccolta-conoscenza.md#geo-geocoding-driver-consolidation-8ec9bdc022) | Consolidamento G1/G2: `geo.driver` config, dispatcher unico, `.bak` su duplicati orfani |
-| [Hub repo](../../../../docs/audit/ponytail-audit.md) | Audit repo-wide |
+| [ADR: driver geocoding configurabile + pulizia duplicati orfani](wiki/argomenti/mappe-e-geocodifica.md#geo-geocoding-driver-consolidation-2d5ce3a0f9) | Consolidamento G1/G2: `geo.driver` config, dispatcher unico, `.bak` su duplicati orfani |
+| [Hub repo](../../../../docs/qualita/audit/ponytail-audit.md) | Audit repo-wide |
 
 ## Actions
 
@@ -52,15 +52,14 @@ discussions: []
 | ReverseGeocodeAction | `app/Actions/Nominatim/ReverseGeocodeAction.php` | Coordinate → indirizzo (Nominatim) |
 | SearchPlacesAction | `app/Actions/Nominatim/SearchPlacesAction.php` | Ricerca luoghi (Nominatim) |
 
-> **2026-06-30**: `app/Actions/FilterCoordinatesInRadius.php` (duplicato buggato, mai chiamato) e
-> `app/Actions/ClusterLocationsAction.wip` / `clusterlocationsaction.wip` (scratch superati, mai
-> autoloadati) rinominati `.bak` — mai cancellati. Dettagli nell'ADR sopra.
+> `app/Actions/FilterCoordinatesInRadius.php` (duplicato con la condizione invertita, mai chiamato) è stato tolto il
+> 24/12/2026 (#1314): si usa `FilterCoordinatesInRadiusAction`.
 
 ## Models
 
 | Documento | Descrizione |
 |-----------|-------------|
-| [Analisi dominio modelli (sovrapposizioni, raccomandazioni)](./geo-models-domain-analysis.md) | **Partenza consigliata**: Address vs Location vs Place, Comune vs ComuneJson, IT vs US |
+| [Analisi dominio modelli (sovrapposizioni, raccomandazioni)](wiki/reference/raccolta-architettura-parte-a.md#geo-models-domain-analysis-a6395a4cfd) | **Partenza consigliata**: Address vs Location vs Place, Comune vs ComuneJson, IT vs US |
 
 | Modello | Path | Descrizione breve |
 |---------|------|-------------------|
@@ -94,7 +93,7 @@ discussions: []
 
 | Documento | Descrizione |
 |-----------|-------------|
-| **[daisyui.md](./daisyui.md)** | DaisyUI nel modulo Geo: perché non è installato, pro/contro, metriche |
+| **[daisyui.md](wiki/reference/raccolta-funzionalita.md#daisyui-05e21afe44)** | DaisyUI nel modulo Geo: perché non è installato, pro/contro, metriche |
 | **[Sixteen/docs/DAISYUI-APPLY.md](../Sixteen/docs/DAISYUI-APPLY.md)** | DaisyUI + `@apply` nel tema Sixteen: guida pratica, percentuali, opinione |
 
 ## Zen: Domain-Driven Design
@@ -126,8 +125,6 @@ Placeholder::make('address')
 
 ## Indice per argomento
 
-> **Superseded: vedi [index.md](./index.md).** Questo file resta per cronologia e non viene aggiornato.
-
 ## 📚 **Indice Documentazione Modulo Geo**
 
 **Status**: ✅ PHPStan Level 10 Compliant
@@ -139,29 +136,29 @@ Gestisce tutto ciò che riguarda la geolocalizzazione: geocoding multi-provider 
 
 ### 🎯 **Lettura Essenziale**
 1. [README.md](./README.md) - Panoramica completa, Multi-API e Comuni Italiani.
-2. [roadmap.md](./roadmap.md) - Obiettivi 2026 e miglioramenti geocoding.
-3. [philosophy.md](./philosophy.md) - Visione architetturale dei dati geografici.
+2. [roadmap.md](wiki/reference/raccolta-storie-e-requisiti-parte-f.md#roadmap-51abe96bc4) - Obiettivi 2026 e miglioramenti geocoding.
+3. [philosophy.md](wiki/reference/raccolta-conoscenza.md#philosophy-7b0270b522) - Visione architetturale dei dati geografici.
 
 ### 🏗️ **Geocoding & Indirizzi**
-- 🏠 **[Address Implementation](./address-implementation.md)** - Guida al modello Address e ai trait.
+- 🏠 **[Address Implementation](wiki/reference/raccolta-funzionalita.md#address-implementation-6500a25a36)** - Guida al modello Address e ai trait.
 - 🎯 **[Geocoding Services](./geocoding-services-integration.md)** - Google Maps, Mapbox, Here.
 - 🚚 **[Bulk Actions](wiki/reference/raccolta-funzionalita.md#bulk-coordinate-updates-f8e6525cfd)** - Aggiornamento massivo di coordinate.
 
 ### 🇮🇹 **Dati Italiani (Anpr/Sushi)**
 - 🍕 **[Comuni Sushi](wiki/reference/raccolta-funzionalita.md#comune-sushi-analysis-8a72d94b1c)** - Gestione database comuni italiani in-memory.
-- 🗺️ **[Polygon Data](wiki/reference/raccolta-funzionalita-parte-b.md#polygon-integration-d231c728fa)** - Gestione coordinate poligonali e MySQL Spatial.
+- 🗺️ **[Polygon Data](wiki/reference/raccolta-funzionalita-parte-a.md#polygon-integration-d231c728fa)** - Gestione coordinate poligonali e MySQL Spatial.
 
 ### 🎨 **Filament & UI Components**
-- 📍 **[Location Selector](./location-select.md)** - Componenti di selezione visiva della mappa.
-- 🛠️ **[Address Field](./address-field.md)** - Form field personalizzati per indirizzi.
+- 📍 **[Location Selector](wiki/reference/raccolta-funzionalita-parte-a.md#location-select-80c3d8557c)** - Componenti di selezione visiva della mappa.
+- 🛠️ **[Address Field](wiki/reference/raccolta-funzionalita.md#address-field-78b3472c9c)** - Form field personalizzati per indirizzi.
 
 ### 🧪 **Qualità e Sviluppo**
 - ✅ **[PHPStan Level 10](./phpstan-level10-compliance.md)** - Conformità e fix specifici per Geo.
-- 🔬 **[Testing Guidelines](testing/testing-guidelines.md)** - Strategie di test geografico.
-- 🧹 **[PHPMD & Complexity](wiki/reference/raccolta-funzionalita-parte-a.md#cyclomatic-complexity-report-021c74e22e)** - Analisi della pulizia del codice.
+- 🔬 **[Testing Guidelines](wiki/reference/raccolta-verifiche-parte-b.md#testing-guidelines-bfcc93d9ee)** - Strategie di test geografico.
+- 🧹 **[PHPMD & Complexity](wiki/reference/raccolta-funzionalita.md#cyclomatic-complexity-report-021c74e22e)** - Analisi della pulizia del codice.
 
 ### 📦 **Pacchetti Composer**
-- [Riferimento](../../../../docs/composer-packages-reference.md) | [Inventario 312 pacchetti](../../../../docs/architecture/composer-packages-full-inventory.md) - Nessuna dipendenza diretta; usa Xot, Sushi (via Xot)
+- [Riferimento](../../../../docs/composer-packages-reference.md) | [Inventario 312 pacchetti](../../../../docs/architettura/architecture/composer-packages-full-inventory.md) - Nessuna dipendenza diretta; usa Xot, Sushi (via Xot)
 
 ### 📄 Documenti Aggiuntivi
 
@@ -202,17 +199,8 @@ Gestisce tutto ciò che riguarda la geolocalizzazione: geocoding multi-provider 
 - [Xot](../../Xot/docs/README.md) - Core framework e Base Models.
 - [UI](../../UI/docs/README.md) - Componenti grafici e widget mappa.
 
----
-title: "00 index"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "00 index"
-issues: []
-discussions: []
 *Documentazione conforme agli standard Laraxot - DRY + KISS + SOLID*
 
 ### Dependency Intelligence
 
-- [Dependency intelligence](wiki/reference/raccolta-funzionalita-parte-a.md#dependency-intelligence-535a24e29f)
+- [Dependency intelligence](wiki/reference/raccolta-funzionalita.md#dependency-intelligence-535a24e29f)

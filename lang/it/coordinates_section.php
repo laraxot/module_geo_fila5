@@ -5,20 +5,20 @@ declare(strict_types=1);
 return [
     'actions' => [
         'geocodeCoordinates' => [
-            'label' => 'geocodeCoordinates',
+            'label' => 'Ricava le coordinate',
             'icon' => 'geocodeCoordinates',
             'tooltip' => 'geocodeCoordinates',
         ],
     ],
     'fields' => [
         'latitude' => [
-            'label' => 'latitude',
+            'label' => 'Latitudine',
             'placeholder' => 'latitude',
             'helper_text' => 'latitude',
             'description' => 'latitude',
         ],
         'longitude' => [
-            'label' => 'longitude',
+            'label' => 'Longitudine',
             'placeholder' => 'longitude',
             'helper_text' => 'longitude',
             'description' => 'longitude',

@@ -113,13 +113,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Distance',
+            'label' => 'Crea distance',
         ],
         'edit' => [
-            'label' => 'Modifica Distance',
+            'label' => 'Modifica distance',
         ],
         'delete' => [
-            'label' => 'Elimina Distance',
+            'label' => 'Elimina distance',
         ],
     ],
 ];

@@ -156,7 +156,7 @@ $mapId = 'geo-map-'.\Illuminate\Support\Str::random(8);
 </x-filament-widgets::widget>
 
 @script
-<script>
+<script nonce="{{ \Illuminate\Support\Facades\Vite::cspNonce() }}">
     (() => {
         const mapId = @js($mapId);
         const markers = @js($markers);
@@ -246,7 +246,7 @@ $mapId = 'geo-map-'.\Illuminate\Support\Str::random(8);
             state.maps[mapId] = map;
             element.dataset.baseMapReady = '1';
 
-            const osmLayer = window.L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            const osmLayer = window.L.tileLayer(@js(\Modules\Geo\Support\OsmTiles::urlTemplate()), {
                 maxZoom: 19,
                 attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
             });

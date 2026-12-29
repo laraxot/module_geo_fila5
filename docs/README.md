@@ -13,13 +13,13 @@ updated: 2026-11-19
 
 ## Navigazione
 
-- [Story BMAD](./stories/index.md) - cronologia e backlog delle story del modulo; audit qualita' in [stories/0038-audit-qualita.story.md](./stories/0038-audit-qualita.story.md)
+- [Story BMAD](stories/index.md) - cronologia e backlog delle story del modulo; audit qualita' in [stories/0038-audit-qualita.story.md](bmad/stories/0038-audit-qualita.story.md)
 - [Wiki del modulo](./wiki/index.md) - concept, regole e troubleshooting ([log](./wiki/log.md))
 - [Coordinate picker](wiki/reference/raccolta-conoscenza.md#coordinate-picker-54310856dc) - componente Lit/Leaflet, build Vite in `public/` servita da `public_html/assets/geo`
 - [Ricostruzione mappa Leaflet/Lit](./wiki/concepts/geo-map-lit-reconstruction-guide.md)
-- [Analisi dei modelli](./geo-models-domain-analysis.md)
-- [Registro decisioni](./decision-log.md)
-- [Mappa di migrazione della radice di docs/](./DOCS-MIGRATION-MAP.md) - proposta di riordino dei file in radice
+- [Analisi dei modelli](wiki/reference/raccolta-architettura-parte-a.md#geo-models-domain-analysis-a6395a4cfd)
+- [Registro decisioni](wiki/reference/raccolta-conoscenza.md#decision-log-bb8b5a454e)
+- [Mappa di migrazione della radice di docs/](wiki/reference/raccolta-architettura.md#docs-migration-map-4825e5b72d) - proposta di riordino dei file in radice
 
 ### Asset front-end
 
@@ -285,7 +285,7 @@ Geo module possiede TUTTE le concern geospaziali:
 
 ## Documenti Correlati
 
-- [Geo Models Domain Analysis](./geo-models-domain-analysis.md)
+- [Geo Models Domain Analysis](wiki/reference/raccolta-architettura-parte-a.md#geo-models-domain-analysis-a6395a4cfd)
 - [Map Component Architecture](./map-component-architecture.md)
 - [Geocoding Provider Integration](./geocoding-providers.md)
 - [Leaflet/Lit Map Reconstruction](./wiki/concepts/geo-map-lit-reconstruction-guide.md)

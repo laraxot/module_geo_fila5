@@ -27,7 +27,8 @@ class GetAddressFromBingMapsAction
 
     public function __construct(
         private readonly Client $client,
-    ) {}
+    ) {
+    }
 
     /**
      * Ottiene i dettagli dell'indirizzo utilizzando Bing Maps.
@@ -106,7 +107,7 @@ class GetAddressFromBingMapsAction
          *             address: array{
          *                 countryRegion: string,
          *                 locality: string,
-         *                 postalCode: string,
+         *                 postalCode?: string,
          *                 addressLine: string,
          *                 adminDistrict: string
          *             }
@@ -128,7 +129,7 @@ class GetAddressFromBingMapsAction
             'longitude' => (float) ($coordinates[1] ?? 0),
             'country' => $address['countryRegion'] ?? 'Italia',
             'city' => $address['locality'] ?? '',
-            'postal_code' => (int) ($address['postalCode'] ?? 0),
+            'postal_code' => $address['postalCode'] ?? null,
             'street' => $address['addressLine'] ?? '',
             'street_number' => '', // Bing Maps non fornisce direttamente il numero civico
             'province' => $address['adminDistrict'] ?? '',

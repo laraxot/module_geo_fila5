@@ -10,9 +10,9 @@ use Spatie\QueueableAction\QueueableAction;
 /**
  * Action per aggiornare le coordinate di un luogo.
  *
- * @see docs/contracts/update-coordinates-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/update-coordinates-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class UpdateCoordinatesAction
 {

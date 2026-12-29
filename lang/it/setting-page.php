@@ -5,7 +5,7 @@ declare(strict_types=1);
 return [
     'navigation' => [
         'label' => 'Impostazioni',
-        'group' => 'Gestione Territorio',
+        'group' => 'Gestione territorio',
         'icon' => 'heroicon-o-cog-6-tooth',
         'sort' => 99,
     ],
@@ -26,8 +26,8 @@ return [
         ],
     ],
     'actions' => [
-        'save' => 'Salva Impostazioni',
-        'reset' => 'Ripristina Predefiniti',
+        'save' => 'Salva impostazioni',
+        'reset' => 'Ripristina predefiniti',
     ],
     'messages' => [
         'saved' => 'Impostazioni salvate con successo',

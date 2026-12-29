@@ -28,7 +28,7 @@ return [
             'fields' => [
                 'zoom' => 'Livello Zoom',
                 'center' => 'Centro Mappa',
-                'type' => 'Tipo Mappa',
+                'type' => 'Tipo mappa',
                 'markers' => 'Marcatori',
                 'bounds' => 'Confini',
             ],
@@ -112,13 +112,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -126,13 +126,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Geo',
+            'label' => 'Crea geo',
         ],
         'edit' => [
-            'label' => 'Modifica Geo',
+            'label' => 'Modifica geo',
         ],
         'delete' => [
-            'label' => 'Elimina Geo',
+            'label' => 'Elimina geo',
         ],
     ],
 

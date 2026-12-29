@@ -82,13 +82,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Postal Code',
+            'label' => 'Crea postal code',
         ],
         'edit' => [
-            'label' => 'Modifica Postal Code',
+            'label' => 'Modifica postal code',
         ],
         'delete' => [
-            'label' => 'Elimina Postal Code',
+            'label' => 'Elimina postal code',
         ],
     ],
 ];

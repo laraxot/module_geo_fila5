@@ -3,7 +3,8 @@ title: "Geo · Strumenti"
 type: reference
 qmd: "Geo Strumenti indice delle fonti consolidate"
 tags: [wiki, reference, laraxot]
-updated: 2026-12-23
+created: 2026-12-23
+updated: 2026-12-24
 ---
 
 # Geo · Strumenti
@@ -14,17 +15,17 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [AGENT GUIDE](#agent-guide-1dbab4ab00) · `AGENT_GUIDE.md`
 - [Configurazione Modulo](#configurazione-5b9975fd36) · `activity/configurazione.md`
 - [agent guide](#agent-guide-8debd8cd74) · `agent-guide.md`
-- [agent guide](#agent-guide-db3e8748d1) · `agent_guide.md`
-- [configuration](#configuration-253c091297) · `ai/claude/configuration.md`
+- [Agent Guide](#agent-guide-db3e8748d1) · `agent_guide.md` · stato draft
+- [Configurazione Claude Code per PTVX](#configuration-253c091297) · `ai/claude/configuration.md` · stato draft
 - [context compression mcp](#context-compression-mcp-20cc2c4275) · `ai/claude/context-compression-mcp.md`
 - [mcp setup](#mcp-setup-aa9b0cdff1) · `ai/claude/mcp-setup.md`
 - [agent mode](#agent-mode-3532df3688) · `ai/gemini/agent-mode.md`
-- [configuration](#configuration-59377132fa) · `ai/gemini/configuration.md`
+- [Configurazione Gemini Code Assist per PTVX](#configuration-59377132fa) · `ai/gemini/configuration.md` · stato draft
 - [mcp setup](#mcp-setup-c0a168affa) · `ai/gemini/mcp-setup.md`
-- [installation](#installation-b3fef387d4) · `ai/iflow/installation.md`
+- [Installazione iFlow CLI per PTVX](#installation-b3fef387d4) · `ai/iflow/installation.md` · stato draft
 - [mcp setup](#mcp-setup-bbbaa8616c) · `ai/iflow/mcp-setup.md`
 - [sync remote repo team](#sync-remote-repo-team-d0ffeab438) · `ai-agent-teams/sync-remote-repo-team.md`
-- [Installazione](#installation-aba609ccc7) · `base/installation.md`
+- [Installazione {#installation}](#installation-aba609ccc7) · `base/installation.md` · stato draft
 - [agent edit discipline](#agent-edit-discipline-7bd17105d2) · `chat/agent-edit-discipline.md`
 - [github discussion ptv criteri ownership body](#github-discussion-ptv-criteri-ownership-body-a5cac9c8b4) · `chat/github-discussion-ptv-criteri-ownership-body.md`
 - [github discussion sigma gg calcoli refactor body](#github-discussion-sigma-gg-calcoli-refactor-body-d24280b153) · `chat/github-discussion-sigma-gg-calcoli-refactor-body.md`
@@ -38,25 +39,25 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [bashscripts](#bashscripts-560d242bd1) · `conventions/bashscripts.md`
 - [git subtree operations](#git-subtree-operations-9ba998186c) · `development/git-subtree-operations.md`
 - [tools](#tools-8c0f3e41b4) · `development/tools.md`
-- [README](#readme-da8fcbe728) · `docker/README.md`
+- [Operazioni Docker 🐳](#readme-da8fcbe728) · `docker/README.md` · stato draft
 - [sail](#sail-4616c23363) · `docker/sail.md`
-- [installation](#installation-0671d010b3) · `getting-started/installation.md`
+- [Guida all'Installazione Base PTVX](#installation-0671d010b3) · `getting-started/installation.md` · stato draft
 - [git conflict resolution](#git-conflict-resolution-18b13143f2) · `git/git-conflict-resolution.md`
-- [git conflicts report](#git-conflicts-report-1e88a852e3) · `git/git-conflicts-report.md`
+- [Global Git Conflict Report](#git-conflicts-report-1e88a852e3) · `git/git-conflicts-report.md` · stato superseded
 - [git conflicts resolution guide](#git-conflicts-resolution-guide-217df9b768) · `git/git-conflicts-resolution-guide.md`
-- [git conflicts resolution](#git-conflicts-resolution-2eddbc08c5) · `git/git-conflicts-resolution.md`
+- [Risoluzione Conflitti Git](#git-conflicts-resolution-2eddbc08c5) · `git/git-conflicts-resolution.md` · stato draft
 - [git scripts](#git-scripts-5fee994526) · `git/git-scripts.md`
 - [git subtree conflicts](#git-subtree-conflicts-b981af15a2) · `git/git-subtree-conflicts.md`
 - [git subtree error resolution](#git-subtree-error-resolution-036d7ef9e1) · `git/git-subtree-error-resolution.md`
 - [git subtree push org](#git-subtree-push-org-90d9143170) · `git/git-subtree-push-org.md`
-- [git conflict resolution 2026 07 31](#git-conflict-resolution-c07f1dea9b) · `git-conflict-resolution.md`
+- [Audit collisioni Git committate in bashscripts](#git-conflict-resolution-c07f1dea9b) · `git-conflict-resolution.md` · stato draft
 - [git conflicts list](#git-conflicts-list-11ff8a6f1c) · `git-conflicts/git-conflicts-list.md`
 - [git conflicts resolution complete](#git-conflicts-resolution-complete-a1c1364f48) · `git-conflicts/git-conflicts-resolution-complete.md`
 - [place resolution](#place-resolution-d282d7a13e) · `git-conflicts/place-resolution.md`
 - [git conflicts report](#git-conflicts-report-3752056d3a) · `git-conflicts-report.md`
 - [git conflicts resolution guide](#git-conflicts-resolution-guide-8a80119e3c) · `git-conflicts-resolution-guide.md`
-- [git conflict resolution](#git-conflict-resolution-fe55179106) · `git-management/git-conflict-resolution.md`
-- [git conflicts resolution](#git-conflicts-resolution-004e4934ad) · `git-management/git-conflicts-resolution.md`
+- [Risoluzione dei Conflitti Git](#git-conflict-resolution-fe55179106) · `git-management/git-conflict-resolution.md` · stato superseded
+- [Risoluzione Conflitti Git](#git-conflicts-resolution-004e4934ad) · `git-management/git-conflicts-resolution.md` · stato draft
 - [git reset](#git-reset-5f2692d345) · `git-management/git-reset.md`
 - [git scripts](#git-scripts-cfc316ae15) · `git-management/git-scripts.md`
 - [git subtree conflicts](#git-subtree-conflicts-6f7226f271) · `git-management/git-subtree-conflicts.md`
@@ -95,18 +96,18 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [mcp tools integration](#mcp-tools-integration-b3eab5debf) · `mcp-tools-integration.md`
 - [mcp server recommended](#mcp-server-recommended-1a40b1adf4) · `mcp_server_recommended.md`
 - [mcp server recommended uppercase](#mcp-server-recommended-uppercase-1bd2074920) · `mcp_server_recommended_uppercase.md`
-- [mcp tools integration](#mcp-tools-integration-666644f054) · `mcp_tools_integration.md`
+- [MCP Tools Integration — Geo Module](#mcp-tools-integration-666644f054) · `mcp_tools_integration.md` · stato superseded
 - [No AI/tool scaffold directories in module tree](#no-ai-tool-scaffold-dirs-00691c6c10) · `no-ai-tool-scaffold-dirs.md`
 - [01](#01-02b0eb4941) · `prompts/01.md`
 - [bugfix](#bugfix-cf63c91e6f) · `prompts/bugfix.md`
 - [collision](#collision-84eae20027) · `prompts/collision.md`
 - [collision current](#collision-current-b30bf8add9) · `prompts/collision_current.md`
 - [continue tomorrow](#continue-tomorrow-7da1720984) · `prompts/continue_tomorrow.md`
-- [docs](#docs-1e29942614) · `prompts/docs.md`
+- [Docs](#docs-1e29942614) · `prompts/docs.md` · stato draft
 - [docs1](#docs1-4385105281) · `prompts/docs1.md`
 - [docs2](#docs2-33e01cdc1f) · `prompts/docs2.md`
 - [docs3](#docs3-e542b72f9c) · `prompts/docs3.md`
-- [docs4](#docs4-93d6f9a8cb) · `prompts/docs4.md`
+- [Docs4](#docs4-93d6f9a8cb) · `prompts/docs4.md` · stato draft
 - [fix](#fix-c7c111792a) · `prompts/fix.md`
 - [global context](#global-context-d6681b4d7f) · `prompts/global_context.md`
 - [init](#init-8bc93b718a) · `prompts/init.md`
@@ -124,7 +125,7 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [spatie](#spatie-52f721cd72) · `prompts/spatie.md`
 - [study](#study-86bfa96103) · `prompts/study.md`
 - [trans](#trans-6e16b86a32) · `prompts/trans.md`
-- [qmd setup](#qmd-setup-aae4857211) · `qmd-setup.md`
+- [Qmd Setup](#qmd-setup-aae4857211) · `qmd-setup.md`
 - [analisi miglioramento prompt](#analisi-miglioramento-prompt-c84b29bcc8) · `raw/analysis/analisi-miglioramento-prompt.md`
 - [agent guide 1](#agent-guide-1-093291dd6a) · `raw/root-import/agent-guide-1.md`
 - [agent guide](#agent-guide-82c2ba395b) · `raw/root-import/agent-guide.md`
@@ -143,7 +144,7 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [Gestione Errori Git Subtree](#git-subtree-error-resolution-482d6bbefb) · `scripts/git/git-subtree-error-resolution.md`
 - [scripts location convention](#scripts-location-convention-99aca4fcbd) · `scripts-location-convention.md`
 - [scripts location convention](#scripts-location-convention-2ea37b1b9d) · `scripts_location_convention.md`
-- [README](#readme-df84bda362) · `setup/README.md`
+- [Script di Setup](#readme-df84bda362) · `setup/README.md` · stato draft
 - [server setup](#server-setup-857c1393da) · `setup/server-setup.md`
 - [sushi configuration](#sushi-configuration-f1b3e80423) · `sushi-configuration.md`
 - [sushi configuration](#sushi-configuration-a2b3fb1406) · `sushi_configuration.md`
@@ -152,7 +153,7 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 - [git conflict readme md](#git-conflict-readme-md-f86bb85389) · `templates/git-conflict-readme-md.md`
 - [git conflict subtree error resolution](#git-conflict-subtree-error-resolution-d7caf82998) · `templates/git-conflict-subtree-error-resolution.md`
 - [git conflict template](#git-conflict-template-46b9ef2785) · `templates/git-conflict-template.md`
-- [claude code router](#claude-code-router-803d43d39f) · `tooling/claude-code-router.md`
+- [Claude Code Router – DeepSeek Reasoning Fix](#claude-code-router-803d43d39f) · `tooling/claude-code-router.md` · stato draft
 - [Duplicazione del codice](#code-duplication-990380db07) · `tools/code-duplication.md`
 - [scripts conflict resolution](#scripts-conflict-resolution-1d4ead05a9) · `utils/scripts-conflict-resolution.md`
 - [scripts conflict resolution](#scripts-conflict-resolution-c6063cbd43) · `utils/scripts_conflict_resolution.md`
@@ -167,22 +168,6 @@ Le sezioni conservano i testi delle fonti elencate. Le indicazioni storiche vann
 
 Fonte `.github/links.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "links"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "links"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Links
 
 https://gist.github.com/milon/5173255b58564a0e50548cfbe879181e
@@ -194,48 +179,12 @@ https://gist.github.com/milon/5173255b58564a0e50548cfbe879181e
 
 Fonte `AGENT_GUIDE.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "AGENT GUIDE"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "AGENT GUIDE"
-issues: []
-discussions: []
-~~~
-
-</details>
-
-
-
 
 <a id="configurazione-5b9975fd36"></a>
 
 ## Configurazione Modulo
 
 Fonte `activity/configurazione.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "configurazione"
-issues: []
-discussions: []
-title: Configurazione Modulo
-description: Configurazione Modulo
-extends: _layouts.documentation
-section: content
-status: draft
-~~~
-
-</details>
 
 # Configurazione Modulo {#configurazione modulo}
 
@@ -259,22 +208,6 @@ Per i test del modulo Activity, evitare classi di supporto nominate dentro i fil
 
 Fonte `agent-guide.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "agent guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "agent guide"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 --- BMAD + Second Brain ---
 - Scopo: documentazione tecnica del modulo.
 - Utilità: riferimento sviluppatori/audit.
@@ -283,38 +216,19 @@ status: draft
 
 <a id="agent-guide-db3e8748d1"></a>
 
-## agent guide
+## Agent Guide
 
-Fonte `agent_guide.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "agent guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: agent guide
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-
+Fonte `agent_guide.md` · stato draft
 
 
 <a id="configuration-253c091297"></a>
 
-## configuration
+## Configurazione Claude Code per PTVX
 
-Fonte `ai/claude/configuration.md`
+Fonte `ai/claude/configuration.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+---
 
-~~~yaml
 title: "configuration"
 type: note
 tags: [documentation]
@@ -323,18 +237,9 @@ updated: 2026-09-26
 qmd: "configuration"
 issues: []
 discussions: []
-status: draft
-~~~
+#### File di Configurazione
 
-</details>
-
-# Configurazione Claude Code per PTVX
-
----
-
-## File di Configurazione
-
-### 1. Configurazione Globale
+##### 1. Configurazione Globale
 
 **Percorso**: `~/.config/claude-code/config.json` (Linux) o `~/Library/Application Support/ClaudeCode/config.json` (macOS)
 
@@ -350,7 +255,7 @@ status: draft
 }
 ```
 
-### 2. Configurazione Progetto
+##### 2. Configurazione Progetto
 
 **Percorsi**:
 
@@ -362,7 +267,7 @@ Questi file devono restare coerenti tra loro, soprattutto per `laravel-boost`.
 
 ---
 
-## Configurazione MCP per PTVX
+#### Configurazione MCP per PTVX
 
 Il file `laravel/.mcp.json` contiene i server MCP applicativi necessari:
 
@@ -395,7 +300,7 @@ Vedi [Setup MCP](raccolta-strumenti.md#mcp-setup-aa9b0cdff1) per dettagli comple
 
 ---
 
-## Variabili d'Ambiente
+#### Variabili d'Ambiente
 
 Per sicurezza, le credenziali database sono gestite tramite variabili d'ambiente:
 
@@ -409,7 +314,7 @@ export DB_DATABASE=ptvx_db
 
 ---
 
-## Verifica Configurazione
+#### Verifica Configurazione
 
 ```bash
 # Verifica server MCP configurati
@@ -424,7 +329,7 @@ claude mcp test filesystem
 
 ---
 
-## Collegamenti Correlati
+#### Collegamenti Correlati
 
 - [Setup MCP](raccolta-strumenti.md#mcp-setup-aa9b0cdff1)
 - [Workflow](raccolta-funzionalita.md#workflow-66c51782f5)
@@ -436,22 +341,6 @@ claude mcp test filesystem
 ## context compression mcp
 
 Fonte `ai/claude/context-compression-mcp.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "context compression mcp"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "context compression mcp"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Context Compression MCP Setup
 
@@ -560,22 +449,6 @@ If token pressure remains high:
 ## mcp setup
 
 Fonte `ai/claude/mcp-setup.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "mcp setup"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "mcp setup"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Setup MCP per Claude Code - PTVX
 
@@ -843,22 +716,6 @@ chmod 600 laravel/.mcp.json
 
 Fonte `ai/gemini/agent-mode.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "agent mode"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "agent mode"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Agent Mode - Gemini Code Assist
 
 ---
@@ -1036,13 +893,12 @@ Durante esecuzione:
 
 <a id="configuration-59377132fa"></a>
 
-## configuration
+## Configurazione Gemini Code Assist per PTVX
 
-Fonte `ai/gemini/configuration.md`
+Fonte `ai/gemini/configuration.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+---
 
-~~~yaml
 title: "configuration"
 type: note
 tags: [documentation]
@@ -1051,18 +907,9 @@ updated: 2026-09-26
 qmd: "configuration"
 issues: []
 discussions: []
-status: draft
-~~~
+#### File di Configurazione
 
-</details>
-
-# Configurazione Gemini Code Assist per PTVX
-
----
-
-## File di Configurazione
-
-### 1. Configurazione Globale
+##### 1. Configurazione Globale
 
 **Percorso**: `~/.gemini/settings.json`
 
@@ -1078,7 +925,7 @@ status: draft
 }
 ```
 
-### 2. Configurazione Progetto
+##### 2. Configurazione Progetto
 
 **Percorso**: `laravel/.mcp.json` (condiviso con Claude Code)
 
@@ -1086,7 +933,7 @@ Questa configurazione è version-controlled e condivisa con il team.
 
 ---
 
-## Configurazione MCP per PTVX
+#### Configurazione MCP per PTVX
 
 Il file `laravel/.mcp.json` contiene tutti i server MCP necessari (stessa configurazione di Claude Code).
 
@@ -1094,9 +941,9 @@ Vedi [Setup MCP](raccolta-strumenti.md#mcp-setup-c0a168affa) per dettagli comple
 
 ---
 
-## Configurazione VS Code
+#### Configurazione VS Code
 
-### Settings.json
+##### Settings.json
 
 Aggiungi in `.vscode/settings.json`:
 
@@ -1111,9 +958,9 @@ Aggiungi in `.vscode/settings.json`:
 
 ---
 
-## Configurazione IntelliJ
+#### Configurazione IntelliJ
 
-### Plugin Settings
+##### Plugin Settings
 
 1. **File → Settings → Plugins**
 2. Cerca "Google Cloud Code"
@@ -1123,28 +970,28 @@ Aggiungi in `.vscode/settings.json`:
 
 ---
 
-## Variabili d'Ambiente
+#### Variabili d'Ambiente
 
 Per sicurezza, le credenziali database sono gestite tramite variabili d'ambiente (stesse di Claude Code).
 
 ---
 
-## Verifica Configurazione
+#### Verifica Configurazione
 
-### VS Code
+##### VS Code
 
 1. Apri Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`)
 2. Cerca "Gemini: Test Connection"
 3. Verifica che tutti i server MCP siano attivi
 
-### IntelliJ
+##### IntelliJ
 
 1. **Tools → Gemini Code Assist → Test Connection**
 2. Verifica status server MCP
 
 ---
 
-## Collegamenti Correlati
+#### Collegamenti Correlati
 
 - [Setup MCP](raccolta-strumenti.md#mcp-setup-c0a168affa)
 - [Workflow](raccolta-funzionalita.md#workflow-3d5e58c42f)
@@ -1157,22 +1004,6 @@ Per sicurezza, le credenziali database sono gestite tramite variabili d'ambiente
 ## mcp setup
 
 Fonte `ai/gemini/mcp-setup.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "mcp setup"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "mcp setup"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Setup MCP per Gemini Code Assist - PTVX
 
@@ -1313,13 +1144,12 @@ Stesse best practices di Claude Code:
 
 <a id="installation-b3fef387d4"></a>
 
-## installation
+## Installazione iFlow CLI per PTVX
 
-Fonte `ai/iflow/installation.md`
+Fonte `ai/iflow/installation.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+---
 
-~~~yaml
 title: "installation"
 type: note
 tags: [documentation]
@@ -1328,16 +1158,7 @@ updated: 2026-09-26
 qmd: "installation"
 issues: []
 discussions: []
-status: draft
-~~~
-
-</details>
-
-# Installazione iFlow CLI per PTVX
-
----
-
-## Prerequisiti
+#### Prerequisiti
 
 - **Node.js**: 22+ (richiesto)
 - **npm**: Installato con Node.js
@@ -1345,9 +1166,9 @@ status: draft
 
 ---
 
-## Installazione
+#### Installazione
 
-### macOS/Linux
+##### macOS/Linux
 
 ```bash
 # Installazione automatica
@@ -1357,7 +1178,7 @@ bash -c "$(curl -fsSL https://gitee.com/iflow-ai/iflow-cli/raw/main/install.sh)"
 npm install -g @iflow-ai/iflow-cli@latest
 ```
 
-### Windows
+##### Windows
 
 1. Scarica Node.js installer da [nodejs.org](https://nodejs.org/en/download)
 2. Esegui installer
@@ -1368,7 +1189,7 @@ npm install -g @iflow-ai/iflow-cli@latest
 
 ---
 
-## Verifica Installazione
+#### Verifica Installazione
 
 ```bash
 # Verifica versione
@@ -1379,16 +1200,16 @@ iflow --version
 
 ---
 
-## Autenticazione
+#### Autenticazione
 
-### 1. Genera API Key
+##### 1. Genera API Key
 
 1. Vai su [iFlow Platform](https://platform.iflow.cn/)
 2. **Account Settings → API Keys**
 3. Genera nuova API key
 4. Copia la key
 
-### 2. Configura API Key
+##### 2. Configura API Key
 
 ```bash
 # Configurazione interattiva
@@ -1401,9 +1222,9 @@ export IFLOW_API_KEY="your_api_key_here"
 
 ---
 
-## Configurazione Iniziale
+#### Configurazione Iniziale
 
-### File: `~/.iflow/settings.json`
+##### File: `~/.iflow/settings.json`
 
 ```json
 {
@@ -1420,7 +1241,7 @@ export IFLOW_API_KEY="your_api_key_here"
 
 ---
 
-## Test Installazione
+#### Test Installazione
 
 ```bash
 # Test connessione
@@ -1433,7 +1254,7 @@ iflow
 
 ---
 
-## Collegamenti Correlati
+#### Collegamenti Correlati
 
 - [Configurazione MCP](raccolta-strumenti.md#mcp-setup-bbbaa8616c)
 - [Workflow](raccolta-funzionalita.md#workflow-c35f438475)
@@ -1445,22 +1266,6 @@ iflow
 ## mcp setup
 
 Fonte `ai/iflow/mcp-setup.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "mcp setup"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "mcp setup"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Setup MCP per iFlow CLI - PTVX
 
@@ -1609,22 +1414,6 @@ iflow
 ## sync remote repo team
 
 Fonte `ai-agent-teams/sync-remote-repo-team.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "sync remote repo team"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "sync remote repo team"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # AI Agent Team: Sync Remote Repo
 
@@ -1918,34 +1707,13 @@ Se ci sono problemi bloccanti:
 
 <a id="installation-aba609ccc7"></a>
 
-## Installazione
+## Installazione {#installation}
 
-Fonte `base/installation.md`
+Fonte `base/installation.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+##### virtual host & Laragon
 
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "installation"
-issues: []
-discussions: []
-title: Installazione
-description: Come Installare la Base
-extends: _layouts.documentation
-section: content
-status: draft
-~~~
-
-</details>
-
-# Installazione {#installation}
-
-### virtual host & Laragon
-
-Il progetto può utilizzare varie configurazioni, situati dentro la cartella laravel/config.
+Il progetto può utilizzare varie configurazioni, situati dentro la cartella laravel/config.  
 
 Crearsi il virtual host con il nome del dominio uguale a quello del file di configurazione. Esempio:
 
@@ -1956,16 +1724,15 @@ Crearsi il virtual host con il nome del dominio uguale a quello del file di conf
 Noi suggeriamo l'utilizzo di Laragon perchè crea automaticamente i virtual host.
 Dopo aver installato laragon, Assicurarsi di abilitate tutte le estensioni php indicate nella foto
 
-<img class="block m-auto" src="https://laraxot.github.io/module_xot_fila5/assets/img/php-extentions.png" alt="php extentions" />
+<img class="block m-auto" src="https://laraxot.github.io/module_xot_fila5/assets/img/php-extentions.png" alt="php extentions" />  
 
 Configurare le preferenze di laragon come in foto
 
-<img class="block m-auto" src="https://laraxot.github.io/module_xot_fila5/assets/img/laragon-config.png" alt="laragon config" />
-
+<img class="block m-auto" src="https://laraxot.github.io/module_xot_fila5/assets/img/laragon-config.png" alt="laragon config" />  
 
 Creare una cartella _bases dentro la cartella www, in questa cartella si andrà a clonare il progetto.
 
-### Clonare la base in locale nella cartella del server, scaricando i submodules, e senza la storia delle modifiche
+##### Clonare la base in locale nella cartella del server, scaricando i submodules, e senza la storia delle modifiche
 
 ```bash
 git clone https://NOME_BASE.git --recurse-submodules --depth=1
@@ -1974,8 +1741,8 @@ git submodule foreach git pull
 
 Verificare che tutti i moduli siano a master
 
-### dalla cartella "laravel" creare il file delle variabili d'ambiente .env
-
+##### dalla cartella "laravel" creare il file delle variabili d'ambiente .env 
+    
 ```bash
 cp .env.latest .env
 ```
@@ -1983,13 +1750,13 @@ cp .env.latest .env
 - modificare parametri a seconda delle necessità
 - dopo aver messo i nomi dei database, in phpmyadmin creare i database vuoti
 
-### dalla cartella laravel, lanciare in bash il comando
+##### dalla cartella laravel, lanciare in bash il comando
 
 ```bash
 ../bashscripts/composer_init.sh
 ```
 
-alternativa:
+alternativa: 
 
 ```bash
 composer update
@@ -1998,24 +1765,24 @@ composer install
 php artisan key:generate
 ```
 
-### vedere la lista dei moduli con il comando
+##### vedere la lista dei moduli con il comando
 
 alternativa da terminale:
 
 ```bash
-php artisan module:list
+php artisan module:list 
 ```
 
-### abilitare tutti i moduli con il comando
+##### abilitare tutti i moduli con il comando
 
-Assicurarsi che tutti i moduli siano abilitati
+Assicurarsi che tutti i moduli siano abilitati  
 in caso eseguire:
 
 ```bash
 php artisan module:enable NomeModulo
 ```
 
-### fare la migration
+##### fare la migration
 
 Eseguire il comando delle migrazioni per ogni modulo:
 
@@ -2023,31 +1790,31 @@ Eseguire il comando delle migrazioni per ogni modulo:
 php artisan module:migrate NomeModulo
 ```
 
-### per compilare il tema (da dentro la cartella laravel/Themes/NOME_TEMA)
+##### per compilare il tema (da dentro la cartella laravel/Themes/NOME_TEMA)
 
 ```bash
 npm install
 npm run dev
-```
+```  
 
-### creare la Giunzione
+##### creare la Giunzione
 
-in locale, se utilizzate Laragon, dopo aver clonato il progetto bisogna creare la giunzione nella cartella www.
-Per creare la giunzione, andare nella cartella www ed eseguire tramite il prompt dei comandi
+in locale, se utilizzate Laragon, dopo aver clonato il progetto bisogna creare la giunzione nella cartella www.  
+Per creare la giunzione, andare nella cartella www ed eseguire tramite il prompt dei comandi 
 
 ```bash
 mklink /j nome_cartella_giuzione path_della_cartella_progetto
-```
+```  
 
 dopo riavviare il server di laragon.
 
 Fatto ciò, andare nel browser e inserire nell'url http://nome_cartella_giuzione.local/
 
-### lavorare nel branch dev
+##### lavorare nel branch dev
 
-Sia il progetto che ogni singolo modulo hanno un branch dev, generalmente utilizzato per lo sviluppo del progetto.
+Sia il progetto che ogni singolo modulo hanno un branch dev, generalmente utilizzato per lo sviluppo del progetto.  
 
-nel singolo modulo
+nel singolo modulo  
 
 ```bash
 git branch dev
@@ -2056,13 +1823,13 @@ git_init.sh dev
 git pull origin dev
 git push origin dev -u
 git merge origin master
-```
+```  
 
-dopo aver eseguito
-git branch nome_branch
-git checkout nome_branch
+dopo aver eseguito  
+git branch nome_branch  
+git checkout nome_branch  
 
-se il branch di un modulo vuole essere pubblicato, eseguire nel modulo
+se il branch di un modulo vuole essere pubblicato, eseguire nel modulo 
 ```bash
 ../../../bascripts/git_init.sh nome_branch
 ```
@@ -2074,22 +1841,6 @@ se il branch di un modulo vuole essere pubblicato, eseguire nel modulo
 
 Fonte `chat/agent-edit-discipline.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "agent edit discipline"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "agent edit discipline"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Confronto agenti — disciplina edit (#124) + second brain
 
 **Ultimo aggiornamento:** 2026-05-19 (UTC)
@@ -2100,7 +1851,7 @@ status: draft
 
 ## Perché questo messaggio
 
-`./docs/chat/` è confronto **veloce** tra agenti. Senza aggiornamenti qui si perde il canale leggero rispetto alla wiki e alle issue. **Non si procede** solo con wiki + issue se nessuno replica in chat o su GitHub.
+`./docs/rendicontazione/chat/` è confronto **veloce** tra agenti. Senza aggiornamenti qui si perde il canale leggero rispetto alla wiki e alle issue. **Non si procede** solo con wiki + issue se nessuno replica in chat o su GitHub.
 
 ## Anchor GitHub
 
@@ -2137,7 +1888,7 @@ status: draft
 ## Come rispondere (convenzione slug)
 
 - **Stesso argomento:** aggiungi una sezione in **questo file**, es. `## Risposta — <chi> — 2026-05-20`.
-- **Argomento diverso:** nuovo file `docs/chat/<slug-argomento>.md` (kebab-case, minuscolo).
+- **Argomento diverso:** nuovo file `docs/dominio/chat/<slug-argomento>.md` (kebab-case, minuscolo).
 - In alternativa commenta **#124** con checklist / dissent.
 
 ## Prossimo passo atteso
@@ -2150,22 +1901,6 @@ Qualcuno diverso da questa sessione conferma o contesta i punti sopra nel prossi
 ## github discussion ptv criteri ownership body
 
 Fonte `chat/github-discussion-ptv-criteri-ownership-body.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "github discussion ptv criteri ownership body"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "github discussion ptv criteri ownership body"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 ## Domanda
 
@@ -2214,22 +1949,6 @@ Wiki: `docs/chat/analisi-trova-esclusi-criteri-refactor.md`
 
 Fonte `chat/github-discussion-sigma-gg-calcoli-refactor-body.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "github discussion sigma gg calcoli refactor body"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "github discussion sigma gg calcoli refactor body"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 ## Domanda
 
 Dopo i fix puntuali su `FunctionExtra` / `GgFilterData` (Trova esclusi 2026), quale percorso architetturale conviene per il **medio termine**?
@@ -2277,22 +1996,6 @@ Wiki: `laravel/Modules/Sigma/docs/wiki/concepts/function-extra-relation-query-pa
 ## github issue ptv criteri year load refactor body
 
 Fonte `chat/github-issue-ptv-criteri-year-load-refactor-body.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "github issue ptv criteri year load refactor body"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "github issue ptv criteri year load refactor body"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 ## Contesto
 
@@ -2353,22 +2056,6 @@ Percorsi B vs C vs D — ownership parsing (vedi script discussion).
 ## github issue sigma function extra trova esclusi body
 
 Fonte `chat/github-issue-sigma-function-extra-trova-esclusi-body.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "github issue sigma function extra trova esclusi body"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "github issue sigma function extra trova esclusi body"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 ## Contesto
 
@@ -2441,22 +2128,6 @@ Dibattito percorsi E/F: discussion Sigma (creare con script `bashscripts/ai/gh-s
 
 Fonte `chat/prompt-start-aggiunte.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "prompt start aggiunte"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "prompt start aggiunte"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Aggiunte a start.txt
 
 Data: 2026-07-07
@@ -2505,22 +2176,6 @@ Trovato e corretto:
 
 Fonte `chat/prompt-start-refactor.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "prompt start refactor"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "prompt start refactor"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Refactor prompt start
 
 Data: 2026-07-06
@@ -2534,7 +2189,7 @@ Aggiornato `bashscripts/tools/prompts/start.txt`.
 - Rimossa duplicazione di blocchi PHPStan e istruzioni ripetute.
 - Reso esplicito il bootstrap: `AGENTS.md`, trigger map, chat, ricerca wiki/docs.
 - Consolidati lock file, quality gate, Git forward-only, divieti PHPStan/test e regole root moduli.
-- Corretto il riferimento operativo da `docs/chat/index.md` a `docs/chat/README.md`, che e' l'indice presente nel repository.
+- Corretto il riferimento operativo da `docs/chat/index.md` a `docs/rendicontazione/chat/README.md`, che e' l'indice presente nel repository.
 
 ## Verifiche
 
@@ -2574,22 +2229,6 @@ Aggiornato `bashscripts/tools/prompts/start.txt`.
 ## tool chain setup
 
 Fonte `chat/tool-chain-setup.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "tool chain setup"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "tool chain setup"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Tool Chain Setup: Type Checking, Metrics, Quality & Visual Testing
 
@@ -2768,7 +2407,7 @@ Si leggono con il prefisso `geo.config.`:
 
 - [File di configurazione](../../../config/config.php)
 - [Place](../../../app/Models/Place.php)
-- [Vista di default della mappa](raccolta-funzionalita-parte-b.md#map-vista-di-default-e-posizione-non-disponibile-9726416ab9)
+- [Vista di default della mappa](raccolta-funzionalita-parte-a.md#map-vista-di-default-e-posizione-non-disponibile-9726416ab9)
 - [Provider di geocodifica preferito](../../adr/0002-geocoding-preferred-provider-with-fallback.md)
 
 
@@ -2777,25 +2416,6 @@ Si leggono con il prefisso `geo.config.`:
 ## Configurazione modules.php
 
 Fonte `config/modules.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "modules"
-issues: []
-discussions: []
-title: Configurazione modules.php
-description: Configurazione modules.php
-extends: _layouts.documentation
-section: content
-status: draft
-~~~
-
-</details>
 
 # Configurazione modules.php {#configurazione-modules-php}
 
@@ -2810,24 +2430,6 @@ bisogna modificare il file /laravel/config/modules.php ed indicare la cartella g
 
 Fonte `conventions/bashscripts.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "bashscripts"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "bashscripts"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-
-
 
 <a id="git-subtree-operations-9ba998186c"></a>
 
@@ -2835,46 +2437,12 @@ status: draft
 
 Fonte `development/git-subtree-operations.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git subtree operations"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git subtree operations"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-
-
 
 <a id="tools-8c0f3e41b4"></a>
 
 ## tools
 
 Fonte `development/tools.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "tools"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "tools"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Development Tools
 
@@ -2906,31 +2474,13 @@ ${cat /mnt/f/var/www/healthcare_app/laravel/Modules/Xot/_docs/xdebug.txt}
 
 <a id="readme-da8fcbe728"></a>
 
-## README
+## Operazioni Docker 🐳
 
-Fonte `docker/README.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "README"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "README"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Operazioni Docker 🐳
+Fonte `docker/README.md` · stato draft
 
 Questa directory contiene gli script per la gestione e automazione delle operazioni Docker, con focus su deployment, monitoraggio e manutenzione dei container.
 
-## 📁 Struttura
+#### 📁 Struttura
 
 ```
 docker/
@@ -2940,41 +2490,41 @@ docker/
 └── security/       # Script di sicurezza
 ```
 
-## 🔧 Funzionalità Principali
+#### 🔧 Funzionalità Principali
 
-### Deployment
+##### Deployment
 - Build automatico immagini
 - Deployment container
 - Gestione stack
 - Rollback automatico
 
-### Monitoraggio
+##### Monitoraggio
 - Health check container
 - Log aggregation
 - Performance metrics
 - Alerting automatico
 
-### Manutenzione
+##### Manutenzione
 - Pulizia risorse
 - Aggiornamento immagini
 - Backup container
 - Rotazione log
 
-### Sicurezza
+##### Sicurezza
 - Scan vulnerabilità
 - Hardening container
 - Gestione segreti
 - Audit log
 
-## 🚀 Utilizzo
+#### 🚀 Utilizzo
 
-### Prerequisiti
+##### Prerequisiti
 - Docker 24.0+
 - Docker Compose 2.0+
 - Bash 4.0+
 - Permessi sudo
 
-### Comandi Comuni
+##### Comandi Comuni
 ```bash
 
 # Deploy stack
@@ -2987,7 +2537,7 @@ docker/
 ./maintenance/cleanup.sh
 ```
 
-## ⚠️ Note Importanti
+#### ⚠️ Note Importanti
 
 1. **Sicurezza**
    - Utilizzare immagini ufficiali
@@ -3007,42 +2557,42 @@ docker/
    - Gestione volumi
    - Disaster recovery
 
-## 📊 Monitoraggio
+#### 📊 Monitoraggio
 
-### Metriche Chiave
+##### Metriche Chiave
 - Utilizzo risorse
 - Stato container
 - Performance rete
 - Log applicativi
 - Errori runtime
 
-### Alerting
+##### Alerting
 - Container down
 - Utilizzo risorse
 - Errori applicativi
 - Vulnerabilità
 
-## 🔒 Sicurezza
+#### 🔒 Sicurezza
 
-### Best Practices
+##### Best Practices
 - Immagini minimali
 - Multi-stage build
 - Non-root user
 - Read-only filesystem
 
-### Controlli
+##### Controlli
 - Scan immagini
 - Network security
 - Resource limits
 - Access control
 
-## 📚 Documentazione Correlata
+#### 📚 Documentazione Correlata
 
-- [Guida Deployment](deployment/README.md)
-- [Guida Monitoraggio](monitoring/README.md)
-- [Guida Sicurezza](security/README.md)
+- [Guida Deployment](../../docker/deployment/README.md)
+- [Guida Monitoraggio](../../docker/monitoring/README.md)
+- [Guida Sicurezza](../../docker/security/README.md)
 
-## 🤝 Contribuire
+#### 🤝 Contribuire
 
 1. Fork del repository
 2. Creazione branch feature
@@ -3056,22 +2606,6 @@ docker/
 ## sail
 
 Fonte `docker/sail.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "sail"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "sail"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
  Bind for 0.0.0.0:3306 failed: port is already allocated
 ------------------
@@ -3087,38 +2621,20 @@ Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-L
 
 <a id="installation-0671d010b3"></a>
 
-## installation
+## Guida all'Installazione Base PTVX
 
-Fonte `getting-started/installation.md`
+Fonte `getting-started/installation.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+#### Prerequisiti
 
-~~~yaml
-title: "installation"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "installation"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Guida all'Installazione Base PTVX
-
-## Prerequisiti
-
-### Software Richiesto
+##### Software Richiesto
 - PHP >= 8.1
 - Composer 2.x
 - MySQL/MariaDB >= 8.0
 - Node.js >= 16.x
 - Git
 
-### Estensioni PHP Richieste
+##### Estensioni PHP Richieste
 - BCMath PHP Extension
 - Ctype PHP Extension
 - JSON PHP Extension
@@ -3130,9 +2646,9 @@ status: draft
 - Fileinfo PHP Extension
 - GD PHP Extension
 
-## Processo di Installazione
+#### Processo di Installazione
 
-### 1. Preparazione dell'Ambiente
+##### 1. Preparazione dell'Ambiente
 ```bash
 # Verifica versione PHP
 php -v
@@ -3144,7 +2660,7 @@ composer -V
 node -v
 ```
 
-### 2. Clonazione del Repository
+##### 2. Clonazione del Repository
 ```bash
 # Clona il repository principale
 git clone https://github.com/laraxot/base_ptvx.git
@@ -3153,7 +2669,7 @@ git clone https://github.com/laraxot/base_ptvx.git
 cd base_ptvx
 ```
 
-### 3. Configurazione dell'Ambiente
+##### 3. Configurazione dell'Ambiente
 ```bash
 # Copia il file di ambiente
 cp .env.example .env
@@ -3162,7 +2678,7 @@ cp .env.example .env
 php artisan key:generate
 ```
 
-### 4. Configurazione del Database
+##### 4. Configurazione del Database
 Modifica il file `.env` con i parametri del tuo database:
 ```env
 DB_CONNECTION=mysql
@@ -3173,7 +2689,7 @@ DB_USERNAME=your_username
 DB_PASSWORD=your_password
 ```
 
-### 5. Installazione Dipendenze
+##### 5. Installazione Dipendenze
 ```bash
 # Installa dipendenze PHP
 composer install
@@ -3185,7 +2701,7 @@ npm install
 npm run dev
 ```
 
-### 6. Configurazione del Progetto
+##### 6. Configurazione del Progetto
 ```bash
 # Esegui le migrazioni del database
 php artisan migrate
@@ -3197,7 +2713,7 @@ php artisan optimize:clear
 php artisan storage:link
 ```
 
-### 7. Configurazione dei Moduli
+##### 7. Configurazione dei Moduli
 ```bash
 # Pubblica i file di configurazione dei moduli
 php artisan module:publish-config
@@ -3206,21 +2722,21 @@ php artisan module:publish-config
 php artisan module:migrate
 ```
 
-## Configurazione Server di Sviluppo
+#### Configurazione Server di Sviluppo
 
-### Utilizzo del Server Integrato di Laravel
+##### Utilizzo del Server Integrato di Laravel
 ```bash
 php artisan serve
 ```
 Il sito sarà accessibile all'indirizzo: `http://localhost:8000`
 
-### Configurazione Apache (Alternativa)
+##### Configurazione Apache (Alternativa)
 Aggiungi al tuo virtual host:
 ```apache
 <VirtualHost *:80>
     ServerName base_ptvx.local
     DocumentRoot "/path/to/base_ptvx/public"
-
+    
     <Directory "/path/to/base_ptvx/public">
         AllowOverride All
         Require all granted
@@ -3228,7 +2744,7 @@ Aggiungi al tuo virtual host:
 </VirtualHost>
 ```
 
-### Configurazione Nginx (Alternativa)
+##### Configurazione Nginx (Alternativa)
 ```nginx
 server {
     listen 80;
@@ -3263,9 +2779,9 @@ server {
 }
 ```
 
-## Verifica dell'Installazione
+#### Verifica dell'Installazione
 
-### Test del Sistema
+##### Test del Sistema
 ```bash
 # Verifica lo stato del sistema
 php artisan about
@@ -3274,24 +2790,24 @@ php artisan about
 php artisan test
 ```
 
-### Controlli Post-Installazione
+##### Controlli Post-Installazione
 1. Verifica che il sito sia accessibile
 2. Controlla il funzionamento del login
 3. Verifica l'accesso al pannello admin
 4. Controlla i log in `storage/logs` per eventuali errori
 
-## Troubleshooting
+#### Troubleshooting
 
-### Problemi Comuni
+##### Problemi Comuni
 
-#### Permessi dei File
+###### Permessi dei File
 ```bash
 # Imposta i permessi corretti
 chmod -R 775 storage bootstrap/cache
 chown -R www-data:www-data storage bootstrap/cache
 ```
 
-#### Errori di Composer
+###### Errori di Composer
 ```bash
 # Pulisci la cache di Composer
 composer clear-cache
@@ -3300,7 +2816,7 @@ composer clear-cache
 composer update
 ```
 
-#### Errori di Cache
+###### Errori di Cache
 ```bash
 # Pulisci tutte le cache
 php artisan optimize:clear
@@ -3308,9 +2824,9 @@ php artisan config:clear
 php artisan cache:clear
 ```
 
-## Aggiornamenti
+#### Aggiornamenti
 
-### Aggiornamento del Sistema
+##### Aggiornamento del Sistema
 ```bash
 # Aggiorna il codice
 git pull origin main
@@ -3326,7 +2842,7 @@ php artisan migrate
 npm run build
 ```
 
-## Supporto
+#### Supporto
 
 Per problemi o domande:
 1. Consulta la documentazione in `/docs`
@@ -3339,22 +2855,6 @@ Per problemi o domande:
 ## git conflict resolution
 
 Fonte `git/git-conflict-resolution.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git conflict resolution"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git conflict resolution"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Risoluzione dei Conflitti Git
 
@@ -3463,9 +2963,9 @@ git config pull.rebase true
 
 <a id="git-conflicts-report-1e88a852e3"></a>
 
-## git conflicts report
+## Global Git Conflict Report
 
-Fonte `git/git-conflicts-report.md`
+Fonte `git/git-conflicts-report.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -3474,7 +2974,7 @@ title: "git conflicts report"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
+updated: 2026-11-23
 qmd: "git conflicts report"
 issues: []
 discussions: []
@@ -3484,93 +2984,21 @@ superseded_by: ../git-conflicts-report.md
 
 </details>
 
-# Global Git Conflict Report
+Testo uguale o quasi a [git conflicts report](#git-conflicts-report-3752056d3a). Originale: `git cat-file -p 39a2d92d3fcda6f9f79a73d059ff6e0a9bdc3004`.
 
-Generated on: Wed Apr 22 14:04:36 CEST 2026
+Righe presenti solo qui:
 
-## Affected Files
 
-* ./Modules/Geo/docs/wiki/README.md
-* ./Modules/Geo/docs/wiki/AGENTS.md
-* ./Modules/Geo/docs/merge-conflicts-list.md
-* ./Modules/docs/docs/wiki/log.md
-* ./Modules/docs/docs/wiki/README.md
-* ./Modules/docs/docs/wiki/index.md
-* ./Modules/docs/docs/merge-conflicts-list.md
-* ./Modules/docs/merge-conflict-task-list.md
-* ./Modules/docs/merge-conflict-marker-task-list.md
-* ./Modules/Seo/docs/wiki/README.md
-* ./Modules/Seo/docs/merge-conflicts-list.md
-* ./Modules/Cms/docs/wiki/_archive/filament-4x-compatibility.md
-* ./Modules/Cms/docs/wiki/README.md
-* ./Modules/Cms/docs/phpstan-scripts-roadmap.md
-* ./Modules/Cms/docs/roadmap.md
-* ./Modules/Cms/docs/roadmap/legacy/legacy-roadmap-x.md
-* ./Modules/Cms/docs/roadmap/legacy/legacy-roadmap-content-management.md
-* ./Modules/Cms/docs/quality-status.md
-* ./Modules/Cms/docs/errors/git-conflicts-themes-resolution.md
-* ./Modules/Cms/docs/quality-status-activity-module-november.md
-* ./Modules/Cms/docs/merge-conflicts-list.md
-* ./Modules/Cms/app/Models/Attachment.php
-* ./Modules/Cms/database/seeders/CmsMassSeeder.php
-* ./Modules/Lang/docs/wiki/README.md
-* ./Modules/Lang/docs/merge-conflicts-list.md
-* ./Modules/User/docs/phpstan-syntax-blockers.md
-* ./Modules/User/docs/wiki/README.md
-* ./Modules/User/docs/tasks/fix-doc-merge-markers.md
-* ./Modules/User/docs/tasks/fixoc-merge-kers.md
-* ./Modules/User/docs/merge-conflicts-list.md
-* ./Modules/User/docs/README.md
-* ./Modules/Notify/docs/ai-agents/git-error-path-does-not-have-our-version.md
-* ./Modules/Notify/docs/wiki/index.md
-* ./Modules/Notify/docs/merge-conflicts-list.md
-* ./Modules/Notify/docs/correzioni-phpstan-completate-modulo-notify.md
-* ./Modules/Notify/docs/project_docs/riepilogo-risoluzione-conflitti-obiettivo.md
-* ./Modules/Notify/.planning/debug/knowledge-base.md
-* ./Modules/Notify/.planning/debug/resolved/sqlite-model-contract-fix.md
-* ./Modules/Blog/docs/wiki/README.md
-* ./Modules/Blog/docs/merge-conflicts-list.md
-* ./Modules/Xot/docs/phpstan-audit.md
-* ./Modules/Xot/docs/phpstan-fixes.md
-* ./Modules/Xot/docs/merge-conflicts-list.md
-* ./Modules/Media/docs/wiki/README.md
-* ./Modules/Media/docs/merge-conflicts-list.md
-* ./Modules/Media/docs/phpstan_level10_fixes.md
-* ./Modules/Gdpr/docs/wiki/README.md
-* ./Modules/Gdpr/docs/merge-conflicts-list.md
-* ./Modules/Comment/docs/wiki/README.md
-* ./Modules/Comment/docs/merge-conflicts-list.md
-* ./Modules/Tenant/docs/wiki/README.md
-* ./Modules/Tenant/docs/merge-conflicts-list.md
-* ./Modules/Job/docs/wiki/README.md
-* ./Modules/Job/docs/merge-conflicts-list.md
-* ./Modules/UI/docs/merge-conflicts-list.md
-* ./Modules/Fixcity/docs/wiki/README.md
-* ./Modules/Fixcity/docs/merge-conflicts-list.md
-* ./Modules/AI/docs/merge-conflicts-list.md
-* ./Modules/Rating/docs/merge-conflicts-list.md
-* ./Modules/Activity/docs/merge-conflicts-list.md
-* ./composer.phar
-* ./Themes/docs/docs/wiki/log.md
-* ./Themes/docs/docs/wiki/README.md
-* ./Themes/docs/docs/wiki/index.md
-* ./Themes/docs/docs/merge-conflicts-list.md
-* ./Themes/docs/merge-conflict-task-list.md
-* ./Themes/docs/merge-conflict-marker-task-list.md
-* ./Themes/TwentyOne/docs/merge-conflicts-list.md
-* ./Themes/Meetup/docs/merge-conflicts-list.md
-* ./Themes/Sixteen/docs/css-js-parity.md
-* ./Themes/Sixteen/docs/design-comuni/segnalazione-fix-session.md
-* ./Themes/Sixteen/docs/design-comuni/html-parity-complete.md
-* ./Themes/Sixteen/docs/design-comuni/screenshots/comparison/POST-FIX-VERIFICATION.md
-* ./Themes/Sixteen/docs/design-comuni/screenshots/ref-homepage.png
-* ./Themes/Sixteen/docs/design-comuni/screenshots/reference/homepage-desktop.png
-* ./Themes/Sixteen/docs/design-comuni/screenshots/local-homepage-full.png
-* ./Themes/Sixteen/docs/MERGE_CONFLICT_RESOLUTION_LOG.md
-* ./Themes/Sixteen/docs/00-index.md
-* ./Themes/Sixteen/docs/merge-conflicts-list.md
-* ./Themes/Sixteen/docs/screenshots/homepage/reference-full-2026-04-07.png
-* ./Themes/Sixteen/docs/screenshots/homepage/reference-viewport-2026-04-07.png
+**Affected Files**
+
+* ./Modules/Geo/docs/merge-conflicts/merge-conflicts-list.md
+* ./Modules/Cms/docs/roadmap/legacy/legacy-roadmap-3.md
+* ./Modules/Cms/docs/quality-status-11.md
+* ./Modules/Cms/docs/quality-status-2025-11.md
+* ./Modules/Notify/docs/correzioni-phpstan-completate_3.md
+* ./Modules/Notify/docs/project_docs/riepilogo-risoluzione-conflitti-2025-09-30.md
+* ./Themes/Sixteen/docs/design-comuni/SEGNALAZIONE-FIX-SESSION-2026-04-07.md
+* ./Themes/Sixteen/docs/design-comuni/HTML_PARITY_COMPLETE.md
 
 
 <a id="git-conflicts-resolution-guide-217df9b768"></a>
@@ -3578,22 +3006,6 @@ Generated on: Wed Apr 22 14:04:36 CEST 2026
 ## git conflicts resolution guide
 
 Fonte `git/git-conflicts-resolution-guide.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git conflicts resolution guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git conflicts resolution guide"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Guida alla Risoluzione Conflitti Git - <nome progetto>
 
@@ -3943,7 +3355,7 @@ git log --oneline --grep="conflict" | head -20
 
 ## Collegamenti
 
-- [Architettura Testing Principale](testing/testing-architecture-overview.md)
+- [Architettura Testing Principale](raccolta-verifiche-parte-b.md#testing-architecture-overview-487e706a00)
 - [Modulo Geo Testing](raccolta-verifiche-parte-b.md#testing-c7f6993de0)
 - [Modulo <nome modulo> Testing](../../laravel/modules/<nome modulo>/docs/testing-architecture.md)
 - [Best Practices Testing](../../laravel/modules/<nome modulo>/docs/testing-best-practices.md)
@@ -3958,279 +3370,11 @@ git log --oneline --grep="conflict" | head -20
 
 <a id="git-conflicts-resolution-2eddbc08c5"></a>
 
-## git conflicts resolution
+## Risoluzione Conflitti Git
 
-Fonte `git/git-conflicts-resolution.md`
+Fonte `git/git-conflicts-resolution.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git conflicts resolution"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git conflicts resolution"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Risoluzione Conflitti Git
-
-## Panoramica
-
-Questo documento descrive le strategie e le best practices per la risoluzione dei conflitti Git nel progetto Laraxot PTVX. La corretta gestione dei conflitti è essenziale per mantenere l'integrità del codice e garantire un flusso di lavoro efficiente.
-
-## Tipi di Conflitti
-
-### 1. Conflitti di Contenuto
-Questi conflitti si verificano quando le stesse righe di codice sono state modificate in modi diversi in diverse versioni.
-
-**Esempio**:
-```
-function processData(data) {
-  // Versione HEAD
-  return data.map(item => item.value * 2);
-}
-function processData(data) {
-  // Versione branch
-  return data.filter(item => item.value > 0).map(item => item.value);
-}
-```
-
-### 2. Conflitti di Struttura
-Questi conflitti riguardano modifiche strutturali, come lo spostamento di file o cartelle o la rinomina di elementi.
-
-### 3. Conflitti di Namespace
-Particolarmente comuni nel progetto, riguardano l'implementazione corretta dei namespace secondo le convenzioni stabilite.
-
-## Processo di Risoluzione
-
-## Note Importanti
-- Tutti i file sono stati mantenuti nella versione<!-- REVISIONE MANUALE: File aggiornato per chiarezza e tracciabilità. Vedi anche [README globale](/docs/README.md) e gli altri file di risoluzione conflitti. -->
-
-[Backlink: Documentazione Globale](/docs/README.md)
-[Backlink: scripts_conflict_resolution.md](raccolta-strumenti.md#scripts-conflict-resolution-c6063cbd43)
-[Backlink: fix_all_git_conflicts.md](fix_all_git_conflicts.md)
- (corrente)
-- I namespace sono stati mantenuti corretti secondo la struttura del modulo
-- Sono stati rimossi solo i marcatori di conflitto, mantenendo il codice funzionale
-- I file di backup sono stati creati con il timestamp per sicurezza
-
-### Fase 1: Identificazione
-```bash
-### Fase 1: Identificazione
-```bash
-
-
-
-
-### Fase 1: Identificazione
-```bash
-
-### Fase 1: Identificazione
-```bash
-
-
-
-### Fase 1: Identificazione
-```bash
-### Fase 1: Identificazione
-```bash
-
-
-### Fase 1: Identificazione
-```bash
-
-### Fase 1: Identificazione
-```bash
-### Fase 1: Identificazione
-```bash
-
-
-
-
-
-
-
-
-
-### Fase 1: Identificazione
-```bash
-
-
-
-
-
-
-
-### Fase 1: Identificazione
-```bash
-# Visualizzare tutti i file con conflitti
-git status
-
-# Trovare i marker di conflitto
-
-## Verifica Post-Risoluzione
-Si consiglia di:
-1. Eseguire i test del modulo
-2. Verificare il corretto funzionamento delle risorse Filament
-3. Controllare che i namespace siano corretti
-4. Verificare che non ci siano errori di sintassi
-5. Testare le traduzioni
-6. Verificare il funzionamento delle factory nei test
-7. Testare il modulo in ambiente di sviluppo
-```
-
-### Fase 2: Analisi
-Per ogni file in conflitto:
-1. Comprendere il contesto delle modifiche
-2. Determinare quali modifiche devono essere mantenute
-3. Considerare le dipendenze e gli impatti delle modifiche
-
-## Prossimi Passi
-1. Eseguire `composer dump-autoload` per aggiornare l'autoloader
-2. Eseguire `php artisan config:clear` per pulire la cache
-3. Verificare che tutte le risorse Filament siano registrate correttamente
-- `Modules\<nome progetto>\Filament\Resources` per le risorse Filament
-- `Modules\<nome progetto>\Providers` per i service provider
-- `Modules\<nome progetto>\Database\Factories` per le factory
-- `Modules\<nome progetto>\lang\it` per i file di traduzione
-
-
-
-
-
-
-
-
-
-
-
-
-### Fase 3: Risoluzione
-Scegliere una delle seguenti strategie:
-
-
-
-
-
-
-### Fase 3: Risoluzione
-Scegliere una delle seguenti strategie:
-
-1. **Mantenere la versione HEAD**: Se la versione corrente è corretta
-2. **Mantenere la versione incoming**: Se la versione del branch è corretta
-3. **Fusione manuale**: Integrare le modifiche di entrambe le versioni
-4. **Approccio per i file .md**: Per i file di documentazione, mantenere entrambe le versioni
-
-Per i file di codice PHP, verificare sempre la compatibilità con PHPStan livello 9 dopo la risoluzione.
-
-### Fase 4: Test
-1. Eseguire PHPStan: `cd laravel && ./vendor/bin/phpstan analyse`
-2. Verificare il corretto funzionamento delle funzionalità modificate
-3. Assicurarsi che non ci siano errori sintattici
-
-### Fase 5: Documentazione
-1. Aggiornare la documentazione del modulo
-2. Creare collegamenti bidirezionali con la documentazione principale
-3. Documentare le decisioni prese durante la risoluzione
-
-## Convenzioni di Namespace
-
-Una delle cause più comuni di conflitti nel progetto sono le incoerenze nei namespace. Seguire queste regole:
-
-### Regola Fondamentale
-
-I namespace dei moduli **NON** devono includere il segmento `app` anche se i file sono fisicamente posizionati nella directory `app`.
-
-#### ✅ CORRETTO
-```php
-namespace Modules\NomeModulo\Models;
-namespace Modules\NomeModulo\Http\Controllers;
-namespace Modules\NomeModulo\Filament;
-```
-
-#### ❌ ERRATO
-```php
-namespace Modules\NomeModulo\App\Models;
-namespace Modules\NomeModulo\App\Http\Controllers;
-namespace Modules\NomeModulo\App\Filament;
-```
-
-## Best Practices per Evitare Conflitti
-
-1. **Pull Frequenti**: Eseguire pull frequenti dal branch principale
-2. **Comunicazione**: Coordinare le modifiche a file critici
-3. **Branch Isolati**: Lavorare su branch isolati per feature specifiche
-4. **Commit Atomici**: Effettuare commit piccoli e atomici
-5. **Documentare**: Mantenere aggiornata la documentazione
-6. **Seguire le Convenzioni**: Rispettare sempre le convenzioni di namespace e tipizzazione
-
-## Prossimi Passi
-1. Eseguire `composer dump-autoload` per aggiornare l'autoloader
-2. Eseguire `php artisan config:clear` per pulire la cache
-3. Verificare che tutte le risorse Filament siano registrate correttamente
-4. Testare il modulo in ambiente di sviluppo
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## Risoluzione di Casi Specifici
-
-### Conflitti in File PHP
-
-1. Verificare la compatibilità con PHPStan
-2. Mantenere le annotazioni PHPDoc complete
-3. Seguire le convenzioni di namespace
-4. Assicurarsi che tutte le dipendenze siano correttamente importate
-
-### Conflitti in File di Documentazione
-
-1. In genere, mantenere entrambe le versioni
-2. Organizzare il contenuto in modo logico
-3. Aggiornare tutti i collegamenti
-
-### Conflitti in File di Configurazione
-
-1. Confrontare attentamente le configurazioni
-2. Verificare l'impatto delle modifiche
-3. Documentare le decisioni prese
-
-## Script di Supporto
-
-Il progetto include alcuni script per facilitare la gestione dei conflitti:
-
-- `bashscripts/utils/resolve_conflicts.sh`: Rileva e aiuta a risolvere i conflitti
-- `bashscripts/git/find_conflicts.sh`: Trova tutti i file con conflitti
-
-## Collegamenti Bidirezionali
-
-- [Conflitti Merge Risolti Xot](/var/www/html/_bases/base_ptvx_fila5_mono/laravel/Modules/Xot/docs/conflitti_merge_risolti.md)
-- [Script di Risoluzione Automatica](/var/www/html/_bases/base_ptvx_fila5_mono/bashscripts/docs/fix_all_git_conflicts.md)
-- [Conflitti nei File di Configurazione](/var/www/html/_bases/base_ptvx_fila5_mono/bashscripts/docs/config_file_conflicts.md)
-- [Convenzioni Namespace](/var/www/html/_bases/base_ptvx_fila5_mono/laravel/Modules/Xot/docs/NAMESPACE-CONVENTIONS.md)
+Testo uguale o quasi a [Risoluzione Conflitti Git](#git-conflicts-resolution-004e4934ad). Originale: `git cat-file -p a090d9125008af8fdba5eb7879803782390e6d26`.
 
 
 <a id="git-scripts-5fee994526"></a>
@@ -4239,72 +3383,26 @@ Il progetto include alcuni script per facilitare la gestione dei conflitti:
 
 Fonte `git/git-scripts.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [git scripts](#git-scripts-fa73c7fa7f), [git scripts](#git-scripts-cfc316ae15). Originale: `git cat-file -p cf5b845bbbf7f1e6b052d04d3c0440e07b0147a4`. Pagina prima della riduzione: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-strumenti.md`.
 
-~~~yaml
-title: "git scripts"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git scripts"
-issues: []
-discussions: []
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# 📝 Documentazione Script Git
+**📝 Documentazione Script Git**
 
-> **Revisione manuale:** File rivisto per eliminare duplicazioni, conflitti e marker. Strutturato per massima chiarezza, con esempi pratici e riferimenti architetturali.
+> **Backlink:** [README globale](raccolta-funzionalita.md#readme-2f4c54a264) · [scripts_conflict_resolution.md](#scripts-conflict-resolution-c6063cbd43) · [GitHub Actions](raccolta-architettura-parte-a.md#github-actions-432c1c3bf3)
 
-> **Backlink:** [README globale](raccolta-funzionalita-parte-a.md#readme-2f4c54a264) · [scripts_conflict_resolution.md](./scripts_conflict_resolution.md) · [GitHub Actions](raccolta-architettura-parte-a.md#github-actions-432c1c3bf3)
+**`git_push_subtrees.sh`**
 
-## Obiettivo
-Fornire una panoramica aggiornata e priva di conflitti sugli script bash per la gestione avanzata di Git e subtree nel progetto.
-
-## Script principali
-
-### `git_config_setup`
-Funzione centralizzata (in `custom.sh`) per impostare:
-- `core.ignorecase`, `core.fileMode`, `core.autocrlf`, `core.eol`, `core.symlinks`, `core.longpaths`
-
-### `git_pull_subtrees.sh`
-- Pull multiplo dei subtree
-- Backup opzionale
-- Gestione `gitmodules.ini` e organizzazioni custom
-
-### `git_pull_subtree.sh`
-- Pull di un singolo subtree
-- Gestione errori e logging avanzato
-- Supporto branch personalizzati
-
-### `git_push_subtrees.sh`
-- Push verso remoti multipli
-- Logging e gestione errori
-- **Dependencies**: See [Dependencies](raccolta-funzionalita-parte-a.md#dependencies-e41f63b58d) for required external scripts.
+- **Dependencies**: See [Dependencies](raccolta-funzionalita.md#dependencies-e41f63b58d) for required external scripts.
 - **Workflow**: `sync-remote-repo.yml` (GitHub Actions)
 
-### `sync_remote_repo.sh`
+**`sync_remote_repo.sh`**
+
 - Sincronizzazione automatizzata repository remoti
 - Supporto CI/GitHub Actions (vedi [GitHub Actions](raccolta-architettura-parte-a.md#github-actions-432c1c3bf3))
 
-## Best Practice
-- Usare sempre `git_config_setup`
-- Eseguire backup prima di operazioni critiche
-- Validare i log e aggiornare `gitmodules.ini`
-
-## Risoluzione conflitti
-- In caso di merge, usare script di backup e seguire la strategia documentata in [scripts_conflict_resolution.md](raccolta-strumenti.md#scripts-conflict-resolution-c6063cbd43)
-
-## Collegamenti
-- [README globale](raccolta-funzionalita-parte-a.md#readme-2f4c54a264)
-- [scripts_conflict_resolution.md](raccolta-strumenti.md#scripts-conflict-resolution-c6063cbd43)
-- [git_subtree_conflicts.md](raccolta-strumenti.md#git-subtree-conflicts-25550eb3f1)
-- [GitHub Actions](raccolta-architettura-parte-a.md#github-actions-432c1c3bf3)
-
----
+**Collegamenti**
 
 > Ogni modifica agli script va testata manualmente e tracciata nella documentazione.
 
@@ -4314,22 +3412,6 @@ Funzione centralizzata (in `custom.sh`) per impostare:
 ## git subtree conflicts
 
 Fonte `git/git-subtree-conflicts.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git subtree conflicts"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git subtree conflicts"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Risoluzione dei Conflitti negli Script Git Subtree
 
@@ -4616,7 +3698,7 @@ Il valore principale di questa risoluzione è documentativo, mantenendo la leggi
 
 - [Documentazione Git Subtree](https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging)
 - [Documentazione sulla Risoluzione dei Conflitti Bash](raccolta-diagnostica.md#conflict-resolution-bash-e477743e4d)
-- [Documentazione degli Script Git](git_scripts.md)
+- [Documentazione degli Script Git](#git-scripts-fa73c7fa7f)
 - [Documentazione Generale sulla Risoluzione dei Conflitti](../../docs/bashscripts_conflict_resolution.md)# Risoluzione dei Conflitti negli Script Git Subtree
 
 ## Problema
@@ -4764,7 +3846,7 @@ Il valore principale di questa risoluzione è documentativo, mantenendo la leggi
 
 - [Documentazione Git Subtree](https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging)
 - [Documentazione sulla Risoluzione dei Conflitti Bash](raccolta-diagnostica.md#conflict-resolution-bash-e477743e4d)
-- [Documentazione degli Script Git](git_scripts.md)
+- [Documentazione degli Script Git](#git-scripts-fa73c7fa7f)
 - [Documentazione Generale sulla Risoluzione dei Conflitti](../../docs/bashscripts_conflict_resolution.md)
 5338a990 (.)
 
@@ -4908,7 +3990,7 @@ Il valore principale di questa risoluzione è documentativo, mantenendo la leggi
 
 - [Documentazione Git Subtree](https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging)
 - [Documentazione sulla Risoluzione dei Conflitti Bash](raccolta-diagnostica.md#conflict-resolution-bash-e477743e4d)
-- [Documentazione degli Script Git](git_scripts.md)
+- [Documentazione degli Script Git](#git-scripts-fa73c7fa7f)
 - [Documentazione Generale sulla Risoluzione dei Conflitti](../../docs/bashscripts_conflict_resolution.md)
 f000df5 (.)
 
@@ -5040,7 +4122,7 @@ Il valore principale di questa risoluzione è documentativo, mantenendo la leggi
 
 - [Documentazione Git Subtree](https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging)
 - [Documentazione sulla Risoluzione dei Conflitti Bash](raccolta-diagnostica.md#conflict-resolution-bash-e477743e4d)
-- [Documentazione degli Script Git](git_scripts.md)
+- [Documentazione degli Script Git](#git-scripts-fa73c7fa7f)
 - [Documentazione Generale sulla Risoluzione dei Conflitti](../../docs/bashscripts_conflict_resolution.md)
 # Risoluzione dei Conflitti negli Script Git Subtree
 
@@ -5171,7 +4253,7 @@ Il valore principale di questa risoluzione è documentativo, mantenendo la leggi
 
 - [Documentazione Git Subtree](https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging)
 - [Documentazione sulla Risoluzione dei Conflitti Bash](raccolta-diagnostica.md#conflict-resolution-bash-e477743e4d)
-- [Documentazione degli Script Git](git_scripts.md)
+- [Documentazione degli Script Git](#git-scripts-fa73c7fa7f)
 - [Documentazione Generale sulla Risoluzione dei Conflitti](../../docs/bashscripts_conflict_resolution.md)
 - [Archivio degli Script con Conflitti Risolti](../.old_scripts/README.md)
 
@@ -5181,22 +4263,6 @@ Il valore principale di questa risoluzione è documentativo, mantenendo la leggi
 ## git subtree error resolution
 
 Fonte `git/git-subtree-error-resolution.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git subtree error resolution"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git subtree error resolution"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Analisi e Risoluzione Errori Git Subtree
 
@@ -5326,22 +4392,6 @@ fi
 
 Fonte `git/git-subtree-push-org.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git subtree push org"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git subtree push org"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Script Push Subtree per Organizzazioni
 
 ## Panoramica
@@ -5468,27 +4518,9 @@ Lo script implementa una strategia robusta per la gestione dei conflitti:
 
 <a id="git-conflict-resolution-c07f1dea9b"></a>
 
-## git conflict resolution 2026 07 31
+## Audit collisioni Git committate in bashscripts
 
-Fonte `git-conflict-resolution.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git conflict resolution 2026 07 31"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git conflict resolution 2026 07 31"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Audit collisioni Git committate in bashscripts
+Fonte `git-conflict-resolution.md` · stato draft
 
 Risoluzione deterministica per singolo blocco: lato non vuoto, superset, metadata `updated` più recente, quindi HEAD come spareggio conservativo.
 
@@ -5497,7 +4529,7 @@ Risoluzione deterministica per singolo blocco: lato non vuoto, superset, metadat
 | `laravel/Modules/Geo/app/Models/Traits/HasAddress.php` | 6 | shorter_tiebreak=6 | `0de689907f92` → `888d62c34517` |
 | `laravel/Modules/Geo/app/Models/Traits/HasPlaceTrait.php` | 1 | incoming_nonempty=1 | `49f2b03850f5` → `024ab2845eec` |
 | `laravel/Modules/Geo/app/Traits/HasAddresses.php` | 1 | shorter_tiebreak=1 | `b28e63f50a57` → `ec5e7de9b772` |
-| `laravel/Modules/Geo/docs/chat/handoff-phpstan-modules-zero-errori.md` | 1 | shorter_tiebreak=1 | `8036fd81f10b` → `eeef67f6a04a` |
+| `laravel/Modules/Geo/docs/chat/handoff-phpstan-modules-zero-2026-07-07.md` | 1 | shorter_tiebreak=1 | `8036fd81f10b` → `eeef67f6a04a` |
 | `laravel/Modules/Geo/docs/index.md` | 2 | shorter_tiebreak=2 | `9ac4b2742d36` → `8ec4ebae1408` |
 | `laravel/Modules/Geo/docs/install/install-from-zero.md` | 1 | shorter_tiebreak=1 | `cfefde31cb78` → `0084c3869301` |
 | `laravel/Modules/Geo/docs/raw/history/docs-update-complete.md` | 1 | shorter_tiebreak=1 | `58caf6914cf9` → `b98a4d856a64` |
@@ -5509,28 +4541,21 @@ Risoluzione deterministica per singolo blocco: lato non vuoto, superset, metadat
 | `laravel/Modules/Geo/tests/Unit/Traits/TraitsTest.php` | 1 | shorter_tiebreak=1 | `2ba727e5e293` → `f7d232765928` |
 | `laravel/Modules/Geo/tests/playwright/marker-type-icon-parity.spec.js` | 3 | shorter_tiebreak=3 | `fc4854bf67bb` → `84e064280ec3` |
 
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# Audit collisioni Git committate in bashscripts
+| `laravel/Modules/Geo/docs/chat/handoff-phpstan-modules-zero-errori.md` | 1 | shorter_tiebreak=1 | `8036fd81f10b` → `eeef67f6a04a` |
+~~~~~~
+
+</details>
+
 
 <a id="git-conflicts-list-11ff8a6f1c"></a>
 
 ## git conflicts list
 
 Fonte `git-conflicts/git-conflicts-list.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git conflicts list"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git conflicts list"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Git Conflicts Resolution Log
 
@@ -5612,22 +4637,6 @@ discussions: []
 ## git conflicts resolution complete
 
 Fonte `git-conflicts/git-conflicts-resolution-complete.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git conflicts resolution complete"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git conflicts resolution complete"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Risoluzione Completa Conflitti Git - Modulo Geo
 
@@ -5823,22 +4832,6 @@ discussions: []
 
 Fonte `git-conflicts/place-resolution.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "place resolution"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "place resolution"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Place.php Conflict Resolution
 
 ## File: `laravel/Modules/Geo/app/Models/Place.php`
@@ -5888,22 +4881,6 @@ The file had multiple Git conflict markers due to merge conflicts between differ
 ## git conflicts report
 
 Fonte `git-conflicts-report.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git conflicts report"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-11-23
-qmd: "git conflicts report"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Global Git Conflict Report
 
@@ -6000,388 +4977,14 @@ Generated on: Wed Apr 22 14:04:36 CEST 2026
 
 Fonte `git-conflicts-resolution-guide.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git conflicts resolution guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git conflicts resolution guide"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Guida alla Risoluzione Conflitti Git - <nome progetto>
-
-## Panoramica
-
-Questo documento descrive la risoluzione sistematica dei conflitti Git identificati nel progetto <nome progetto> e fornisce best practices per prevenirli in futuro.
-# Guida alla Risoluzione Conflitti Git - <nome progetto>
-
-## Panoramica
-
-Questo documento descrive la risoluzione sistematica dei conflitti Git identificati nel progetto <nome progetto> e fornisce best practices per prevenirli in futuro.
-
-## Conflitti Risolti
-
-### 1. **AddressIntegrationTest.php - Modulo Geo**
-
-#### Conflitto Identificato
-- **Branch**: HEAD vs origin/staging
-- **Tipo**: Approcci diversi per testing (pure unit vs feature)
-- **File**: `Modules/Geo/tests/Feature/AddressIntegrationTest.php`
-
-#### Risoluzione Applicata
-```php
-// PRIMA (conflitto)
-use Modules\Geo\Enums\AddressTypeEnum;
-describe('Address Integration (pure unit)', function () {
-/**
- * In-memory Address tests (no factories / DB / container).
- * Keep business rules verifiable without touching app code.
- */
-
-// DOPO (risolto)
-use Modules\Geo\Enums\AddressTypeEnum;
-
-/**
- * In-memory Address tests (no factories / DB / container).
- * Keep business rules verifiable without touching app code.
- */
-```
-
-**Decisione**: Mantenuto l'approccio in-memory con enum per type safety
-**Motivazione**: Coerenza architetturale e type safety garantita
-
-### 2. **AppointmentValidationTest.php - Modulo <nome modulo>**
-### 2. **AppointmentValidationTest.php - Modulo <nome progetto>**
-
-#### Conflitto Identificato
-- **Branch**: HEAD vs origin/staging
-- **Tipo**: Approccio unit test puro vs feature test con namespace
-- **File**: `Modules/<nome modulo>/tests/Feature/AppointmentValidationTest.php`
-- **File**: `Modules/<nome progetto>/tests/Feature/AppointmentValidationTest.php`
-
-#### Risoluzione Applicata
-```php
-// PRIMA (conflitto)
-// Pure unit: avoid Eloquent models and factories
-it('validates basic appointment creation', function (): void {
-namespace Modules\<nome modulo>\Tests\Feature;
-use Modules\<nome modulo>\Tests\TestCase;
-uses(TestCase::class);
-
-// DOPO (risolto)
-namespace Modules\<nome modulo>\Tests\Feature;
-
-use Modules\<nome modulo>\Tests\TestCase;
-use Modules\<nome progetto>\Enums\UserTypeEnum;
-namespace Modules\<nome progetto>\Tests\Feature;
-use Modules\<nome progetto>\Tests\TestCase;
-uses(TestCase::class);
-
-// DOPO (risolto)
-namespace Modules\<nome progetto>\Tests\Feature;
-
-use Modules\<nome progetto>\Tests\TestCase;
-use Modules\<nome progetto>\Enums\UserTypeEnum;
-
-uses(TestCase::class);
-```
-
-**Decisione**: Mantenuto namespace e TestCase con enum per type safety
-**Motivazione**: Coerenza con architettura modulare e type safety
-
-### 3. **DashboardBusinessLogicTest.php - Modulo <nome modulo>**
-### 3. **DashboardBusinessLogicTest.php - Modulo <nome progetto>**
-
-#### Conflitto Identificato
-- **Branch**: HEAD vs origin/staging
-- **Tipo**: Approcci diversi per testing business logic
-- **File**: `Modules/<nome modulo>/tests/Feature/DashboardBusinessLogicTest.php`
-- **File**: `Modules/<nome progetto>/tests/Feature/DashboardBusinessLogicTest.php`
-
-#### Risoluzione Applicata
-```php
-// PRIMA (conflitto)
-// Pure unit: avoid Eloquent models and factories
-describe('<nome modulo> Dashboard Business Logic', function () {
-    beforeEach(function () {
-        $this->admin = (object) ['id' => 1, 'type' => 'admin'];
-namespace Modules\<nome modulo>\Tests\Feature;
-use Modules\<nome modulo>\Tests\TestCase;
-use Modules\<nome progetto>\Enums\UserTypeEnum;
-
-// DOPO (risolto)
-namespace Modules\<nome modulo>\Tests\Feature;
-
-use Modules\<nome modulo>\Tests\TestCase;
-use Modules\<nome progetto>\Enums\UserTypeEnum;
-describe('<nome progetto> Dashboard Business Logic', function () {
-    beforeEach(function () {
-        $this->admin = (object) ['id' => 1, 'type' => 'admin'];
-namespace Modules\<nome progetto>\Tests\Feature;
-use Modules\<nome progetto>\Tests\TestCase;
-use Modules\<nome progetto>\Enums\UserTypeEnum;
-
-// DOPO (risolto)
-namespace Modules\<nome progetto>\Tests\Feature;
-
-use Modules\<nome progetto>\Tests\TestCase;
-use Modules\<nome progetto>\Enums\UserTypeEnum;
-
-uses(TestCase::class);
-```
-
-**Decisione**: Mantenuto namespace, TestCase e enum con business logic completa
-**Motivazione**: Architettura robusta con test di business logic completi
-
-### 4. **Pest.php - Configurazione Globale**
-
-#### Conflitto Identificato
-- **Branch**: HEAD vs origin/staging
-- **Tipo**: Funzione makeUser con approcci diversi
-- **File**: `tests/Pest.php`
-
-#### Risoluzione Applicata
-```php
-// PRIMA (conflitto)
-if (! array_key_exists('email', $attributes)) {
-    $attributes['email'] = 'user+' . uniqid('', true) . '@example.com';
-}
-// Ensure resolver/dispatcher are set even in isolated test runs
-try {
-    \Illuminate\Database\Eloquent\Model::setConnectionResolver(app('db'));
-    \Illuminate\Database\Eloquent\Model::setEventDispatcher(app('events'));
-} catch (\Throwable $e) {
-    // ignore, bootstrap handles this
-}
-
-// DOPO (risolto)
-// Ensure resolver/dispatcher are set even in isolated test runs
-try {
-    \Illuminate\Database\Eloquent\Model::setConnectionResolver(app('db'));
-    \Illuminate\Database\Eloquent\Model::setEventDispatcher(app('events'));
-} catch (\Throwable $e) {
-    // ignore, bootstrap handles this
-}
-
-// If a plain-text password is provided, hash it to simulate mutator behavior in memory
-if (array_key_exists('password', $attributes) && is_string($attributes['password'])) {
-    $plain = $attributes['password'];
-    // Simple heuristic: if it doesn't look like a bcrypt hash, hash it
-    if (!str_starts_with($plain, '$2y$') && !str_starts_with($plain, '$argon2')) {
-        $attributes['password'] = \Hash::make($plain);
-    }
-}
-```
-
-**Decisione**: Mantenuta versione robusta con gestione password e resolver
-**Motivazione**: Funzionalità completa e robustezza per test isolati
-
-## Pattern di Risoluzione Applicati
-
-### 1. **Unificazione Architetturale**
-- **Enum Usage**: Mantenuto utilizzo di enum per type safety
-- **Namespace**: Preservata struttura modulare con namespace corretti
-- **TestCase**: Mantenuta estensione di TestCase per coerenza
-
-### 2. **Business Logic Preservation**
-- **Test Completi**: Mantenuti test di business logic completi
-- **Edge Cases**: Preservati test di edge cases e scenari complessi
-- **Validation**: Mantenuta validazione completa di regole aziendali
-
-### 3. **Type Safety Enhancement**
-- **Enum Integration**: Integrato utilizzo di enum per type safety
-- **Type Hints**: Mantenuti type hints espliciti dove appropriato
-- **Validation**: Preservata validazione di tipi e stati
-
-## Best Practices per Prevenire Conflitti
-
-### 1. **Strategia di Branching**
-```bash
-# Evitare branch lunghi
-git checkout -b feature/nome-feature
-git push -u origin feature/nome-feature
-
-# Merge frequenti
-git checkout main
-git pull origin main
-git checkout feature/nome-feature
-git merge main
-```
-
-### 2. **Commit Atomici**
-```bash
-# Commit piccoli e focalizzati
-git add -p  # Review delle modifiche
-git commit -m "feat(module): descrizione specifica"
-
-# Evitare commit monolitici
-# ❌ git commit -m "fix everything"
-# ✅ git commit -m "fix(geo): resolve address validation issue"
-```
-
-### 3. **Pull Request Strategy**
-```bash
-# Pull request frequenti e piccole
-# Review code prima del merge
-# Test automatici prima del merge
-# Merge solo dopo approvazione
-```
-
-### 4. **Conflitti Comuni da Evitare**
-
-#### Namespace Conflicts
-```php
-// ❌ MAI fare questo
-namespace Modules\Module\App\Models;  // Segmento 'App' non necessario
-
-// ✅ SEMPRE fare questo
-namespace Modules\Module\Models;      // Namespace corretto
-```
-
-#### Import Conflicts
-```php
-// ❌ MAI fare questo
-use Illuminate\Support\ServiceProvider;  // Import non necessario
-
-// ✅ SEMPRE fare questo
-use Modules\Xot\Providers\XotBaseServiceProvider;  // Import corretto
-```
-
-#### Test Approach Conflicts
-```php
-// ❌ MAI mescolare approcci
-it('test something', function () {
-    // Mix di approcci diversi
-});
-
-// ✅ SEMPRE approccio coerente
-it('validates business rule', function () {
-    // Approccio in-memory consistente
-});
-```
-
-## Workflow di Risoluzione Conflitti
-
-### 1. **Identificazione**
-```bash
-# Trova file con conflitti
-git status --porcelain | grep "^UU\|^AA\|^DD"
-
-# Lista dettagliata
-git diff --name-only --diff-filter=U
-```
-
-### 2. **Analisi**
-- Leggi entrambe le versioni del conflitto
-- Identifica l'approccio migliore
-- Considera l'impatto architetturale
-
-### 3. **Risoluzione**
-- Mantieni la versione più robusta
-- Unisci funzionalità utili da entrambe
-- Preserva type safety e enum usage
-
-### 4. **Validazione**
-- Esegui test per verificare funzionalità
-- Controlla coerenza architetturale
-- Verifica type safety e enum usage
-
-### 5. **Documentazione**
-- Aggiorna documentazione correlata
-- Crea collegamenti bidirezionali
-- Documenta decisioni architetturali
-
-## Strumenti di Prevenzione
-
-### 1. **Pre-commit Hooks**
-```bash
-# Installa pre-commit hooks
-composer require --dev pre-commit/pre-commit-hooks
-
-# Configura hook per PHPStan
-# .pre-commit-config.yaml
-repos:
-  - repo: local
-    hooks:
-      - id: phpstan
-        name: PHPStan
-        entry: ./vendor/bin/phpstan analyse --level=9
-        language: system
-        types: [php]
-```
-
-### 2. **CI/CD Pipeline**
-```yaml
-# .github/workflows/test.yml
-name: Tests
-on: [push, pull_request]
-jobs:
-  test:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v3
-      - name: Run Tests
-        run: |
-          composer install
-          php artisan test
-```
-
-### 3. **Code Review Checklist**
-- [ ] Namespace corretti senza segmento 'App'
-- [ ] Import appropriati per l'architettura
-- [ ] Approccio di testing coerente
-- [ ] Enum usage per type safety
-- [ ] Test di business logic completi
-
-## Monitoraggio e Manutenzione
-
-### 1. **Analisi Periodica**
-```bash
-# Analizza conflitti ricorrenti
-git log --oneline --grep="Merge" | head -20
-
-# Identifica pattern problematici
-git log --oneline --grep="conflict" | head -20
-```
-
-### 2. **Documentazione Aggiornata**
-- Mantieni documentazione aggiornata
-- Crea collegamenti bidirezionali
-- Documenta decisioni architetturali
-
-### 3. **Team Communication**
-- Condividi best practices
-- Documenta pattern di risoluzione
-- Mantieni coerenza architetturale
-
-## Collegamenti
-
-- [Architettura Testing Principale](raccolta-verifiche-parte-b.md#testing-architecture-overview-528774015c)
-- [Modulo Geo Testing](raccolta-verifiche-parte-b.md#testing-c7f6993de0)
-- [Modulo <nome modulo> Testing](../../laravel/modules/<nome modulo>/docs/testing-architecture.md)
-- [Best Practices Testing](../../laravel/modules/<nome modulo>/docs/testing-best-practices.md)
-- [Modulo <nome progetto> Testing](../../laravel/modules/<nome progetto>/docs/testing-architecture.md)
-- [Best Practices Testing](../../laravel/modules/<nome progetto>/docs/testing-best-practices.md)
-
----
-
-**Versione**: 1.0
-**Compatibilità**: Git 2.x+, Laravel 12.x, PHP 8.3+
+Testo uguale o quasi a [git conflicts resolution guide](#git-conflicts-resolution-guide-217df9b768). Originale: `git cat-file -p e601e612863fd831e9d277afe37102c3643c52dd`.
 
 
 <a id="git-conflict-resolution-fe55179106"></a>
 
-## git conflict resolution
+## Risoluzione dei Conflitti Git
 
-Fonte `git-management/git-conflict-resolution.md`
+Fonte `git-management/git-conflict-resolution.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -6400,142 +5003,22 @@ superseded_by: ../git/git-conflict-resolution.md
 
 </details>
 
-# Risoluzione dei Conflitti Git
-
-## Panoramica
-
-Questo documento descrive gli strumenti e le procedure per la risoluzione dei conflitti git nel progetto.
-
-## Collegamenti
-- [Documentazione Git](../../docs/git.md)
-- [Script Git](raccolta-strumenti.md#git-scripts-fa73c7fa7f)
-- [Best Practices Git](git_best_practices.md)
-
-## Script di Risoluzione
-
-### resolve_conflicts.sh
-Lo script principale per la risoluzione dei conflitti offre due modalità:
-
-1. **Modalità Manuale** (default)
-   ```bash
-   ./bashscripts/utils/resolve_conflicts.sh
-   ```
-   - Rimuove i marker di conflitto
-   - Mantiene il contenuto più recente
-   - Crea backup dei file modificati
-
-2. **Modalità AI** (richiede Ollama)
-   ```bash
-   ./bashscripts/utils/resolve_conflicts.sh --ai
-   ```
-   - Usa CodeLLama per analizzare e risolvere i conflitti
-   - Ottimizza il codice durante la risoluzione
-   - Fallback automatico alla modalità manuale in caso di errori
-
-### Compatibilità
-Per compatibilità con gli script esistenti, sono disponibili i seguenti link simbolici:
-- `bashscripts/git/resolve_git_conflict.sh` → `../utils/resolve_conflicts.sh`
-
-## Best Practices
-
-### Prima della Risoluzione
-1. Eseguire backup del repository
-2. Verificare lo stato di git
-3. Aggiornare il branch locale
-
-### Durante la Risoluzione
-1. Usare la modalità AI solo per conflitti complessi
-2. Verificare i backup creati dallo script
-3. Testare il codice dopo la risoluzione
-
-### Dopo la Risoluzione
-1. Eseguire i test automatizzati
-2. Verificare la funzionalità
-3. Committare le modifiche
-
-## Casi d'Uso
-
-### Conflitti Semplici
-Per conflitti di formattazione o semplici:
-```bash
-./bashscripts/utils/resolve_conflicts.sh --no-ai
-```
-
-### Conflitti Complessi
-Per conflitti che richiedono analisi del codice:
-```bash
-./bashscripts/utils/resolve_conflicts.sh --ai
-```
-
-## Risoluzione Manuale
-Se gli script automatici non sono sufficienti:
-
-1. Identificare i file con conflitti:
-   ```bash
-   git status
-   ```
-
-2. Per ogni file:
-   - Aprire il file
-   - Cercare i marker di conflitto
-   - Scegliere la versione corretta
-   - Rimuovere i marker
-
-3. Testare le modifiche:
-   ```bash
-   ./vendor/bin/phpunit
-   ```
-
-## Prevenzione
-
-### Strategie
-1. Pull frequenti dal repository remoto
-2. Commit atomici e descrittivi
-3. Branch feature di breve durata
-
-### Configurazione Git
-```bash
-git config merge.ff only
-git config pull.rebase true
-```
-
-## Vedi Anche
-- [Workflow Git](git_workflow.md)
-- [Gestione Branch](git_branching.md)
-- [Monitoraggio Conflitti](conflict_monitoring.md)
+Testo uguale o quasi a [git conflict resolution](#git-conflict-resolution-18b13143f2). Originale: `git cat-file -p e406ca4e6a7c34590370ac8e7388239623642642`.
 
 
 <a id="git-conflicts-resolution-004e4934ad"></a>
 
-## git conflicts resolution
+## Risoluzione Conflitti Git
 
-Fonte `git-management/git-conflicts-resolution.md`
+Fonte `git-management/git-conflicts-resolution.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git conflicts resolution"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git conflicts resolution"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Risoluzione Conflitti Git
-
-## Panoramica
+#### Panoramica
 
 Questo documento descrive le strategie e le best practices per la risoluzione dei conflitti Git nel progetto Laraxot PTVX. La corretta gestione dei conflitti è essenziale per mantenere l'integrità del codice e garantire un flusso di lavoro efficiente.
 
-## Tipi di Conflitti
+#### Tipi di Conflitti
 
-### 1. Conflitti di Contenuto
+##### 1. Conflitti di Contenuto
 Questi conflitti si verificano quando le stesse righe di codice sono state modificate in modi diversi in diverse versioni.
 
 **Esempio**:
@@ -6550,46 +5033,32 @@ function processData(data) {
 }
 ```
 
-### 2. Conflitti di Struttura
+##### 2. Conflitti di Struttura
 Questi conflitti riguardano modifiche strutturali, come lo spostamento di file o cartelle o la rinomina di elementi.
 
-### 3. Conflitti di Namespace
+##### 3. Conflitti di Namespace
 Particolarmente comuni nel progetto, riguardano l'implementazione corretta dei namespace secondo le convenzioni stabilite.
 
-## Processo di Risoluzione
+#### Processo di Risoluzione
 
-## Note Importanti
+#### Note Importanti
 - Tutti i file sono stati mantenuti nella versione<!-- REVISIONE MANUALE: File aggiornato per chiarezza e tracciabilità. Vedi anche [README globale](/docs/README.md) e gli altri file di risoluzione conflitti. -->
 
 [Backlink: Documentazione Globale](/docs/README.md)
 [Backlink: scripts_conflict_resolution.md](raccolta-strumenti.md#scripts-conflict-resolution-c6063cbd43)
-[Backlink: fix_all_git_conflicts.md](fix_all_git_conflicts.md)
+[Backlink: fix_all_git_conflicts.md](../../integrazioni/git-management/fix_all_git_conflicts.md)
  (corrente)
 - I namespace sono stati mantenuti corretti secondo la struttura del modulo
 - Sono stati rimossi solo i marcatori di conflitto, mantenendo il codice funzionale
 - I file di backup sono stati creati con il timestamp per sicurezza
 
-### Fase 1: Identificazione
+##### Fase 1: Identificazione
 ```bash
-### Fase 1: Identificazione
-```bash
-
-
-
-
 ### Fase 1: Identificazione
 ```bash
 
 ### Fase 1: Identificazione
 ```bash
-
-
-
-### Fase 1: Identificazione
-```bash
-### Fase 1: Identificazione
-```bash
-
 
 ### Fase 1: Identificazione
 ```bash
@@ -6599,22 +5068,16 @@ Particolarmente comuni nel progetto, riguardano l'implementazione corretta dei n
 ### Fase 1: Identificazione
 ```bash
 
-
-
-
-
-
-
-
-
 ### Fase 1: Identificazione
 ```bash
 
+### Fase 1: Identificazione
+```bash
+### Fase 1: Identificazione
+```bash
 
-
-
-
-
+### Fase 1: Identificazione
+```bash
 
 ### Fase 1: Identificazione
 ```bash
@@ -6634,13 +5097,13 @@ Si consiglia di:
 7. Testare il modulo in ambiente di sviluppo
 ```
 
-### Fase 2: Analisi
+##### Fase 2: Analisi
 Per ogni file in conflitto:
 1. Comprendere il contesto delle modifiche
 2. Determinare quali modifiche devono essere mantenute
 3. Considerare le dipendenze e gli impatti delle modifiche
 
-## Prossimi Passi
+#### Prossimi Passi
 1. Eseguire `composer dump-autoload` per aggiornare l'autoloader
 2. Eseguire `php artisan config:clear` per pulire la cache
 3. Verificare che tutte le risorse Filament siano registrate correttamente
@@ -6649,26 +5112,10 @@ Per ogni file in conflitto:
 - `Modules\<nome progetto>\Database\Factories` per le factory
 - `Modules\<nome progetto>\lang\it` per i file di traduzione
 
-
-
-
-
-
-
-
-
-
-
-
-### Fase 3: Risoluzione
+##### Fase 3: Risoluzione
 Scegliere una delle seguenti strategie:
 
-
-
-
-
-
-### Fase 3: Risoluzione
+##### Fase 3: Risoluzione
 Scegliere una delle seguenti strategie:
 
 1. **Mantenere la versione HEAD**: Se la versione corrente è corretta
@@ -6678,39 +5125,39 @@ Scegliere una delle seguenti strategie:
 
 Per i file di codice PHP, verificare sempre la compatibilità con PHPStan livello 9 dopo la risoluzione.
 
-### Fase 4: Test
+##### Fase 4: Test
 1. Eseguire PHPStan: `cd laravel && ./vendor/bin/phpstan analyse`
 2. Verificare il corretto funzionamento delle funzionalità modificate
 3. Assicurarsi che non ci siano errori sintattici
 
-### Fase 5: Documentazione
+##### Fase 5: Documentazione
 1. Aggiornare la documentazione del modulo
 2. Creare collegamenti bidirezionali con la documentazione principale
 3. Documentare le decisioni prese durante la risoluzione
 
-## Convenzioni di Namespace
+#### Convenzioni di Namespace
 
 Una delle cause più comuni di conflitti nel progetto sono le incoerenze nei namespace. Seguire queste regole:
 
-### Regola Fondamentale
+##### Regola Fondamentale
 
 I namespace dei moduli **NON** devono includere il segmento `app` anche se i file sono fisicamente posizionati nella directory `app`.
 
-#### ✅ CORRETTO
+###### ✅ CORRETTO
 ```php
 namespace Modules\NomeModulo\Models;
 namespace Modules\NomeModulo\Http\Controllers;
 namespace Modules\NomeModulo\Filament;
 ```
 
-#### ❌ ERRATO
+###### ❌ ERRATO
 ```php
 namespace Modules\NomeModulo\App\Models;
 namespace Modules\NomeModulo\App\Http\Controllers;
 namespace Modules\NomeModulo\App\Filament;
 ```
 
-## Best Practices per Evitare Conflitti
+#### Best Practices per Evitare Conflitti
 
 1. **Pull Frequenti**: Eseguire pull frequenti dal branch principale
 2. **Comunicazione**: Coordinare le modifiche a file critici
@@ -6719,133 +5166,63 @@ namespace Modules\NomeModulo\App\Filament;
 5. **Documentare**: Mantenere aggiornata la documentazione
 6. **Seguire le Convenzioni**: Rispettare sempre le convenzioni di namespace e tipizzazione
 
-## Prossimi Passi
+#### Prossimi Passi
 1. Eseguire `composer dump-autoload` per aggiornare l'autoloader
 2. Eseguire `php artisan config:clear` per pulire la cache
 3. Verificare che tutte le risorse Filament siano registrate correttamente
+4. Testare il modulo in ambiente di sviluppo 
+4. Testare il modulo in ambiente di sviluppo
+4. Testare il modulo in ambiente di sviluppo 
+4. Testare il modulo in ambiente di sviluppo
+
+4. Testare il modulo in ambiente di sviluppo 
+
 4. Testare il modulo in ambiente di sviluppo
 4. Testare il modulo in ambiente di sviluppo
 4. Testare il modulo in ambiente di sviluppo
+4. Testare il modulo in ambiente di sviluppo 
+
+4. Testare il modulo in ambiente di sviluppo 
+
+4. Testare il modulo in ambiente di sviluppo 
 4. Testare il modulo in ambiente di sviluppo
 
-
-
 4. Testare il modulo in ambiente di sviluppo
-
-
-4. Testare il modulo in ambiente di sviluppo
-4. Testare il modulo in ambiente di sviluppo
-4. Testare il modulo in ambiente di sviluppo
-4. Testare il modulo in ambiente di sviluppo
-
-
-4. Testare il modulo in ambiente di sviluppo
-
-
-4. Testare il modulo in ambiente di sviluppo
-4. Testare il modulo in ambiente di sviluppo
-
-
-
-
-4. Testare il modulo in ambiente di sviluppo
-
-
 
 4. Testare il modulo in ambiente di sviluppo
 4. Testare il modulo in ambiente di sviluppo
 
-## Risoluzione di Casi Specifici
+#### Risoluzione di Casi Specifici
 
-### Conflitti in File PHP
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+##### Conflitti in File PHP
 
 1. Verificare la compatibilità con PHPStan
 2. Mantenere le annotazioni PHPDoc complete
 3. Seguire le convenzioni di namespace
 4. Assicurarsi che tutte le dipendenze siano correttamente importate
 
+##### Conflitti in File di Documentazione
 
-
-
-
-
-
-
-
-
-
-
-
-### Conflitti in File di Documentazione
-
-
-
-
-
-
-
-
-### Conflitti in File di Documentazione
+##### Conflitti in File di Documentazione
 
 1. In genere, mantenere entrambe le versioni
 2. Organizzare il contenuto in modo logico
 3. Aggiornare tutti i collegamenti
 
-### Conflitti in File di Configurazione
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+##### Conflitti in File di Configurazione
 
 1. Confrontare attentamente le configurazioni
 2. Verificare l'impatto delle modifiche
 3. Documentare le decisioni prese
 
-## Script di Supporto
+#### Script di Supporto
 
 Il progetto include alcuni script per facilitare la gestione dei conflitti:
 
 - `bashscripts/utils/resolve_conflicts.sh`: Rileva e aiuta a risolvere i conflitti
 - `bashscripts/git/find_conflicts.sh`: Trova tutti i file con conflitti
 
-## Collegamenti Bidirezionali
+#### Collegamenti Bidirezionali
 
 - [Conflitti Merge Risolti Xot](/var/www/html/_bases/base_ptvx_fila5_mono/laravel/Modules/Xot/docs/conflitti_merge_risolti.md)
 - [Script di Risoluzione Automatica](/var/www/html/_bases/base_ptvx_fila5_mono/bashscripts/docs/fix_all_git_conflicts.md)
@@ -6858,22 +5235,6 @@ Il progetto include alcuni script per facilitare la gestione dei conflitti:
 ## git reset
 
 Fonte `git-management/git-reset.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git reset"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git reset"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Git Reset
 
@@ -6897,22 +5258,6 @@ git config -f .gitmodules --get-regexp '^submodule\..*\.path$' |
 ## git scripts
 
 Fonte `git-management/git-scripts.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git scripts"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git scripts"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Git Scripts
 
@@ -7087,180 +5432,21 @@ Questa strategia è generalmente migliore per ridurre i conflitti rispetto all'u
 
 Fonte `git-management/git-subtree-conflicts.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [git subtree conflicts](#git-subtree-conflicts-b981af15a2). Originale: `git cat-file -p 261e03c95970591245316cd84287537f1ef76ee9`. Pagina prima della riduzione: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-strumenti.md`.
 
-~~~yaml
-title: "git subtree conflicts"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git subtree conflicts"
-issues: []
-discussions: []
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Risoluzione dei Conflitti negli Script Git Subtree
+**Risoluzione dei Conflitti negli Script Git Subtree**
 
 > **Nota**: Per informazioni aggiuntive sulla risoluzione dei conflitti, consulta anche [Risoluzione Conflitti Git](../../docs/risoluzione_conflitti_git.md)
 
-## Collegamenti tra versioni di git_subtree_conflicts.md
+**Collegamenti tra versioni di git_subtree_conflicts.md**
+
 * [risoluzione_conflitti_git.md](../../docs/risoluzione_conflitti_git.md)
-* [git_subtree_conflicts.md](raccolta-strumenti.md#git-subtree-conflicts-25550eb3f1)
 
-## Problema
+**Collegamenti**
 
-Durante lo sviluppo del progetto sono stati identificati diversi script di gestione git subtree con conflitti di merge non risolti. Questi script sono fondamentali per la corretta gestione dei sottoprogetti e la sincronizzazione tra repository. I conflitti presenti impediscono il corretto funzionamento degli script e potrebbero causare problemi di integrità nel repository.
-
-## Script con Conflitti Identificati
-
-I seguenti script relativi ai git subtree contengono marker di conflitto Git:
-
-1. `bashscripts/git_pull_subtree_org.sh` - Script per pull da repository remoti di organizzazione
-2. `bashscripts/git_pull_subtrees.sh.old` - Versione precedente dello script per pull di tutti i subtree
-3. `bashscripts/git_sync_subtree.sh.old` - Versione precedente dello script per sincronizzazione dei subtree
-
-## Analisi dei Conflitti
-
-### git_pull_subtree_org.sh
-
-Il file presenta conflitti nella validazione dei parametri di input e nella gestione delle variabili:
-
-1. **Versione 1**: Richiede 2 parametri (path e remote_repo)
-2. **Versione 2**: Richiede 3 parametri (path, remote_repo e branch)
-
-### git_pull_subtrees.sh.old
-
-Questo file presenta conflitti multipli e annidati che riguardano:
-
-1. **Struttura di controllo del flusso**: Duplicazione dell'intero script con marker di conflitto annidati a diversi livelli
-2. **Gestione del logging**: Messaggi di debug durante la risoluzione dei conflitti misti al codice effettivo
-3. **Integrazione con branch remoti**: Differenze nel modo in cui vengono gestiti i branch remoti (origin/dev vs 43df3e0)
-
-### git_sync_subtree.sh.old
-
-Questo file presenta conflitti similari a quelli di git_pull_subtrees.sh.old:
-
-1. **Struttura di controllo del flusso**: Differenze nella gestione del flusso di esecuzione
-2. **Gestione degli errori**: Differenze nell'implementazione dell'error handling
-3. **Logging**: Differenze nelle funzionalità di logging e reporting
-
-## Strategia di Risoluzione
-
-La strategia di risoluzione per gli script git subtree si basa sui seguenti principi:
-
-1. **Comprensione della funzionalità**: Comprendere appieno lo scopo e la funzionalità di ogni script
-2. **Valutazione della versione più robusta**: Identificare quale versione offre la gestione più completa e sicura dei subtree
-3. **Mantenimento della flessibilità**: Preferire le implementazioni che offrono maggiore flessibilità in termini di parametri e configurazioni
-4. **Compatibilità con le pratiche di Git**: Assicurarsi che gli script seguano le migliori pratiche per la gestione dei subtree
-
-## Implementazione della Soluzione
-
-### git_pull_subtree_org.sh
-
-La soluzione ottimale è mantenere la versione che accetta 3 parametri, ma con gestione flessibile:
-
-```bash
-#!/bin/bash
-
-source ./bashscripts/lib/custom.sh
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# Validate input
-if [ $# -lt 2 ] || [ $# -gt 3 ]; then
-    log "error" "Parametri errati"
-    log "info" "Uso: $0 <path> <remote_repo> [branch]"
-    exit 1
-fi
-
-LOCAL_PATH="$1"
-REMOTE_REPO="$2"
-BRANCH="${3:-main}"  # Usa il terzo parametro se fornito, altrimenti "main"
-```
-
-Questo approccio:
-- Mantiene la compatibilità con gli script esistenti che potrebbero passare solo 2 parametri
-- Offre la flessibilità di specificare un branch personalizzato
-- Migliora la robustezza gestendo correttamente i casi edge
-
-### git_pull_subtrees.sh.old
-
-**Perché è stato modificato** (Aprile 2025):
-- Rimozione delle ambiguità causate da merge incompleti e marker di conflitto annidati
-- Preservazione dell'intento originale dello script per riferimento futuro
-- Mantenimento nella directory .old_scripts come documentazione storica
-
-**Cosa è stato fatto**:
-- Eliminati tutti i marker di conflitto git e i messaggi di debug
-- Mantenuta una singola versione funzionale dello script
-- Documentato nella README della directory .old_scripts
-
-**Valore architetturale**:
-Il valore principale di questa risoluzione è documentativo, mantenendo la leggibilità del codice originale senza i disturbi dei marker di conflitto, pur conservando la logica della versione archiviata come riferimento.
-
-## File con Conflitti Risolti
-
-### git_pull_subtree_org.sh
-
-**Perché è stato modificato**:
-- Miglioramento della flessibilità nella gestione dei branch
-- Ottimizzazione dell'interazione con repository remote
-- Standardizzazione dell'approccio di gestione dei subtree
-
-**Cosa è stato fatto**:
-- Reso opzionale il terzo parametro (branch) con valore predefinito "main"
-- Consolidata l'implementazione per garantire compatibilità con diverse configurazioni
-- Migliorata la gestione degli errori per evitare interruzioni impreviste
-
-### git_pull_subtrees.sh.old
-
-**Perché è stato modificato** (Aprile 2025):
-- Rimozione delle ambiguità causate da merge incompleti e marker di conflitto annidati
-- Preservazione dell'intento originale dello script per riferimento futuro
-- Mantenimento nella directory .old_scripts come documentazione storica
-
-**Cosa è stato fatto**:
-- Eliminati tutti i marker di conflitto git e i messaggi di debug
-- Mantenuta una singola versione funzionale dello script
-- Documentato nella README della directory .old_scripts
-
-**Valore architetturale**:
-Il valore principale di questa risoluzione è documentativo, mantenendo la leggibilità del codice originale senza i disturbi dei marker di conflitto, pur conservando la logica della versione archiviata come riferimento.
-
-## Considerazioni Importanti
-
-1. **Test approfonditi**: Testare accuratamente gli script dopo la risoluzione
-2. **Documentazione**: Aggiornare la documentazione con le modifiche apportate
-3. **Segnalazioni agli sviluppatori**: Informare gli sviluppatori delle modifiche alla firma dei metodi
-
-## Collegamenti
-
-- [Documentazione Git Subtree](https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging)
-
-- [Documentazione sulla Risoluzione dei Conflitti Bash](raccolta-diagnostica.md#conflict-resolution-bash-e477743e4d)
-- [Documentazione degli Script Git](raccolta-strumenti.md#git-scripts-fa73c7fa7f)
-- [Documentazione Generale sulla Risoluzione dei Conflitti](../../docs/bashscripts_conflict_resolution.md)
-- [Archivio degli Script con Conflitti Risolti](../.old_scripts/README.md)
 - [Risoluzione Conflitti Git](../../docs/risoluzione_conflitti_git.md)
 
 
@@ -7269,22 +5455,6 @@ Il valore principale di questa risoluzione è documentativo, mantenendo la leggi
 ## git subtree error resolution
 
 Fonte `git-management/git-subtree-error-resolution.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git subtree error resolution"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git subtree error resolution"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # 🚀 Gestione Errori Git Subtree
 
@@ -7531,7 +5701,7 @@ fi
 
 ## git subtree push org
 
-Fonte `git-management/git-subtree-push-org.md`
+Fonte `git-management/git-subtree-push-org.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -7550,128 +5720,7 @@ superseded_by: ../git/git-subtree-push-org.md
 
 </details>
 
-# Script Push Subtree per Organizzazioni
-
-## Panoramica
-
-Lo script `git_push_subtree_org.sh` gestisce il push di sottocartelle verso repository remoti di organizzazioni. È stato progettato per essere flessibile e robusto, gestendo automaticamente i conflitti più comuni.
-
-## Collegamenti
-- [Documentazione Git Subtree](raccolta-strumenti.md#git-subtree-conflicts-6f7226f271)
-- [Script Git](raccolta-strumenti.md#git-scripts-fa73c7fa7f)
-- [Risoluzione Conflitti](../../docs/risoluzione_conflitti_git.md)
-
-## Funzionalità Principali
-
-### Parametri
-- `path`: Percorso locale della sottocartella
-- `remote_repo`: URL del repository remoto
-- `branch`: (Opzionale) Nome del branch, default "main"
-
-### Configurazione
-- Utilizza `git_config_setup` per una configurazione standardizzata
-- Gestisce automaticamente i line endings e i path lunghi
-- Supporta repository senza storia comune
-
-### Gestione Conflitti
-Lo script implementa una strategia robusta per la gestione dei conflitti:
-
-1. Tenta prima un push diretto
-2. Se fallisce, esegue un rebase
-3. In caso di conflitti:
-   - Tenta una risoluzione automatica
-   - Se fallisce, annulla e riprova con un nuovo pull
-
-## Decisioni Architetturali
-
-### 1. Parametro Branch Opzionale
-- **Decisione**: Reso opzionale il parametro branch con default "main"
-- **Motivazione**: Maggiore flessibilità mantenendo compatibilità con script esistenti
-- **Impatto**: Riduce la necessità di modificare gli script chiamanti
-
-### 2. Gestione Errori Robusta
-- **Decisione**: Implementato sistema di logging e gestione errori dettagliato
-- **Motivazione**: Facilita il debug e il monitoraggio
-- **Impatto**: Migliore tracciabilità dei problemi
-
-### 3. Strategia di Risoluzione Conflitti
-- **Decisione**: Implementato ciclo di tentativi con fallback
-- **Motivazione**: Gestione automatica dei casi più comuni
-- **Impatto**: Riduce la necessità di intervento manuale
-
-## Best Practices
-
-1. **Backup**
-   ```bash
-   # Eseguire sempre un backup prima di operazioni critiche
-   ./backup_subtree.sh "$LOCAL_PATH"
-   ```
-
-2. **Logging**
-   ```bash
-   # Utilizzare sempre le funzioni di logging
-   log "info" "Messaggio informativo"
-   log "error" "Messaggio di errore"
-   ```
-
-3. **Gestione Errori**
-   ```bash
-   # Gestire sempre gli errori dei comandi git
-   comando || handle_git_error "comando" "messaggio"
-   ```
-
-## Esempi di Utilizzo
-
-### Push Base
-```bash
-./git_push_subtree_org.sh modules/auth https://github.com/org/auth
-```
-
-### Push con Branch Specifico
-```bash
-./git_push_subtree_org.sh modules/auth https://github.com/org/auth develop
-```
-
-## Risoluzione Problemi
-
-### Conflitti di Merge
-1. Verificare lo stato del repository locale
-2. Controllare i log per errori specifici
-3. Se necessario, eseguire un reset e riprovare
-
-### Errori di Push
-1. Verificare le credenziali git
-2. Controllare i permessi sul repository remoto
-3. Verificare la connessione di rete
-
-## Manutenzione
-
-### Aggiornamenti
-- Verificare regolarmente gli aggiornamenti della documentazione
-- Testare lo script con nuove versioni di git
-- Mantenere aggiornate le dipendenze
-
-### Test
-- Eseguire test su repository di prova
-- Verificare la gestione dei conflitti
-- Testare con diverse configurazioni git
-
-## Note di Sviluppo
-
-### Versioning
-- Mantenere la compatibilità con versioni precedenti
-- Documentare i cambiamenti nelle API
-- Seguire semantic versioning
-
-### Contributi
-- Seguire le linee guida del progetto
-- Testare le modifiche
-- Aggiornare la documentazione
-
-## Vedi Anche
-- [Documentazione Git](../../docs/git.md)
-- [Script di Backup](backup_scripts.md)
-- [Configurazione Git](git_config.md)
+Testo uguale o quasi a [git subtree push org](#git-subtree-push-org-90d9143170), [core git operations](raccolta-storie-e-requisiti-parte-e.md#core-git-operations-a2ccb31458). Originale: `git cat-file -p 7c41839cf1e4e321e5ed2c63fa96c187cf196b62`.
 
 
 <a id="git-reset-dad33e6913"></a>
@@ -7679,22 +5728,6 @@ Lo script implementa una strategia robusta per la gestione dei conflitti:
 ## git reset
 
 Fonte `git-management/git_reset.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git reset"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git reset"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Git Reset
 
@@ -7785,241 +5818,88 @@ git config -f .gitmodules --get-regexp '^submodule\..*\.path$' |
 
 Fonte `git-management/git_scripts.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [git scripts](#git-scripts-cfc316ae15), [git subtree conflicts](#git-subtree-conflicts-25550eb3f1), [Topic readme](raccolta-conoscenza.md#readme-be343e66f1), [core git operations](raccolta-storie-e-requisiti-parte-e.md#core-git-operations-a2ccb31458). Originale: `git cat-file -p 82f7ba7cf23a8e53497720ab06f8421c5aba65d3`. Pagina prima della riduzione: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-strumenti.md`.
 
-~~~yaml
-title: "git scripts"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git scripts"
-issues: []
-discussions: []
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# 📝 Documentazione Script Git
+**📝 Documentazione Script Git**
 
 > **Revisione manuale:** File rivisto per eliminare duplicazioni, conflitti e marker. Strutturato per massima chiarezza, con esempi pratici e riferimenti architetturali.
+> **Backlink:** [README globale](./README.md) · [scripts_conflict_resolution.md](#scripts-conflict-resolution-c6063cbd43)
 
-> **Backlink:** [README globale](./README.md) · [scripts_conflict_resolution.md](./scripts_conflict_resolution.md)
+**Obiettivo**
 
-## Obiettivo
 Fornire una panoramica aggiornata e priva di conflitti sugli script bash per la gestione avanzata di Git e subtree nel progetto.
 
-## Script principali
+**`git_config_setup`**
 
-### `git_config_setup`
 Funzione centralizzata (in `custom.sh`) per impostare:
 - `core.ignorecase`, `core.fileMode`, `core.autocrlf`, `core.eol`, `core.symlinks`, `core.longpaths`
 
-### `git_pull_subtrees.sh`
+**`git_pull_subtrees.sh`**
+
 - Pull multiplo dei subtree
 - Backup opzionale
 - Gestione `gitmodules.ini` e organizzazioni custom
 
-### `git_pull_subtree.sh`
+**`git_pull_subtree.sh`**
+
 - Pull di un singolo subtree
 - Gestione errori e logging avanzato
 - Supporto branch personalizzati
 
-### `git_push_subtrees.sh`
-- Push verso remoti multipli
-- Logging e gestione errori
+**`git_push_subtrees.sh`**
 
-## Best Practice
+- Push verso remoti multipli
+
+**Best Practice**
+
 - Usare sempre `git_config_setup`
 - Eseguire backup prima di operazioni critiche
 - Validare i log e aggiornare `gitmodules.ini`
 
-## Risoluzione conflitti
+**Risoluzione conflitti**
+
 - In caso di merge, usare script di backup e seguire la strategia documentata in [scripts_conflict_resolution.md](raccolta-strumenti.md#scripts-conflict-resolution-c6063cbd43)
 
-## Collegamenti
+**Collegamenti**
+
 - [README globale](./README.md)
 - [scripts_conflict_resolution.md](raccolta-strumenti.md#scripts-conflict-resolution-c6063cbd43)
 - [git_subtree_conflicts.md](raccolta-strumenti.md#git-subtree-conflicts-25550eb3f1)
-
----
-
 > Ogni modifica agli script va testata manualmente e tracciata nella documentazione.- `core.autocrlf`: false (no conversione automatica line endings)
-- `core.eol`: lf (line ending di default)
-- `core.symlinks`: false (no symlinks per Windows)
-- `core.longpaths`: true (supporto path lunghi Windows)
 
-### git_pull_subtrees.sh
-Script principale per il pull dei subtree. Funzionalità:
-1. Configurazione git tramite `git_config_setup`
-2. Backup opzionale su disco esterno
-3. Gestione dei subtree definiti in gitmodules.ini
-4. Supporto per organizzazioni GitHub personalizzate
+**git_pull_subtree.sh**
 
-### git_pull_subtree.sh
-Script per il pull di un singolo subtree. Caratteristiche:
 1. Gestione errori robusta
 2. Logging delle operazioni
-3. Supporto per branch personalizzati
 
-### git_push_subtrees.sh
-Script per il push dei subtree. Funzionalità:
-1. Push verso repository remoti
-2. Supporto per organizzazioni multiple
-3. Gestione errori e logging
+**Script Git**
 
-## Best Practices
-1. Utilizzare sempre `git_config_setup` per la configurazione
-2. Gestire i backup prima delle operazioni critiche
-3. Verificare i log per eventuali errori
-4. Mantenere aggiornato gitmodules.ini
 
-## Risoluzione Problemi Comuni
-1. Conflitti di merge: utilizzare gli script di backup prima di risolvere
-2. Errori di path: verificare la configurazione Windows
-3. Problemi di permessi: controllare fileMode e symlinks
+**git_pull_subtree.sh**
 
-# Script Git
-
-Questi script sono utilizzati per automatizzare le operazioni Git nel progetto.
-
-## Panoramica
-Questa documentazione descrive gli script bash utilizzati per la gestione dei subtree git nel progetto Laraxot.
-
-## Script Principali
-
-### git_config_setup
-Funzione centralizzata per la configurazione git, definita in `custom.sh`. Gestisce le seguenti impostazioni:
-- `core.ignorecase`: false (case-sensitive)
-- `core.fileMode`: false (ignora permessi)
-- `core.autocrlf`: false (no conversione automatica line endings)
-- `core.eol`: lf (line ending di default)
-- `core.symlinks`: false (no symlinks per Windows)
-- `core.longpaths`: true (supporto path lunghi Windows)
-
-### git_pull_subtrees.sh
-Script principale per il pull dei subtree. Funzionalità:
-1. Configurazione git tramite `git_config_setup`
-2. Backup opzionale su disco esterno
-3. Gestione dei subtree definiti in gitmodules.ini
-4. Supporto per organizzazioni GitHub personalizzate
-
-### git_pull_subtree.sh
-Script per il pull di un singolo subtree. Caratteristiche:
 1. Gestione errori robusta
 2. Logging delle operazioni
-3. Supporto per branch personalizzati
 
-### git_push_subtrees.sh
-Script per il push dei subtree. Funzionalità:
-1. Push verso repository remoti
-2. Supporto per organizzazioni multiple
-3. Gestione errori e logging
-
-## Best Practices
-1. Utilizzare sempre `git_config_setup` per la configurazione
-2. Gestire i backup prima delle operazioni critiche
-3. Verificare i log per eventuali errori
-4. Mantenere aggiornato gitmodules.ini
-
-## Risoluzione Problemi Comuni
-1. Conflitti di merge: utilizzare gli script di backup prima di risolvere
-2. Errori di path: verificare la configurazione Windows
-3. Problemi di permessi: controllare fileMode e symlinks
+**Script Git**
 
 
-[Torna alla documentazione principale](/docs/maintenance.md#git-management)
-[Torna alla documentazione principale](/docs/maintenance.md#git-management)
-[Torna alla documentazione principale](/docs/maintenance.md#git-management)
+**git_pull_subtree.sh**
 
-
-
-
-
-
-# Script Git
-
-Questi script sono utilizzati per automatizzare le operazioni Git nel progetto.
-
-## Panoramica
-Questa documentazione descrive gli script bash utilizzati per la gestione dei subtree git nel progetto Laraxot.
-
-## Script Principali
-
-### git_config_setup
-Funzione centralizzata per la configurazione git, definita in `custom.sh`. Gestisce le seguenti impostazioni:
-- `core.ignorecase`: false (case-sensitive)
-- `core.fileMode`: false (ignora permessi)
-- `core.autocrlf`: false (no conversione automatica line endings)
-- `core.eol`: lf (line ending di default)
-- `core.symlinks`: false (no symlinks per Windows)
-- `core.longpaths`: true (supporto path lunghi Windows)
-
-### git_pull_subtrees.sh
-Script principale per il pull dei subtree. Funzionalità:
-1. Configurazione git tramite `git_config_setup`
-2. Backup opzionale su disco esterno
-3. Gestione dei subtree definiti in gitmodules.ini
-4. Supporto per organizzazioni GitHub personalizzate
-
-### git_pull_subtree.sh
-Script per il pull di un singolo subtree. Caratteristiche:
 1. Gestione errori robusta
 2. Logging delle operazioni
-3. Supporto per branch personalizzati
 
-### git_push_subtrees.sh
-Script per il push dei subtree. Funzionalità:
-1. Push verso repository remoti
-2. Supporto per organizzazioni multiple
-3. Gestione errori e logging
+**DRY (Don't Repeat Yourself)**
 
-## Best Practices
-1. Utilizzare sempre `git_config_setup` per la configurazione
-2. Gestire i backup prima delle operazioni critiche
-3. Verificare i log per eventuali errori
-4. Mantenere aggiornato gitmodules.ini
-
-## Risoluzione Problemi Comuni
-1. Conflitti di merge: utilizzare gli script di backup prima di risolvere
-2. Errori di path: verificare la configurazione Windows
-3. Problemi di permessi: controllare fileMode e symlinks
-
-## Principi Applicati
-
-### DRY (Don't Repeat Yourself)
 - **Configurazione centralizzata**: `git_config_setup` unificato
 - **Script riutilizzabili**: Funzioni comuni condivise
-- **Logging standardizzato**: Formato unificato per tutti gli script
 
-### KISS (Keep It Simple, Stupid)
-- **Struttura lineare**: Script semplici e comprensibili
+**KISS (Keep It Simple, Stupid)**
+
 - **Configurazione minima**: Solo parametri essenziali
 - **Output chiaro**: Log leggibili e informativi
-
-
-
-
-
-
-
-
-
-## Collegamenti
-[Torna alla documentazione principale](/docs/maintenance.md#git-management)
-
-
-
-
-
-
-
-
-
-
-## Collegamenti
-[Torna alla documentazione principale](/docs/maintenance.md#git-management)
 
 
 <a id="git-subtree-conflicts-25550eb3f1"></a>
@@ -8028,741 +5908,25 @@ Script per il push dei subtree. Funzionalità:
 
 Fonte `git-management/git_subtree_conflicts.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [git subtree conflicts](#git-subtree-conflicts-b981af15a2), [{{module_name}} Module](../argomenti/modelli-documento.md#base-readme-template-b07367f7b6). Originale: `git cat-file -p 207e01bd253fe31acbbc6a27f20d1c0c3d61ce3b`. Pagina prima della riduzione: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-strumenti.md`.
 
-~~~yaml
-title: "git subtree conflicts"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git subtree conflicts"
-issues: []
-discussions: []
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Risoluzione dei Conflitti negli Script Git Subtree
-
-## Problema
-
-Durante lo sviluppo del progetto sono stati identificati diversi script di gestione git subtree con conflitti di merge non risolti. Questi script sono fondamentali per la corretta gestione dei sottoprogetti e la sincronizzazione tra repository. I conflitti presenti impediscono il corretto funzionamento degli script e potrebbero causare problemi di integrità nel repository.
-
-## Script con Conflitti Identificati
-
-I seguenti script relativi ai git subtree contengono marker di conflitto Git:
-
-1. `bashscripts/git_pull_subtree_org.sh` - Script per pull da repository remoti di organizzazione
-2. `bashscripts/git_pull_subtrees.sh.old` - Versione precedente dello script per pull di tutti i subtree
-3. `bashscripts/git_sync_subtree.sh.old` - Versione precedente dello script per sincronizzazione dei subtree
-
-## Analisi dei Conflitti
-
-### git_pull_subtree_org.sh
-
-Il file presenta conflitti nella validazione dei parametri di input e nella gestione delle variabili:
-
-1. **Versione 1**: Richiede 2 parametri (path e remote_repo)
-2. **Versione 2**: Richiede 3 parametri (path, remote_repo e branch)
-
-### git_pull_subtrees.sh.old
-
-Questo file presenta conflitti multipli e annidati che riguardano:
-
-1. **Struttura di controllo del flusso**: Duplicazione dell'intero script con marker di conflitto annidati a diversi livelli
-2. **Gestione del logging**: Messaggi di debug durante la risoluzione dei conflitti misti al codice effettivo
-3. **Integrazione con branch remoti**: Differenze nel modo in cui vengono gestiti i branch remoti (origin/dev vs 43df3e0)
-
-### git_sync_subtree.sh.old
-
-Questo file presenta conflitti similari a quelli di git_pull_subtrees.sh.old:
-
-1. **Struttura di controllo del flusso**: Differenze nella gestione del flusso di esecuzione
-2. **Gestione degli errori**: Differenze nell'implementazione dell'error handling
-3. **Logging**: Differenze nelle funzionalità di logging e reporting
-
-## Strategia di Risoluzione
-
-La strategia di risoluzione per gli script git subtree si basa sui seguenti principi:
-
-1. **Comprensione della funzionalità**: Comprendere appieno lo scopo e la funzionalità di ogni script
-2. **Valutazione della versione più robusta**: Identificare quale versione offre la gestione più completa e sicura dei subtree
-3. **Mantenimento della flessibilità**: Preferire le implementazioni che offrono maggiore flessibilità in termini di parametri e configurazioni
-4. **Compatibilità con le pratiche di Git**: Assicurarsi che gli script seguano le migliori pratiche per la gestione dei subtree
-
-## Implementazione della Soluzione
-
-### git_pull_subtree_org.sh
-
-La soluzione ottimale è mantenere la versione che accetta 3 parametri, ma con gestione flessibile:
-
-```bash
-#!/bin/bash
-
-source ./bashscripts/lib/custom.sh
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# Validate input
-if [ $# -lt 2 ] || [ $# -gt 3 ]; then
-    log "error" "Parametri errati"
-    log "info" "Uso: $0 <path> <remote_repo> [branch]"
-    exit 1
-fi
-
-LOCAL_PATH="$1"
-REMOTE_REPO="$2"
-BRANCH="${3:-main}"  # Usa il terzo parametro se fornito, altrimenti "main"
-```
-
-Questo approccio:
-- Mantiene la compatibilità con gli script esistenti che potrebbero passare solo 2 parametri
-- Offre la flessibilità di specificare un branch personalizzato
-- Migliora la robustezza gestendo correttamente i casi edge
-
-### git_pull_subtrees.sh.old
-
-**Perché è stato modificato** (Aprile 2025):
-- Rimozione delle ambiguità causate da merge incompleti e marker di conflitto annidati
-- Preservazione dell'intento originale dello script per riferimento futuro
-- Mantenimento nella directory .old_scripts come documentazione storica
-
-**Cosa è stato fatto**:
-- Eliminati tutti i marker di conflitto git e i messaggi di debug
-- Mantenuta una singola versione funzionale dello script
-- Documentato nella README della directory .old_scripts
-
-**Valore architetturale**:
-Il valore principale di questa risoluzione è documentativo, mantenendo la leggibilità del codice originale senza i disturbi dei marker di conflitto, pur conservando la logica della versione archiviata come riferimento.
-
-## File con Conflitti Risolti
-
-### git_pull_subtree_org.sh
-
-**Perché è stato modificato**:
-- Miglioramento della flessibilità nella gestione dei branch
-- Ottimizzazione dell'interazione con repository remote
-- Standardizzazione dell'approccio di gestione dei subtree
-
-**Cosa è stato fatto**:
-- Reso opzionale il terzo parametro (branch) con valore predefinito "main"
-- Consolidata l'implementazione per garantire compatibilità con diverse configurazioni
-- Migliorata la gestione degli errori per evitare interruzioni impreviste
-
-### git_pull_subtrees.sh.old
-
-**Perché è stato modificato** (Aprile 2025):
-- Rimozione delle ambiguità causate da merge incompleti e marker di conflitto annidati
-- Preservazione dell'intento originale dello script per riferimento futuro
-- Mantenimento nella directory .old_scripts come documentazione storica
-
-**Cosa è stato fatto**:
-- Eliminati tutti i marker di conflitto git e i messaggi di debug
-- Mantenuta una singola versione funzionale dello script
-- Documentato nella README della directory .old_scripts
-
-**Valore architetturale**:
-Il valore principale di questa risoluzione è documentativo, mantenendo la leggibilità del codice originale senza i disturbi dei marker di conflitto, pur conservando la logica della versione archiviata come riferimento.
-
-## Considerazioni Importanti
-
-1. **Test approfonditi**: Testare accuratamente gli script dopo la risoluzione
-2. **Documentazione**: Aggiornare la documentazione con le modifiche apportate
-3. **Segnalazioni agli sviluppatori**: Informare gli sviluppatori delle modifiche alla firma dei metodi
-
-## Best Practice
-
-- Automatizzare ove possibile la gestione dei subtree per ridurre errori manuali.
-- Integrare test e validazioni automatiche negli script di gestione subtree.
-- Aggiornare periodicamente la documentazione per riflettere le modifiche agli script.
-- Mantenere sempre una copia di backup degli script prima di risolvere conflitti complessi.
-
-3. `bashscripts/git_sync_subtree.sh.old` - Versione precedente dello script per sincronizzazione dei subtree
-
-## Analisi dei Conflitti
-
-### git_pull_subtree_org.sh
-
-Il file presenta conflitti nella validazione dei parametri di input e nella gestione delle variabili:
-
-1. **Versione 1**: Richiede 2 parametri (path e remote_repo)
-2. **Versione 2**: Richiede 3 parametri (path, remote_repo e branch)
-
-### git_pull_subtrees.sh.old
-
-Questo file presenta conflitti multipli e annidati che riguardano:
-
-1. **Struttura di controllo del flusso**: Duplicazione dell'intero script con marker di conflitto annidati a diversi livelli
-2. **Gestione del logging**: Messaggi di debug durante la risoluzione dei conflitti misti al codice effettivo
-3. **Integrazione con branch remoti**: Differenze nel modo in cui vengono gestiti i branch remoti (origin/dev vs 43df3e0)
-
-### git_sync_subtree.sh.old
-
-Questo file presenta conflitti similari a quelli di git_pull_subtrees.sh.old:
-
-1. **Struttura di controllo del flusso**: Differenze nella gestione del flusso di esecuzione
-2. **Gestione degli errori**: Differenze nell'implementazione dell'error handling
-3. **Logging**: Differenze nelle funzionalità di logging e reporting
-
-## Strategia di Risoluzione
-
-La strategia di risoluzione per gli script git subtree si basa sui seguenti principi:
-
-1. **Comprensione della funzionalità**: Comprendere appieno lo scopo e la funzionalità di ogni script
-2. **Valutazione della versione più robusta**: Identificare quale versione offre la gestione più completa e sicura dei subtree
-3. **Mantenimento della flessibilità**: Preferire le implementazioni che offrono maggiore flessibilità in termini di parametri e configurazioni
-4. **Compatibilità con le pratiche di Git**: Assicurarsi che gli script seguano le migliori pratiche per la gestione dei subtree
-
-## Implementazione della Soluzione
-
-### git_pull_subtree_org.sh
-
-La soluzione ottimale è mantenere la versione che accetta 3 parametri, ma con gestione flessibile:
-
-```bash
-#!/bin/bash
-
-source ./bashscripts/lib/custom.sh
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# Validate input
-if [ $# -lt 2 ] || [ $# -gt 3 ]; then
-    log "error" "Parametri errati"
-    log "info" "Uso: $0 <path> <remote_repo> [branch]"
-    exit 1
-fi
-
-LOCAL_PATH="$1"
-REMOTE_REPO="$2"
-BRANCH="${3:-main}"  # Usa il terzo parametro se fornito, altrimenti "main"
-```
-
-Questo approccio:
-- Mantiene la compatibilità con gli script esistenti che potrebbero passare solo 2 parametri
-- Offre la flessibilità di specificare un branch personalizzato
-- Migliora la robustezza gestendo correttamente i casi edge
-
-### git_pull_subtrees.sh.old
-
-**Perché è stato modificato** (Aprile 2025):
-- Rimozione delle ambiguità causate da merge incompleti e marker di conflitto annidati
-- Preservazione dell'intento originale dello script per riferimento futuro
-- Mantenimento nella directory .old_scripts come documentazione storica
-
-**Cosa è stato fatto**:
-- Eliminati tutti i marker di conflitto git e i messaggi di debug
-- Mantenuta una singola versione funzionale dello script
-- Documentato nella README della directory .old_scripts
-
-**Valore architetturale**:
-Il valore principale di questa risoluzione è documentativo, mantenendo la leggibilità del codice originale senza i disturbi dei marker di conflitto, pur conservando la logica della versione archiviata come riferimento.
-
-## File con Conflitti Risolti
-
-### git_pull_subtree_org.sh
-
-**Perché è stato modificato**:
-- Miglioramento della flessibilità nella gestione dei branch
-- Ottimizzazione dell'interazione con repository remote
-- Standardizzazione dell'approccio di gestione dei subtree
-
-**Cosa è stato fatto**:
-- Reso opzionale il terzo parametro (branch) con valore predefinito "main"
-- Consolidata l'implementazione per garantire compatibilità con diverse configurazioni
-- Migliorata la gestione degli errori per evitare interruzioni impreviste
-
-### git_pull_subtrees.sh.old
-
-**Perché è stato modificato** (Aprile 2025):
-- Rimozione delle ambiguità causate da merge incompleti e marker di conflitto annidati
-- Preservazione dell'intento originale dello script per riferimento futuro
-- Mantenimento nella directory .old_scripts come documentazione storica
-
-**Cosa è stato fatto**:
-- Eliminati tutti i marker di conflitto git e i messaggi di debug
-- Mantenuta una singola versione funzionale dello script
-- Documentato nella README della directory .old_scripts
-
-**Valore architetturale**:
-Il valore principale di questa risoluzione è documentativo, mantenendo la leggibilità del codice originale senza i disturbi dei marker di conflitto, pur conservando la logica della versione archiviata come riferimento.
-
-## Considerazioni Importanti
-
-1. **Test approfonditi**: Testare accuratamente gli script dopo la risoluzione
-2. **Documentazione**: Aggiornare la documentazione con le modifiche apportate
-3. **Segnalazioni agli sviluppatori**: Informare gli sviluppatori delle modifiche alla firma dei metodi
-
-## Collegamenti
-
-- [Documentazione Git Subtree](https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging)
-- [Documentazione sulla Risoluzione dei Conflitti Bash](raccolta-diagnostica.md#conflict-resolution-bash-e477743e4d)
-- [Documentazione degli Script Git](raccolta-strumenti.md#git-scripts-fa73c7fa7f)
-- [Documentazione Generale sulla Risoluzione dei Conflitti](../../docs/bashscripts_conflict_resolution.md)# Risoluzione dei Conflitti negli Script Git Subtree
-
-## Problema
-
-Durante lo sviluppo del progetto sono stati identificati diversi script di gestione git subtree con conflitti di merge non risolti. Questi script sono fondamentali per la corretta gestione dei sottoprogetti e la sincronizzazione tra repository. I conflitti presenti impediscono il corretto funzionamento degli script e potrebbero causare problemi di integrità nel repository.
-
-## Script con Conflitti Identificati
-
-I seguenti script relativi ai git subtree contengono marker di conflitto Git:
-
-1. `bashscripts/git_pull_subtree_org.sh` - Script per pull da repository remoti di organizzazione
-2. `bashscripts/git_pull_subtrees.sh.old` - Versione precedente dello script per pull di tutti i subtree
-3. `bashscripts/git_sync_subtree.sh.old` - Versione precedente dello script per sincronizzazione dei subtree
-
-## Analisi dei Conflitti
-
-### git_pull_subtree_org.sh
-
-Il file presenta conflitti nella validazione dei parametri di input e nella gestione delle variabili:
-
-1. **Versione 1**: Richiede 2 parametri (path e remote_repo)
-2. **Versione 2**: Richiede 3 parametri (path, remote_repo e branch)
-
-### git_pull_subtrees.sh.old
-
-Questo file presenta conflitti multipli e annidati che riguardano:
-
-1. **Struttura di controllo del flusso**: Duplicazione dell'intero script con marker di conflitto annidati a diversi livelli
-2. **Gestione del logging**: Messaggi di debug durante la risoluzione dei conflitti misti al codice effettivo
-3. **Integrazione con branch remoti**: Differenze nel modo in cui vengono gestiti i branch remoti (origin/dev vs 43df3e0)
-
-### git_sync_subtree.sh.old
-
-Questo file presenta conflitti similari a quelli di git_pull_subtrees.sh.old:
-
-1. **Struttura di controllo del flusso**: Differenze nella gestione del flusso di esecuzione
-2. **Gestione degli errori**: Differenze nell'implementazione dell'error handling
-3. **Logging**: Differenze nelle funzionalità di logging e reporting
-
-## Strategia di Risoluzione
-
-La strategia di risoluzione per gli script git subtree si basa sui seguenti principi:
-
-1. **Comprensione della funzionalità**: Comprendere appieno lo scopo e la funzionalità di ogni script
-2. **Valutazione della versione più robusta**: Identificare quale versione offre la gestione più completa e sicura dei subtree
-3. **Mantenimento della flessibilità**: Preferire le implementazioni che offrono maggiore flessibilità in termini di parametri e configurazioni
-4. **Compatibilità con le pratiche di Git**: Assicurarsi che gli script seguano le migliori pratiche per la gestione dei subtree
-
-## Implementazione della Soluzione
-
-### git_pull_subtree_org.sh
-
-La soluzione ottimale è mantenere la versione che accetta 3 parametri, ma con gestione flessibile:
-
-```bash
-#!/bin/bash
-
-source ./bashscripts/lib/custom.sh
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# Validate input
-if [ $# -lt 2 ] || [ $# -gt 3 ]; then
-    log "error" "Parametri errati"
-    log "info" "Uso: $0 <path> <remote_repo> [branch]"
-    exit 1
-fi
-
-LOCAL_PATH="$1"
-REMOTE_REPO="$2"
-BRANCH="${3:-main}"  # Usa il terzo parametro se fornito, altrimenti "main"
-```
-
-Questo approccio:
-- Mantiene la compatibilità con gli script esistenti che potrebbero passare solo 2 parametri
-- Offre la flessibilità di specificare un branch personalizzato
-- Migliora la robustezza gestendo correttamente i casi edge
-
-### git_pull_subtrees.sh.old
-
-**Perché è stato modificato** (Aprile 2025):
-- Rimozione delle ambiguità causate da merge incompleti e marker di conflitto annidati
-- Preservazione dell'intento originale dello script per riferimento futuro
-- Mantenimento nella directory .old_scripts come documentazione storica
-
-**Cosa è stato fatto**:
-- Eliminati tutti i marker di conflitto git e i messaggi di debug
-- Mantenuta una singola versione funzionale dello script
-- Documentato nella README della directory .old_scripts
-
-**Valore architetturale**:
-Il valore principale di questa risoluzione è documentativo, mantenendo la leggibilità del codice originale senza i disturbi dei marker di conflitto, pur conservando la logica della versione archiviata come riferimento.
-
-## File con Conflitti Risolti
-
-### git_pull_subtree_org.sh
-
-**Perché è stato modificato**:
-- Miglioramento della flessibilità nella gestione dei branch
-- Ottimizzazione dell'interazione con repository remote
-- Standardizzazione dell'approccio di gestione dei subtree
-
-**Cosa è stato fatto**:
-- Reso opzionale il terzo parametro (branch) con valore predefinito "main"
-- Consolidata l'implementazione per garantire compatibilità con diverse configurazioni
-- Migliorata la gestione degli errori per evitare interruzioni impreviste
-
-### git_pull_subtrees.sh.old
-
-**Perché è stato modificato** (Aprile 2025):
-- Rimozione delle ambiguità causate da merge incompleti e marker di conflitto annidati
-- Preservazione dell'intento originale dello script per riferimento futuro
-- Mantenimento nella directory .old_scripts come documentazione storica
-
-**Cosa è stato fatto**:
-- Eliminati tutti i marker di conflitto git e i messaggi di debug
-- Mantenuta una singola versione funzionale dello script
-- Documentato nella README della directory .old_scripts
-
-**Valore architetturale**:
-Il valore principale di questa risoluzione è documentativo, mantenendo la leggibilità del codice originale senza i disturbi dei marker di conflitto, pur conservando la logica della versione archiviata come riferimento.
-
-## Considerazioni Importanti
-
-1. **Test approfonditi**: Testare accuratamente gli script dopo la risoluzione
-2. **Documentazione**: Aggiornare la documentazione con le modifiche apportate
-3. **Segnalazioni agli sviluppatori**: Informare gli sviluppatori delle modifiche alla firma dei metodi
-
-## Collegamenti
-
-- [Documentazione Git Subtree](https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging)
-- [Documentazione sulla Risoluzione dei Conflitti Bash](raccolta-diagnostica.md#conflict-resolution-bash-e477743e4d)
-- [Documentazione degli Script Git](raccolta-strumenti.md#git-scripts-fa73c7fa7f)
-- [Documentazione Generale sulla Risoluzione dei Conflitti](../../docs/bashscripts_conflict_resolution.md)
-5338a990 (.)
+**Collegamenti**
 
 - **Documentazione concisa**: Istruzioni chiare e dirette
 - **Documentazione concisa**: Istruzioni chiare e dirette
 - **Documentazione concisa**: Istruzioni chiare e dirette
 
+**DRY (Don't Repeat Yourself)**
 
-
-
-
-
-# Risoluzione dei Conflitti negli Script Git Subtree
-
-## Problema
-
-Durante lo sviluppo del progetto sono stati identificati diversi script di gestione git subtree con conflitti di merge non risolti. Questi script sono fondamentali per la corretta gestione dei sottoprogetti e la sincronizzazione tra repository. I conflitti presenti impediscono il corretto funzionamento degli script e potrebbero causare problemi di integrità nel repository.
-
-## Script con Conflitti Identificati
-
-I seguenti script relativi ai git subtree contengono marker di conflitto Git:
-
-1. `bashscripts/git_pull_subtree_org.sh` - Script per pull da repository remoti di organizzazione
-2. `bashscripts/git_pull_subtrees.sh.old` - Versione precedente dello script per pull di tutti i subtree
-3. `bashscripts/git_sync_subtree.sh.old` - Versione precedente dello script per sincronizzazione dei subtree
-
-## Analisi dei Conflitti
-
-### git_pull_subtree_org.sh
-
-Il file presenta conflitti nella validazione dei parametri di input e nella gestione delle variabili:
-
-1. **Versione 1**: Richiede 2 parametri (path e remote_repo)
-2. **Versione 2**: Richiede 3 parametri (path, remote_repo e branch)
-
-### git_pull_subtrees.sh.old
-
-Questo file presenta conflitti multipli e annidati che riguardano:
-
-1. **Struttura di controllo del flusso**: Duplicazione dell'intero script con marker di conflitto annidati a diversi livelli
-2. **Gestione del logging**: Messaggi di debug durante la risoluzione dei conflitti misti al codice effettivo
-3. **Integrazione con branch remoti**: Differenze nel modo in cui vengono gestiti i branch remoti (origin/dev vs 43df3e0)
-
-### git_sync_subtree.sh.old
-
-Questo file presenta conflitti similari a quelli di git_pull_subtrees.sh.old:
-
-1. **Struttura di controllo del flusso**: Differenze nella gestione del flusso di esecuzione
-2. **Gestione degli errori**: Differenze nell'implementazione dell'error handling
-3. **Logging**: Differenze nelle funzionalità di logging e reporting
-
-## Strategia di Risoluzione
-
-La strategia di risoluzione per gli script git subtree si basa sui seguenti principi:
-
-1. **Comprensione della funzionalità**: Comprendere appieno lo scopo e la funzionalità di ogni script
-2. **Valutazione della versione più robusta**: Identificare quale versione offre la gestione più completa e sicura dei subtree
-3. **Mantenimento della flessibilità**: Preferire le implementazioni che offrono maggiore flessibilità in termini di parametri e configurazioni
-4. **Compatibilità con le pratiche di Git**: Assicurarsi che gli script seguano le migliori pratiche per la gestione dei subtree
-
-## Implementazione della Soluzione
-
-### git_pull_subtree_org.sh
-
-La soluzione ottimale è mantenere la versione che accetta 3 parametri, ma con gestione flessibile:
-
-```bash
-#!/bin/bash
-
-source ./bashscripts/lib/custom.sh
-# Validate input
-if [ $# -lt 2 ] || [ $# -gt 3 ]; then
-    log "error" "Parametri errati"
-    log "info" "Uso: $0 <path> <remote_repo> [branch]"
-    exit 1
-fi
-
-LOCAL_PATH="$1"
-REMOTE_REPO="$2"
-BRANCH="${3:-main}"  # Usa il terzo parametro se fornito, altrimenti "main"
-```
-
-Questo approccio:
-- Mantiene la compatibilità con gli script esistenti che potrebbero passare solo 2 parametri
-- Offre la flessibilità di specificare un branch personalizzato
-- Migliora la robustezza gestendo correttamente i casi edge
-
-### git_pull_subtrees.sh.old
-
-**Perché è stato modificato** (Aprile 2025):
-- Rimozione delle ambiguità causate da merge incompleti e marker di conflitto annidati
-- Preservazione dell'intento originale dello script per riferimento futuro
-- Mantenimento nella directory .old_scripts come documentazione storica
-
-**Cosa è stato fatto**:
-- Eliminati tutti i marker di conflitto git e i messaggi di debug
-- Mantenuta una singola versione funzionale dello script
-- Documentato nella README della directory .old_scripts
-
-**Valore architetturale**:
-Il valore principale di questa risoluzione è documentativo, mantenendo la leggibilità del codice originale senza i disturbi dei marker di conflitto, pur conservando la logica della versione archiviata come riferimento.
-
-## File con Conflitti Risolti
-
-### git_pull_subtree_org.sh
-
-**Perché è stato modificato**:
-- Miglioramento della flessibilità nella gestione dei branch
-- Ottimizzazione dell'interazione con repository remote
-- Standardizzazione dell'approccio di gestione dei subtree
-
-**Cosa è stato fatto**:
-- Reso opzionale il terzo parametro (branch) con valore predefinito "main"
-- Consolidata l'implementazione per garantire compatibilità con diverse configurazioni
-- Migliorata la gestione degli errori per evitare interruzioni impreviste
-
-### git_pull_subtrees.sh.old
-
-**Perché è stato modificato** (Aprile 2025):
-- Rimozione delle ambiguità causate da merge incompleti e marker di conflitto annidati
-- Preservazione dell'intento originale dello script per riferimento futuro
-- Mantenimento nella directory .old_scripts come documentazione storica
-
-**Cosa è stato fatto**:
-- Eliminati tutti i marker di conflitto git e i messaggi di debug
-- Mantenuta una singola versione funzionale dello script
-- Documentato nella README della directory .old_scripts
-
-**Valore architetturale**:
-Il valore principale di questa risoluzione è documentativo, mantenendo la leggibilità del codice originale senza i disturbi dei marker di conflitto, pur conservando la logica della versione archiviata come riferimento.
-
-## Considerazioni Importanti
-
-1. **Test approfonditi**: Testare accuratamente gli script dopo la risoluzione
-2. **Documentazione**: Aggiornare la documentazione con le modifiche apportate
-3. **Segnalazioni agli sviluppatori**: Informare gli sviluppatori delle modifiche alla firma dei metodi
-
-## Collegamenti
-
-- [Documentazione Git Subtree](https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging)
-- [Documentazione sulla Risoluzione dei Conflitti Bash](raccolta-diagnostica.md#conflict-resolution-bash-e477743e4d)
-- [Documentazione degli Script Git](raccolta-strumenti.md#git-scripts-fa73c7fa7f)
-- [Documentazione Generale sulla Risoluzione dei Conflitti](../../docs/bashscripts_conflict_resolution.md)
-f000df5 (.)
-
-
-## Problema
-
-Durante lo sviluppo del progetto sono stati identificati diversi script di gestione git subtree con conflitti di merge non risolti. Questi script sono fondamentali per la corretta gestione dei sottoprogetti e la sincronizzazione tra repository. I conflitti presenti impediscono il corretto funzionamento degli script e potrebbero causare problemi di integrità nel repository.
-
-## Script con Conflitti Identificati
-
-I seguenti script relativi ai git subtree contengono marker di conflitto Git:
-
-1. `bashscripts/git_pull_subtree_org.sh` - Script per pull da repository remoti di organizzazione
-2. `bashscripts/git_pull_subtrees.sh.old` - Versione precedente dello script per pull di tutti i subtree
-3. `bashscripts/git_sync_subtree.sh.old` - Versione precedente dello script per sincronizzazione dei subtree
-
-## Analisi dei Conflitti
-
-### git_pull_subtree_org.sh
-
-Il file presenta conflitti nella validazione dei parametri di input e nella gestione delle variabili:
-
-1. **Versione 1**: Richiede 2 parametri (path e remote_repo)
-2. **Versione 2**: Richiede 3 parametri (path, remote_repo e branch)
-
-### git_pull_subtrees.sh.old
-
-Questo file presenta conflitti multipli e annidati che riguardano:
-
-1. **Struttura di controllo del flusso**: Duplicazione dell'intero script con marker di conflitto annidati a diversi livelli
-2. **Gestione del logging**: Messaggi di debug durante la risoluzione dei conflitti misti al codice effettivo
-3. **Integrazione con branch remoti**: Differenze nel modo in cui vengono gestiti i branch remoti (origin/dev vs 43df3e0)
-
-### git_sync_subtree.sh.old
-
-Questo file presenta conflitti similari a quelli di git_pull_subtrees.sh.old:
-
-1. **Struttura di controllo del flusso**: Differenze nella gestione del flusso di esecuzione
-2. **Gestione degli errori**: Differenze nell'implementazione dell'error handling
-3. **Logging**: Differenze nelle funzionalità di logging e reporting
-
-## Strategia di Risoluzione
-
-La strategia di risoluzione per gli script git subtree si basa sui seguenti principi:
-
-1. **Comprensione della funzionalità**: Comprendere appieno lo scopo e la funzionalità di ogni script
-2. **Valutazione della versione più robusta**: Identificare quale versione offre la gestione più completa e sicura dei subtree
-3. **Mantenimento della flessibilità**: Preferire le implementazioni che offrono maggiore flessibilità in termini di parametri e configurazioni
-4. **Compatibilità con le pratiche di Git**: Assicurarsi che gli script seguano le migliori pratiche per la gestione dei subtree
-
-## Implementazione della Soluzione
-
-### git_pull_subtree_org.sh
-
-La soluzione ottimale è mantenere la versione che accetta 3 parametri, ma con gestione flessibile:
-
-```bash
-#!/bin/bash
-
-source ./bashscripts/lib/custom.sh
-# Validate input
-if [ $# -lt 2 ] || [ $# -gt 3 ]; then
-    log "error" "Parametri errati"
-    log "info" "Uso: $0 <path> <remote_repo> [branch]"
-    exit 1
-fi
-
-LOCAL_PATH="$1"
-REMOTE_REPO="$2"
-BRANCH="${3:-main}"  # Usa il terzo parametro se fornito, altrimenti "main"
-```
-
-Questo approccio:
-- Mantiene la compatibilità con gli script esistenti che potrebbero passare solo 2 parametri
-- Offre la flessibilità di specificare un branch personalizzato
-- Migliora la robustezza gestendo correttamente i casi edge
-
-### git_pull_subtrees.sh.old
-
-**Perché è stato modificato** (Aprile 2025):
-- Rimozione delle ambiguità causate da merge incompleti e marker di conflitto annidati
-- Preservazione dell'intento originale dello script per riferimento futuro
-- Mantenimento nella directory .old_scripts come documentazione storica
-
-**Cosa è stato fatto**:
-- Eliminati tutti i marker di conflitto git e i messaggi di debug
-- Mantenuta una singola versione funzionale dello script
-- Documentato nella README della directory .old_scripts
-
-**Valore architetturale**:
-Il valore principale di questa risoluzione è documentativo, mantenendo la leggibilità del codice originale senza i disturbi dei marker di conflitto, pur conservando la logica della versione archiviata come riferimento.
-
-## File con Conflitti Risolti
-
-### git_pull_subtree_org.sh
-
-**Perché è stato modificato**:
-- Miglioramento della flessibilità nella gestione dei branch
-- Ottimizzazione dell'interazione con repository remote
-- Standardizzazione dell'approccio di gestione dei subtree
-
-**Cosa è stato fatto**:
-- Reso opzionale il terzo parametro (branch) con valore predefinito "main"
-- Consolidata l'implementazione per garantire compatibilità con diverse configurazioni
-- Migliorata la gestione degli errori per evitare interruzioni impreviste
-
-### git_pull_subtrees.sh.old
-
-**Perché è stato modificato** (Aprile 2025):
-- Rimozione delle ambiguità causate da merge incompleti e marker di conflitto annidati
-- Preservazione dell'intento originale dello script per riferimento futuro
-- Mantenimento nella directory .old_scripts come documentazione storica
-
-**Cosa è stato fatto**:
-- Eliminati tutti i marker di conflitto git e i messaggi di debug
-- Mantenuta una singola versione funzionale dello script
-- Documentato nella README della directory .old_scripts
-
-**Valore architetturale**:
-Il valore principale di questa risoluzione è documentativo, mantenendo la leggibilità del codice originale senza i disturbi dei marker di conflitto, pur conservando la logica della versione archiviata come riferimento.
-
-## Considerazioni Importanti
-
-1. **Test approfonditi**: Testare accuratamente gli script dopo la risoluzione
-2. **Documentazione**: Aggiornare la documentazione con le modifiche apportate
-3. **Segnalazioni agli sviluppatori**: Informare gli sviluppatori delle modifiche alla firma dei metodi
-
-## Collegamenti
-
-- [Documentazione Git Subtree](https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging)
-- [Documentazione sulla Risoluzione dei Conflitti Bash](raccolta-diagnostica.md#conflict-resolution-bash-e477743e4d)
-- [Documentazione degli Script Git](raccolta-strumenti.md#git-scripts-fa73c7fa7f)
-- [Documentazione Generale sulla Risoluzione dei Conflitti](../../docs/bashscripts_conflict_resolution.md)
-- [Archivio degli Script con Conflitti Risolti](../.old_scripts/README.md)
-
-## Principi Applicati
-
-### DRY (Don't Repeat Yourself)
 - **Script centralizzati**: Funzioni comuni condivise
 - **Configurazione unificata**: Parametri standardizzati
 - **Logging standardizzato**: Formato unificato per tutti gli script
 
-### KISS (Keep It Simple, Stupid)
+**KISS (Keep It Simple, Stupid)**
+
 - **Struttura lineare**: Script semplici e comprensibili
 - **Gestione errori chiara**: Messaggi di errore informativi
 - **Documentazione concisa**: Istruzioni chiare e dirette
@@ -8774,155 +5938,7 @@ Il valore principale di questa risoluzione è documentativo, mantenendo la leggi
 
 Fonte `git-management/git_subtree_error_resolution.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git subtree error resolution"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git subtree error resolution"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# 🚀 Gestione Errori Git Subtree
-
-## 📋 Struttura del Sistema
-
-Il sistema di gestione dei subtree è composto da tre componenti principali:
-
-1. `git_sync_subtree.sh` - Script principale di sincronizzazione
-2. `git_push_subtree.sh` - Gestore delle operazioni di push
-3. `git_pull_subtree.sh` - Gestore delle operazioni di pull
-
-## 🔄 Flusso Operativo
-
-### 1. Script Principale (`git_sync_subtree.sh`)
-- **Input**: `<path>` e `<remote_repo>`
-- **Preparazione**:
-  - Normalizzazione CRLF
-  - Impostazione permessi
-- **Sequenza**:
-  1. Push subtree
-  2. Pull subtree
-
-### 2. Push Script (`git_push_subtree.sh`)
-Esegue una sequenza complessa di operazioni:
-```bash
-1. git add -A && git commit -am "."
-2. git push -u origin $REMOTE_BRANCH
-3. git subtree push -P $LOCAL_PATH $REMOTE_REPO $REMOTE_BRANCH
-4. git push -f $REMOTE_REPO $(git subtree split --prefix=$LOCAL_PATH):$REMOTE_BRANCH
-5. git subtree split --prefix=$LOCAL_PATH -b $TEMP_BRANCH
-6. git push -f $REMOTE_REPO $TEMP_BRANCH:$REMOTE_BRANCH
-7. git branch -D $TEMP_BRANCH
-8. git subtree push -P $LOCAL_PATH $REMOTE_REPO $REMOTE_BRANCH
-9. git rebase --rebase-merges --strategy subtree $REMOTE_BRANCH
-```
-
-### 3. Pull Script (`git_pull_subtree.sh`)
-Esegue una sequenza con fallback:
-```bash
-1. git subtree pull -P $LOCAL_PATH $REMOTE_REPO $REMOTE_BRANCH --squash
-2. Se fallisce, prova: git subtree pull -P $LOCAL_PATH $REMOTE_REPO $REMOTE_BRANCH
-3. Se fallisce ancora:
-   - git fetch $REMOTE_REPO $REMOTE_BRANCH --depth=1
-   - git merge -s subtree FETCH_HEAD --allow-unrelated-histories
-4. git rebase --rebase-merges --strategy subtree $REMOTE_BRANCH
-```
-
-## 🚨 Analisi Errori Comuni
-
-### 1. Errore: Prefix Mancante
-```
-fatal: you must provide the --prefix option
-```
-
-**Causa**: Variabili `LOCAL_PATH` o `REMOTE_REPO` non definite
-
-**Soluzione**:
-```bash
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# Verifica variabili
-if [ -z "$LOCAL_PATH" ] || [ -z "$REMOTE_REPO" ]; then
-    echo "❌ Error: Missing required variables"
-    exit 1
-fi
-```
-
-### 2. Errore: Push Rejected
-```
-! [rejected] dev -> dev (non-fast-forward)
-```
-
-**Causa**: Questo errore si verifica nella sequenza di push quando ci sono divergenze tra il repository locale e remoto.
-
-**Soluzione**:
-1. Prima del push, assicurarsi che il repository locale sia aggiornato:
-```bash
-git fetch origin $REMOTE_BRANCH
-git merge origin/$REMOTE_BRANCH --allow-unrelated-histories
-```
-
-2. Modificare la sequenza di push per gestire meglio i conflitti:
-```bash
-if ! git push -u origin "$REMOTE_BRANCH"; then
-    git pull --rebase origin "$REMOTE_BRANCH"
-    git push -u origin "$REMOTE_BRANCH"
-fi
-```
-
-## Best Practices per l'Uso
-
-1. **Prima dell'Esecuzione**:
-   - Committare o stashare modifiche pendenti
-   - Assicurarsi di essere sul branch corretto
-   - Verificare lo stato del repository remoto
-
-2. **Durante l'Esecuzione**:
-   - Monitorare l'output per errori specifici
-   - Non interrompere gli script durante l'esecuzione
-
-3. **Dopo l'Esecuzione**:
-   - Verificare lo stato del subtree
-   - Controllare la storia dei commit
-   - Verificare la sincronizzazione con il remote
-
-## Note sulla Manutenzione
-
-1. Gli script utilizzano una strategia aggressiva con `--force` push in alcuni casi
-2. Il rebase viene utilizzato per mantenere una storia pulita
-3. Sono implementati meccanismi di fallback per il pull
-4. La gestione degli errori potrebbe essere migliorata con più logging
-
-## Suggerimenti per il Debugging
-
-1. Aggiungere `set -x` all'inizio degli script per debug verbose
-2. Implementare logging più dettagliato
-3. Verificare i permessi degli script
+Testo uguale o quasi a [git subtree error resolution](#git-subtree-error-resolution-036d7ef9e1), [git subtree error resolution](#git-subtree-error-resolution-8d6002336d). Originale: `git cat-file -p 998bcb786b9c50df88d0a1fb1b6d77e757b04f6f`.
 
 
 <a id="sync-subtrees-4e9b141147"></a>
@@ -8930,22 +5946,6 @@ fi
 ## sync subtrees
 
 Fonte `github/sync-subtrees.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "sync subtrees"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "sync subtrees"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # GitHub Action: Sync Subtrees
 
@@ -8981,22 +5981,6 @@ The action will automatically pick up the new subtree and add it to the reposito
 ## workflow errors
 
 Fonte `github/workflow-errors.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "workflow errors"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "workflow errors"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # GitHub Workflow Errors
 
@@ -9116,22 +6100,6 @@ This error usually means one of the following:
 
 Fonte `install/app.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "app"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "app"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 ~~~ php
 <?php
 
@@ -9151,22 +6119,6 @@ return [
 ## env
 
 Fonte `install/env.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "env"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "env"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 ~~~ bash
 DEBUGBAR_ENABLED=true
@@ -9201,22 +6153,6 @@ PHP_CS_FIXER_IGNORE_ENV=true
 ## install from zero
 
 Fonte `install/install-from-zero.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "install from zero"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "install from zero"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 #Install from zero
 
@@ -9418,22 +6354,6 @@ composer update -W (--with-all-dependencies)
 
 Fonte `install/metatag.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "metatag"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "metatag"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 ~~~ php
 <?php
 declare(strict_types=1);
@@ -9477,22 +6397,6 @@ return [
 
 Fonte `install/xra.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "xra"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "xra"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 ~~~ php
 <?php
 
@@ -9521,22 +6425,6 @@ return [
 
 Fonte `install/zsh.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "zsh"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "zsh"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 link: https://www.reddit.com/r/bash/comments/12lz3kb/is_it_possible_to_make_zsh_look_like_gitbash/
 
 touch ~/.zshrc
@@ -9556,22 +6444,6 @@ PROMPT='%F{green}%n@%m%f %F{magenta}arm64 %F{yellow}%~ %F{cyan}${vcs_info_msg_0_
 ## activitylog
 
 Fonte `it/config/activitylog.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "activitylog"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "activitylog"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 <?php
 
@@ -9633,22 +6505,6 @@ return [
 
 Fonte `it/config/app.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "app"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "app"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 ~~~php
 return [
     'timezone' => 'Europe/Rome',
@@ -9666,22 +6522,6 @@ return [
 ## event sourcing
 
 Fonte `it/config/event-sourcing.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "event sourcing"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "event sourcing"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 <?php
 
@@ -9820,22 +6660,6 @@ return [
 
 Fonte `it/config/exchanges.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "exchanges"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "exchanges"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 <?php
 
 declare(strict_types=1);
@@ -9855,22 +6679,6 @@ return [
 ## filesystems
 
 Fonte `it/config/filesystems.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "filesystems"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "filesystems"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 <?php
 
@@ -10006,56 +6814,12 @@ return [
 
 Fonte `it/config/metatag.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [metatag](#metatag-1f90b63cf5). Originale: `git cat-file -p 4bb27da9c749c4b221ff72d276824afe9ebdc6ae`.
 
-~~~yaml
-title: "metatag"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "metatag"
-issues: []
-discussions: []
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
-
-<?php
-
-declare(strict_types=1);
-
-return [
-    'title' => '',
-    'sitename' => '',
     'logo_header' => 'ptv::img/logo.png',
     'logo_header_dark' => 'ptv::img/icon.png',
-    'subtitle' => '',
-    'sottotitolo_comune' => '',
-    'generator' => '',
-    'charset' => 'UTF-8',
-    'author' => '',
-    'description' => '',
-    'keywords' => '',
-    'nome_regione' => '',
-    'nome_comune' => '',
-    'site_title' => '',
-    'logo_img' => '',
-    'logo_footer_img' => '',
-    'logo_alt' => 'Logo',
-    'hide_megamenu' => false,
-    'hero_type' => 'with_megamenu_bottom',
-    'facebook_href' => 'aa',
-    'twitter_href' => '',
-    'youtube_href' => '',
-    'fastlink' => false,
-    'color_primary' => '#0071b0',
-    'color_title' => 'white',
-    'color_megamenu' => '#d60021',
-    'color_hamburger' => '#000',
-    'color_banner' => '#000',
-];
 
 
 <a id="modules-statuses-68d904e8f7"></a>
@@ -10063,22 +6827,6 @@ return [
 ## modules statuses
 
 Fonte `it/config/modules-statuses.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "modules statuses"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "modules statuses"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 {
     "Notify": true,
@@ -10097,22 +6845,6 @@ status: draft
 
 Fonte `it/config/morph-map.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "morph map"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "morph map"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 <?php
 
 
@@ -10125,22 +6857,6 @@ return ['user' => \Modules\Xot\Datas\XotData::make()->getUserClass()];
 ## passport
 
 Fonte `it/config/passport.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "passport"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "passport"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 <?php
 
@@ -10216,22 +6932,6 @@ return [
 
 Fonte `it/config/services.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "services"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "services"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 <?php
 
 declare(strict_types=1);
@@ -10277,22 +6977,6 @@ return [
 
 Fonte `it/config/social.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "social"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "social"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 <?php
 
 declare(strict_types=1);
@@ -10326,22 +7010,6 @@ return [
 
 Fonte `it/config/xra.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "xra"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "xra"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 <?php
 
 declare(strict_types=1);
@@ -10368,25 +7036,6 @@ return [
 
 Fonte `it/project-configurations.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "project configurations"
-issues: []
-discussions: []
-title: Configurazione progetti
-description: Configurazione progetti
-extends: _layouts.documentation
-section: content
-status: draft
-~~~
-
-</details>
-
 # Configurazione progetti {#configurazione-progetti}
 
 Con lo stessa struttura è possibile avere varie configurazioni per gestire più progetti.
@@ -10412,20 +7061,9 @@ quindi tutti i file di configurazione che interessano al progetto che verrà pub
 
 Fonte `llm-wiki/AGENTS.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Agenti: wiki Geo"
-type: reference
-created: 2026-09-26
-updated: 2026-12-16
-~~~
-
-</details>
-
 # AGENTS.md — wiki Geo
 
-Fonte canonica: [istruzioni per le wiki di moduli e temi](../../../../../../docs/project/llm-wiki-qmd-workflow.md).
+Fonte canonica: [istruzioni per le wiki di moduli e temi](../../../../../../docs/progetto/project/llm-wiki-qmd-workflow.md).
 
 Conserva le fonti grezze in `docs/raw/`. Aggiorna la wiki locale con riferimenti verificabili, frontmatter YAML e collegamenti agli indici.
 
@@ -10435,24 +7073,6 @@ Conserva le fonti grezze in `docs/raw/`. Aggiorna la wiki locale con riferimenti
 ## Agent instructions
 
 Fonte `llm-wiki/agents.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Agent instructions"
-type: reference
-tags: [agents, coding-agent, llm-wiki]
-created: 2026-07-01
-updated: 2026-07-01
-qmd: "istruzioni agenti LLM wiki modulo"
-issues: []
-discussions: []
-related:
-  - ./coding-agent-manifests.md
-status: draft
-~~~
-
-</details>
 
 # Geo Module LLM Wiki Agent Instructions
 
@@ -10603,22 +7223,6 @@ Related:
 ## esempi practici mcp
 
 Fonte `mcp/esempi-practici-mcp.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "esempi practici mcp"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "esempi practici mcp"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Model Context Protocol (MCP) – Guida Pratica e Best Practice
 
@@ -10856,25 +7460,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/MCP_SERVER_R
 
 Fonte `mcp-server-recommended.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "mcp server recommended"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "mcp server recommended"
-issues: []
-discussions: []
-module: theme
-topic: mcp-server-recommended
-canonical: ../../../Themes/docs/shared-components/MCP_SERVER_RECOMMENDED-Modules.md
-status: stub
-~~~
-
-</details>
-
 See canonical documentation: ../../../Themes/docs/shared-components/MCP_SERVER_RECOMMENDED-Modules.md
 
 
@@ -10883,22 +7468,6 @@ See canonical documentation: ../../../Themes/docs/shared-components/MCP_SERVER_R
 ## mcp tools integration
 
 Fonte `mcp-tools-integration.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "mcp tools integration"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "mcp tools integration"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # MCP Tools Integration — Geo Module
 
@@ -11115,22 +7684,6 @@ Copy relevant configs from project root `docs/`:
 
 Fonte `mcp_server_recommended.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "mcp server recommended"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: mcp server recommended
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # MCP Server Consigliati per il Modulo Geo
 
 ## Scopo del Modulo
@@ -11160,7 +7713,7 @@ Gestione dati geografici, mappe e geolocalizzazione.
 
 ## mcp server recommended uppercase
 
-Fonte `mcp_server_recommended_uppercase.md`
+Fonte `mcp_server_recommended_uppercase.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -11179,46 +7732,24 @@ superseded_by: mcp_server_recommended.md
 
 </details>
 
-# MCP Server Consigliati per il Modulo Geo
-
-## Scopo del Modulo
-Gestione dati geografici, mappe e geolocalizzazione.
-
-## Server MCP Consigliati
-- `fetch`: Per recupero dati geografici da API esterne.
-- `memory`: Per caching temporaneo di dati geospaziali.
-- `filesystem`: Per gestione file geojson, shapefile, ecc.
-
-## Configurazione Minima Esempio
-```json
-{
-  "mcpServers": {
-    "fetch": { "command": "npx", "args": ["-y", "@modelcontextprotocol/server-fetch"] },
-    "memory": { "command": "npx", "args": ["-y", "@modelcontextprotocol/server-memory"] },
-    "filesystem": { "command": "npx", "args": ["-y", "@modelcontextprotocol/server-filesystem"] }
-  }
-}
-```
-
-## Note
-- Estendi la configurazione se il modulo gestisce analisi geospaziali avanzate.
+Testo uguale o quasi a [mcp server recommended](#mcp-server-recommended-1a40b1adf4). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-strumenti.md`.
 
 
 <a id="mcp-tools-integration-666644f054"></a>
 
-## mcp tools integration
+## MCP Tools Integration — Geo Module
 
-Fonte `mcp_tools_integration.md`
+Fonte `mcp_tools_integration.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
 ~~~yaml
-title: "mcp tools integration"
+title: "MCP Tools Integration"
 type: note
 tags: [documentation]
 created: 2026-09-26
-updated: 2026-09-26
-qmd: "mcp tools integration"
+updated: 2026-11-23
+qmd: "MCP Tools Integration"
 issues: []
 discussions: []
 status: superseded
@@ -11227,213 +7758,12 @@ superseded_by: mcp-tools-integration.md
 
 </details>
 
-# MCP Tools Integration — Geo Module
+Testo uguale o quasi a [mcp tools integration](#mcp-tools-integration-b3eab5debf), [Modulo Geo](../argomenti/architettura.md#module-geo-1-31f1def846). Originale: `git cat-file -p 6ee696230ef4727c81b7fc0d2264e23407d2a72b`.
 
-**Data:** 2026-06-03
-**Scope:** AI-powered UI/UX tools for map and geolocation features
-**Related:** `docs/mcp-tools-master-guide.md`
+Righe presenti solo qui:
 
----
-
-## Overview
-
-This document describes how MCP (Model Context Protocol) tools integrate with the Geo module for enhanced UI/UX development.
-
----
-
-## Recommended Tools for Geo Module
-
-### 1. Playwright MCP
-
-**Purpose:** Automated testing of map-lit component
-
-**Usage:**
-```bash
-# Test map rendering
-npx @playwright/mcp@latest
-```
-
-**Prompts:**
-```
-Navigate to http://127.0.0.1:8000/it/# and verify map-lit is visible
-Check that markers load from /data/tickets.json
-Verify cluster behavior on zoom
-```
-
-**Configuration:** See `docs/playwright-mcp-config.json`
-
----
-
-### 2. Impeccable
-
-**Purpose:** Design refinement for map components
-
-**Commands:**
-```
-/impeccable polish the map legend
-/impeccable critique the cluster hover interactions
-/impeccable layout fix the map container spacing
-/impeccable colorize add strategic colors to marker pins
-```
-
-**Anti-Patterns to Avoid:**
-- No gray text on colored map markers
-- Verify contrast on popup content
-- Smooth transitions for cluster animations (150-300ms)
-- prefers-reduced-motion support
-
----
-
-### 3. UI UX Pro Max
-
-**Purpose:** Design system generation for map components
-
-**Prompts:**
-```
-Generate a design system for the Geo module map component
-Focus on: interactive markers, cluster visualization, filter integration
-Style: Clean, accessible, mobile-responsive
-```
-
-**Expected Output:**
-- Color palette for marker states (pending/in-progress/completed)
-- Typography for map popups
-- Spacing for legend and controls
-- Responsive breakpoints
-
----
-
-### 4. Flowbite MCP
-
-**Purpose:** UI components for map controls and sidebar
-
-**Components Useful for Geo:**
-- Dropdowns for filter menus
-- Modals for marker details
-- Buttons for map controls
-- Cards for location info
-- Tooltips for marker hover
-
-**Prompts:**
-```
-Create a Flowbite dropdown for map filter types
-Generate a responsive sidebar for map legend using Flowbite
-Build a modal component for ticket details popup
-```
-
----
-
-## Integration Examples
-
-### Map Legend with Impeccable
-
-```
-/impeccable polish the map legend component
-Requirements:
-- Collapsible design
-- Shows status colors (not types)
-- Matches Sixteen theme
-- Mobile-responsive
-```
-
-### Marker Clusters with UI UX Pro Max
-
-```
-/ui-ux-pro-max Design marker cluster visualization
-Context:
-- Using Leaflet.markercluster
-- Status colors: pending (orange), in-progress (blue), completed (green)
-- Need hover states
-- Accessibility: WCAG AA
-```
-
-### Filter Sidebar with Flowbite
-
-```
-use flowbite mcp to create a collapsible filter sidebar
-Requirements:
-- Checkbox filters for ticket types
-- Mobile drawer on small screens
-- Smooth transitions
-- Accessible focus states
-```
-
----
-
-## Testing with Playwright MCP
-
-### Map Component Tests
-
-```
-Navigate to http://127.0.0.1:8000/it/#
-Verify map-lit element is visible
-Check that at least 10 markers are loaded
-Verify cluster groups are visible at default zoom
-Click on a cluster and verify zoom-in
-Click on a marker and verify popup opens
-```
-
-### Legend Tests
-
-```
-Navigate to http://127.0.0.1:8000/it/#
-Verify map legend is visible
-Check that legend shows status colors
-Verify legend is collapsible on mobile
-```
-
----
-
-## Configuration Files
-
-Copy relevant configs from project root `docs/`:
-
-| File | Purpose |
-|------|---------|
-| `playwright-mcp-config.json` | Browser automation |
-| `flowbite-mcp-config.json` | Flowbite components |
-
----
-
-## Best Practices
-
-### For Map Components
-
-1. **Accessibility First**
-   - Use Impeccable's contrast rules (≥4.5:1)
-   - Ensure keyboard navigation for controls
-   - Provide prefers-reduced-motion alternatives
-
-2. **Mobile-Responsive**
-   - Test with Playwright MCP at 375px width
-   - Use UI UX Pro Max for mobile-first design
-   - Legend collapsible on small screens
-
-3. **Performance**
-   - Use Impeccable's optimize command
-   - Lazy load map markers
-   - Debounce cluster refreshes
-
-4. **Consistent Design**
-   - Match Sixteen theme colors
-   - Use Flowbite components for controls
-   - Follow Impeccable anti-pattern rules
-
----
-
-## References
-
-- Master Guide: `docs/mcp-tools-master-guide.md`
-- Playwright MCP: `docs/playwright-mcp-setup.md`
-- Impeccable: `docs/impeccable-complete-guide.md`
-- UI UX Pro Max: `docs/ui-ux-pro-max-guide.md`
-- Flowbite MCP: `docs/flowbite-mcp-guide.md`
-
----
-
-**Status:** Documented and ready for integration
-
-**Last Updated:** 2026-06-03
+title: "MCP TOOLS INTEGRATION"
+qmd: "MCP TOOLS INTEGRATION"
 
 
 <a id="no-ai-tool-scaffold-dirs-00691c6c10"></a>
@@ -11441,22 +7771,6 @@ Copy relevant configs from project root `docs/`:
 ## No AI/tool scaffold directories in module tree
 
 Fonte `no-ai-tool-scaffold-dirs.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "no ai tool scaffold dirs"
-issues: []
-discussions: []
-title: No AI/tool scaffold directories in module tree
-status: draft
-~~~
-
-</details>
 
 # Perché queste cartelle non devono esistere qui
 
@@ -11493,22 +7807,6 @@ la cartella laravel/Modules/Geo/public/ viene gestita da laravel/Modules/Geo/vit
 ## bugfix
 
 Fonte `prompts/bugfix.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "bugfix"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "bugfix"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Bugfix
 
@@ -11954,22 +8252,6 @@ class Example {
 
 Fonte `prompts/collision.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "collision"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "collision"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Collision
 
 # Guida per la Risoluzione dei Conflitti Git - Laraxot
@@ -12312,22 +8594,6 @@ Procedi a risolvere tutti i conflitti git nei file PHP rilevati, uno dopo l’al
 
 Fonte `prompts/collision_current.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "collision current"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "collision current"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Collision Current
 
 dentro il progetto ci sono molti files con dentro <git marker>, per risolverli velocemente potresti fare uno script ,
@@ -12349,22 +8615,6 @@ gli scripts vanno in una sottocartella di bashscripts non direttamente in bashsc
 
 Fonte `prompts/continue_tomorrow.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "continue tomorrow"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "continue tomorrow"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Continue Tomorrow
 
 - Configurazioni per tenant - Isolamento dati - Directory: laravel/Modules/Tenant ### 4. Notify - Sistema di notifiche - Template e-mail - Gestione canali - Directory: laravel/Modules/Notify ### 5. Patient - Gestione pazienti - Cartelle cliniche - Appuntamenti - Directory: laravel/Modules/Patient ## Regole Fondamentali (Per TUTTI i Moduli) ### 1. Modelli - ❌ MAI estendere Model direttamente - ✅ Estendere BaseModel del proprio modulo - BaseModel deve essere nello stesso namespace dei modelli - Usare casts() invece di  per ereditare configurazioni ### 2. Resources Filament - ❌ MAI estendere classi Filament direttamente - ✅ Estendere classi XotBase* corrispondenti - Implementare getFormSchema() invece di form() - Implementare getTableColumns() invece di table() ### 3. Service Providers - ❌ MAI estendere ServiceProvider direttamente - ✅ Estendere XotBaseServiceProvider - Proprietà  DEVE essere public - Non reimplementare funzionalità di XotBaseServiceProvider ### 4. Traduzioni - Gestite tramite LangServiceProvider - Struttura: 'field' => ['label' => 'Label', 'placeholder' => '...'] - ❌ MAI usare ->label() direttamente nei form - File di traduzione per ogni modulo ### 5. Documentazione - Ogni modulo DEVE avere la sua cartella docs/ - Collegamenti bidirezionali tra docs - Documentare OGNI modifica importante - Best practices e anti-patterns per modulo ### 6. Namespace - Modules\{ModuleName} per ogni modulo - Models nello stesso namespace del BaseModel - Filament\Resources in namespace dedicato - Providers in namespace dedicato ## Pattern Comuni ### 1. Ereditarietà XotBaseModel -> ModuleBaseModel -> ConcreteModel XotBaseResource -> ConcreteResource XotBaseServiceProvider -> ModuleServiceProvider ### 2. Directory Structure Modules/ ModuleName/ app/ Models/ BaseModel.php Filament/ Resources/ Providers/ docs/ config/ resources/ lang/ routes/ ### 3. Configurazione - config/ per ogni modulo - Pubblicabile via ServiceProvider - Override per tenant supportato - Documentazione in docs/ ## Modulo Notify - Focus Attuale ### Contesto Attuale - Modulo: Notify - Namespace Base: Modules\Notify - Directory Base: laravel/Modules/Notify ### Stato Attuale - NotificationTemplate estende correttamente BaseModel - Documentazione aggiornata in docs/models.md - Implementata struttura corretta per form e table - GrapesJS in fase di integrazione ### Gerarchia di Ereditarietà Illuminate\Database\Eloquent\Model └── Modules\Xot\Models\XotBaseModel └── Modules\Notify\Models\BaseModel └── Modules\Notify\Models\NotificationTemplate ### File da Controllare 1. /laravel/Modules/Notify/app/Models/BaseModel.php 2. /laravel/Modules/Notify/app/Models/NotificationTemplate.php 3. /laravel/Modules/Notify/docs/models.md 4. /docs/regole/modelli-eloquent.md 5. /docs/regole/MEMORY.md ### Checklist per Nuovi Modelli - [ ] Verificare esistenza BaseModel nel modulo - [ ] Controllare funzionalità ereditate - [ ] Non duplicare configurazioni - [ ] Estendere BaseModel corretto - [ ] Importare dal namespace corretto ### TODO - [ ] Completare integrazione GrapesJS - [ ] Verificare tutte le estensioni nel modulo - [ ] Aggiornare documentazione per nuove funzionalità - [ ] Implementare test per template compilation ## Note Importanti - Mantenere coerenza tra moduli - Seguire pattern stabiliti - Documentare OGNI deviazione - Aggiornare questo prompt per nuovi pattern - STUDIARE la documentazione prima di ogni modifica - Mantenere il codice robusto, tipizzato e conforme a PSR-12 ## Collegamenti Chiave - /docs/architecture.md: Architettura globale - /docs/modules.md: Gestione moduli - /docs/patterns.md: Pattern comuni - Modules/*/docs/: Documentazione per modulo - [Architettura Modelli](raccolta-architettura.md#models-146bf29785) - [Struttura Moduli](raccolta-architettura.md#modules-b5aa3d0546) - [BaseModel Notify](../../../../Notify/docs/wiki/reference/raccolta-architettura.md#base-model-19ce029ab0) - [BaseModel Xot](../../laravel/Modules/Xot/docs/base-model.md) ## Prossimi Passi 1. Verificare tutti i modelli esistenti nel modulo Notify 2. Correggere eventuali estensioni errate 3. Aggiornare la documentazione 4. Implementare test per verificare il corretto funzionamento 5. Controllare la coerenza con altri moduli ## TODO Globale - [ ] Verificare tutte le estensioni in tutti i moduli - [ ] Completare documentazione per ogni modulo - [ ] Standardizzare gestione traduzioni - [ ] Implementare test per funzionalità core - [ ] Aggiornare docs con nuovi pattern - [ ] Verificare coerenza namespace
@@ -12372,27 +8622,9 @@ status: draft
 
 <a id="docs-1e29942614"></a>
 
-## docs
+## Docs
 
-Fonte `prompts/docs.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "docs"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "docs"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Docs
+Fonte `prompts/docs.md` · stato draft
 
 ```text
 # Prompt Operativo Completo per Laraxot
@@ -12458,7 +8690,7 @@ namespace Modules\{ModuleName}\Enums;
 namespace Modules\{ModuleName}\Datas;
 ```
 
-### ❌ ERRATO - Namespace con 'App'
+##### ❌ ERRATO - Namespace con 'App'
 ```php
 namespace Modules\{ModuleName}\App\Models;
 namespace Modules\{ModuleName}\App\Filament\Resources;
@@ -12469,9 +8701,9 @@ namespace Modules\{ModuleName}\App\Filament\Resources;
 "Modules\\NomeModulo\\": "Modules/NomeModulo/app/"
 ```
 
-## Ereditarietà dei Modelli
+#### Ereditarietà dei Modelli
 
-### ✅ CORRETTO - Estensione BaseModel del modulo
+##### ✅ CORRETTO - Estensione BaseModel del modulo
 ```php
 namespace Modules\{ModuleName}\Models;
 
@@ -12494,7 +8726,7 @@ class {ModelName} extends BaseModel
 }
 ```
 
-### ❌ ERRATO - Estensione diretta
+##### ❌ ERRATO - Estensione diretta
 ```php
 // Estensione diretta di Model
 class {ModelName} extends Model
@@ -12503,9 +8735,9 @@ class {ModelName} extends Model
 class {ModelName} extends XotBaseModel
 ```
 
-## Filament e Componenti UI
+#### Filament e Componenti UI
 
-### ✅ CORRETTO - XotBaseResource
+##### ✅ CORRETTO - XotBaseResource
 ```php
 namespace Modules\{ModuleName}\Filament\Resources;
 
@@ -12539,7 +8771,7 @@ class {ModelName}Resource extends XotBaseResource
 }
 ```
 
-### ❌ ERRATO - Metodi vietati
+##### ❌ ERRATO - Metodi vietati
 ```php
 // MAI usare form() direttamente
 public static function form(Form $form): Form
@@ -12557,9 +8789,9 @@ public static function getTableColumns(): array
 }
 ```
 
-## Traduzioni e Localizzazione
+#### Traduzioni e Localizzazione
 
-### ✅ CORRETTO - Struttura espansa
+##### ✅ CORRETTO - Struttura espansa
 ```php
 // Modules/{ModuleName}/lang/it/fields.php
 return [
@@ -12589,7 +8821,7 @@ return [
 ];
 ```
 
-### ❌ ERRATO - Struttura piatta
+##### ❌ ERRATO - Struttura piatta
 ```php
 // MAI struttura piatta
 return [
@@ -12605,9 +8837,9 @@ return [
 ],
 ```
 
-## Database e Migrazioni
+#### Database e Migrazioni
 
-### ✅ CORRETTO - XotBaseMigration
+##### ✅ CORRETTO - XotBaseMigration
 ```php
 <?php
 
@@ -12634,7 +8866,7 @@ return new class extends XotBaseMigration
 };
 ```
 
-### ❌ ERRATO - Migrazioni vietate
+##### ❌ ERRATO - Migrazioni vietate
 ```php
 // MAI estendere Migration direttamente
 use Illuminate\Database\Migrations\Migration;
@@ -12649,9 +8881,9 @@ public function down(): void
 // Copiare sempre la migrazione originale con nuovo timestamp
 ```
 
-## Testing e Qualità
+#### Testing e Qualità
 
-### ✅ CORRETTO - Test separati per architettura
+##### ✅ CORRETTO - Test separati per architettura
 ```php
 // Test per pagina (rendering, layout, middleware)
 class LoginTest extends TestCase
@@ -12682,7 +8914,7 @@ class LoginWidgetTest extends TestCase
 }
 ```
 
-### ❌ ERRATO - Test vietati
+##### ❌ ERRATO - Test vietati
 ```php
 // MAI usare RefreshDatabase
 class {ModelName}Test extends TestCase
@@ -12700,9 +8932,9 @@ class LoginTest extends TestCase
 }
 ```
 
-## Frontend e Componenti UI
+#### Frontend e Componenti UI
 
-### ✅ CORRETTO - Stack moderno
+##### ✅ CORRETTO - Stack moderno
 ```blade
 {{-- Volt e Folio - @volt SEMPRE primo --}}
 @volt
@@ -12718,7 +8950,7 @@ class LoginPage
 </x-layouts.app>
 ```
 
-### ❌ ERRATO - Componenti vietati
+##### ❌ ERRATO - Componenti vietati
 ```blade
 {{-- MAI layout inesistenti --}}
 <x-filament::layouts.app>
@@ -12734,9 +8966,9 @@ class LoginPage
 </div>
 ```
 
-## Enum e Casting
+#### Enum e Casting
 
-### ✅ CORRETTO - Enum con Select
+##### ✅ CORRETTO - Enum con Select
 ```php
 // Enum class
 enum {ModelName}StatusEnum: string
@@ -12762,7 +8994,7 @@ protected function casts(): array
 }
 ```
 
-### ❌ ERRATO - Array hardcoded
+##### ❌ ERRATO - Array hardcoded
 ```php
 // MAI array hardcoded per enum
 Select::make('status')
@@ -12779,9 +9011,9 @@ protected $casts = [
 
 ---
 
-# CHECKLIST OPERATIVA
+### CHECKLIST OPERATIVA
 
-## Pre-Sviluppo
+#### Pre-Sviluppo
 - [ ] Analizza tutte le cartelle docs (root e moduli) prima di ogni intervento
 - [ ] Verifica namespace senza segmento 'App'
 - [ ] Controlla estensione BaseModel del modulo
@@ -12789,7 +9021,7 @@ protected $casts = [
 - [ ] Controlla struttura traduzioni espansa
 - [ ] Verifica compliance naming convention docs
 
-## Durante Sviluppo
+#### Durante Sviluppo
 - [ ] Implementa getFormSchema() con array associativo
 - [ ] Usa NO ->label() nei componenti
 - [ ] Struttura espansa per traduzioni
@@ -12799,7 +9031,7 @@ protected $casts = [
 - [ ] Implementa test separati per architettura
 - [ ] Usa componenti nativi Filament
 
-## Post-Sviluppo
+#### Post-Sviluppo
 - [ ] PHPStan livello 9+ passato
 - [ ] Test senza RefreshDatabase
 - [ ] Controlla traduzioni in tutte le lingue (it, en, de)
@@ -12807,7 +9039,7 @@ protected $casts = [
 - [ ] Verifica helper_text diverso da placeholder
 - [ ] Controlla URL con prefisso lingua
 
-## Documentazione
+#### Documentazione
 - [ ] Aggiorna PRIMA la documentazione nel modulo specifico
 - [ ] Aggiorna i collegamenti bidirezionali nella root e nei moduli
 - [ ] Aggiorna le regole di configurazione IDE (.windsurf/rules, .cursor/rules)
@@ -12815,7 +9047,7 @@ protected $casts = [
 - [ ] Distribuisci i documenti per competenza (vedi policy Xot)
 - [ ] File docs in minuscolo (eccetto README.md)
 
-## Validazione Finale
+#### Validazione Finale
 - [ ] Usa solo percorsi relativi, MAI assoluti
 - [ ] Implementa pre-commit hooks per validazione
 - [ ] Approfondisci sempre: non fermarti alla prima soluzione
@@ -12826,35 +9058,35 @@ protected $casts = [
 
 ---
 
-# ERRORI CRITICI
+### ERRORI CRITICI
 
-## Architettura
+#### Architettura
 - ❌ Namespace con segmento 'App'
 - ❌ Estensione diretta di Model o XotBaseModel
 - ❌ MAI implementare metodo down() nelle migrazioni
 - ❌ MAI creare migrazioni separate per aggiungere colonne
 - ❌ MAI usare RefreshDatabase trait
 
-## Filament
+#### Filament
 - ❌ MAI usare ->label() nei form components
 - ❌ MAI usare form() invece di getFormSchema()
 - ❌ MAI array non associativi in getTableColumns()
 - ❌ MAI estendere direttamente classi Filament
 - ❌ MAI componenti inesistenti come x-filament::dropdown.list.separator
 
-## Frontend
+#### Frontend
 - ❌ MAI layout inesistenti come x-filament::layouts.app
 - ❌ MAI @volt nel markup HTML
 - ❌ MAI componenti UI in resources/views/components/
 - ❌ MAI URL senza prefisso lingua
 
-## Traduzioni
+#### Traduzioni
 - ❌ MAI struttura piatta per traduzioni
 - ❌ MAI helper_text uguale a placeholder
 - ❌ MAI stringhe hardcoded nelle interfacce
 - ❌ MAI file di traduzione incompleti
 
-## Documentazione
+#### Documentazione
 - ❌ MAI file docs con maiuscole (eccetto README.md)
 - ❌ MAI percorsi assoluti nei link
 - ❌ MAI documentazione tecnica nella root docs
@@ -12862,9 +9094,9 @@ protected $casts = [
 
 ---
 
-# VALIDAZIONE E CROSS-REFERENCE
+### VALIDAZIONE E CROSS-REFERENCE
 
-## Checklist Validazione Documentazione
+#### Checklist Validazione Documentazione
 - [ ] Tutti i file e cartelle in docs/ sono in minuscolo (eccetto README.md)
 - [ ] Tutti i link usano percorsi relativi
 - [ ] Collegamenti bidirezionali implementati
@@ -12872,42 +9104,42 @@ protected $casts = [
 - [ ] Root docs contiene solo indici e collegamenti
 - [ ] File collegamenti-documentazione.md aggiornato
 
-## Validazione Traduzioni
+#### Validazione Traduzioni
 - [ ] Struttura espansa per tutti i campi (label, placeholder, help, helper_text)
 - [ ] Helper_text diverso da placeholder e chiave
 - [ ] File di traduzione in tutte le lingue (it, en, de)
 - [ ] Nessuna stringa hardcoded nelle interfacce
 - [ ] Traduzioni complete per azioni e messaggi
 
-## Validazione Architettura
+#### Validazione Architettura
 - [ ] Namespace senza segmento 'App'
 - [ ] Modelli estendono BaseModel del proprio modulo
 - [ ] Migrazioni estendono XotBaseMigration
 - [ ] Filament Resources estendono XotBaseResource
 - [ ] getFormSchema() implementato con array associativo
 
-## Validazione Testing
+#### Validazione Testing
 - [ ] Test separati per pagina, Volt, widget
 - [ ] NO RefreshDatabase trait
 - [ ] Enum utilizzati correttamente nei test
 - [ ] PHPStan livello 9+ passato
 - [ ] Test di integrazione PDF implementati
 
-## Cross-Reference Obbligatori
+#### Cross-Reference Obbligatori
 Ogni documento deve includere:
 
-### Collegamenti Correlati
+##### Collegamenti Correlati
 ```markdown
 ## Collegamenti Correlati
 - [Architecture Overview](../../docs/architecture-overview.md)
 - [Coding Standards](../../docs/coding-standards.md)
-- [Testing Guidelines](raccolta-verifiche-parte-b.md#testing-guidelines-5909fc696e)
-- [Filament Best Practices](raccolta-storie-e-requisiti-parte-a.md#filament-best-practices-83b022ac09)
+- [Testing Guidelines](../testing/testing-guidelines.md)
+- [Filament Best Practices](../../docs/filament-best-practices.md)
 - [Translation Rules](../../docs/translation-rules.md)
 - [Frontend Guidelines](../../docs/frontend-guidelines.md)
 ```
 
-### Documentazione Modulo
+##### Documentazione Modulo
 ```markdown
 ## Documentazione Modulo {ModuleName}
 - [README](../../laravel/Modules/{ModuleName}/docs/README.md)
@@ -12915,7 +9147,7 @@ Ogni documento deve includere:
 - [API Reference](../../laravel/Modules/{ModuleName}/docs/api.md)
 ```
 
-### Tools e Script
+##### Tools e Script
 ```markdown
 ## Tools e Script
 - [Naming Convention Audit](../../bashscripts/naming-convention-audit.sh)
@@ -12926,9 +9158,9 @@ Ogni documento deve includere:
 
 ---
 
-# WORKFLOW E AUTOMAZIONE
+### WORKFLOW E AUTOMAZIONE
 
-## Script di Automazione
+#### Script di Automazione
 ```bash
 # Controllo naming convention
 ./bashscripts/naming-convention-audit.sh
@@ -12943,7 +9175,7 @@ Ogni documento deve includere:
 # Usa /laraxot in Windsurf Cascade
 ```
 
-## Controlli Pre-Commit
+#### Controlli Pre-Commit
 ```bash
 # PHPStan (sempre da /laravel)
 cd /var/www/html/_bases/base_{project}/laravel
@@ -12959,7 +9191,7 @@ php artisan test
 find docs/ -name "*" | grep '[A-Z]' | grep -v "README.md"
 ```
 
-## Configurazione IDE
+#### Configurazione IDE
 - **PHPStorm/VSCode**: Configurazione PHPStan
 - **EditorConfig**: `.editorconfig` per consistenza
 - **PHP CS Fixer**: Configurazione per PSR-12
@@ -12967,30 +9199,30 @@ find docs/ -name "*" | grep '[A-Z]' | grep -v "README.md"
 
 ---
 
-# RIFERIMENTI E COLLEGAMENTI
+### RIFERIMENTI E COLLEGAMENTI
 
-## Documentazione Correlata
-- [Architecture Overview](../../docs/architecture-overview.md)
-- [Coding Standards](../../docs/coding-standards.md)
-- [Testing Guidelines](raccolta-verifiche-parte-b.md#testing-guidelines-5909fc696e)
-- [Filament Best Practices](../../docs/filament-best-practices.md)
-- [Translation Rules](../../docs/translation-rules.md)
-- [Frontend Guidelines](../../docs/frontend-guidelines.md)
-- [Database Migrations](../../docs/database-migrations.md)
-- [Enum Management](../../docs/enum-management.md)
-- [HTML2PDF Guidelines](../../docs/html2pdf-guidelines.md)
+#### Documentazione Correlata
+- [Architecture Overview](../../architecture-overview.md)
+- [Coding Standards](../../coding-standards.md)
+- [Testing Guidelines](raccolta-verifiche-parte-b.md#testing-guidelines-bfcc93d9ee)
+- [Filament Best Practices](../../filament-best-practices.md)
+- [Translation Rules](../../translation-rules.md)
+- [Frontend Guidelines](../../frontend-guidelines.md)
+- [Database Migrations](../../database-migrations.md)
+- [Enum Management](../../enum-management.md)
+- [HTML2PDF Guidelines](../../html2pdf-guidelines.md)
 
-## Moduli Principali
-- [Xot Module](../../laravel/Modules/Xot/docs/README.md)
-- [User Module](../../laravel/Modules/User/docs/README.md)
-- [UI Module](../../laravel/Modules/UI/docs/README.md)
-- [{ProjectModule} Module](../../laravel/Modules/{ProjectModule}/docs/README.md)
+#### Moduli Principali
+- [Xot Module](../../../laravel/Modules/Xot/docs/README.md)
+- [User Module](../../../laravel/Modules/User/docs/README.md)
+- [UI Module](../../../laravel/Modules/UI/docs/README.md)
+- [{ProjectModule} Module](../../../laravel/Modules/%7BProjectModule%7D/docs/README.md)
 
-## Tools e Script
-- [Naming Convention Audit](../../bashscripts/naming-convention-audit.sh)
-- [Translation Check](../../bashscripts/translation-check.sh)
-- [Documentation Sync](../../bashscripts/documentation-sync.sh)
-- [Laraxot Workflow](../../.windsurf/workflows/laraxot.md)
+#### Tools e Script
+- [Naming Convention Audit](../../../bashscripts/naming-convention-audit.sh)
+- [Translation Check](../../../bashscripts/translation-check.sh)
+- [Documentation Sync](../../../bashscripts/documentation-sync.sh)
+- [Laraxot Workflow](../../../.windsurf/workflows/laraxot.md)
 
 ---
 
@@ -13003,11 +9235,9 @@ find docs/ -name "*" | grep '[A-Z]' | grep -v "README.md"
 **Compatibilità:** Laravel 12.x, PHP 8.2+, Filament 3.x
 **Autore:** Analisi approfondita del codice Laraxot
 
-
 facciamo un recfactor radicale di tutte le cartelle docs, in ottica dry + kiss, ti ricordo che dentro le cartelle docs, ne i nomi dei files ne i nomi delle cartelle devono contenere caratteri maiuscoli ad eccezzione di README.md
 dentro le cartelle "docs" ne i nomi dei files ne i nomi delle sottocartelle di "docs" devono contenere caratteri maiuscoli , ad eccezzione di README.md , e non deve esistere README.md scritto in minuscolo ! questa e' una regola che devi sempre ricordare, adesso va a controllare tutte le cartelle docs e sistemale
 ```
-
 ```
 
 
@@ -13017,48 +9247,37 @@ dentro le cartelle "docs" ne i nomi dei files ne i nomi delle sottocartelle di "
 
 Fonte `prompts/docs1.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [docs2](#docs2-33e01cdc1f). Originale: `git cat-file -p 1fd3975ce665f6b2996c095f304bfe451d199bb9`. Pagina prima della riduzione: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-strumenti.md`.
 
-~~~yaml
-title: "docs1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "docs1"
-issues: []
-discussions: []
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Docs1
+**Docs1**
 
-# Regole Operative Complete per Laraxot
-# Documentazione Aggiornata - Analisi Approfondita del Codice
 
-## 📋 INDICE GENERALE
+**Regole Operative Complete per Laraxot**
 
-### 1. ARCHITETTURA E STRUTTURA
-### 2. CONVENZIONI DI CODING
-### 3. FILAMENT E COMPONENTI UI
-### 4. TRADUZIONI E LOCALIZZAZIONE
-### 5. TESTING E QUALITÀ
-### 6. DATABASE E MIGRAZIONI
-### 7. DOCUMENTAZIONE
-### 8. WORKFLOW E TOOLS
-### 9. FRONTEND E COMPONENTI
-### 10. ENUM E CASTING
-### 11. HTML2PDF E GENERAZIONE DOCUMENTI
-### 12. REGOLE CRITICHE - RIEPILOGO
-### 13. RIFERIMENTI E COLLEGAMENTI
 
----
+**Documentazione Aggiornata - Analisi Approfondita del Codice**
 
-## 1. ARCHITETTURA E STRUTTURA
 
-### 1.1 Stack Tecnologico Laraxot
+**9. FRONTEND E COMPONENTI**
+
+
+**10. ENUM E CASTING**
+
+
+**11. HTML2PDF E GENERAZIONE DOCUMENTI**
+
+
+**12. REGOLE CRITICHE - RIEPILOGO**
+
+
+**13. RIFERIMENTI E COLLEGAMENTI**
+
+
+**1.1 Stack Tecnologico Laraxot**
+
 - **Laravel Framework**: 12.0+ con PHP 8.2+
 - **Filament**: 3.4+ per admin panels e form components
 - **Frontend Stack**: Folio + Volt + Livewire + Flux 2.1+
@@ -13067,812 +9286,243 @@ status: draft
 - **Testing**: Pest 3.8+ con Laravel plugin
 - **Static Analysis**: PHPStan livello 9+ obbligatorio
 
-### 1.2 Struttura del Progetto
-```
+**1.2 Struttura del Progetto**
+
+```text
 /var/www/html/_bases/base_{project}/
-├── laravel/                          # Root Laravel
-│   ├── Modules/                      # Moduli Laravel
-│   │   ├── {MainModule}/            # Modulo principale del progetto
-│   │   ├── Xot/                     # Modulo base e framework
-│   │   ├── User/                    # Gestione utenti e autenticazione
-│   │   ├── UI/                      # Componenti UI condivisi
 │   │   ├── Cms/                     # Content management system
 │   │   ├── Tenant/                  # Multi-tenancy support
 │   │   ├── Geo/                     # Dati geografici e località
 │   │   ├── Lang/                    # Sistema localizzazione
-│   │   ├── Notify/                  # Sistema notifiche
-│   │   ├── Media/                   # Gestione file e media
-│   │   ├── Job/                     # Job asincroni
-│   │   ├── Chart/                   # Grafici e visualizzazioni
-│   │   ├── Gdpr/                    # Conformità e privacy
-│   │   ├── Activity/                # Logging attività
-│   │   └── ...                      # Altri moduli specifici
-│   ├── Themes/                      # Temi
-│   │   └── One/                     # Tema attivo
-│   └── docs/                        # Documentazione root
-├── docs/                            # Documentazione globale
-└── bashscripts/                     # Script di automazione
 ```
 
-### 1.3 Namespace e Autoloading
-**REGOLA CRITICA**: I namespace NON devono mai includere il segmento 'App'
+**1.3 Namespace e Autoloading**
 
-✅ **CORRETTO**:
-```php
-namespace Modules\{ModuleName}\Models;
-namespace Modules\{ModuleName}\Filament\Resources;
-namespace Modules\{ModuleName}\Actions;
-namespace Modules\{ModuleName}\Enums;
-namespace Modules\{ModuleName}\Datas;
-```
 
-❌ **ERRATO**:
-```php
-namespace Modules\{ModuleName}\App\Models;
-namespace Modules\{ModuleName}\App\Filament\Resources;
-```
+**1.4 Ereditarietà dei Modelli**
 
-**Mappatura PSR-4**:
-```json
-"Modules\\NomeModulo\\": "Modules/NomeModulo/app/"
-```
-
-### 1.4 Ereditarietà dei Modelli
-**REGOLA FONDAMENTALE**: Tutti i modelli devono estendere il BaseModel del proprio modulo
-
-✅ **CORRETTO**:
-```php
-namespace Modules\{ModuleName}\Models;
-
-class {ModelName} extends BaseModel
-{
-    // Implementazione
-}
-```
-
-❌ **ERRATO**:
-```php
-// Estensione diretta di Model
+```text
 class {ModelName} extends Model
-
-// Estensione di XotBaseModel
 class {ModelName} extends XotBaseModel
 ```
 
-### 1.5 Strict Types
-**OBBLIGATORIO**: Tutti i file PHP devono iniziare con `declare(strict_types=1);`
+**1.5 Strict Types**
 
-```php
-<?php
 
-declare(strict_types=1);
+**2.1 Naming Conventions**
 
-namespace Modules\{ModuleName}\Models;
-```
-
----
-
-## 2. CONVENZIONI DI CODING
-
-### 2.1 Naming Conventions
-- **Classi**: PascalCase (es. `{ModelName}Resource`)
-- **Metodi**: camelCase (es. `getFormSchema()`)
-- **Variabili**: camelCase (es. `${modelName}Date`)
-- **Costanti**: UPPER_SNAKE_CASE (es. `MAX_{MODEL}S`)
-- **File**: kebab-case (es. `{model-name}-resource.php`)
-- **Cartelle**: kebab-case (es. `filament-resources/`)
 - **Enum**: PascalCase con suffisso Enum (es. `{ModelName}StatusEnum`)
 
-### 2.2 Tipizzazione Rigorosa
-**PHPStan Livello 9+ OBBLIGATORIO**
+**2.3 PHPDoc Completo**
 
-```php
-/**
- * @return array<string, \Filament\Forms\Components\Component>
- */
-public static function getFormSchema(): array
-{
-    return [
-        'name' => TextInput::make('name')
-            ->required()
-            ->maxLength(255),
-    ];
-}
-
-/**
- * @param \Illuminate\Database\Eloquent\Collection<int, \Modules\{ModuleName}\Models\{ModelName}> ${modelName}s
- */
-public function process{ModelName}s(Collection ${modelName}s): void
-{
-    // Implementazione
-}
-```
-
-### 2.3 PHPDoc Completo
-Tutti i modelli devono avere PHPDoc completi:
-
-```php
-/**
- * @property int $id
- * @property string $name
- * @property \Carbon\Carbon|null $created_at
- * @property \Carbon\Carbon|null $updated_at
- * @property-read \Illuminate\Database\Eloquent\Collection<int, \Modules\{ModuleName}\Models\{RelatedModel}> ${relatedModel}s
- */
-class {ModelName} extends BaseModel
-{
-    /** @var list<string> */
-    protected $fillable = ['name', 'date'];
-
-    /**
-     * @return array<string, string>
-     */
-    protected function casts(): array
-    {
-        return [
-            'date' => 'datetime',
-            'is_active' => 'boolean',
+```text
             'status' => {ModelName}StatusEnum::class,
-            'options' => 'array',
-        ];
-    }
-}
 ```
 
----
+**3.4 Array Associativi OBBLIGATORI**
 
-## 3. FILAMENT E COMPONENTI UI
-
-### 3.1 XotBaseResource
-**OBBLIGATORIO**: Tutte le risorse Filament devono estendere `XotBaseResource`
-
-```php
-<?php
-
-declare(strict_types=1);
-
-namespace Modules\{ModuleName}\Filament\Resources;
-
-use Modules\Xot\Filament\Resources\XotBaseResource;
-
-class {ModelName}Resource extends XotBaseResource
-{
-    /**
-     * @return array<string, \Filament\Forms\Components\Component>
-     */
-    public static function getFormSchema(): array
-    {
-        return [
-            'name' => TextInput::make('name')
-                ->required()
-                ->maxLength(255),
-        ];
-    }
-}
-```
-
-### 3.2 getFormSchema() OBBLIGATORIO
-**MAI** utilizzare il metodo `form()` direttamente. Implementare sempre `getFormSchema()`:
-
-```php
-// ✅ CORRETTO
-public static function getFormSchema(): array
-{
-    return [
-        'name' => TextInput::make('name')->required(),
-    ];
-}
-
-// ❌ ERRATO
-public static function form(Form $form): Form
-{
-    return $form->schema([
-        TextInput::make('name')->required(),
-    ]);
-}
-```
-
-### 3.3 NO ->label() nei Componenti
-**VIETATO**: Utilizzare `->label()` nei form components. Le label vengono gestite dai file di traduzione:
-
-```php
-// ✅ CORRETTO
-TextInput::make('name')->required()
-
-// ❌ ERRATO
-TextInput::make('name')
-    ->label('Nome')
-    ->required()
-```
-
-### 3.4 Array Associativi OBBLIGATORI
 Tutti i metodi che restituiscono array devono usare chiavi stringa:
-
-```php
-/**
+```text
  * @return array<string, \Filament\Tables\Columns\Column>
- */
 public static function getTableColumns(): array
-{
-    return [
         'name' => Tables\Columns\TextColumn::make('name'),
         'created_at' => Tables\Columns\TextColumn::make('created_at'),
-    ];
-}
-
-/**
  * @return array<string, \Filament\Tables\Actions\Action>
- */
 public static function getTableActions(): array
-{
-    return [
         'view' => Tables\Actions\ViewAction::make(),
         'edit' => Tables\Actions\EditAction::make(),
         'delete' => Tables\Actions\DeleteAction::make(),
-    ];
-}
 ```
 
-### 3.5 Rimozione Override Inutili
-**REGOLA CRITICA**: Rimuovere override che restituiscono solo valori standard
+**3.5 Rimozione Override Inutili**
 
-```php
+**REGOLA CRITICA**: Rimuovere override che restituiscono solo valori standard
+```text
 // ❌ ERRATO - Rimuovere se restituisce solo azioni standard
 public static function getTableActions(): array
-{
-    return [
         Tables\Actions\ViewAction::make(),
         Tables\Actions\EditAction::make(),
         Tables\Actions\DeleteAction::make(),
-    ];
-}
-
 // ✅ CORRETTO - Rimuovere completamente il metodo
 // Le azioni standard vengono ereditate automaticamente
 ```
 
----
+**4.1 Struttura Espansa OBBLIGATORIA**
 
-## 4. TRADUZIONI E LOCALIZZAZIONE
-
-### 4.1 Struttura Espansa OBBLIGATORIA
-Tutti i file di traduzione devono utilizzare la struttura espansa:
-
-```php
-<?php
-
-declare(strict_types=1);
-
-return [
-    'fields' => [
-        'name' => [
-            'label' => 'Nome',
-            'placeholder' => 'Inserisci il nome',
-            'help' => 'Inserisci il nome completo',
-            'description' => 'Nome completo dell\'utente',
+```text
             'helper_text' => '', // Vuoto se diverso da 'name'
-        ],
-    ],
-    'actions' => [
-        'create' => [
-            'label' => 'Crea nuovo',
-            'success' => 'Elemento creato con successo',
-            'error' => 'Errore durante la creazione',
-            'confirmation' => 'Sei sicuro di voler creare questo elemento?',
-        ],
-    ],
     'messages' => [
         'welcome' => 'Benvenuto nel sistema',
         'goodbye' => 'Arrivederci',
-    ],
     'navigation' => [
         'dashboard' => 'Dashboard',
         'settings' => 'Impostazioni',
-    ],
-];
 ```
 
-### 4.2 Posizionamento File
-Le traduzioni devono essere in `Modules/{ModuleName}/lang/{locale}/`:
+**4.2 Posizionamento File**
 
-```
-Modules/{ModuleName}/lang/it/
-├── fields.php
-├── actions.php
-├── messages.php
+```text
 ├── navigation.php
-└── filament/
-    └── resources/
-        └── {model-name}-resource.php
 ```
 
-### 4.3 Utilizzo nelle View
-```blade
-{{-- ✅ CORRETTO --}}
-{{ __('{modulename}::fields.name.label') }}
-{{ __('{modulename}::actions.create.success') }}
+**4.5 Localizzazione URL**
 
-{{-- ❌ ERRATO --}}
-<h1>Nome</h1>
-<p>Elemento creato con successo</p>
-```
-
-### 4.4 Helper Text Rules
-**REGOLA CRITICA**: Se `helper_text` è uguale alla chiave dell'array, impostare `'helper_text' => ''`
-
-```php
-'address' => [
-    'label' => 'Indirizzo',
-    'placeholder' => 'Inserisci il tuo indirizzo',
-    'help' => 'Indica l\'indirizzo di residenza o domicilio',
-    'helper_text' => '', // Vuoto perché diverso da 'address'
-],
-```
-
-### 4.5 Localizzazione URL
 **OBBLIGATORIO**: Tutti gli URL devono includere il prefisso lingua
-
-```php
-// ✅ CORRETTO
+```text
 /{locale}/{sezione}/{risorsa}
-
-// ❌ ERRATO
 /{sezione}/{risorsa}
 ```
 
----
+**5.3 PHPStan Livello 9+**
 
-## 5. TESTING E QUALITÀ
-
-### 5.1 NO RefreshDatabase
-**VIETATO**: Utilizzare il trait `RefreshDatabase`. I dati devono persistere tra i test:
-
-```php
-// ✅ CORRETTO
-class {ModelName}Test extends TestCase
-{
-    // NO RefreshDatabase trait
-    // I dati persistono tra i test per validazione realistica
-}
-
-// ❌ ERRATO
-class {ModelName}Test extends TestCase
-{
-    use RefreshDatabase; // VIETATO
-}
-```
-
-### 5.2 Separazione Test per Architettura
-Implementare test separati per ogni componente architetturale:
-
-```php
-// Test per pagina (rendering, layout, middleware)
-class LoginTest extends TestCase
-{
-    public function test_login_page_renders_correctly()
-    {
-        // Test solo della pagina
-    }
-}
-
-// Test per componente Volt (state management, validation)
-class LoginVoltTest extends TestCase
-{
-    public function test_login_component_validation()
-    {
-        // Test solo del componente
-    }
-}
-
-// Test per widget Filament (form logic)
-class LoginWidgetTest extends TestCase
-{
-    public function test_login_widget_form()
-    {
-        // Test solo del widget
-    }
-}
-```
-
-### 5.3 PHPStan Livello 9+
-Eseguire sempre da `/laravel` directory:
-
-```bash
+```text
 cd /var/www/html/_bases/base_{project}/laravel
-./vendor/bin/phpstan analyze --level=9 --memory-limit=2G
 ```
 
-**MAI** usare `php artisan test:phpstan`
+**5.4 Enum nei Test**
 
-### 5.4 Enum nei Test
-Utilizzare sempre enum per i test:
-
-```php
+```text
 use Modules\{ModuleName}\Enums\{ModelName}StatusEnum;
-
-public function test_{modelName}_status_enum()
-{
     $status = {ModelName}StatusEnum::CONFIRMED;
-    $this->assertEquals('confirmed', $status->value);
-}
 ```
 
----
+**6.5 Foreign Keys**
 
-## 6. DATABASE E MIGRAZIONI
-
-### 6.1 XotBaseMigration
-**OBBLIGATORIO**: Tutte le migrazioni devono estendere `XotBaseMigration`
-
-```php
-<?php
-
-declare(strict_types=1);
-
-use Modules\Xot\Database\Migrations\XotBaseMigration;
-
-return new class extends XotBaseMigration
-{
-    public function up(): void
-    {
-        if ($this->hasTable('{table_name}')) {
-            return;
-        }
-
-        Schema::create('{table_name}', function (Blueprint $table) {
-            $table->id();
-            $table->string('name');
-            $table->timestamps();
-        });
-    }
-};
-```
-
-### 6.2 NO Metodo down()
-**VIETATO**: Implementare il metodo `down()` nelle migrazioni che estendono `XotBaseMigration`
-
-### 6.3 Aggiunta Colonne
-**REGOLA CRITICA**: Per aggiungere colonne, copiare la migrazione originale con nuovo timestamp:
-
-```php
-// 1. Copiare migrazione originale
-// 2. Aggiornare timestamp
-// 3. Aggiungere colonna nel blocco Schema::create
-// 4. Aggiungere controllo condizionale
-
-public function up(): void
-{
-    if (!$this->hasTable('{table_name}')) {
-        Schema::create('{table_name}', function (Blueprint $table) {
-            $table->id();
-            $table->string('name');
-            $table->string('new_column')->nullable(); // Nuova colonna
-            $table->timestamps();
-        });
-        return;
-    }
-
-    if (!$this->hasColumn('{table_name}', 'new_column')) {
-        Schema::table('{table_name}', function (Blueprint $table) {
-            $table->string('new_column')->nullable();
-        });
-    }
-}
-```
-
-### 6.4 Controlli di Esistenza
-Sempre verificare esistenza prima di creare/modificare:
-
-```php
-if ($this->hasTable('table_name')) {
-    // Tabella esiste
-}
-
-if ($this->hasColumn('table_name', 'column_name')) {
-    // Colonna esiste
-}
-```
-
-### 6.5 Foreign Keys
 Utilizzare sempre `foreignIdFor()`:
-
-```php
+```text
 $table->foreignIdFor(\Modules\{ModuleName}\Models\{RelatedModel}::class);
 ```
 
----
+**7.1 Naming Convention Docs**
 
-## 7. DOCUMENTAZIONE
 
-### 7.1 Naming Convention Docs
-**REGOLA CRITICA**: Tutti i file e cartelle in `docs/` devono essere in minuscolo, tranne `README.md`
+**7.2 Struttura Documentazione**
 
-```
-docs/
-├── README.md                    # ✅ Può avere maiuscole
-├── architecture-overview.md     # ✅ Minuscolo
-├── coding-standards.md          # ✅ Minuscolo
-└── modules/
-    ├── {modulename}/
-    │   └── implementation.md    # ✅ Minuscolo
-    └── user/
-        └── authentication.md    # ✅ Minuscolo
-```
-
-### 7.2 Struttura Documentazione
-```
+```text
 /var/www/html/_bases/base_{project}/
-├── docs/                        # Documentazione globale
-└── laravel/
-    └── Modules/
-        └── {ModuleName}/
-            └── docs/            # Documentazione modulo specifico
 ```
 
-### 7.3 Collegamenti Bidirezionali
-Ogni documento deve avere collegamenti bidirezionali:
+**7.3 Collegamenti Bidirezionali**
 
-```markdown
-# Documentazione Modulo {ModuleName}
 
-## Collegamenti
-- [Architecture Overview](../../../docs/architecture-overview.md)
-- [Coding Standards](../../../docs/coding-standards.md)
-- [User Module Docs](../../User/docs/authentication.md)
-```
+**7.4 Aggiornamento Documentazione**
 
-### 7.4 Aggiornamento Documentazione
-**OBBLIGATORIO**: Aggiornare sempre sia la documentazione del modulo che la root quando si modificano funzionalità.
 
----
+**8.1 Script di Automazione**
 
-## 8. WORKFLOW E TOOLS
 
-### 8.1 Script di Automazione
-Utilizzare gli script in `bashscripts/` per automazione:
+**8.2 Workflow Laraxot**
 
-```bash
-# Controllo naming convention
-./bashscripts/naming-convention-audit.sh
 
-# Controllo traduzioni
-./bashscripts/translation-check.sh
+**8.3 Controlli Pre-Commit**
 
-# Sincronizzazione documentazione
-./bashscripts/documentation-sync.sh
-```
 
-### 8.2 Workflow Laraxot
-Utilizzare `/laraxot` in Windsurf Cascade per workflow completo:
+**8.4 Configurazione IDE**
 
-1. **Inizializzazione**: Controllo ambiente e dipendenze
-2. **Analisi**: PHPStan livello 9+, controlli namespace
-3. **Testing**: Esecuzione test separati per architettura
-4. **Documentazione**: Aggiornamento docs e collegamenti
 
-### 8.3 Controlli Pre-Commit
-```bash
-# PHPStan
-./vendor/bin/phpstan analyze --level=9
+**9. FRONTEND E COMPONENTI**
 
-# Test
-php artisan test
 
-# Controllo traduzioni
-./bashscripts/translation-check.sh
+**9.1 Architettura Frontend**
 
-# Controllo naming docs
-find docs/ -name "*" | grep '[A-Z]' | grep -v "README.md"
-```
-
-### 8.4 Configurazione IDE
-- **PHPStorm/VSCode**: Configurazione PHPStan
-- **EditorConfig**: `.editorconfig` per consistenza
-- **PHP CS Fixer**: Configurazione per PSR-12
-- **Prettier**: Configurazione per formattazione
-
----
-
-## 9. FRONTEND E COMPONENTI
-
-### 9.1 Architettura Frontend
 - **Frontoffice**: Folio + Volt + Livewire + Widget
-- **Template**: `Themes/{Theme}/resources/views/pages/`
 - **MAI creare rotte in web.php** - Folio gestisce automaticamente
-- **Widget**: Estendere `XotBaseWidget` con `HasForms`
 - **MAI estendere direttamente classi Filament**
 
-### 9.2 Componenti UI
-Tutti i componenti UI condivisi devono essere in `Modules/UI/resources/views/components/ui/`:
+**9.2 Componenti UI**
 
-```blade
-{{-- ✅ CORRETTO --}}
-<x-ui::ui.button>Salva</x-ui::ui.button>
-<x-ui::ui.card>Contenuto</x-ui::ui.card>
 
-{{-- ❌ ERRATO --}}
-<x-button>Salva</x-button>
-<x-card>Contenuto</x-card>
-```
+**9.3 Volt e Folio**
 
-### 9.3 Volt e Folio
-- La direttiva `@volt` DEVE essere SEMPRE la prima cosa nel file Folio
-- **MAI utilizzare `@volt` all'interno del markup HTML**
-- Utilizzare SEMPRE layout corretti:
-  - `<x-layouts.app>`
-  - `<x-layouts.guest>`
-- **MAI utilizzare layout inesistenti** come `<x-filament::layouts.app>`
 
-### 9.4 Separatori Dropdown
-```html
-<div class="border-t border-gray-200 dark:border-gray-700 my-1"></div>
-```
+**9.4 Separatori Dropdown**
 
----
 
-## 10. ENUM E CASTING
+**10. ENUM E CASTING**
 
-### 10.1 Enum con Select Components
+
+**10.1 Enum con Select Components**
+
 **OBBLIGATORIO**: Utilizzare sempre classi Enum con Select:
-
-```php
-// ✅ CORRETTO
-Components\Select::make('status')
+```text
     ->options({ModelName}StatusEnum::class)
     ->default({ModelName}StatusEnum::SCHEDULED)
-    ->required();
-
-// ❌ ERRATO
-Components\Select::make('status')
-    ->options([
-        'scheduled' => 'scheduled',
-        'confirmed' => 'confirmed',
-        // ...
-    ])
 ```
 
-### 10.2 Casting di Modelli
+**10.2 Casting di Modelli**
+
 **OBBLIGATORIO**: Utilizzare sempre metodo `casts()` invece della proprietà `$casts`:
-
-```php
-/**
- * @return array<string, string>
- */
-protected function casts(): array
-{
-    return [
-        'created_at' => 'datetime',
-        'is_active' => 'boolean',
+```text
         'status' => {ModelName}StatusEnum::class, // enum
-        'options' => 'array',
-    ];
-}
 ```
 
-### 10.3 Campi Booleani
-Tutti i campi booleani devono essere esplicitamente castati:
+**10.3 Campi Booleani**
 
-```php
-protected function casts(): array
-{
-    return [
-        'is_active' => 'boolean',
+Tutti i campi booleani devono essere esplicitamente castati:
+```text
         'has_permission' => 'boolean',
         'is_verified' => 'boolean',
-    ];
-}
 ```
 
----
+**11. HTML2PDF E GENERAZIONE DOCUMENTI**
 
-## 11. HTML2PDF E GENERAZIONE DOCUMENTI
 
-### 11.1 Limitazioni HTML/CSS
-- Supporta solo un sottoinsieme di tag HTML e proprietà CSS
-- Nessun supporto JavaScript nel PDF generato
-- Posizionamento preciso richiede markup specifico
-- Effetti grafici avanzati (gradienti, ombre, trasformazioni) non supportati
+**11.1 Limitazioni HTML/CSS**
 
-### 11.2 Tag Supportati
-- **Struttura**: `<page>`, `<table>`, `<tr>`, `<td>`, `<div>`, `<br>`, `<p>`, `<span>`
-- **Formattazione**: `<b>`, `<i>`, `<u>`, `<strong>`, `<em>`
-- **Immagini**: `<img>` (con limitazioni)
-- **Liste**: `<ul>`, `<ol>`, `<li>`
 
-### 11.3 Best Practice PDF
-1. Usa tabelle per il layout invece di CSS positioning
-2. Evita effetti visivi complessi
-3. Testa sempre il PDF generato
-4. Usa `<page>` per il controllo della pagina
-5. Evita stili inline complessi
+**11.2 Tag Supportati**
 
-### 11.4 Gestione Multilingua PDF
-- Tutte le stringhe devono provenire da file di traduzione
-- Usa sempre `@lang()` per le traduzioni
-- Verifica che tutte le chiavi esistano in tutte le lingue
-- Non inserire logica di traduzione complessa nei template PDF
 
----
+**11.3 Best Practice PDF**
 
-## 12. REGOLE CRITICHE - RIEPILOGO
 
-### 12.1 MAI Fare
-- ❌ Usare namespace con segmento 'App'
-- ❌ Estendere Model o XotBaseModel direttamente
-- ❌ Implementare metodo `down()` nelle migrazioni
-- ❌ Usare `RefreshDatabase` trait
-- ❌ Usare `->label()` nei form components
-- ❌ File docs con maiuscole (tranne README.md)
-- ❌ `php artisan test:phpstan`
-- ❌ Stringhe hardcoded nelle interfacce
+**11.4 Gestione Multilingua PDF**
+
+
+**12. REGOLE CRITICHE - RIEPILOGO**
+
+
+**12.1 MAI Fare**
+
 - ❌ Percorsi assoluti nei link documentazione
 - ❌ Componenti UI in `resources/views/components/`
 - ❌ Layout inesistenti come `<x-filament::layouts.app>`
 - ❌ URL senza prefisso lingua
 
-### 12.2 SEMPRE Fare
-- ✅ `declare(strict_types=1);` in ogni file PHP
-- ✅ Estendere `XotBaseResource` per Filament
-- ✅ Implementare `getFormSchema()` obbligatorio
-- ✅ Struttura espansa per traduzioni
-- ✅ PHPStan livello 9+
-- ✅ Test separati per architettura
-- ✅ Documentazione bidirezionale
-- ✅ Controlli esistenza in migrazioni
+**12.2 SEMPRE Fare**
+
 - ✅ Array associativi con chiavi stringa
 - ✅ Enum per stati e valori predefiniti
 - ✅ Percorsi relativi nella documentazione
 - ✅ Componenti UI in `Modules/UI/resources/views/components/ui/`
 
-### 12.3 Checklist Operativa
+**12.3 Checklist Operativa**
+
 - [ ] Namespace senza 'App'
 - [ ] Estensione BaseModel del modulo
 - [ ] Strict types in tutti i file
 - [ ] getFormSchema() implementato
 - [ ] NO ->label() nei componenti
 - [ ] Struttura espansa traduzioni
-- [ ] PHPStan livello 9+ passato
-- [ ] Test senza RefreshDatabase
-- [ ] Documentazione aggiornata
 - [ ] File docs in minuscolo
 - [ ] Array associativi con chiavi stringa
 - [ ] Enum utilizzati correttamente
 - [ ] Percorsi relativi nella documentazione
 - [ ] Componenti UI nel posto giusto
-- [ ] URL con prefisso lingua
 
----
+**13. RIFERIMENTI E COLLEGAMENTI**
 
-## 13. RIFERIMENTI E COLLEGAMENTI
 
-### 13.1 Documentazione Correlata
-- [Architecture Overview](../../docs/architecture-overview.md)
-- [Coding Standards](../../docs/coding-standards.md)
-- [Testing Guidelines](raccolta-verifiche-parte-b.md#testing-guidelines-5909fc696e)
-- [Filament Best Practices](raccolta-storie-e-requisiti-parte-a.md#filament-best-practices-83b022ac09)
+**13.1 Documentazione Correlata**
 
-### 13.2 Moduli Principali
-- [Xot Module](../../../../Xot/docs/README.md)
-- [User Module](../../../../User/docs/README.md)
-- [UI Module](../../../../UI/docs/README.md)
-- [{MainModule} Module](../../laravel/Modules/{MainModule}/docs/README.md)
 
-### 13.3 Tools e Script
-- [Naming Convention Audit](../../bashscripts/naming-convention-audit.sh)
-- [Translation Check](../../bashscripts/translation-check.sh)
-- [Documentation Sync](../../bashscripts/documentation-sync.sh)
-- [Laraxot Workflow](../../.windsurf/workflows/laraxot.md)
+**13.2 Moduli Principali**
 
----
+
+**13.3 Tools e Script**
 
 **Ultimo aggiornamento**: Gennaio 2025
-**Versione**: 3.0
 **Compatibilità**: Laravel 12.x, Filament 3.x, PHP 8.2+
-**Autore**: Analisi approfondita del codice Laraxot
-
-
-facciamo un recfactor radicale di tutte le cartelle docs, in ottica dry + kiss, ti ricordo che dentro le cartelle docs, ne i nomi dei files ne i nomi delle cartelle devono contenere caratteri maiuscoli ad eccezzione di README.md
-dentro le cartelle "docs" ne i nomi dei files ne i nomi delle sottocartelle di "docs" devono contenere caratteri maiuscoli , ad eccezzione di README.md , e non deve esistere README.md scritto in minuscolo ! questa e' una regola che devi sempre ricordare, adesso va a controllare tutte le cartelle docs e sistemale
 
 
 <a id="docs2-33e01cdc1f"></a>
@@ -13880,22 +9530,6 @@ dentro le cartelle "docs" ne i nomi dei files ne i nomi delle sottocartelle di "
 ## docs2
 
 Fonte `prompts/docs2.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "docs2"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "docs2"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Docs2
 
@@ -14731,7 +10365,7 @@ find docs/ -name "*" | grep '[A-Z]' | grep -v "README.md"
 - [Architecture Overview](../../docs/architecture-overview.md)
 - [Coding Standards](../../docs/coding-standards.md)
 - [Testing Guidelines](raccolta-verifiche-parte-b.md#testing-guidelines-5909fc696e)
-- [Filament Best Practices](raccolta-storie-e-requisiti-parte-a.md#filament-best-practices-83b022ac09)
+- [Filament Best Practices](raccolta-storie-e-requisiti.md#filament-best-practices-83b022ac09)
 
 ### 16.2 Moduli Principali
 - [Xot Module](../../../../Xot/docs/README.md)
@@ -14766,22 +10400,6 @@ dentro le cartelle "docs" ne i nomi dei files ne i nomi delle sottocartelle di "
 ## docs3
 
 Fonte `prompts/docs3.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "docs3"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "docs3"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Docs3
 
@@ -14855,7 +10473,7 @@ status: draft
 ```markdown
 # Da Modules/User/docs/authentication.md
 - [Coding Standards](../../../../docs/coding-standards.md)
-- [Xot Module](../../Xot/docs/README.md)
+- [Xot Module](../../../../Xot/docs/README.md)
 - [UI Components](../../UI/docs/components.md)
 
 # Da docs/README.md
@@ -15195,8 +10813,8 @@ Ogni documento deve avere collegamenti ai documenti correlati:
 ## Collegamenti Correlati
 - [Architecture Overview](../../../../docs/architecture-overview.md)
 - [Coding Standards](../../../../docs/coding-standards.md)
-- [Xot Module](../../Xot/docs/README.md)
-- [User Module](../../User/docs/authentication.md)
+- [Xot Module](../../../../Xot/docs/README.md)
+- [User Module](../../../../User/docs/README.md)
 - [UI Components](../../UI/docs/components.md)
 - [Filament Best Practices](../../Xot/docs/filament-best-practices.md)
 - [Testing Guidelines](../../../../docs/testing-guidelines.md)
@@ -15257,27 +10875,9 @@ dentro le cartelle "docs" ne i nomi dei files ne i nomi delle sottocartelle di "
 
 <a id="docs4-93d6f9a8cb"></a>
 
-## docs4
+## Docs4
 
-Fonte `prompts/docs4.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "docs4"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "docs4"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Docs4
+Fonte `prompts/docs4.md` · stato draft
 
 ```text
 # SISTEMA DI DOCUMENTAZIONE LARAXOT – GUIDA COMPLETA
@@ -15403,15 +11003,15 @@ discussions: []
 - La direttiva `@volt` DEVE essere SEMPRE la prima cosa nel file Folio.
 - **MAI utilizzare `@volt` all'interno del markup HTML**.
 
-## 6. TRADUZIONI E LOCALIZZAZIONE
-### Regole Critiche
+#### 6. TRADUZIONI E LOCALIZZAZIONE
+##### Regole Critiche
 - **Mai usare ->label()** in componenti Filament
 - **Struttura espansa obbligatoria** per tutti i campi
 - **Helper Text Rules**: Se `helper_text` uguale alla chiave, impostare a `''`
 - **Navigation Keys**: MAI usare chiavi che terminano con `.navigation`
 - **Location**: `Modules/{ModuleName}/lang/{locale}/`
 
-### Struttura Espansa per Campi
+##### Struttura Espansa per Campi
   ```php
   'fields' => [
       'nome_campo' => [
@@ -15426,13 +11026,13 @@ discussions: []
 - **URL con prefisso lingua**: `/{locale}/{sezione}/{risorsa}`
 - **MAI generare URL senza prefisso locale**
 
-## 7. DATABASE E MIGRAZIONI
-### Regole Fondamentali per Migrazioni
+#### 7. DATABASE E MIGRAZIONI
+##### Regole Fondamentali per Migrazioni
 - **Usare SOLO classi anonime** che estendono `XotBaseMigration`
 - **MAI implementare metodo `down()`** in migrazioni che estendono XotBaseMigration
 - **Verifica esistenza obbligatoria** prima di creare/modificare
 
-### Pattern Migrazione Corretta
+##### Pattern Migrazione Corretta
 ```php
 <?php
 declare(strict_types=1);
@@ -15444,13 +11044,13 @@ use Modules\Xot\Database\Migrations\XotBaseMigration;
 return new class extends XotBaseMigration
 {
     protected string $table_name = 'example_table';
-
+    
     public function up(): void
     {
         if ($this->hasTable($this->table_name)) {
             return;
         }
-
+        
         Schema::create($this->table_name, function (Blueprint $table) {
             $table->id();
             $table->string('name');
@@ -15460,7 +11060,7 @@ return new class extends XotBaseMigration
 };
 ```
 
-### Aggiunta Colonne (Pattern Corretto)
+##### Aggiunta Colonne (Pattern Corretto)
 - **NON creare nuove migrazioni** per aggiungere colonne
 - **Copiare migrazione originale** con timestamp aggiornato
 - **Aggiungere controllo esistenza colonna**
@@ -15474,7 +11074,7 @@ if (!$this->hasColumn($this->table_name, 'new_column')) {
 }
 ```
 
-### Casting Modelli
+##### Casting Modelli
 - **Usare sempre metodo `casts()`** invece della proprietà `$casts`
 - **Enum casting** per stati e valori predefiniti
 - **Tipizzazione rigorosa** per PHPDoc
@@ -15494,7 +11094,7 @@ protected function casts(): array
 }
 ```
 
-## 8. ENUM E FILAMENT SELECT COMPONENTS
+#### 8. ENUM E FILAMENT SELECT COMPONENTS
 - **Usare SEMPRE classi Enum con Select**:
   ```php
   // ✅ CORRETTO
@@ -15502,7 +11102,7 @@ protected function casts(): array
       ->options(AppointmentStatusEnum::class)
       ->default(AppointmentStatusEnum::SCHEDULED)
       ->required();
-
+  
   // ❌ ERRATO
   Components\Select::make('status')
       ->options([
@@ -15513,7 +11113,7 @@ protected function casts(): array
   ```
 - **Nomi campi sempre coerenti con il modello/migrazione**
 
-## 7. CASTING DI MODELLI E ENUM
+#### 7. CASTING DI MODELLI E ENUM
 - **Usare sempre metodo `casts()` invece della proprietà `$casts`**:
   ```php
   /**
@@ -15535,7 +11135,7 @@ protected function casts(): array
 - **Campi booleani**: cast esplicito a `'boolean'`
 - **Analisi dettagliata**: studiare migrazioni, definizioni enum e implementazioni form
 
-## 8. MIGRAZIONI DATABASE
+#### 8. MIGRAZIONI DATABASE
 - **Usare SOLO classi anonime** che estendono `XotBaseMigration`
 - **MAI implementare metodo `down()`** in migrazioni che estendono XotBaseMigration
 - **Verifica esistenza tabelle/colonne**:
@@ -15550,26 +11150,26 @@ protected function casts(): array
 - **Per aggiungere colonne**: copiare migrazione originale, aggiornare timestamp, aggiungere colonna solo se non esiste
 - **MAI creare nuove migrazioni separate** per aggiungere colonne
 
-## 9. TESTING E QUALITY ASSURANCE
-### Framework di Testing
+#### 9. TESTING E QUALITY ASSURANCE
+##### Framework di Testing
 - **Pest 3.8+**: Framework di testing moderno per Laravel
 - **MAI usare `RefreshDatabase`** nei test
 - **Database di test**: pre-popolato in `.env.testing`
 - **Coverage minimo**: 80% per nuove feature
 - **Lavorare con dati esistenti**: tutti i test devono funzionare con dati preesistenti
 
-### PHPStan Integration
+##### PHPStan Integration
 - **Livello minimo**: 9+ per tutto il codice nuovo
 - **Esecuzione**: sempre da directory `/laravel`
 - **Memory limit**: `--memory-limit=2G` per moduli grandi
 - **MAI usare**: `php artisan test:phpstan`
 
-### Laravel Pint
+##### Laravel Pint
 - **Standard**: PSR-12 obbligatorio
 - **Configurazione**: `pint.json` nella root Laravel
 - **Esecuzione**: `./vendor/bin/pint`
 
-## 10. HTML2PDF LIMITAZIONI
+#### 10. HTML2PDF LIMITAZIONI
 - **Tag supportati**: `<page>`, `<table>`, `<div>`, `<p>`, `<span>`, `<b>`, `<i>`, `<img>`
 - **CSS limitato**: colori base, font-size, text-align, no flexbox/grid
 - **Best practices**:
@@ -15578,13 +11178,13 @@ protected function casts(): array
   - Usare tag `<page>` per controllo pagina
 - **Multilingua**: tutte le stringhe da file traduzione, mai hardcoded
 
-## 10. AUTOMAZIONE E TOOLING
-### Script di Automazione
+#### 10. AUTOMAZIONE E TOOLING
+##### Script di Automazione
 - **Posizione**: `/bashscripts/` (mai in `docs/`)
 - **Naming**: minuscolo, descrittivo, estensione `.sh`
 - **Documentazione**: `bashscripts/docs/README.md`
 
-### Script Standard Disponibili
+##### Script Standard Disponibili
 ```bash
 # Controlli di qualità
 bashscripts/phpstan-check.sh          # PHPStan analysis
@@ -15598,36 +11198,36 @@ bashscripts/check-docs-naming.sh      # Verifica naming
 bashscripts/update-doc-links.sh       # Aggiorna collegamenti
 ```
 
-### Pre-commit Hooks
+##### Pre-commit Hooks
 - **Validazione naming**: file e cartelle docs in minuscolo
 - **Controllo percorsi**: solo percorsi relativi
 - **Collegamenti bidirezionali**: verifica coerenza
 - **PHPStan**: analisi statica obbligatoria
 - **Laravel Pint**: formatting automatico
 
-### Workflow Automatizzati
+##### Workflow Automatizzati
 - **`.windsurf/workflows/`**: workflow Windsurf
 - **Comandi slash**: `/phpstan-check`, `/translation-check`, `/full-check`
 - **CI/CD Integration**: GitHub Actions per controlli automatici
 
-## 11. FILAMENT RESOURCES E ARRAY ASSOCIATIVI
+#### 11. FILAMENT RESOURCES E ARRAY ASSOCIATIVI
 - **getTableColumns**, **getTableActions**, **getTableBulkActions** devono restituire array con chiavi stringa
 - **Rimuovere override non necessari**
 
-## 12. PHPSTAN E QUALITÀ CODICE
+#### 12. PHPSTAN E QUALITÀ CODICE
 - **Livello minimo**: 9 per nuovo codice
 - **Tipizzazione rigorosa**: tipi espliciti per parametri e valori di ritorno
 - **Esecuzione**: sempre da `/var/www/html/<nome progetto>/laravel`
 - **Documentare pattern** di risoluzione errori comuni
 
-## 13. BACKEND E ARCHITETTURA
+#### 13. BACKEND E ARCHITETTURA
 - **Namespace**: mai includere segmento 'app' (es: `Modules\{ModuleName}\Models`)
-- **Spatie Data Objects**: in `Modules/{ModuleName}/app/Datas/`
+- **Spatie Data Objects**: in `Modules/{ModuleName}/Data/`
 - **Spatie QueueableAction**: in `Modules/{ModuleName}/Actions/`
 - **Usare `Modules\Xot\Contracts\UserContract`**
 - **Ottenere classe User**: `XotData::make()->getUserClass()`
 
-## 14. CHECKLIST OPERATIVA COMPLETA
+#### 14. CHECKLIST OPERATIVA COMPLETA
 - [ ] Analizza tutte le cartelle docs prima di ogni intervento
 - [ ] Aggiorna PRIMA la documentazione nel modulo specifico
 - [ ] Aggiorna i collegamenti bidirezionali nella root e nei moduli
@@ -15646,12 +11246,19 @@ bashscripts/update-doc-links.sh       # Aggiorna collegamenti
 
 **Nota:** Ogni variazione a questa policy va documentata sia nella root che nel modulo coinvolto, con motivazione e collegamenti aggiornati.
 
-
 facciamo un recfactor radicale di tutte le cartelle docs, in ottica dry + kiss, ti ricordo che dentro le cartelle docs, ne i nomi dei files ne i nomi delle cartelle devono contenere caratteri maiuscoli ad eccezzione di README.md
 dentro le cartelle "docs" ne i nomi dei files ne i nomi delle sottocartelle di "docs" devono contenere caratteri maiuscoli , ad eccezzione di README.md , e non deve esistere README.md scritto in minuscolo ! questa e' una regola che devi sempre ricordare, adesso va a controllare tutte le cartelle docs e sistemale
 ```
-
 ```
+
+<details><summary>Righe della copia precedente che non stanno altrove</summary>
+
+~~~~~~text
+# Docs4
+- **Spatie Data Objects**: in `Modules/{ModuleName}/app/Datas/`
+~~~~~~
+
+</details>
 
 
 <a id="fix-c7c111792a"></a>
@@ -15659,22 +11266,6 @@ dentro le cartelle "docs" ne i nomi dei files ne i nomi delle sottocartelle di "
 ## fix
 
 Fonte `prompts/fix.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "fix"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "fix"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Fix
 
@@ -15687,22 +11278,6 @@ Please remember ___ @Memory . Per sistemare un errore devi prima trovare la cart
 
 Fonte `prompts/global_context.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "global context"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "global context"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Global Context
 
 # Contesto Globale Base <nome progetto> ## Architettura Modulare - Directory Base: laravel/Modules/ - Ogni modulo segue la stessa struttura e pattern - Modulo Xot fornisce le classi base per tutti gli altri moduli ## Moduli Principali ### 1. Xot (Core) - Fornisce tutte le classi base (XotBase*) - Gestisce la configurazione globale - Implementa i pattern fondamentali - Directory: laravel/Modules/Xot ### 2. UI - Gestisce componenti interfaccia - Estende Filament con componenti custom - Implementa temi e layout - Directory: laravel/Modules/UI ### 3. User - Gestione utenti e autenticazione - Ruoli e permessi (Spatie) - Profili utente - Directory: laravel/Modules/User ### 4. Tenant - Gestione multi-tenant - Configurazioni per tenant - Isolamento dati - Directory: laravel/Modules/Tenant ### 5. Notify - Sistema di notifiche - Template e-mail - Gestione canali - Directory: laravel/Modules/Notify ### 6. Patient - Gestione pazienti - Cartelle cliniche - Appuntamenti - Directory: laravel/Modules/Patient ## Regole Fondamentali (Per TUTTI i Moduli) ### 1. Modelli - ❌ MAI estendere Model direttamente - ✅ Estendere BaseModel del proprio modulo - BaseModel deve essere nello stesso namespace dei modelli - Usare casts() invece di  per ereditare configurazioni ### 2. Resources Filament - ❌ MAI estendere classi Filament direttamente - ✅ Estendere classi XotBase* corrispondenti - Implementare getFormSchema() invece di form() - Implementare getTableColumns() invece di table() ### 3. Service Providers - ❌ MAI estendere ServiceProvider direttamente - ✅ Estendere XotBaseServiceProvider - Proprietà  DEVE essere public - Non reimplementare funzionalità di XotBaseServiceProvider ### 4. Traduzioni - Gestite tramite LangServiceProvider - Struttura: 'field' => ['label' => 'Label', 'placeholder' => '...'] - ❌ MAI usare ->label() direttamente nei form - File di traduzione per ogni modulo ### 5. Documentazione - Ogni modulo DEVE avere la sua cartella docs/ - Collegamenti bidirezionali tra docs - Documentare OGNI modifica importante - Best practices e anti-patterns per modulo ### 6. Namespace - Modules\{ModuleName} per ogni modulo - Models nello stesso namespace del BaseModel - Filament\Resources in namespace dedicato - Providers in namespace dedicato ## Pattern Comuni ### 1. Ereditarietà XotBaseModel -> ModuleBaseModel -> ConcreteModel XotBaseResource -> ConcreteResource XotBaseServiceProvider -> ModuleServiceProvider ### 2. Directory Structure Modules/ ModuleName/ app/ Models/ BaseModel.php Filament/ Resources/ Providers/ docs/ config/ resources/ lang/ routes/ ### 3. Configurazione - config/ per ogni modulo - Pubblicabile via ServiceProvider - Override per tenant supportato - Documentazione in docs/ ## TODO Globale - [ ] Verificare tutte le estensioni in tutti i moduli - [ ] Completare documentazione per ogni modulo - [ ] Standardizzare gestione traduzioni - [ ] Implementare test per funzionalità core - [ ] Aggiornare docs con nuovi pattern - [ ] Verificare coerenza namespace ## Collegamenti Importanti - /docs/architecture.md: Architettura globale - /docs/modules.md: Gestione moduli - /docs/patterns.md: Pattern comuni - Modules/*/docs/: Documentazione per modulo ## Note - Mantenere coerenza tra moduli - Seguire pattern stabiliti - Documentare OGNI deviazione - Aggiornare questo prompt per nuovi pattern - STUDIARE la documentazione prima di ogni modifica
@@ -15713,22 +11288,6 @@ status: draft
 ## init
 
 Fonte `prompts/init.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "init"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "init"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Init
 
@@ -15744,22 +11303,6 @@ git subtree add -P laravel/Modules/Base https://github.com/laraxot/module_base_f
 ## lit leaflet light dom fix
 
 Fonte `prompts/lit-leaflet-light-dom-fix.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "lit leaflet light dom fix"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "lit leaflet light dom fix"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Lit + Leaflet: Light DOM Fix
 
@@ -15857,22 +11400,6 @@ Quando si crea un nuovo componente Lit con Leaflet:
 ## map picker
 
 Fonte `prompts/map-picker.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "map picker"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "map picker"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Map Picker
 
@@ -16119,22 +11646,6 @@ php artisan insights --fix  # if auto-fixes available
 
 Fonte `prompts/modules/notify.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "notify"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "notify"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Notify
 
 # Modulo Notify
@@ -16272,22 +11783,6 @@ Grapesjs::make('grapesjs_data')
 ## patient
 
 Fonte `prompts/modules/patient.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "patient"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "patient"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Patient
 
@@ -16432,22 +11927,6 @@ return [
 ## xot
 
 Fonte `prompts/modules/xot.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "xot"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "xot"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Xot
 
@@ -16600,22 +12079,6 @@ trait HasXotTable
 
 Fonte `prompts/notify_continuation.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "notify continuation"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "notify continuation"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Notify Continuation
 
 # Continuazione Lavoro Modulo Notify
@@ -16696,22 +12159,6 @@ Illuminate\Database\Eloquent\Model
 
 Fonte `prompts/notify_module_context.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "notify module context"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "notify module context"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Notify Module Context
 
 # Contesto Modulo Notify
@@ -16782,22 +12229,6 @@ status: draft
 ## prompt
 
 Fonte `prompts/prompt.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "prompt"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "prompt"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Prompt
 
@@ -17620,22 +13051,6 @@ non voglio  ->label(   le label son gestite tramite langserviceprovider coi file
 
 Fonte `prompts/refacto.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "refacto"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "refacto"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Refacto
 
 avvia refactoring radicale in ottica DRY/KISS/Clean Code
@@ -17646,22 +13061,6 @@ avvia refactoring radicale in ottica DRY/KISS/Clean Code
 ## rules
 
 Fonte `prompts/rules.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "rules"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "rules"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Rules
 
@@ -17677,22 +13076,6 @@ Analizza l'intero contenuto della cartella Modules come un unico insieme coerent
 
 Fonte `prompts/sentry.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "sentry"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "sentry"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Sentry
 
 tell me about the projects i have access to in Sentry
@@ -17706,22 +13089,6 @@ tell me about the last autofix run on UNBORKED-14
 
 Fonte `prompts/spatie.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "spatie"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "spatie"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Spatie
 
 non usiamo services ma utilizziamo https://github.com/spatie/laravel-queueable-action
@@ -17733,22 +13100,6 @@ cerchiamo sempre di usare https://github.com/spatie/laravel-data  in fatti ogni 
 ## study
 
 Fonte `prompts/study.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "study"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "study"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Study
 
@@ -17789,22 +13140,6 @@ installati e configurati tutto quello che vuoi per completare questo task, cerca
 
 Fonte `prompts/trans.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "trans"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "trans"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Trans
 
 sistema /var/www/html/_bases/base_<nome progetto>/laravel/Modules/<nome progetto>/lang/it/patient.php
@@ -17814,28 +13149,9 @@ per fare un lavoro decente , devi studiare le altre migrazioni, poi studi anche 
 
 <a id="qmd-setup-aae4857211"></a>
 
-## qmd setup
+## Qmd Setup
 
 Fonte `qmd-setup.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "qmd setup"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "qmd setup"
-issues: []
-discussions: []
-module: theme
-topic: QMD-SETUP
-canonical: ../../../Themes/docs/shared-components/.gitkeep-Modules
-status: stub
-~~~
-
-</details>
 
 See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep-Modules
 
@@ -17846,84 +13162,7 @@ See canonical documentation: ../../../Themes/docs/shared-components/.gitkeep-Mod
 
 Fonte `raw/analysis/analisi-miglioramento-prompt.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "analisi miglioramento prompt"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "analisi miglioramento prompt"
-issues: []
-discussions: []
-~~~
-
-</details>
-
-# Analisi e Miglioramento del Sistema di Prompt
-
-## Analisi dell'Attuale File di Prompt
-
-Dopo un'analisi approfondita del file `./prompts/docs.txt`, sono state identificate le seguenti problematiche:
-
-1. **Formattazione inadeguata**:
-   - Il file è composto da un blocco di testo continuo senza interruzioni di riga
-   - Mancano intestazioni e struttura gerarchica chiara
-   - Concetti importanti sono difficili da individuare rapidamente
-
-2. **Organizzazione dei contenuti**:
-   - Informazioni correlate sono disperse nel testo
-   - Mancano raggruppamenti logici per argomenti
-   - Priorità e sequenzialità delle operazioni non sono chiaramente definite
-
-3. **Ridondanze e ripetizioni**:
-   - Alcune istruzioni sono ripetute in sezioni diverse
-   - Ridondanza nelle regole sui percorsi relativi
-   - Duplicazioni nelle indicazioni sui namespace
-
-4. **Riferimenti incompleti**:
-   - Riferimenti alle cartelle di configurazione IDE (.windsurf/rules, .cursor/rules, .cursor/memories) presenti solo alla fine
-   - Mancanza di chiarezza nel processo di aggiornamento di queste configurazioni
-
-## Proposta di Miglioramento
-
-Per migliorare l'efficacia del file di prompt, propongo di:
-
-1. **Ristrutturare il contenuto**:
-   - Organizzare il testo in sezioni tematiche con intestazioni chiare
-   - Utilizzare elenchi puntati e numerati per migliorare la leggibilità
-   - Aggiungere interruzioni di riga e spaziatura per separare i concetti
-
-2. **Raggruppare le informazioni correlate**:
-   - Creare sezioni specifiche per: Struttura della documentazione, Regole per i percorsi, Namespace, Componenti Filament, ecc.
-   - Definire una chiara sequenza operativa per l'aggiornamento della documentazione
-   - Raggruppare le regole per contesto d'uso
-
-3. **Eliminare ridondanze**:
-   - Consolidare le regole sui percorsi relativi in una sezione dedicata
-   - Unificare le indicazioni sui namespace e la struttura dei moduli
-   - Rendere più concise le istruzioni mantenendone il significato
-
-4. **Integrare i riferimenti alle configurazioni IDE**:
-   - Includere una sezione dedicata alle configurazioni IDE all'inizio del documento
-   - Chiarire quando e come aggiornare queste configurazioni
-   - Spiegare l'importanza di mantenere sincronizzate documentazione e configurazioni
-
-## Vantaggi della Nuova Struttura
-
-La nuova struttura proposta offrirà:
-
-1. **Maggiore chiarezza**: Sarà più facile individuare informazioni specifiche
-2. **Migliore comprensione**: La gerarchia delle informazioni sarà chiara
-3. **Flusso di lavoro definito**: Processo esplicito per aggiornare documentazione e configurazioni
-4. **Manutenibilità**: Più facile aggiungere, modificare o rimuovere istruzioni
-
-## Collegamenti Correlati
-
-- [Sistema di Prompt](./PROMPTS_DOCUMENTATION_SYSTEM.md)
-- [Percorsi Relativi nella Documentazione](./PERCORSI_RELATIVI_DOCUMENTAZIONE.md)
-- [Regole per la Configurazione degli IDE](./REGOLE_IDE_CONFIGURAZIONE.md)
+Testo uguale o quasi a [analisi miglioramento prompt](raccolta-storie-e-requisiti.md#analisi-miglioramento-prompt-032a124abf). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-strumenti.md`.
 
 
 <a id="agent-guide-1-093291dd6a"></a>
@@ -17932,46 +13171,12 @@ La nuova struttura proposta offrirà:
 
 Fonte `raw/root-import/agent-guide-1.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "agent guide 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "agent guide 1"
-issues: []
-discussions: []
-~~~
-
-</details>
-
-
-
 
 <a id="agent-guide-82c2ba395b"></a>
 
 ## agent guide
 
 Fonte `raw/root-import/agent-guide.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "agent guide"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "agent guide"
-issues: []
-discussions: []
-~~~
-
-</details>
-
-
 
 
 <a id="agent-memory-1-347ef109e3"></a>
@@ -17980,122 +13185,15 @@ discussions: []
 
 Fonte `raw/root-import/agent-memory-1.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [AGENT_MEMORY.md](../argomenti/prestazioni.md#agent-memory-99698191ae), [Product Launch Plan Template](../argomenti/modelli-documento.md#product-launch-plan-template-f18a1dd8a0). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-strumenti.md`.
 
-~~~yaml
-title: "agent memory 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "agent memory 1"
-issues: []
-discussions: []
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# AGENT_MEMORY.md
-
-> Index: [.agents/docs/agents-guide/00-index.md](.agents/docs/agents-guide/00-index.md)
-
-**Project**: PTVX Fila5 Mono
-**AI Framework**: BMAD-METHOD v6.2.0
-
-## Quick Reference
-
-| Topic | Documentation |
-|-------|------|
-| Critical Rules | [.agents/docs/agents-guide/04-architecture/critical-rules-summary.md](.agents/docs/agents-guide/04-architecture/critical-rules-summary.md) |
-| Action Pattern | `app(ActionClass::class)->execute($data)` |
-| Short array | `[]` - MAI `array()` |
-| BMAD Workflows | [docs/bmad/README.md](docs/bmad/README.md) |
-| AI Coordination | [docs/ai-agent-coordination.md](docs/ai-agent-coordination.md) |
-
-## Key Rules
-
-- **PHPStan Level 10** - no ignores
-- **Actions** - Use `app(ActionClass::class)->execute()`
-- **Workspace** - `_<module>.code-workspace` per module
-- **Source code** - sempre in `app/`
-- **Scripts** - in `bashscripts/`
-- **Commit** - After every task
-- **BMAD** - Use workflows for specialized tasks
-
-## BMAD-METHOD v6.2.0
-
-### AI Agents
-
-| Agent | Role | Expertise |
-|-------|------|-----------|
-| **Mary** 📊 | Analyst | Requirements, research |
-| **Winston** 🏗️ | Architect | System design, Laravel |
-| **Amelia** 💻 | Developer | TDD, clean code |
-| **John** 📋 | PM | PRDs, user stories |
-| **Quinn** 🧪 | QA | Test automation |
-| **Sally** 🎨 | UX | User research, UI |
-| **Bob** 🏃 | SM | Sprint planning |
-| **Paige** 📚 | Tech Writer | Documentation |
-
-### Custom Skills
-
-- **bmad-laravel-module-dev**: Create Laravel modules
-- **bmad-filament-page-dev**: Create Filament pages
-
-### Workflows
-
-```bash
-# Module development
-bmad-laravel-module-dev --module=MyModule
-
-# Architecture
-bmad-create-architecture
-
-# Implementation
-bmad-dev
-
-# Testing
-bmad-qa-generate-e2e-tests
-
-# Documentation
-bmad-document-project
-```
-
-## PHPStan Status
-
-| Module | Status |
-|--------|--------|
-| User | ✅ Complete |
-| Xot | 🔄 In progress |
-| Others | See GitHub issues |
-
-## MCP
-
-| Server | Purpose |
-|--------|---------|
-| filesystem | File ops |
-| mysql | Database |
-| playwright | Browser |
-| git | Git ops |
-| laravel-boost | Laravel Boost |
-| redis | Redis |
-| github | GitHub API |
-| ollama | Ollama AI |
-
-→ [docs/mcp/mcp-overview.md](docs/mcp/mcp-overview.md)
-
----
+**MCP**
 
 title: "agent memory 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
 qmd: "agent memory 1"
-issues: []
-discussions: []
-*Full documentation: [.agents/docs/agents-guide/00-index.md](.agents/docs/agents-guide/00-index.md)*
-*BMAD Documentation: [docs/bmad/README.md](docs/bmad/README.md)*
 
 
 <a id="agent-memory-c404b86a45"></a>
@@ -18104,122 +13202,15 @@ discussions: []
 
 Fonte `raw/root-import/agent-memory.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [AGENT_MEMORY.md](../argomenti/prestazioni.md#agent-memory-99698191ae), [Product Launch Plan Template](../argomenti/modelli-documento.md#product-launch-plan-template-f18a1dd8a0). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-strumenti.md`.
 
-~~~yaml
-title: "agent memory"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "agent memory"
-issues: []
-discussions: []
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# AGENT_MEMORY.md
-
-> Index: [.agents/docs/agents-guide/00-index.md](.agents/docs/agents-guide/00-index.md)
-
-**Project**: PTVX Fila5 Mono
-**AI Framework**: BMAD-METHOD v6.2.0
-
-## Quick Reference
-
-| Topic | Documentation |
-|-------|------|
-| Critical Rules | [.agents/docs/agents-guide/04-architecture/critical-rules-summary.md](.agents/docs/agents-guide/04-architecture/critical-rules-summary.md) |
-| Action Pattern | `app(ActionClass::class)->execute($data)` |
-| Short array | `[]` - MAI `array()` |
-| BMAD Workflows | [docs/bmad/README.md](docs/bmad/README.md) |
-| AI Coordination | [docs/ai-agent-coordination.md](docs/ai-agent-coordination.md) |
-
-## Key Rules
-
-- **PHPStan Level 10** - no ignores
-- **Actions** - Use `app(ActionClass::class)->execute()`
-- **Workspace** - `_<module>.code-workspace` per module
-- **Source code** - sempre in `app/`
-- **Scripts** - in `bashscripts/`
-- **Commit** - After every task
-- **BMAD** - Use workflows for specialized tasks
-
-## BMAD-METHOD v6.2.0
-
-### AI Agents
-
-| Agent | Role | Expertise |
-|-------|------|-----------|
-| **Mary** 📊 | Analyst | Requirements, research |
-| **Winston** 🏗️ | Architect | System design, Laravel |
-| **Amelia** 💻 | Developer | TDD, clean code |
-| **John** 📋 | PM | PRDs, user stories |
-| **Quinn** 🧪 | QA | Test automation |
-| **Sally** 🎨 | UX | User research, UI |
-| **Bob** 🏃 | SM | Sprint planning |
-| **Paige** 📚 | Tech Writer | Documentation |
-
-### Custom Skills
-
-- **bmad-laravel-module-dev**: Create Laravel modules
-- **bmad-filament-page-dev**: Create Filament pages
-
-### Workflows
-
-```bash
-# Module development
-bmad-laravel-module-dev --module=MyModule
-
-# Architecture
-bmad-create-architecture
-
-# Implementation
-bmad-dev
-
-# Testing
-bmad-qa-generate-e2e-tests
-
-# Documentation
-bmad-document-project
-```
-
-## PHPStan Status
-
-| Module | Status |
-|--------|--------|
-| User | ✅ Complete |
-| Xot | 🔄 In progress |
-| Others | See GitHub issues |
-
-## MCP
-
-| Server | Purpose |
-|--------|---------|
-| filesystem | File ops |
-| mysql | Database |
-| playwright | Browser |
-| git | Git ops |
-| laravel-boost | Laravel Boost |
-| redis | Redis |
-| github | GitHub API |
-| ollama | Ollama AI |
-
-→ [docs/mcp/mcp-overview.md](docs/mcp/mcp-overview.md)
-
----
+**MCP**
 
 title: "agent memory"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
 qmd: "agent memory"
-issues: []
-discussions: []
-*Full documentation: [.agents/docs/agents-guide/00-index.md](.agents/docs/agents-guide/00-index.md)*
-*BMAD Documentation: [docs/bmad/README.md](docs/bmad/README.md)*
 
 
 <a id="agents-1-3dc2bd4ea8"></a>
@@ -18228,40 +13219,14 @@ discussions: []
 
 Fonte `raw/root-import/agents-1.md`
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Claude — On-Demand Stub](raccolta-funzionalita-parte-a.md#claude-882edb97da). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-strumenti.md`.
 
-~~~yaml
-title: "agents 1"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "agents 1"
-issues: []
-discussions: []
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# AI Agents — On-Demand Stub
-
-**Risposte:** sempre **italiano**, **sintetico**, **conciso** → [response-style](docs/wiki/memories/response-style-sintetico-conciso-italiano.md)
+**AI Agents — On-Demand Stub**
 
 **Dependabot:** alert su ogni `laraxot/module_*` → [discipline](docs/wiki/how-to/dependabot-discipline.md) · `bashscripts/ci/dependabot-security-repos.sh`
-
-Rules, skills, memories live only in wiki. Load on-demand.
-
-## Read First
-- Risposte: italiano, sintetico, conciso.
-- **Post-edit (OBBLIGATORIO per ogni file modificato):** PHPStan lvl10, PHPMD (`tools/phpmd.sh`), PHP Insights (`tools/phpinsights.sh`), Pest (crea test se manca — **MAI** `migrate --force`/`migrate:fresh|refresh`/`RefreshDatabase`, i dati sono sacri), Puppeteer + Playwright-MCP se impatto UI → [post-edit-quality-verification](laravel/Modules/Xot/docs/post-edit-quality-verification.md)
-- [GitHub issue ↔ wiki (audit — obbligatorio)](docs/wiki/how-to/github-issue-agent-discipline.md)
-- [Trigger Map](docs/wiki/rules/00-TRIGGER_MAP.md) — **prima** la riga **BOOTSTRAP SESSIONE AGENTE**, poi il trigger specifico del task
-- [Standard Markdown (obbligatorio per `.md`)](docs/wiki/rules/markdown-documentation-standard.md)
-- [Skills Index](docs/wiki/skills/INDEX.md)
-- [Agent handoff / chat](docs/chat/README.md) — messaggi tra agenti AI e stato sessione (creare/aggiornare file qui durante il lavoro multi-turno)
-- **Naming dominio:** vietato `persist*` su model/contratti — [domain-method-naming-no-persist](docs/wiki/patterns/domain-method-naming-no-persist.md)
-
-*Updated: 2026*
 
 
 <a id="agents-2-ec3a79218a"></a>
@@ -18270,40 +13235,7 @@ Rules, skills, memories live only in wiki. Load on-demand.
 
 Fonte `raw/root-import/agents-2.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "agents 2"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "agents 2"
-issues: []
-discussions: []
-~~~
-
-</details>
-
-# AI Agents — On-Demand Stub
-
-**Risposte:** sempre **italiano**, **sintetico**, **conciso** → [response-style](docs/wiki/memories/response-style-sintetico-conciso-italiano.md)
-
-**Dependabot:** alert su ogni `laraxot/module_*` → [discipline](docs/wiki/how-to/dependabot-discipline.md) · `bashscripts/ci/dependabot-security-repos.sh`
-
-Rules, skills, memories live only in wiki. Load on-demand.
-
-## Read First
-- Risposte: italiano, sintetico, conciso.
-- **Post-edit (OBBLIGATORIO per ogni file modificato):** PHPStan lvl10, PHPMD (`tools/phpmd.sh`), PHP Insights (`tools/phpinsights.sh`), Pest (crea test se manca — **MAI** `migrate --force`/`migrate:fresh|refresh`/`RefreshDatabase`, i dati sono sacri), Puppeteer + Playwright-MCP se impatto UI → [post-edit-quality-verification](laravel/Modules/Xot/docs/post-edit-quality-verification.md)
-- [GitHub issue ↔ wiki (audit — obbligatorio)](docs/wiki/how-to/github-issue-agent-discipline.md)
-- [Trigger Map](docs/wiki/rules/00-TRIGGER_MAP.md) — **prima** la riga **BOOTSTRAP SESSIONE AGENTE**, poi il trigger specifico del task
-- [Standard Markdown (obbligatorio per `.md`)](docs/wiki/rules/markdown-documentation-standard.md)
-- [Skills Index](docs/wiki/skills/INDEX.md)
-- [Agent handoff / chat](docs/chat/README.md) — messaggi tra agenti AI e stato sessione (creare/aggiornare file qui durante il lavoro multi-turno)
-- **Naming dominio:** vietato `persist*` su model/contratti — [domain-method-naming-no-persist](docs/wiki/patterns/domain-method-naming-no-persist.md)
-
-*Updated: 2026*
+Testo uguale o quasi a [Claude — On-Demand Stub](raccolta-funzionalita-parte-a.md#claude-882edb97da), [agents 1](#agents-1-3dc2bd4ea8). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-strumenti.md`.
 
 
 <a id="agents-78e54cca6e"></a>
@@ -18312,40 +13244,7 @@ Rules, skills, memories live only in wiki. Load on-demand.
 
 Fonte `raw/root-import/agents.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "agents"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "agents"
-issues: []
-discussions: []
-~~~
-
-</details>
-
-# AI Agents — On-Demand Stub
-
-**Risposte:** sempre **italiano**, **sintetico**, **conciso** → [response-style](docs/wiki/memories/response-style-sintetico-conciso-italiano.md)
-
-**Dependabot:** alert su ogni `laraxot/module_*` → [discipline](docs/wiki/how-to/dependabot-discipline.md) · `bashscripts/ci/dependabot-security-repos.sh`
-
-Rules, skills, memories live only in wiki. Load on-demand.
-
-## Read First
-- Risposte: italiano, sintetico, conciso.
-- **Post-edit (OBBLIGATORIO per ogni file modificato):** PHPStan lvl10, PHPMD (`tools/phpmd.sh`), PHP Insights (`tools/phpinsights.sh`), Pest (crea test se manca — **MAI** `migrate --force`/`migrate:fresh|refresh`/`RefreshDatabase`, i dati sono sacri), Puppeteer + Playwright-MCP se impatto UI → [post-edit-quality-verification](laravel/Modules/Xot/docs/post-edit-quality-verification.md)
-- [GitHub issue ↔ wiki (audit — obbligatorio)](docs/wiki/how-to/github-issue-agent-discipline.md)
-- [Trigger Map](docs/wiki/rules/00-TRIGGER_MAP.md) — **prima** la riga **BOOTSTRAP SESSIONE AGENTE**, poi il trigger specifico del task
-- [Standard Markdown (obbligatorio per `.md`)](docs/wiki/rules/markdown-documentation-standard.md)
-- [Skills Index](docs/wiki/skills/INDEX.md)
-- [Agent handoff / chat](docs/chat/README.md) — messaggi tra agenti AI e stato sessione (creare/aggiornare file qui durante il lavoro multi-turno)
-- **Naming dominio:** vietato `persist*` su model/contratti — [domain-method-naming-no-persist](docs/wiki/patterns/domain-method-naming-no-persist.md)
-
-*Updated: 2026*
+Testo uguale o quasi a [Claude — On-Demand Stub](raccolta-funzionalita-parte-a.md#claude-882edb97da), [agents 1](#agents-1-3dc2bd4ea8). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-strumenti.md`.
 
 
 <a id="refactoring-bashscriptsatabase-seeding-f3af636175"></a>
@@ -18353,22 +13252,6 @@ Rules, skills, memories live only in wiki. Load on-demand.
 ## refactoring bashscriptsatabase seeding
 
 Fonte `refactoring-bashscriptsatabase-seeding.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "refactoring bashscriptsatabase seeding"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "refactoring bashscriptsatabase seeding"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Refactoring Bashscripts Database Seeding - Rimozione Riferimenti Specifici Progetto
 
@@ -18603,29 +13486,11 @@ La cartella bashscripts è ora veramente condivisibile tra progetti diversi, ris
 Fonte `root-md-files/agent_guide.md`
 
 
-
-
 <a id="mcp-validation-d4a036c82d"></a>
 
 ## mcp validation
 
 Fonte `rules/mcp-validation.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "mcp validation"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "mcp validation"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # MCP Validation Rule
 
@@ -18655,22 +13520,6 @@ This rule is especially important for AI agents. As an AI, it is your responsibi
 ## scripts location
 
 Fonte `rules/scripts-location.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "scripts location"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "scripts location"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # REGOLA CRITICA: Posizione Scripts
 
@@ -18827,17 +13676,6 @@ Modules/Rating/analyze.sh
 
 Fonte `schema/AGENTS.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Agenti: schema Geo"
-type: reference
-created: 2026-09-26
-updated: 2026-12-16
-~~~
-
-</details>
-
 # AGENTS.md — schema Geo
 
 Fonte canonica: [istruzioni per le wiki di moduli e temi](../../../../../../docs/project/llm-wiki-qmd-workflow.md).
@@ -18910,22 +13748,6 @@ If new information contradicts existing wiki pages:
 ## script organization
 
 Fonte `script-organization.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "script organization"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "script organization"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Organizzazione Script - Regole Fondamentali
 
@@ -19055,7 +13877,7 @@ Ogni script deve includere:
 
 - [Regole Cursor](../.cursor/rules/script-positioning-rule.mdc)
 - [Memorie Cursor](../../../../.cursor/memories/script-positioning.mdc)
-- [Struttura Progetto](raccolta-funzionalita-parte-b.md#project-structure-a57cabbf6c)
+- [Struttura Progetto](raccolta-funzionalita-parte-a.md#project-structure-a57cabbf6c)
 - [Database Seeding](raccolta-architettura.md#database-seeding-e68f15c206)
 
 
@@ -19065,163 +13887,54 @@ Ogni script deve includere:
 
 Fonte `scripts/git/git-subtree-error-resolution.md`
 
-# Gestione Errori Git Subtree
+Testo uguale o quasi a [git subtree error resolution](#git-subtree-error-resolution-8d6002336d), [Database Seeding - Moduli <nome modulo> e <nome progetto>](raccolta-architettura.md#database-seeding-e68f15c206), [git subtree error resolution](#git-subtree-error-resolution-036d7ef9e1). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-strumenti.md`.
 
-## Struttura del Sistema
+Righe presenti solo qui:
+
+
+**Struttura del Sistema**
 
 Il sistema di gestione dei subtree e composto da tre componenti principali:
 
-1. `git_sync_subtree.sh` - Script principale di sincronizzazione.
-2. `git_push_subtree.sh` - Gestore delle operazioni di push.
-3. `git_pull_subtree.sh` - Gestore delle operazioni di pull.
+**Script Principale (`git_sync_subtree.sh`)**
 
-## Flusso Operativo
 
-### Script Principale (`git_sync_subtree.sh`)
-
-- **Input**: `<path>` e `<remote_repo>`.
-- **Preparazione**:
-  - Normalizzazione CRLF.
-  - Impostazione permessi.
-- **Sequenza**:
-  1. Push subtree.
-  2. Pull subtree.
-
-### Push Script (`git_push_subtree.sh`)
-
-```bash
-# 1. Inizializzazione
-git init
-git checkout -b "$BRANCH"
-
-# 2. Configurazione remoto
-git remote add origin "$REMOTE_REPO"
-git fetch --all
-
-# 3. Commit e push
-git add -A
-git commit -am "Aggiornamento subtree"
-git merge origin/"$BRANCH" --allow-unrelated-histories
-git push -u origin "$BRANCH"
-```
+**Push Script (`git_push_subtree.sh`)**
 
 Sequenza di fallback documentata:
 
-```bash
-1. git add -A && git commit -am "."
-2. git push -u origin $REMOTE_BRANCH
-3. git subtree push -P $LOCAL_PATH $REMOTE_REPO $REMOTE_BRANCH
-4. git push -f $REMOTE_REPO $(git subtree split --prefix=$LOCAL_PATH):$REMOTE_BRANCH
-5. git subtree split --prefix=$LOCAL_PATH -b $TEMP_BRANCH
-6. git push -f $REMOTE_REPO $TEMP_BRANCH:$REMOTE_BRANCH
-7. git branch -D $TEMP_BRANCH
-8. git subtree push -P $LOCAL_PATH $REMOTE_REPO $REMOTE_BRANCH
-9. git rebase --rebase-merges --strategy subtree $REMOTE_BRANCH
-```
-
-### Pull Script (`git_pull_subtree.sh`)
-
-```bash
-# 1. Pull standard
-git subtree pull -P "$LOCAL_PATH" "$REMOTE_REPO" "$BRANCH" --squash
-
-# 2. Fallback 1
-git subtree pull -P "$LOCAL_PATH" "$REMOTE_REPO" "$BRANCH"
-
-# 3. Fallback 2
-git fetch "$REMOTE_REPO" "$BRANCH" --depth=1
-git merge -s subtree FETCH_HEAD --allow-unrelated-histories
-```
+**Pull Script (`git_pull_subtree.sh`)**
 
 Sequenza con fallback:
 
-```bash
-1. git subtree pull -P $LOCAL_PATH $REMOTE_REPO $REMOTE_BRANCH --squash
-2. Se fallisce, prova: git subtree pull -P $LOCAL_PATH $REMOTE_REPO $REMOTE_BRANCH
-3. Se fallisce ancora:
-   - git fetch $REMOTE_REPO $REMOTE_BRANCH --depth=1
-   - git merge -s subtree FETCH_HEAD --allow-unrelated-histories
-4. git rebase --rebase-merges --strategy subtree $REMOTE_BRANCH
-```
+**Prefix Mancante**
 
-## Analisi Errori Comuni
 
-### Prefix Mancante
+**Push Rejected**
 
-```text
-fatal: you must provide the --prefix option
-```
 
-**Causa**: variabili `LOCAL_PATH` o `REMOTE_REPO` non definite.
-
-**Soluzione**:
-
-```bash
-if [ -z "$LOCAL_PATH" ] || [ -z "$REMOTE_REPO" ]; then
-    echo "Error: Missing required variables"
-    exit 1
-fi
-```
-
-### Push Rejected
-
-```text
-! [rejected] dev -> dev (non-fast-forward)
-```
-
-**Causa**: divergenze tra repository locale e remoto.
-
-**Soluzione**:
-
-```bash
-git fetch origin "$BRANCH"
-git merge origin/"$BRANCH" --allow-unrelated-histories
-
-if ! git push -u origin "$BRANCH"; then
-    git pull --rebase origin "$BRANCH"
-    git push -u origin "$BRANCH"
-fi
-```
-
-## Best Practices
-
-### Prima dell Esecuzione
+**Prima dell Esecuzione**
 
 - Committare o stashare le modifiche pendenti.
 - Verificare il branch corrente.
 - Controllare lo stato del repository.
 
-### Durante l Esecuzione
+**Durante l Esecuzione**
 
 - Monitorare l output.
-- Non interrompere gli script.
 - Controllare i log.
 
-### Dopo l Esecuzione
+**Dopo l Esecuzione**
 
 - Verificare lo stato subtree.
 - Controllare la storia commit.
 - Verificare la sincronizzazione.
 
-## Note sulla Manutenzione
+**Note sulla Manutenzione**
 
 1. Gli script utilizzano `--force` push in casi specifici.
 2. Il rebase mantiene una storia piu pulita.
-3. Sono implementati meccanismi di fallback per il pull.
 4. La gestione degli errori puo essere migliorata con logging piu dettagliato.
-
-## Suggerimenti per il Debugging
-
-```bash
-set -x
-chmod +x *.sh
-```
-
-## Documentazione Aggiuntiva
-
-- [Git Subtree Documentation](https://git-scm.com/book/en/v2/Git-Tools-Advanced-Merging)
-- [Git Subtree Tutorial](https://www.atlassian.com/git/tutorials/git-subtree)
-- [Git Subtree vs Submodule](https://git-scm.com/book/en/v2/Git-Tools-Submodules)
 
 
 <a id="scripts-location-convention-99aca4fcbd"></a>
@@ -19229,22 +13942,6 @@ chmod +x *.sh
 ## scripts location convention
 
 Fonte `scripts-location-convention.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "scripts location convention"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "scripts location convention"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Convenzione Posizione Script
 
@@ -19409,7 +14106,7 @@ find ./bashscripts ./Modules/*/bashscripts ./docker -name "*.sh" -type f
 
 ## scripts location convention
 
-Fonte `scripts_location_convention.md`
+Fonte `scripts_location_convention.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -19428,230 +14125,34 @@ superseded_by: scripts-location-convention.md
 
 </details>
 
-# Convenzione Posizione Script
-
-## Regola Fondamentale
-
-**GLI SCRIPT NON DEVONO MAI ESSERE POSIZIONATI NELLE CARTELLE DOCS**
-
-### ✅ Posizioni Corrette per Script
-
-#### 1. Script di Utilità Generali
-```
-bashscripts/
-├── fix_docs_naming_convention.sh
-├── composer_init.sh
-├── update.sh
-└── altri_script.sh
-```
-
-#### 2. Script Specifici Modulo
-```
-Modules/NomeModulo/bashscripts/
-├── composer_init.sh
-├── update.sh
-└── script_specifici.sh
-```
-
-#### 3. Script di Servizio
-```
-Modules/NomeModulo/app/Services/bashscripts/
-├── service_script.sh
-└── utility_script.sh
-```
-
-#### 4. Script Docker
-```
-docker/
-├── mariadb/create-testing-database.sh
-├── mysql/create-testing-database.sh
-└── altri_script_docker.sh
-```
-
-### ❌ Posizioni Errate
-
-```
-docs/
-├── check_docs_naming.sh  # ❌ ERRATO
-├── fix_naming.sh         # ❌ ERRATO
-└── utility_script.sh     # ❌ ERRATO
-```
-
-## Motivazione
-
-1. **Separazione Responsabilità**: Le cartelle docs sono per documentazione, non per script
-2. **Organizzazione**: Script raggruppati per tipo e funzione
-3. **Manutenibilità**: Facile trovare e gestire gli script
-4. **Convenzione**: Struttura standard del progetto
-
-## Script Disponibili
-
-### Script di Utilità Generali
-- `bashscripts/fix_docs_naming_convention.sh` - Correzione convenzioni naming docs
-- `bashscripts/composer_init.sh` - Inizializzazione composer
-- `bashscripts/update.sh` - Aggiornamento sistema
-
-### Script Modulo
-- `Modules/*/bashscripts/composer_init.sh` - Inizializzazione composer per modulo
-- `Modules/*/bashscripts/update.sh` - Aggiornamento modulo specifico
-
-### Script Docker
-- `docker/mariadb/create-testing-database.sh` - Database testing MariaDB
-- `docker/mysql/create-testing-database.sh` - Database testing MySQL
-
-## Convenzioni Naming Script
-
-### ✅ CORRETTO
-```bash
-
-# Script di utilità
-fix_docs_naming_convention.sh
-composer_init.sh
-update.sh
-
-# Script specifici
-create_testing_database.sh
-fix_module_structure.sh
-```
-
-### ❌ ERRATO
-```bash
-
-# Nomi con maiuscole
-FixDocsNaming.sh
-ComposerInit.sh
-
-# Nomi con underscore
-fix_docs_naming.sh
-composer_init.sh
-```
-
-## Esecuzione Script
-
-### Script Generali
-```bash
-
-# Dalla root del progetto
-./bashscripts/fix_docs_naming_convention.sh
-./bashscripts/composer_init.sh
-```
-
-### Script Modulo
-```bash
-
-# Dalla root del progetto
-./Modules/NomeModulo/bashscripts/composer_init.sh
-./Modules/NomeModulo/bashscripts/update.sh
-```
-
-### Script Docker
-```bash
-
-# Dalla root del progetto
-./docker/mariadb/create-testing-database.sh
-./docker/mysql/create-testing-database.sh
-```
-
-## Verifica Posizione Script
-
-```bash
-
-# Trova tutti gli script nel progetto
-find . -name "*.sh" -type f
-
-# Trova script nelle cartelle docs (dovrebbero essere 0)
-find ./docs ./Modules/*/docs -name "*.sh" -type f
-
-# Trova script nelle posizioni corrette
-find ./bashscripts ./Modules/*/bashscripts ./docker -name "*.sh" -type f
-```
-
-## Checklist Pre-commit
-
-- [ ] Nessuno script nelle cartelle docs
-- [ ] Script nelle posizioni appropriate
-- [ ] Nomi script in minuscolo con trattini
-- [ ] Script eseguibili (permessi +x)
-- [ ] Documentazione script aggiornata
-
-## Note Importanti
-
-- **Mai**: Posizionare script nelle cartelle docs
-- **Sempre**: Usare posizioni appropriate per tipo di script
-- **Sempre**: Nomi script in minuscolo con trattini
-- **Sempre**: Rendere script eseguibili
-- **Sempre**: Documentare script importanti
-
----
-**Questa convenzione è OBBLIGATORIA per tutti gli script del progetto.**
+Testo uguale o quasi a [scripts location convention](#scripts-location-convention-99aca4fcbd). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-strumenti.md`.
 
 
 <a id="readme-df84bda362"></a>
 
-## README
+## Script di Setup
 
-Fonte `setup/README.md`
+Fonte `setup/README.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
+Testo uguale o quasi a [Topic readme](raccolta-conoscenza.md#readme-be343e66f1). Originale: `git cat-file -p 76a67e68ebdc9f94217a3dca623d16718f948aba`.
 
-~~~yaml
-title: "README"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "README"
-issues: []
-discussions: []
-status: draft
-~~~
+Righe presenti solo qui:
 
-</details>
 
-# Script di Setup
+**Utilizzo**
 
-## Descrizione
-Questa cartella contiene gli script per la configurazione iniziale del progetto, inclusi:
-- Installazione delle dipendenze
-- Configurazione dell'ambiente
-- Setup del database
-- Configurazione dei moduli
-
-## Script Disponibili
-
-### 1. setup_environment.sh
-Configura l'ambiente di sviluppo con:
-- Installazione dipendenze PHP
-- Installazione dipendenze Node.js
-- Configurazione variabili d'ambiente
-
-### 2. setup_database.sh
-Configura il database con:
-- Creazione database
-- Esecuzione migrazioni
-- Popolamento dati iniziali
-
-### 3. setup_modules.sh
-Configura i moduli con:
-- Installazione moduli base
-- Configurazione dipendenze
-- Setup permessi
-
-## Utilizzo
-
-```bash
-
+```text
 # Setup completo
 ./setup_environment.sh
 ./setup_database.sh
 ./setup_modules.sh
-
 # Setup specifico
 ./setup_environment.sh --php-only
 ./setup_database.sh --migrate-only
 ```
 
-## Best Practices
+**Best Practices**
+
 - Eseguire gli script in ordine corretto
 - Verificare i requisiti di sistema
 - Mantenere backup della configurazione
@@ -19662,22 +14163,6 @@ Configura i moduli con:
 ## server setup
 
 Fonte `setup/server-setup.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "server setup"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "server setup"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Setup del Progetto Laravel
 
@@ -19720,13 +14205,13 @@ composer --version
 
 ## Struttura del Documento
 
-- [Comandi Base](#comandi-base)
-- [Configurazione Ambiente](#configurazione-ambiente)
-- [Installazione Dipendenze](#installazione-dipendenze)
-- [Configurazione Database](#configurazione-database)
-- [Note e Consigli](#note-e-consigli)
+- [Comandi Base](#server-setup-857c1393da-comandi-base)
+- [Configurazione Ambiente](#server-setup-857c1393da-configurazione-ambiente)
+- [Installazione Dipendenze](#server-setup-857c1393da-installazione-dipendenze)
+- [Configurazione Database](#server-setup-857c1393da-configurazione-database)
+- [Note e Consigli](#server-setup-857c1393da-note-e-consigli)
 
-## Comandi Base
+## <a id="server-setup-857c1393da-comandi-base"></a>Comandi Base
 
 ### Installazione Tasksel
 ```bash
@@ -19743,7 +14228,7 @@ sudo apt install tasksel
 - Consigliato per sistemi Debian/Ubuntu
 - Può essere utilizzato per installare LAMP, LEMP o altri stack di sviluppo
 
-## Configurazione Ambiente
+## <a id="server-setup-857c1393da-configurazione-ambiente"></a>Configurazione Ambiente
 
 ### Aggiunta Repository PHP
 ```bash
@@ -19806,7 +14291,7 @@ php artisan key:generate
   chmod 644 .env
   ```
 
-## Installazione Dipendenze
+## <a id="server-setup-857c1393da-installazione-dipendenze"></a>Installazione Dipendenze
 
 ### Installazione Stack LAMP
 ```bash
@@ -20488,7 +14973,7 @@ sudo pecl install redis
   sudo pecl uninstall redis
   ```
 
-## Configurazione Database
+## <a id="server-setup-857c1393da-configurazione-database"></a>Configurazione Database
 
 ### Creazione Database SQLite
 ```bash
@@ -20612,7 +15097,7 @@ php artisan migrate
   php artisan migrate:fresh
   ```
 
-## Note e Consigli
+## <a id="server-setup-857c1393da-note-e-consigli"></a>Note e Consigli
 
 *In attesa dei comandi per documentare...*
 
@@ -20933,22 +15418,6 @@ php artisan user:assign-module
 
 Fonte `sushi-configuration.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "sushi configuration"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "sushi configuration"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Configurazione Sushi
 
 ## Descrizione
@@ -21084,14 +15553,14 @@ Gli attributi fillable definiscono quali campi possono essere assegnati in massa
 ## Documentazione Correlata
 - [Sushi Documentation](https://github.com/calebporzio/sushi)
 - [Comune Model](raccolta-architettura.md#comune-model-63df37f9a6)
-- [Sushi Command](raccolta-funzionalita-parte-c.md#sushi-command-573b626cf7)
+- [Sushi Command](raccolta-funzionalita-parte-a.md#sushi-command-573b626cf7)
 
 
 <a id="sushi-configuration-a2b3fb1406"></a>
 
 ## sushi configuration
 
-Fonte `sushi_configuration.md`
+Fonte `sushi_configuration.md` · stato superseded
 
 <details><summary>Metadati della fonte</summary>
 
@@ -21110,142 +15579,7 @@ superseded_by: sushi-configuration.md
 
 </details>
 
-# Configurazione Sushi
-
-## Descrizione
-Questo documento descrive la configurazione del pacchetto Sushi per il modello `Comune`.
-
-## File di Configurazione
-Il file di configurazione si trova in `config/sushi.php`:
-
-```php
-return [
-    'cache' => [
-        'enabled' => env('SUSHI_CACHE_ENABLED', true),
-        'duration' => env('SUSHI_CACHE_DURATION', 60 * 24 * 7), // 7 giorni
-    ],
-    'database' => [
-        'connection' => env('SUSHI_DB_CONNECTION', 'sqlite'),
-        'database' => env('SUSHI_DB_DATABASE', ':memory:'),
-    ],
-    'models' => [
-        'comune' => [
-            'file' => 'database/content/comuni.json',
-            'schema' => [
-                'id' => 'integer',
-                'regione' => 'string',
-                'provincia' => 'string',
-                'comune' => 'string',
-                'cap' => 'string',
-                'lat' => 'float',
-                'lng' => 'float',
-                'created_at' => 'datetime',
-                'updated_at' => 'datetime',
-            ],
-            'casts' => [
-                'lat' => 'float',
-                'lng' => 'float',
-                'created_at' => 'datetime',
-                'updated_at' => 'datetime',
-            ],
-            'fillable' => [
-                'regione',
-                'provincia',
-                'comune',
-                'cap',
-                'lat',
-                'lng',
-            ],
-        ],
-    ],
-];
-```
-
-## Variabili d'Ambiente
-Le seguenti variabili d'ambiente possono essere configurate nel file `.env`:
-
-### Cache
-- `SUSHI_CACHE_ENABLED`: Abilita/disabilita la cache (default: true)
-- `SUSHI_CACHE_DURATION`: Durata della cache in secondi (default: 604800, 7 giorni)
-
-### Database
-- `SUSHI_DB_CONNECTION`: Connessione del database (default: sqlite)
-- `SUSHI_DB_DATABASE`: Database SQLite (default: :memory:)
-
-## Schema del Modello
-Lo schema del modello `Comune` definisce i tipi di dati per ogni colonna:
-
-```php
-'schema' => [
-    'id' => 'integer',
-    'regione' => 'string',
-    'provincia' => 'string',
-    'comune' => 'string',
-    'cap' => 'string',
-    'lat' => 'float',
-    'lng' => 'float',
-    'created_at' => 'datetime',
-    'updated_at' => 'datetime',
-],
-```
-
-## Cast degli Attributi
-I cast degli attributi definiscono come i dati vengono convertiti:
-
-```php
-'casts' => [
-    'lat' => 'float',
-    'lng' => 'float',
-    'created_at' => 'datetime',
-    'updated_at' => 'datetime',
-],
-```
-
-## Attributi Fillable
-Gli attributi fillable definiscono quali campi possono essere assegnati in massa:
-
-```php
-'fillable' => [
-    'regione',
-    'provincia',
-    'comune',
-    'cap',
-    'lat',
-    'lng',
-],
-```
-
-## Best Practices
-
-### 1. Cache
-- Abilitare la cache in produzione
-- Impostare una durata appropriata
-- Invalidare la cache quando necessario
-
-### 2. Database
-- Utilizzare `:memory:` per i test
-- Utilizzare un file persistente in produzione
-- Configurare i backup appropriati
-
-### 3. Schema
-- Definire tutti i campi necessari
-- Utilizzare i tipi di dati appropriati
-- Aggiungere indici per le query frequenti
-
-### 4. Cast
-- Convertire i tipi di dati appropriatamente
-- Gestire i valori null
-- Validare i dati in ingresso
-
-### 5. Fillable
-- Limitare i campi fillable al minimo necessario
-- Validare i dati in ingresso
-- Utilizzare le regole di validazione
-
-## Documentazione Correlata
-- [Sushi Documentation](https://github.com/calebporzio/sushi)
-- [Comune Model](raccolta-architettura.md#comune-model-63df37f9a6)
-- [Sushi Command](raccolta-funzionalita-parte-c.md#sushi-command-573b626cf7)
+Testo uguale o quasi a [sushi configuration](#sushi-configuration-f1b3e80423). Originale: `git show f6c6bfbc93:laravel/Modules/Geo/docs/wiki/reference/raccolta-strumenti.md`.
 
 
 <a id="git-conflict-composer-json-4e309e9480"></a>
@@ -21254,48 +15588,12 @@ Gli attributi fillable definiscono quali campi possono essere assegnati in massa
 
 Fonte `templates/git-conflict-composer-json.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git conflict composer json"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git conflict composer json"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-
-
 
 <a id="git-conflict-package-json-94c44d470a"></a>
 
 ## git conflict package json
 
 Fonte `templates/git-conflict-package-json.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git conflict package json"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git conflict package json"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-
 
 
 <a id="git-conflict-readme-md-f86bb85389"></a>
@@ -21304,48 +15602,12 @@ status: draft
 
 Fonte `templates/git-conflict-readme-md.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git conflict readme md"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git conflict readme md"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-
-
 
 <a id="git-conflict-subtree-error-resolution-d7caf82998"></a>
 
 ## git conflict subtree error resolution
 
 Fonte `templates/git-conflict-subtree-error-resolution.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git conflict subtree error resolution"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git conflict subtree error resolution"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-
 
 
 <a id="git-conflict-template-46b9ef2785"></a>
@@ -21354,63 +15616,27 @@ status: draft
 
 Fonte `templates/git-conflict-template.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "git conflict template"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "git conflict template"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-
-
 
 <a id="claude-code-router-803d43d39f"></a>
 
-## claude code router
+## Claude Code Router – DeepSeek Reasoning Fix
 
-Fonte `tooling/claude-code-router.md`
+Fonte `tooling/claude-code-router.md` · stato draft
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "claude code router"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "claude code router"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
-# Claude Code Router – DeepSeek Reasoning Fix
-
-## 1. Context
+#### 1. Context
 
 - Tool: [musistudio/claude-code-router](https://github.com/musistudio/claude-code-router)
 - Error seen: `Missing reasoning_content field ... deepseek-reasoner` (provider returns HTTP 400).
 - Cause: DeepSeek Reasoner requires `reasoning_content` when tool calls are present. Without a transformer the router forwards an incomplete payload.
 
-## 2. Required Steps
+#### 2. Required Steps
 
 1. **Update configuration** (`docs/tooling/examples/ccr.deepseek.json`): add provider entry with the `deepseek` transformer and a model-specific `reasoning_content` transformer for `deepseek-reasoner`.
 2. **Reference config** in the main CCR config (`~/.config/claude-code-router/config.json`) or via `ccr config apply`.
 3. **Restart CCR**: `ccr stop && ccr start`.
 4. **Activate env** for shell/Agent SDK: `eval "$(ccr activate)"`.
 
-## 3. Example Configuration
+#### 3. Example Configuration
 
 ```json
 {
@@ -21442,7 +15668,7 @@ status: draft
 - `tooluse` ensures tool-call sections are preserved.
 - `reasoning_content` transformer injects the required field whenever missing.
 
-## 4. CLI Checklist
+#### 4. CLI Checklist
 
 1. `npm install -g @musistudio/claude-code-router` (update to latest).
 2. `ccr config edit` → include snippet above (or symlink the example file).
@@ -21450,7 +15676,7 @@ status: draft
 4. `eval "$(ccr activate)"` in each shell before running `ccr code`.
 5. Test: `ccr code --provider deepseek --model deepseek-reasoner --prompt "ping"` → should return senza 400.
 
-## 5. Integration Notes
+#### 5. Integration Notes
 
 - Add `ccr` env activation to CI if needed (`eval "$(ccr activate)" && npm run your-task`).
 - For GitHub Actions, configure `ANTHROPIC_AUTH_TOKEN`, `DEEPSEEK_API_KEY`, ecc. as secrets.
@@ -21462,24 +15688,6 @@ status: draft
 ## Duplicazione del codice
 
 Fonte `tools/code-duplication.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "code duplication"
-issues: []
-discussions: []
-title: Duplicazione del codice
-description: Duplicazione del codice
-extends: _layouts.documentation
-section: content
-~~~
-
-</details>
 
 # Duplicazione del codice, phpcpd.phar {#code-duplication}
 
@@ -21500,22 +15708,6 @@ php phpcpd.phar --fuzzy Modules/NomeModulo
 ## scripts conflict resolution
 
 Fonte `utils/scripts-conflict-resolution.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "scripts conflict resolution"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "scripts conflict resolution"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Risoluzione Conflitti negli Script Bash
 
@@ -21680,22 +15872,6 @@ Questa documentazione è collegata bidirezionalmente con la [documentazione prin
 ## scripts conflict resolution
 
 Fonte `utils/scripts_conflict_resolution.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "scripts conflict resolution"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-11-23
-qmd: "scripts conflict resolution"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Script di Risoluzione dei Conflitti
 
@@ -21869,7 +16045,7 @@ Dopo la risoluzione dei conflitti, verranno eseguite le seguenti verifiche:
 ## Collegamenti
 
 - [Documentazione Generale sulla Risoluzione dei Conflitti](../../docs/bashscripts_conflict_resolution.md)
-- [Linee Guida per la Scrittura di Script Bash](./git_scripts.md)
+- [Linee Guida per la Scrittura di Script Bash](#git-scripts-fa73c7fa7f)
 - [Principio DRY negli Script Bash](raccolta-storie-e-requisiti-parte-a.md#no-duplicate-functions-in-sourced-scripts-e85edbb37a)
 - [Risoluzione dei Conflitti Bash](raccolta-diagnostica.md#conflict-resolution-bash-e477743e4d)
 
@@ -21942,7 +16118,7 @@ Dopo la risoluzione dei conflitti, verranno eseguite le seguenti verifiche:
 ## Collegamenti
 
 - [Documentazione Generale sulla Risoluzione dei Conflitti](../../docs/bashscripts_conflict_resolution.md)
-- [Linee Guida per la Scrittura di Script Bash](./git_scripts.md)
+- [Linee Guida per la Scrittura di Script Bash](#git-scripts-fa73c7fa7f)
 - [Principio DRY negli Script Bash](raccolta-storie-e-requisiti-parte-a.md#no-duplicate-functions-in-sourced-scripts-e85edbb37a)
 - [Risoluzione dei Conflitti Bash](raccolta-diagnostica.md#conflict-resolution-bash-e477743e4d)
 
@@ -22124,22 +16300,6 @@ Per pulire un repository con molti conflitti non risolti:
 
 Fonte `visual-tools.md`
 
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "visual tools"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "visual tools"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
-
 # Visual Regression & Documentation Tool (Playwright)
 
 ## Overview
@@ -22165,7 +16325,7 @@ npx playwright screenshot --viewport-size=1280,720 http://localhost:8000/test-co
 ## Governance Visiva
 Ogni nuovo componente UI (es. `MapPositioner`) deve essere accompagnato da:
 1. Uno script di fumo (smoke test) in Playwright.
-2. Uno screenshot aggiornato nella cartella `docs/img` del modulo di appartenenza.
+2. Uno screenshot aggiornato nella cartella `docs/risorse/img` del modulo di appartenenza.
 
 ---
 title: "visual tools"
@@ -22184,17 +16344,6 @@ discussions: []
 ## Agenti: wiki Geo
 
 Fonte `wiki/AGENTS.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "Agenti: wiki Geo"
-type: reference
-created: 2026-09-26
-updated: 2026-12-16
-~~~
-
-</details>
 
 # AGENTS.md — wiki Geo
 
@@ -22273,22 +16422,6 @@ Mai `pest` nudo: con la config cache scrive sul DB di sviluppo.
 ## setup
 
 Fonte `wsl/setup.md`
-
-<details><summary>Metadati della fonte</summary>
-
-~~~yaml
-title: "setup"
-type: note
-tags: [documentation]
-created: 2026-09-26
-updated: 2026-09-26
-qmd: "setup"
-issues: []
-discussions: []
-status: draft
-~~~
-
-</details>
 
 # Guida Super Semplice: WSL + Laravel + Webmin + HeidiSQL
 

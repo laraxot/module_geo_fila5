@@ -31,9 +31,9 @@ use Spatie\QueueableAction\QueueableAction;
  * $action->onQueue('geo')->execute($client);
  * ```
  *
- * @see docs/contracts/update-coordinates-from-address-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/update-coordinates-from-address-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class UpdateCoordinatesFromAddressAction
 {

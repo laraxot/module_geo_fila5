@@ -82,13 +82,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Geocoding',
+            'label' => 'Crea geocoding',
         ],
         'edit' => [
-            'label' => 'Modifica Geocoding',
+            'label' => 'Modifica geocoding',
         ],
         'delete' => [
-            'label' => 'Elimina Geocoding',
+            'label' => 'Elimina geocoding',
         ],
     ],
 ];

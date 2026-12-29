@@ -4,9 +4,11 @@ declare(strict_types=1);
 
 return [
     'navigation' => [
-        'label' => 'Navigation Label',
-        'group' => 'Geo',
+        'icon' => 'heroicon-o-map',
+        'label' => 'OSM-Karte',
+        'group' => 'Gebiet',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'OSM-Karte',
+    'plural_label' => 'OSM-Karten',
+    'title' => 'OpenStreetMap-Karte',
 ];

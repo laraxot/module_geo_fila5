@@ -8,7 +8,7 @@ return [
     'navigation' => [
         'sort' => 96,
         'icon' => 'heroicon-o-map-pin',
-        'group' => 'Geo',
+        'group' => 'Gebiet',
         'label' => 'Adresse',
     ],
     'actions' => [
@@ -141,6 +141,6 @@ return [
         'timeout' => 'Zeitüberschreitung bei der Standortermittlung.',
         'unavailable' => 'Standort ist derzeit nicht verfügbar.',
     ],
-    'label' => 'Missing Label',
-    'plural_label' => 'Missing Plural label',
+    'label' => 'Adresse',
+    'plural_label' => 'Adressen',
 ];

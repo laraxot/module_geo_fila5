@@ -13,7 +13,7 @@ return [
     ],
     'stats' => [
         'features' => [
-            'label' => 'Feature',
+            'label' => 'Elementi',
         ],
         'points' => [
             'label' => 'Punti',
@@ -34,5 +34,11 @@ return [
         'probably_open' => 'Probabilmente aperto ora',
         'probably_closed' => 'Probabilmente chiuso ora',
         'place' => 'Luogo',
+    ],
+    'categories' => [
+        'beekeeper' => 'Apicoltori',
+        'farm' => 'Aziende agricole',
+        'marketplace' => 'Mercati',
+        'vending_machine' => 'Distributori automatici',
     ],
 ];

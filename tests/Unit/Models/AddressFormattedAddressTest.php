@@ -43,14 +43,14 @@ test('un indirizzo italiano completo ha via, localita con sigla, regione e paese
         'locality' => 'Roma',
         'country' => 'IT',
         'administrative_area_level_3' => 'Roma',
-        'administrative_area_level_2' => 'Lazio',
-        'administrative_area_level_1' => 'Italia',
+        'administrative_area_level_2' => 'Roma',
+        'administrative_area_level_1' => 'Lazio',
         'extra_data' => [
             'provincia_sigla' => 'RM',
         ],
     ]);
 
-    Assert::assertSame("Via Roma 10\n00184 Roma (RM)\nLazio\nITALIA", $address->formatted_address);
+    Assert::assertSame("Via Roma 10\n00184 Roma (RM)\nLazio\nIT", $address->formatted_address);
 });
 
 test('senza numero civico la via non compare e fuori dall Italia la sigla non compare', function (): void {
@@ -58,7 +58,7 @@ test('senza numero civico la via non compare e fuori dall Italia la sigla non co
         'route' => 'Rue de Rivoli',
         'locality' => 'Paris',
         'country' => 'FR',
-        'administrative_area_level_3' => 'Paris',
+        'administrative_area_level_2' => 'Paris',
         'extra_data' => [
             'provincia_sigla' => 'PA',
         ],
@@ -71,13 +71,23 @@ test('senza localita la sigla della provincia non compare', function (): void {
     $address = geoAddressWith([
         'postal_code' => '20121',
         'country' => 'IT',
-        'administrative_area_level_3' => 'Milano',
+        'administrative_area_level_2' => 'Milano',
         'extra_data' => [
             'provincia_sigla' => 'MI',
         ],
     ]);
 
     Assert::assertSame("20121\nIT", $address->formatted_address);
+});
+
+test('il codice ISTAT della regione salvato dal form non compare', function (): void {
+    $address = geoAddressWith([
+        'locality' => 'Ravenna',
+        'country' => 'Italia',
+        'administrative_area_level_1' => '8',
+    ]);
+
+    Assert::assertSame("Ravenna\nITALIA", $address->formatted_address);
 });
 
 test('un indirizzo senza campi da una stringa vuota', function (): void {

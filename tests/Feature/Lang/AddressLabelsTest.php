@@ -16,6 +16,6 @@ it('translates addresses and locations', function (): void {
     expect(trans('geo::address.navigation.label', [], 'it'))->toBe('Indirizzi')
         ->and(trans('geo::address.navigation.group', [], 'it'))->not->toBe('address.navigation')
         ->and(trans('geo::addresses.fields.postal_code.label', [], 'it'))->toBe('CAP')
-        ->and(trans('geo::location.title', [], 'it'))->toBe('Tutte le località')
+        ->and(trans('geo::location.title', [], 'it'))->toBe('Località')
         ->and(file_get_contents(__DIR__.'/../../../app/Filament/Resources/LocationResource/Pages/ListLocations.php'))->not->toContain('All Locations');
 });

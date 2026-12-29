@@ -28,7 +28,8 @@ class GetAddressFromMapboxAction
 
     public function __construct(
         private readonly Client $client,
-    ) {}
+    ) {
+    }
 
     /**
      * Ottiene i dettagli dell'indirizzo utilizzando Mapbox.
@@ -45,8 +46,9 @@ class GetAddressFromMapboxAction
             return $this->parseResponse($response);
         } catch (GuzzleException $e) {
             Log::error('Mapbox Geocoding API request failed', [
-                'error' => $e->getMessage(),
-                'address' => $address,
+                // Il messaggio di Guzzle porta l'URL intero, con il token: nel log va solo la classe.
+                'exception' => $e::class,
+                'status' => $e->getCode(),
             ]);
 
             return null;
@@ -60,7 +62,7 @@ class GetAddressFromMapboxAction
      */
     private function validateInput(string $address): void
     {
-        $apiKey = config('services.mapbox.access_token');
+        $apiKey = config('geo.config.api_keys.mapbox');
         if (empty($apiKey)) {
             throw new \RuntimeException('Mapbox access token not configured');
         }
@@ -84,7 +86,7 @@ class GetAddressFromMapboxAction
 
         $response = $this->client->get($url, [
             'query' => [
-                'access_token' => config('services.mapbox.access_token'),
+                'access_token' => config('geo.config.api_keys.mapbox'),
                 'limit' => 1,
                 'types' => 'address',
                 'country' => 'IT',
@@ -157,7 +159,7 @@ class GetAddressFromMapboxAction
             'longitude' => (float) ($feature['center'][0] ?? 0),
             'country' => $country,
             'city' => $city,
-            'postal_code' => (int) ($postalCode ? $postalCode : 0),
+            'postal_code' => $postalCode !== '' ? $postalCode : null,
             'street' => $street,
             'street_number' => $streetNumber,
             // AddressData non ha una proprietà 'province': la sigla della regione Mapbox va in 'state'

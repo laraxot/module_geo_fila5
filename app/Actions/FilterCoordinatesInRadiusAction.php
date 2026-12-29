@@ -26,7 +26,8 @@ class FilterCoordinatesInRadiusAction
 
     public function __construct(
         private readonly CalculateDistanceActionContract $distanceCalculator,
-    ) {}
+    ) {
+    }
 
     /**
      * @param  array<array{latitude: string, longitude: string}>  $coordinates
@@ -47,9 +48,10 @@ class FilterCoordinatesInRadiusAction
                 address: null,
             );
 
-            $distance = $this->distanceCalculator->execute($centerLocation, $targetLocation)['distance']['value'];
+            $result = $this->distanceCalculator->execute($centerLocation, $targetLocation);
 
-            return $distance <= $radius;
+            // Senza percorso (`ZERO_RESULTS`, `NOT_FOUND`) la distanza vale 0: non vuol dire «vicino».
+            return $result['status'] === 'OK' && $result['distance']['value'] <= $radius;
         });
     }
 }

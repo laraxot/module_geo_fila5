@@ -6,8 +6,8 @@ namespace Modules\Geo\Tests\Unit\Models;
 
 use Illuminate\Support\Facades\Artisan;
 use Illuminate\Support\Facades\Schema;
+use Modules\Geo\Actions\Territory\GetPerimeterAtDateAction;
 use Modules\Geo\Actions\Territory\ImportTerritorialLevelsAction;
-use Modules\Geo\Actions\Territory\ResolvePerimeterAtDateAction;
 use Modules\Geo\Models\TerritorialLevel;
 use Modules\Geo\Models\TerritorialLevelMember;
 use Modules\Geo\Tests\Support\EnsuresGeoDatabaseSchema;
@@ -22,7 +22,7 @@ uses(TestCase::class);
 /*
  * Issue #81/#145: schema dei livelli territoriali (`territorial_levels` +
  * `territorial_level_members`) eseguibile e relazioni coerenti con
- * `ResolvePerimeterAtDateAction`, che e' il lettore dello schema (colonne `type`, `code`, `name`,
+ * `GetPerimeterAtDateAction`, che e' il lettore dello schema (colonne `type`, `code`, `name`,
  * `valid_from`, `valid_to`, `territorial_level_id`, `comune_code`).
  *
  * Lo schema di test viene da `EnsuresGeoDatabaseSchema` (pattern Geo esistente), speculare alle
@@ -53,7 +53,7 @@ beforeEach(function () use ($territorialSchema): void {
     TerritorialLevel::query()->delete();
 });
 
-test('le tabelle territoriali esistono con le colonne che ResolvePerimeterAtDateAction legge', function (): void {
+test('le tabelle territoriali esistono con le colonne che GetPerimeterAtDateAction legge', function (): void {
     $schema = Schema::connection('geo');
 
     expect($schema->hasTable('territorial_levels'))->toBeTrue()
@@ -81,7 +81,7 @@ test('livello e appartenenza si creano e le relazioni si risolvono', function ()
         ->and($member->level?->is($level))->toBeTrue();
 });
 
-test('ResolvePerimeterAtDateAction::execute legge il perimetro dal database alla data', function (): void {
+test('GetPerimeterAtDateAction::execute legge il perimetro dal database alla data', function (): void {
     $current = TerritorialLevel::factory()->create([
         'type' => 'ato',
         'code' => 'A1',
@@ -110,9 +110,9 @@ test('ResolvePerimeterAtDateAction::execute legge il perimetro dal database alla
         'valid_to' => '2023-12-31',
     ]);
 
-    $action = app(ResolvePerimeterAtDateAction::class);
-    $nel2022 = ResolvePerimeterAtDateAction::comuniByLevel($action->execute('2022-07-01', 'ato'));
-    $nel2024 = ResolvePerimeterAtDateAction::comuniByLevel($action->execute('2024-03-01', 'ato'));
+    $action = app(GetPerimeterAtDateAction::class);
+    $nel2022 = GetPerimeterAtDateAction::comuniByLevel($action->execute('2022-07-01', 'ato'));
+    $nel2024 = GetPerimeterAtDateAction::comuniByLevel($action->execute('2024-03-01', 'ato'));
 
     expect($nel2022['ato|A1']['name'])->toBe('Ambito Uno v1')
         ->and($nel2022['ato|A1']['comuni'])->toBe(['001001'])
@@ -251,7 +251,7 @@ test('il resolver trova il perimetro anche col tipo chiesto maiuscolo', function
         'valid_from' => '2020-01-01', 'valid_to' => null,
     ]);
 
-    $rows = app(ResolvePerimeterAtDateAction::class)->execute('2024-03-01', 'ATO');
+    $rows = app(GetPerimeterAtDateAction::class)->execute('2024-03-01', 'ATO');
 
     expect($rows)->toHaveCount(1)
         ->and($rows[0]['comune_code'])->toBe('001001');

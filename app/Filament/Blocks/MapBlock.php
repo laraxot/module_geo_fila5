@@ -26,14 +26,14 @@ class MapBlock
                  * ->options(Article::published()->orderBy('title')->pluck('title', 'id'))
                  * ->required(),
                  */
-                TextInput::make('text')->label('Link text (optional)'),
+                TextInput::make('text')->label(__('geo::hardcoded_ui.link_text_optional')),
                 Select::make('_tpl')
                     ->label('layout')
                     ->options($views)
                     ->default('v1')
                     ->required(),
             ])
-            ->label('Map')
+            ->label(__('geo::hardcoded_ui.map'))
             ->columns($context === 'form' ? 2 : 1);
     }
 }

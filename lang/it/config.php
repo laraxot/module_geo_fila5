@@ -193,13 +193,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Config',
+            'label' => 'Crea config',
         ],
         'edit' => [
-            'label' => 'Modifica Config',
+            'label' => 'Modifica config',
         ],
         'delete' => [
-            'label' => 'Elimina Config',
+            'label' => 'Elimina config',
         ],
     ],
 ];

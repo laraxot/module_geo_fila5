@@ -185,5 +185,7 @@ class GoogleMapsAction
         return 'google_maps';
     }
 
-    public function execute(): void {}
+    public function execute(): void
+    {
+    }
 }

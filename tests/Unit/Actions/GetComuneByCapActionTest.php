@@ -9,6 +9,8 @@ use Illuminate\Support\Facades\File;
 use Illuminate\Support\Facades\Http;
 use Modules\Geo\Actions\GetComuneByCapAction;
 use Modules\Geo\Datas\ComuneByCapResult;
+use Modules\Geo\Enums\ComuneByCapOutcomeEnum;
+use Modules\Geo\Enums\ComuneByCapRuleEnum;
 use Modules\Geo\Models\Comune;
 use Modules\Geo\Tests\TestCase;
 use PHPUnit\Framework\Assert;
@@ -77,11 +79,11 @@ it('classifies a unique CAP to its ISTAT code', function (): void {
     $result = (new GetComuneByCapAction)->classify('20091');
 
     Assert::assertTrue($result->isUnique());
-    Assert::assertSame(ComuneByCapResult::OUTCOME_UNIQUE, $result->outcome);
+    Assert::assertSame(ComuneByCapOutcomeEnum::UNIQUE, $result->outcome);
     Assert::assertSame('20091', $result->cap);
     Assert::assertSame('015032', $result->istatCode);
     Assert::assertSame([['codice' => '015032', 'nome' => 'Bresso']], $result->candidates);
-    Assert::assertSame(ComuneByCapResult::RULE_CAP, $result->rule);
+    Assert::assertSame(ComuneByCapRuleEnum::CAP, $result->rule);
     Assert::assertSame(ComuneByCapResult::SOURCE_COMUNE_CATALOG, $result->source);
 });
 
@@ -89,7 +91,7 @@ it('marks a CAP shared by several comuni as ambiguous, without assigning a code'
     $result = (new GetComuneByCapAction)->classify('20100');
 
     Assert::assertTrue($result->isAmbiguous());
-    Assert::assertSame(ComuneByCapResult::OUTCOME_AMBIGUOUS, $result->outcome);
+    Assert::assertSame(ComuneByCapOutcomeEnum::AMBIGUOUS, $result->outcome);
     Assert::assertNull($result->istatCode);
     // Entrambi i candidati, ordinati per nome: la risoluzione manuale parte da qui.
     Assert::assertSame(['015146', '015185'], array_column($result->candidates, 'codice'));
@@ -182,7 +184,7 @@ it('restringe un CAP ambiguo col nome del comune dichiarato', function (): void 
 
     Assert::assertTrue($result->isUnique());
     Assert::assertSame('015185', $result->istatCode);
-    Assert::assertSame(ComuneByCapResult::RULE_CAP_COMUNE, $result->rule);
+    Assert::assertSame(ComuneByCapRuleEnum::CAP_COMUNE, $result->rule);
     // I candidati restano nell'esito: la scelta e' tracciata, non nascosta.
     Assert::assertSame(['015146', '015185'], array_column($result->candidates, 'codice'));
 });
@@ -200,7 +202,7 @@ it('ricava il comune da un indirizzo testuale con CAP e nome candidato', functio
     Assert::assertTrue($result->isUnique());
     Assert::assertSame('015185', $result->istatCode);
     Assert::assertSame('20100', $result->cap);
-    Assert::assertSame(ComuneByCapResult::RULE_CAP_INDIRIZZO, $result->rule);
+    Assert::assertSame(ComuneByCapRuleEnum::CAP_INDIRIZZO, $result->rule);
 });
 
 it('un indirizzo col solo CAP ambiguo resta ambiguo, senza nome candidato', function (): void {
@@ -231,7 +233,7 @@ it('il nome dichiarato assegna solo se esatto e univoco nel catalogo', function 
     $unique = $action->classifyByComuneName('  MILANO ');
     Assert::assertTrue($unique->isUnique());
     Assert::assertSame('015146', $unique->istatCode);
-    Assert::assertSame(ComuneByCapResult::RULE_COMUNE_NOME, $unique->rule);
+    Assert::assertSame(ComuneByCapRuleEnum::COMUNE_NOME, $unique->rule);
 
     $ambiguous = $action->classifyByComuneName('Bresso');
     Assert::assertTrue($ambiguous->isAmbiguous());
@@ -306,7 +308,7 @@ it('il nome dichiarato con sigla provincia tra parentesi resta lo stesso comune'
     $byCap = $action->classify('20100', 'Sesto San Giovanni (MI)');
     Assert::assertTrue($byCap->isUnique());
     Assert::assertSame('015185', $byCap->istatCode);
-    Assert::assertSame(ComuneByCapResult::RULE_CAP_COMUNE, $byCap->rule);
+    Assert::assertSame(ComuneByCapRuleEnum::CAP_COMUNE, $byCap->rule);
 });
 
 it('findByCap e esatto: frammenti e wildcard LIKE non trovano comuni', function (): void {
@@ -672,4 +674,9 @@ it('code regione in inglese, separatori tipografici e invisibili supplementari n
         Assert::assertNull($result->istatCode, $cap);
         Assert::assertFalse($result->isUnique(), $cap);
     }
+});
+
+test('i valori di esito e regola salvati sui contatti non cambiano', function (): void {
+    Assert::assertSame(['unique', 'ambiguous', 'not_found'], array_column(ComuneByCapOutcomeEnum::cases(), 'value'));
+    Assert::assertSame(['cap', 'cap_comune', 'cap_indirizzo', 'comune_nome'], array_column(ComuneByCapRuleEnum::cases(), 'value'));
 });

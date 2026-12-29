@@ -1,0 +1,159 @@
+{
+  "module": "Geo",
+  "note": "Ogni voce e' una schermata reale: 'captured' lo scrive node bin/capture-manuals.cjs Geo, non si compila a mano. {tenant} e' il gestore di prova, {first} il primo record dell'elenco. Dati sintetici; /setting richiede un super-admin.",
+  "shots": [
+    {
+      "name": "geo-admin-login",
+      "path": "/geo/admin/login",
+      "caption": "Accesso al pannello Geo",
+      "auth": false,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "settleMs": 1200,
+      "captured": {
+        "at": "2026-12-28T10:41:49.098Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 32968,
+        "sha256": "aac2f25857b39ce1df07a5dc9210aceb893850852c13ff2c44610ffb2fc34501"
+      }
+    },
+    {
+      "name": "geo-admin-dashboard",
+      "path": "/geo/admin",
+      "caption": "Dashboard del pannello Geo",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "settleMs": 1200,
+      "captured": {
+        "at": "2026-12-28T11:14:31.829Z",
+        "status": 200,
+        "commit": "47d58a313a",
+        "viewport": "1440x900@2",
+        "bytes": 72924,
+        "sha256": "135e5f07b2fadb7954cc0ce7210917e3db1cacc96326bd52ac3c6092e0bd4ff9"
+      }
+    },
+    {
+      "name": "geo-admin-addresses",
+      "path": "/geo/admin/addresses",
+      "caption": "Elenco degli indirizzi",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "settleMs": 1200,
+      "captured": {
+        "at": "2026-12-28T10:41:57.439Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 67532,
+        "sha256": "6149cb11f3505f6d2a900826aea131d234a4a25bb85720bf905a1af4dac53ef2"
+      }
+    },
+    {
+      "name": "geo-admin-addresses-create",
+      "path": "/geo/admin/addresses/create",
+      "caption": "Nuovo indirizzo",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "settleMs": 1200,
+      "captured": {
+        "at": "2026-12-28T10:42:00.346Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 68676,
+        "sha256": "45f7b42c1a6988abb93d0234fd9b4669c69bd8491a21605b02ea57ca7d07a012"
+      }
+    },
+    {
+      "name": "geo-admin-addresses-view",
+      "path": "/geo/admin/addresses/{first}",
+      "caption": "Dettaglio di un indirizzo",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "settleMs": 1200,
+      "captured": {
+        "at": "2026-12-28T10:42:04.312Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 80746,
+        "sha256": "e2c0cd3de01f128764e25121903429ea12b1337d0a4c06a644fae58cda42a762"
+      }
+    },
+    {
+      "name": "geo-admin-locations",
+      "path": "/geo/admin/locations",
+      "caption": "Elenco delle localita",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "settleMs": 1200,
+      "captured": {
+        "at": "2026-12-28T10:42:07.278Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 74946,
+        "sha256": "4c900d31049ec78fe5d8ed1b70490fff5a6f8b95e0ce2b37c479c1bab9c1908f"
+      }
+    },
+    {
+      "name": "geo-admin-locations-create",
+      "path": "/geo/admin/locations/create",
+      "caption": "Nuova localita",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "settleMs": 1200,
+      "captured": {
+        "at": "2026-12-28T10:42:10.112Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 62890,
+        "sha256": "0a449899ba7db1441310824d43c5d95bcb0abebb4631c9cbbb78565b09e0c151"
+      }
+    },
+    {
+      "name": "geo-admin-setting",
+      "path": "/geo/admin/setting",
+      "caption": "Impostazioni del modulo Geo",
+      "auth": true,
+      "viewport": "1440x900",
+      "fullPage": true,
+      "settleMs": 1200,
+      "captured": {
+        "at": "2026-12-28T10:42:13.282Z",
+        "status": 200,
+        "commit": "bbcd609096",
+        "viewport": "1440x900@2",
+        "bytes": 66288,
+        "sha256": "94344ed72ca038b31cf467381e17870fb8b423c2f83ad8f0aa7bef7d3741f61a"
+      }
+    },
+    {
+      "name": "geo-admin-addresses-mobile",
+      "path": "/geo/admin/addresses",
+      "caption": "Elenco degli indirizzi da telefono",
+      "auth": true,
+      "viewport": "390x844",
+      "fullPage": false,
+      "settleMs": 1200,
+      "captured": {
+        "at": "2026-12-28T14:12:13.330Z",
+        "status": 200,
+        "commit": "0173c604c5",
+        "viewport": "390x844@2",
+        "bytes": 32442,
+        "sha256": "2254e0a9d69288b950e8605e8ef88fbde787b36da3f979f579f12d6459bcde0a"
+      }
+    }
+  ]
+}

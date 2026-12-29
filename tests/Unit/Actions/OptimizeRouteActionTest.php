@@ -5,9 +5,11 @@ declare(strict_types=1);
 namespace Modules\Geo\Tests\Unit\Actions;
 
 use Illuminate\Support\Collection;
+use Modules\Geo\Actions\ClusterLocationsAction;
 use Modules\Geo\Actions\OptimizeRouteAction;
 use Modules\Geo\Datas\LocationData;
 use Modules\Geo\Tests\Fixtures\RouteDistanceStub;
+use Modules\Geo\Tests\Fixtures\UnreachablePointDistanceStub;
 use Modules\Geo\Tests\TestCase;
 use PHPUnit\Framework\Assert;
 
@@ -102,4 +104,17 @@ it('correctly calculates nearest location', function (): void {
     Assert::assertSame($locationA, $result->first());
     Assert::assertSame($locationB, $result->skip(1)->first());
     Assert::assertSame($locationC, $result->skip(2)->first());
+});
+
+it('un punto senza percorso finisce in fondo al giro, non diventa la tappa piu vicina', function (): void {
+    $start = new LocationData(latitude: 45.0, longitude: 9.0);
+    $unreachable = new LocationData(latitude: 50.0, longitude: 1.0);
+    $near = new LocationData(latitude: 45.1, longitude: 9.1);
+
+    $distance = new UnreachablePointDistanceStub($unreachable);
+
+    $route = (new OptimizeRouteAction($distance))->execute(collect([$start, $unreachable, $near]));
+    Assert::assertSame([$start, $near, $unreachable], $route->values()->all());
+
+    Assert::assertCount(2, (new ClusterLocationsAction($distance))->execute([$start, $unreachable, $near], 5.0));
 });

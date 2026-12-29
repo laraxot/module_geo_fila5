@@ -85,8 +85,8 @@ return [
         'culture' => 'Cultura',
     ],
     'actions' => [
-        'add_review' => 'Aggiungi Recensione',
-        'upload_photo' => 'Carica Foto',
+        'add_review' => 'Aggiungi recensione',
+        'upload_photo' => 'Carica foto',
         'share' => 'Condividi',
         'bookmark' => 'Salva',
     ],

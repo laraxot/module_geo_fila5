@@ -14,8 +14,8 @@ related:
   - ../../../Gdpr/docs/stories/0019-dcp-454-terze-parti-prima-del-consenso-gravatar-e-openstreetmap.story.md
   - ../../app/Actions/Osm/FetchOsmTileAction.php
   - ../../app/Actions/Osm/QueryNominatimAction.php
-  - ../contracts/fetch-osm-tile-action.md
-  - ../contracts/query-nominatim-action.md
+  - ../contracts/osm.md
+  - ../contracts/osm.md
   - ../../tests/Feature/OsmProxyTest.php
 ---
 
@@ -61,7 +61,8 @@ restando dentro le policy d'uso di OSMF?
 - Il server rispetta le policy di OSMF: User-Agent con contatto, Referer inoltrato, cache su disco di almeno 7 giorni con
   richieste condizionali, 1 richiesta al secondo a Nominatim, cache dei risultati, parametri filtrati.
 - La ricerca parte solo con Invio o con il pulsante.
-- Il modulo resta agnostico: il proxy si usa solo se il layout lo dichiara su `<html data-geo-tile-url data-geo-nominatim-url>`;
+- Il proxy e' il valore di partenza in `endpoints.js` e in `Modules\Geo\Support\OsmTiles`, back office compreso; un layout puo'
+  indicare altri percorsi su `<html data-geo-tile-url data-geo-nominatim-url>` (dal 2026-12-28, #1315);
   Nominatim si spegne da configurazione (`geo.config.osm_proxy.nominatim.enabled`), senza deploy.
 
 ## Conseguenze
@@ -82,7 +83,7 @@ restando dentro le policy d'uso di OSMF?
   senza cookie con User-Agent e Referer, cache di almeno 7 giorni con richiesta condizionale, copia scaduta se OSM è giù,
   404 fuori griglia senza chiamare OSM, Nominatim in JSON con parametri filtrati e cache, 422 senza chiamata, spegnimento
   da config (503), mai più di 1 richiesta al secondo. Le singole regole hanno un group: vedi le tabelle Invarianti di
-  [FetchOsmTileAction](../contracts/fetch-osm-tile-action.md) e [QueryNominatimAction](../contracts/query-nominatim-action.md)
+  [FetchOsmTileAction](../contracts/osm.md#fetch-osm-tile-action-ecaf1879a5) e [QueryNominatimAction](../contracts/osm.md#query-nominatim-action-5a4d79e088)
   (`--group=GEO-TILE-INV-<N>`, `--group=GEO-NOMINATIM-INV-<N>`).
 - `cd laravel && vendor/bin/pest Themes/Sixteen/tests/Feature/NoThirdPartyBeforeConsentTest.php` (e l'analogo in
   `Themes/Civic/tests/Feature/`): ogni pagina del tema dichiara `data-geo-tile-url` e `data-geo-nominatim-url` su `<html>` e
@@ -120,8 +121,11 @@ Misurato il 2026-11-26 sul codice. La decisione vale per il percorso principale 
   `Nominatim/GetAddressFromNominatimAction.php:35-36` (User-Agent fisso `Xot/1.0`) e `GetCoordinatesByAddressAction.php:42,261`
   (`Http::get` senza intestazioni, riga 145) chiamano Nominatim senza il limitatore a 1 richiesta al secondo, senza cache e senza
   l'interruttore `geo.config.osm_proxy.nominatim.enabled`; contratti:
-  [GetAddressFromNominatimAction](../contracts/get-address-from-nominatim-action.md),
-  [GetCoordinatesByAddressAction](../contracts/get-coordinates-by-address-action.md).
+  [GetAddressFromNominatimAction](../contracts/operazioni-generali.md#get-address-from-nominatim-action-a6461c3b17),
+  [GetCoordinatesByAddressAction](../contracts/operazioni-generali.md#get-coordinates-by-address-action-9d2358e6d0).
+- Dal 2026-12-28 (#1315) le due build caricate nei pannelli (`geo-map-widget.js`, `coordinate-picker-lit.js`) e le viste
+  `base-map`, `location-map` e `UI/.../interactive-map` usano il proxy: misurato nel browser, `/geo/admin` non chiama piu'
+  `tile.openstreetmap.org`. Lo protegge `OsmProxyTest`. Restano con l'indirizzo pubblico i sorgenti che nessuna build include.
 - Decisione che serve (non presa qui, il codice non e' stato toccato): far passare tutti i componenti da `endpoints.js`
   e togliere le varianti non usate, oppure dichiarare che il proxy vale solo per i componenti del front office e
   spostare i restanti in un modulo di back office. Finche' non c'e' un test sui sorgenti, il comando sopra e' l'unico controllo.

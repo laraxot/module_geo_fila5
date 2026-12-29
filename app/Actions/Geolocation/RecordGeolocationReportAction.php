@@ -16,7 +16,9 @@ use Modules\Geo\Enums\GeolocationStageEnum;
  * Mai coordinate, mai IP, mai utente: solo esito, codice d'errore, precisione arrotondata, durata, stato del permesso e
  * user agent (che dice browser e modello). Valori fuori elenco diventano null, i numeri sono limitati.
  *
- * @see ../../../docs/contracts/record-geolocation-report-action.md
+ * @contract docs/contracts/operazioni-generali.md
+ *
+ * @see ../../../docs/contracts/operazioni-generali.md
  * @see ../../../docs/adr/0006-mobile-geolocation-strategy.md
  */
 final class RecordGeolocationReportAction

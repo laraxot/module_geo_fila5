@@ -7,6 +7,8 @@ namespace Modules\Geo\Actions;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Str;
 use Modules\Geo\Datas\ComuneByCapResult;
+use Modules\Geo\Enums\ComuneByCapOutcomeEnum;
+use Modules\Geo\Enums\ComuneByCapRuleEnum;
 use Modules\Geo\Models\Comune;
 use Modules\Geo\Rules\ComuneIstatCode;
 use Normalizer;
@@ -125,7 +127,7 @@ final class GetComuneByCapAction
         if (count($tokens) > 1) {
             // Due CAP distinti nel campo: ambiguo anche se uno solo e' noto,
             // mai il primo a caso (terzo giro #144).
-            return $this->ambiguousResult($tokens, ComuneByCapResult::RULE_CAP);
+            return $this->ambiguousResult($tokens, ComuneByCapRuleEnum::CAP);
         }
 
         $normalized = $tokens[0] ?? '';
@@ -141,7 +143,7 @@ final class GetComuneByCapAction
             if ($addressCaps !== [] && $addressCaps !== [$normalized]) {
                 return $this->ambiguousResult(
                     array_values(array_unique([$normalized, ...$addressCaps])),
-                    ComuneByCapResult::RULE_CAP_INDIRIZZO,
+                    ComuneByCapRuleEnum::CAP_INDIRIZZO,
                 );
             }
         }
@@ -158,7 +160,7 @@ final class GetComuneByCapAction
             }
         }
 
-        $result = $this->result($normalized, $matches, ComuneByCapResult::RULE_CAP, $comuneNome, $indirizzo);
+        $result = $this->result($normalized, $matches, ComuneByCapRuleEnum::CAP, $comuneNome, $indirizzo);
 
         // Localita' dopo il CAP che nomina esattamente un altro comune:
         // stesso conflitto, letto dall'indirizzo invece che dal nome.
@@ -191,16 +193,16 @@ final class GetComuneByCapAction
         if ($caps === []) {
             return new ComuneByCapResult(
                 cap: '',
-                outcome: ComuneByCapResult::OUTCOME_NOT_FOUND,
+                outcome: ComuneByCapOutcomeEnum::NOT_FOUND,
                 istatCode: null,
                 candidates: [],
-                rule: ComuneByCapResult::RULE_CAP_INDIRIZZO,
+                rule: ComuneByCapRuleEnum::CAP_INDIRIZZO,
                 source: ComuneByCapResult::SOURCE_COMUNE_CATALOG,
             );
         }
 
         if (count($caps) > 1) {
-            return $this->ambiguousResult($caps, ComuneByCapResult::RULE_CAP_INDIRIZZO);
+            return $this->ambiguousResult($caps, ComuneByCapRuleEnum::CAP_INDIRIZZO);
         }
 
         $matches = $this->execute($caps[0]);
@@ -221,7 +223,7 @@ final class GetComuneByCapAction
         $result = $this->result(
             $caps[0],
             $matches,
-            ComuneByCapResult::RULE_CAP_INDIRIZZO,
+            ComuneByCapRuleEnum::CAP_INDIRIZZO,
             $comuneNome,
             $indirizzo,
         );
@@ -255,13 +257,13 @@ final class GetComuneByCapAction
             ->sortBy(static fn (Comune $c): string => (string) ($c->codice ?? ''))
             ->values();
 
-        return $this->result('', self::usableCandidates($matches), ComuneByCapResult::RULE_COMUNE_NOME, null, null);
+        return $this->result('', self::usableCandidates($matches), ComuneByCapRuleEnum::COMUNE_NOME, null, null);
     }
 
     /**
      * @param  Collection<int, Comune>  $matches
      */
-    private function result(string $cap, Collection $matches, string $rule, ?string $comuneNome, ?string $indirizzo): ComuneByCapResult
+    private function result(string $cap, Collection $matches, ComuneByCapRuleEnum $rule, ?string $comuneNome, ?string $indirizzo): ComuneByCapResult
     {
         $candidates = [];
         foreach ($matches as $comune) {
@@ -279,7 +281,7 @@ final class GetComuneByCapAction
             );
             if ($named->count() === 1) {
                 $chosen = $named->first();
-                $rule = ComuneByCapResult::RULE_CAP_COMUNE;
+                $rule = ComuneByCapRuleEnum::CAP_COMUNE;
             }
         }
 
@@ -296,7 +298,7 @@ final class GetComuneByCapAction
             });
             if ($named->count() === 1) {
                 $chosen = $named->first();
-                $rule = ComuneByCapResult::RULE_CAP_INDIRIZZO;
+                $rule = ComuneByCapRuleEnum::CAP_INDIRIZZO;
             }
         }
 
@@ -304,9 +306,9 @@ final class GetComuneByCapAction
         // valido e' «non trovato», mai un'assegnazione inventata in copertura.
         $istatCode = $chosen !== null ? self::paddedCode($chosen) : null;
         $outcome = match (true) {
-            $istatCode !== null => ComuneByCapResult::OUTCOME_UNIQUE,
-            $chosen === null && $matches->count() > 1 => ComuneByCapResult::OUTCOME_AMBIGUOUS,
-            default => ComuneByCapResult::OUTCOME_NOT_FOUND,
+            $istatCode !== null => ComuneByCapOutcomeEnum::UNIQUE,
+            $chosen === null && $matches->count() > 1 => ComuneByCapOutcomeEnum::AMBIGUOUS,
+            default => ComuneByCapOutcomeEnum::NOT_FOUND,
         };
 
         return new ComuneByCapResult(
@@ -842,10 +844,10 @@ final class GetComuneByCapAction
 
         return new ComuneByCapResult(
             cap: $cap,
-            outcome: ComuneByCapResult::OUTCOME_AMBIGUOUS,
+            outcome: ComuneByCapOutcomeEnum::AMBIGUOUS,
             istatCode: null,
             candidates: array_values($candidates),
-            rule: ComuneByCapResult::RULE_CAP_COMUNE,
+            rule: ComuneByCapRuleEnum::CAP_COMUNE,
             source: ComuneByCapResult::SOURCE_COMUNE_CATALOG,
         );
     }
@@ -856,7 +858,7 @@ final class GetComuneByCapAction
      *
      * @param  list<string>  $caps
      */
-    private function ambiguousResult(array $caps, string $rule): ComuneByCapResult
+    private function ambiguousResult(array $caps, ComuneByCapRuleEnum $rule): ComuneByCapResult
     {
         $candidates = [];
         foreach ($caps as $cap) {
@@ -870,7 +872,7 @@ final class GetComuneByCapAction
 
         return new ComuneByCapResult(
             cap: '',
-            outcome: ComuneByCapResult::OUTCOME_AMBIGUOUS,
+            outcome: ComuneByCapOutcomeEnum::AMBIGUOUS,
             istatCode: null,
             candidates: array_values($candidates),
             rule: $rule,

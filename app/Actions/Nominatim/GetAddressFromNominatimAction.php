@@ -14,9 +14,9 @@ use Spatie\QueueableAction\QueueableAction;
 /**
  * Classe per ottenere i dati dell'indirizzo dal servizio Nominatim.
  *
- * @see docs/contracts/get-address-from-nominatim-action.md
+ * @see docs/contracts/operazioni-generali.md
  *
- * @contract docs/contracts/get-address-from-nominatim-action.md
+ * @contract docs/contracts/operazioni-generali.md
  */
 class GetAddressFromNominatimAction
 {
@@ -67,7 +67,7 @@ class GetAddressFromNominatimAction
             'country' => $address['country'] ?? 'Italia',
             'city' => $address['city'] ?? $address['town'] ?? $address['village'] ?? '',
             'country_code' => $address['country_code'] ?? 'IT',
-            'postal_code' => (int) ($address['postcode'] ?? 0),
+            'postal_code' => $address['postcode'] ?? null,
             'locality' => $address['suburb'] ?? '',
             'county' => $address['county'] ?? '',
             'street' => $address['road'] ?? '',

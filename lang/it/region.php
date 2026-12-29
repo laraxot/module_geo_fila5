@@ -88,13 +88,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Region',
+            'label' => 'Crea region',
         ],
         'edit' => [
-            'label' => 'Modifica Region',
+            'label' => 'Modifica region',
         ],
         'delete' => [
-            'label' => 'Elimina Region',
+            'label' => 'Elimina region',
         ],
     ],
 ];

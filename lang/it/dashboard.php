@@ -15,8 +15,8 @@ return [
         'icon' => 'ui-dashboard',
     ],
     'widgets' => [
-        'total_locations' => 'Totale Località',
-        'total_places' => 'Totale Luoghi',
+        'total_locations' => 'Totale località',
+        'total_places' => 'Totale luoghi',
         'recent_activity' => 'Attività Recente',
         'popular_places' => 'Luoghi Popolari',
     ],
@@ -35,13 +35,13 @@ return [
             'description' => '',
         ],
         'created_at' => [
-            'label' => 'Data Creazione',
+            'label' => 'Data creazione',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
         ],
         'updated_at' => [
-            'label' => 'Ultima Modifica',
+            'label' => 'Ultima modifica',
             'tooltip' => '',
             'helper_text' => '',
             'description' => '',
@@ -49,13 +49,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Dashboard',
+            'label' => 'Crea dashboard',
         ],
         'edit' => [
-            'label' => 'Modifica Dashboard',
+            'label' => 'Modifica dashboard',
         ],
         'delete' => [
-            'label' => 'Elimina Dashboard',
+            'label' => 'Elimina dashboard',
         ],
     ],
 ];

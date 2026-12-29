@@ -128,13 +128,13 @@ return [
     ],
     'actions' => [
         'create' => [
-            'label' => 'Crea Boundary',
+            'label' => 'Crea boundary',
         ],
         'edit' => [
-            'label' => 'Modifica Boundary',
+            'label' => 'Modifica boundary',
         ],
         'delete' => [
-            'label' => 'Elimina Boundary',
+            'label' => 'Elimina boundary',
         ],
     ],
 ];

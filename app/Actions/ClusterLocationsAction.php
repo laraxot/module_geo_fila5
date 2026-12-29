@@ -15,7 +15,8 @@ class ClusterLocationsAction
 
     public function __construct(
         private readonly CalculateDistanceActionContract $distanceCalculator,
-    ) {}
+    ) {
+    }
 
     /**
      * Raggruppa le posizioni in cluster basati sulla distanza.
@@ -41,7 +42,8 @@ class ClusterLocationsAction
                 $distance = $this->distanceCalculator->execute($cluster['center'], $location);
                 $distanceKm = ((float) $distance['distance']['value']) / 1000;
 
-                if ($distanceKm <= $maxDistance) {
+                // Senza percorso Google risponde distanza 0: non e' un punto vicino.
+                if ($distance['status'] === 'OK' && $distanceKm <= $maxDistance) {
                     $cluster['points'][] = $location;
                     $this->updateClusterCenter($cluster);
                     $assigned = true;

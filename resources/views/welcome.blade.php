@@ -12,7 +12,7 @@ declare(strict_types=1);
         <title>Laravel</title>
 
         <!-- Fonts -->
-        <link href="https://fonts.googleapis.com/css?family=Nunito:200,600" rel="stylesheet">
+        <link href="https://fonts.bunny.net/css?family=nunito:200,600&display=swap" rel="stylesheet">
 
         <!-- Styles -->
         <style>
