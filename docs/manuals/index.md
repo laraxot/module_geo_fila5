@@ -5,7 +5,7 @@ status: active
 module: Geo
 audience: utente, amministratore, super-admin, agente AI
 created: 2026-12-26
-updated: 2026-12-28
+updated: 2026-12-29
 issues: [1337, 1290]
 qmd: "manuale geo indice ingresso pannello ruoli menu problemi"
 ---
@@ -32,6 +32,7 @@ Geo gestisce **indirizzi, località e coordinate** e fornisce mappe e ricerca in
 
 | Chi sei | Cosa puoi fare |
 |---|---|
+| Visitatore senza accesso | Nessuna pagina propria: incontra Geo solo se un modulo pubblico mostra un campo indirizzo o una mappa |
 | Utente dell'applicazione | Usa campi indirizzo e mappe: [guida](user.md) |
 | Chi ha i permessi `address.*`, `location.*` | Le sole azioni corrispondenti: [guida](admin.md) |
 | `geo::admin` | Entra nel pannello e supera le policy del modulo |
@@ -81,6 +82,8 @@ Percorsi dalla radice del repository, utili anche agli agenti AI.
 
 Il 2026-12-28 (#1337) i contenuti ancora validi di `README.md`, `user-manual.md` sono stati riuniti in questa pagina. I testi originali si leggono con
 `git show 383b461ce3:<percorso del file>`.
+
+Il 2026-12-29 (#1314) sono state tolte le pagine modello tornate con la sincronizzazione dei moduli (nessuna schermata, ruoli di altri progetti): elenco e testi in `docs/qualita/audits/documenti-consolidati-nelle-raccolte.csv`.
 
 ---
 

@@ -29,6 +29,9 @@ use Modules\Xot\Filament\Widgets\XotBaseWidget;
  */
 final class GeoMapWidget extends XotBaseWidget
 {
+    /** Chiavi di `geo::geo_map_widget.controls` usate dai comandi della mappa. */
+    private const array CONTROL_LABELS = ['zoom_in', 'zoom_out', 'locate', 'layers', 'satellite', 'markers'];
+
     /** Chiavi di `geo::geo_map_widget.popup` usate dal popup di `<geo-map-widget>`. */
     private const array POPUP_LABELS = ['address', 'open_on', 'opening_hours', 'more_data', 'unknown', 'probably_open', 'probably_closed', 'place'];
 
@@ -103,10 +106,13 @@ final class GeoMapWidget extends XotBaseWidget
             ],
             'categories' => $this->getCategories(),
             'stats' => $this->getDatasetStats(),
-            // Testi del popup della mappa, tradotti qui: il componente JS non ha testi propri.
+            // Testi del popup e dei comandi della mappa, tradotti qui: il componente JS non ha testi propri.
             'labels' => array_map(
                 static fn (string $key): string => trans_string('geo::geo_map_widget.popup.'.$key),
                 array_combine(self::POPUP_LABELS, self::POPUP_LABELS),
+            ) + array_map(
+                static fn (string $key): string => trans_string('geo::geo_map_widget.controls.'.$key),
+                array_combine(self::CONTROL_LABELS, self::CONTROL_LABELS),
             ),
         ];
     }

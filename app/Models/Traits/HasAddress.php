@@ -139,7 +139,7 @@ trait HasAddress
     {
         $address = $this->primaryAddress();
 
-        return $address ? $address->locality : null;
+        return $address?->areaName('locality');
     }
 
     /**
@@ -159,7 +159,7 @@ trait HasAddress
     {
         $address = $this->primaryAddress();
 
-        return $address ? $address->administrative_area_level_2 : null;
+        return $address?->areaName('administrative_area_level_2');
     }
 
     /**
@@ -169,7 +169,7 @@ trait HasAddress
     {
         $address = $this->primaryAddress();
 
-        return $address ? $address->administrative_area_level_1 : null;
+        return $address?->areaName('administrative_area_level_1');
     }
 
     /**

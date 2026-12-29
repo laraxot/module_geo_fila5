@@ -53,7 +53,9 @@ return [
             'description' => '',
         ],
         'enabled' => [
-            'label' => 'Enabled',
+            'label' => 'Lookup from a full address',
+            'helper_text' => 'Finds the coordinates of an address with the map providers. The OpenStreetMap search has its own switch in the server configuration.',
+            'disabled_error' => 'Address lookup is turned off in the settings.',
         ],
     ],
     'providers' => [

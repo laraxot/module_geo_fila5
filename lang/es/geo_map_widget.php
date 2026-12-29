@@ -25,6 +25,14 @@ return [
             'label' => 'Categorías',
         ],
     ],
+    'controls' => [
+        'zoom_in' => 'Acercar',
+        'zoom_out' => 'Alejar',
+        'locate' => 'Centrar el mapa en mi posición',
+        'layers' => 'Capas del mapa',
+        'satellite' => 'Satélite',
+        'markers' => 'Lugares',
+    ],
     'popup' => [
         'address' => 'Dirección',
         'open_on' => 'Este lugar en',

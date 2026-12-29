@@ -25,6 +25,14 @@ return [
             'label' => 'Kategorien',
         ],
     ],
+    'controls' => [
+        'zoom_in' => 'Vergrößern',
+        'zoom_out' => 'Verkleinern',
+        'locate' => 'Karte auf meine aktuelle Position zentrieren',
+        'layers' => 'Kartenebenen',
+        'satellite' => 'Satellit',
+        'markers' => 'Orte',
+    ],
     'popup' => [
         'address' => 'Adresse',
         'open_on' => 'Dieser Ort auf',

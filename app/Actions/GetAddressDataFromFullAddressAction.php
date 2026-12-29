@@ -34,11 +34,6 @@ class GetAddressDataFromFullAddressAction
     public function __construct()
     {
         $this->errors = new Collection;
-
-        // Spento da SettingPage Geo (config tenant): nessun provider viene chiamato.
-        if (! GeoConfigData::make()->enabled) {
-            return;
-        }
     }
 
     /**
@@ -53,6 +48,13 @@ class GetAddressDataFromFullAddressAction
     public function execute(string $fullAddress): ?AddressData
     {
         $this->errors = new Collection;
+
+        // Spento da SettingPage Geo (config tenant): nessun provider viene chiamato.
+        if (! GeoConfigData::make()->enabled) {
+            $this->errors->push(trans_string('geo::setting.fields.enabled.disabled_error'));
+
+            return null;
+        }
 
         // Catena di provider e ordine di default: stessi 7 provider, stesso
         // ordine, dell'array hardcoded preesistente (Google per primo). La

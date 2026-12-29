@@ -25,6 +25,14 @@ return [
             'label' => 'Categories',
         ],
     ],
+    'controls' => [
+        'zoom_in' => 'Zoom in',
+        'zoom_out' => 'Zoom out',
+        'locate' => 'Centre the map on my position',
+        'layers' => 'Map layers',
+        'satellite' => 'Satellite',
+        'markers' => 'Places',
+    ],
     'popup' => [
         'address' => 'Address',
         'open_on' => 'This place on',

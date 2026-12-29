@@ -31,8 +31,10 @@ class AddressForm extends XotBaseResourceForm
             'address' => Section::make('address')->schema([
                 'country' => TextInput::make('country') // Nazione
                     ->maxLength(255)
-                    ->default('Italia')
-                    ->visible(false)
+                    // Codice ISO, quello che `Address` confronta. Un campo nascosto non si salva da solo: restava vuoto.
+                    ->default('IT')
+                    ->hidden()
+                    ->dehydratedWhenHidden()
                     ->columnSpan(2),
                 'administrative_area_level_1' => Select::make('administrative_area_level_1')
                     ->options(Region::getOptions(...))

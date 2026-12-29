@@ -80,13 +80,16 @@ test('senza localita la sigla della provincia non compare', function (): void {
     Assert::assertSame("20121\nIT", $address->formatted_address);
 });
 
-test('il codice ISTAT della regione salvato dal form non compare', function (): void {
+test('il codice ISTAT della regione salvato dal form diventa il nome, uno sconosciuto non compare', function (): void {
     $address = geoAddressWith([
         'locality' => 'Ravenna',
         'country' => 'Italia',
         'administrative_area_level_1' => '8',
     ]);
 
+    Assert::assertSame("Ravenna\nEmilia-Romagna\nITALIA", $address->formatted_address);
+
+    $address->administrative_area_level_1 = '999';
     Assert::assertSame("Ravenna\nITALIA", $address->formatted_address);
 });
 

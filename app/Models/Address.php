@@ -10,6 +10,7 @@ use Illuminate\Database\Eloquent\Relations\MorphTo;
 use Illuminate\Database\Eloquent\SoftDeletes;
 use Illuminate\Support\Carbon;
 use Modules\Geo\Actions\Address\FormatAddressAction;
+use Modules\Geo\Actions\Address\GetAreaNameAction;
 use Modules\Geo\Enums\AddressTypeEnum;
 use Modules\Geo\Models\Traits\GeoTrait;
 use Modules\Xot\Contracts\ProfileContract;
@@ -258,6 +259,16 @@ class Address extends BaseModel
     }
 
     /**
+     * @param  'locality'|'administrative_area_level_2'|'administrative_area_level_1'  $attribute
+     *
+     * @see GetAreaNameAction
+     */
+    public function areaName(string $attribute): ?string
+    {
+        return app(GetAreaNameAction::class)->execute($attribute, $this->getAttribute($attribute));
+    }
+
+    /**
      * Indirizzo completo in formato italiano, con i codici ISTAT convertiti in nomi (FormatAddressAction).
      */
     public function getFullAddressAttribute(): string
@@ -340,9 +351,9 @@ class Address extends BaseModel
             'name' => $this->name,
             'description' => $this->description,
             'streetAddress' => $this->getStreetAddressAttribute(),
-            'addressLocality' => $this->locality,
-            'addressSubregion' => $this->administrative_area_level_2, // Provincia
-            'addressRegion' => $this->administrative_area_level_1, // Regione
+            'addressLocality' => $this->areaName('locality'),
+            'addressSubregion' => $this->areaName('administrative_area_level_2'), // Provincia
+            'addressRegion' => $this->areaName('administrative_area_level_1'), // Regione
             'addressCountry' => $this->country,
             'postalCode' => $this->postal_code,
         ];
@@ -430,7 +441,7 @@ class Address extends BaseModel
      */
     private function formattedLocalityLine(): ?string
     {
-        $locality = self::filledString($this->getAttribute('locality'));
+        $locality = $this->areaName('locality');
 
         $parts = array_filter(
             [
@@ -462,11 +473,11 @@ class Address extends BaseModel
     }
 
     /**
-     * Nome della regione. Il form salva il codice ISTAT: un codice non si stampa.
+     * Nome della regione. Un codice ISTAT senza nome corrispondente non si stampa.
      */
     private function formattedRegionLine(): ?string
     {
-        $region = self::filledString($this->getAttribute('administrative_area_level_1'));
+        $region = $this->areaName('administrative_area_level_1');
 
         return $region === null || ctype_digit($region) ? null : $region;
     }

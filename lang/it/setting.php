@@ -53,7 +53,9 @@ return [
             'description' => '',
         ],
         'enabled' => [
-            'label' => 'Attivo',
+            'label' => 'Ricerca da indirizzo completo',
+            'helper_text' => 'Cerca le coordinate di un indirizzo presso i fornitori di mappe. La ricerca OpenStreetMap ha un interruttore a parte, nella configurazione del server.',
+            'disabled_error' => 'La ricerca degli indirizzi è spenta nelle impostazioni.',
         ],
     ],
     'providers' => [

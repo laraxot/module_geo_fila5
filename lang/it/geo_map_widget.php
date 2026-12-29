@@ -25,6 +25,14 @@ return [
             'label' => 'Categorie',
         ],
     ],
+    'controls' => [
+        'zoom_in' => 'Ingrandisci',
+        'zoom_out' => 'Riduci',
+        'locate' => 'Centra la mappa sulla mia posizione',
+        'layers' => 'Livelli della mappa',
+        'satellite' => 'Satellite',
+        'markers' => 'Luoghi',
+    ],
     'popup' => [
         'address' => 'Indirizzo',
         'open_on' => 'Questo luogo su',

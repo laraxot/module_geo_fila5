@@ -49,7 +49,9 @@ return [
             'description' => '',
         ],
         'enabled' => [
-            'label' => 'Aktiv',
+            'label' => 'Suche nach vollständiger Adresse',
+            'helper_text' => 'Sucht die Koordinaten einer Adresse bei den Kartenanbietern. Die OpenStreetMap-Suche hat einen eigenen Schalter in der Serverkonfiguration.',
+            'disabled_error' => 'Die Adresssuche ist in den Einstellungen ausgeschaltet.',
         ],
     ],
     'providers' => [

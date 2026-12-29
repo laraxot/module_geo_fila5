@@ -20,6 +20,9 @@ final class GeoConfigData extends Data
 {
     use MakesFromTenantConfig;
 
+    /** Ricerca di un indirizzo completo presso i fornitori di mappe: spenta, non ne viene chiamato nessuno. */
+    public bool $enabled = true;
+
     /**
      * Ricerche di indirizzi non in cache che un client (IP) puo' fare al minuto attraverso il proxy Nominatim, prima del
      * posto globale da 1 al secondo. Era una chiave fissa della config del modulo.

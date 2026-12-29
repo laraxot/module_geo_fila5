@@ -97,6 +97,8 @@ una proposta. Non va trattata come regola.
 - Le chiamate a Nominatim fatte dal server non passano dal proxy: ne ignorano limite, cache e spegnimento.
 - `GetAddressDataFromFullAddressAction` non avvisa l'utente: chi chiama riceve `null` e legge i motivi da `getErrors()`
   sulla stessa istanza.
+- Le tre colonne di area contengono il codice ISTAT se l'indirizzo viene dal form, il nome se viene da una mappa. Per
+  mostrarle usare `Address::areaName()` o `GetAreaNameAction`, mai il valore grezzo.
 - `GetCoordinatesByAddressAction` ignora `GEO_DRIVER` e ha un suo ordine di fornitori.
 - `UpdateCoordinatesFromAddressAction` scrive `latitude` e `longitude`, ma `Location` ha `lat` e `lng`.
 - `GetRegionsAction`, `GetProvincesAction`, `GetCitiesAction`, `GetCapAction` e `LoadGeoHierarchyAction` si aspettano una

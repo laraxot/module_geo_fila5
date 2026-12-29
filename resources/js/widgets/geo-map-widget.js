@@ -281,16 +281,24 @@ class GeoMapWidgetElement extends LitElement {
         this.installLocateControl();
 
         L.control.scale({ position: 'topright' }).addTo(this.map);
-        L.control.layers(
+        const layersControl = L.control.layers(
             {
                 OpenStreetMap: this.streetLayer,
-                Satellit: this.satelliteLayer,
+                [popupLabels.satellite]: this.satelliteLayer,
             },
             {
-                Marker: this.markers,
+                [popupLabels.markers]: this.markers,
             },
         ).addTo(this.map);
-        L.control.zoom({ position: 'bottomright' }).addTo(this.map);
+        // Leaflet scrive «Layers» e non ha un'opzione per cambiarlo.
+        const layersToggle = layersControl.getContainer().querySelector('.leaflet-control-layers-toggle');
+        layersToggle.title = popupLabels.layers;
+        layersToggle.setAttribute('aria-label', popupLabels.layers);
+        L.control.zoom({
+            position: 'bottomright',
+            zoomInTitle: popupLabels.zoom_in,
+            zoomOutTitle: popupLabels.zoom_out,
+        }).addTo(this.map);
 
         this.map.on('popupopen', (event) => {
             const divmap = this.querySelector('#map');
@@ -341,7 +349,9 @@ class GeoMapWidgetElement extends LitElement {
                 const container = L.DomUtil.create('div', 'leaflet-bar leaflet-control');
                 const button = L.DomUtil.create('a', 'leaflet-bar-part leaflet-bar-part-single', container);
                 button.href = '#';
-                button.title = 'Karte auf meine aktuelle Position zentrieren!';
+                button.title = popupLabels.locate;
+                button.setAttribute('role', 'button');
+                button.setAttribute('aria-label', popupLabels.locate);
                 button.innerHTML = '&#9678;';
 
                 L.DomEvent.on(button, 'click', L.DomEvent.stop)
@@ -492,6 +502,12 @@ let popupLabels = {
     probably_open: 'Probably open now',
     probably_closed: 'Probably closed now',
     place: 'Place',
+    zoom_in: 'Zoom in',
+    zoom_out: 'Zoom out',
+    locate: 'Centre the map on my position',
+    layers: 'Map layers',
+    satellite: 'Satellite',
+    markers: 'Places',
 };
 
 function renderPopupContent(feature) {
