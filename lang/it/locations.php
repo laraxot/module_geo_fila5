@@ -14,16 +14,10 @@ return [
             'label' => 'Indirizzo completo',
         ],
         'created_at' => [
-            'label' => 'Creato il',
+            'label' => 'Creata il',
         ],
         'id' => [
             'label' => 'ID',
-        ],
-        'formatted_address' => [
-            'label' => 'Indirizzo',
-        ],
-        'city' => [
-            'label' => 'Città',
         ],
         'coordinates' => [
             'label' => 'Coordinate',
