@@ -4,13 +4,14 @@ declare(strict_types=1);
 
 namespace Modules\Geo\Filament\Pages;
 
+use Filament\Forms\Components\TextInput;
 use Modules\Xot\Filament\Pages\BaseSettingPage;
 use Modules\Xot\Filament\Widgets\EnvWidget;
 
 /**
  * Impostazioni di Geo (`config/{tenant}/geo.php`), solo super-admin.
  *
- * Form configurato con i campi esposti da GeoConfigData.
+ * Un campo per ogni impostazione di GeoConfigData, letta dal codice (QueryNominatimAction).
  *
  * @see GeoConfigData
  */
@@ -34,10 +35,17 @@ final class SettingPage extends BaseSettingPage
     }
 
     /**
-     * @return array<string, object>
+     * @return array<string, TextInput>
      */
+    #[\Override]
     protected function getFormSchema(): array
     {
-        return parent::getFormSchema();
+        return [
+            'nominatim_per_client_per_minute' => TextInput::make('nominatim_per_client_per_minute')
+                ->integer()
+                ->minValue(1)
+                ->maxValue(120)
+                ->required(),
+        ];
     }
 }

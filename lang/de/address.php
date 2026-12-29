@@ -143,4 +143,9 @@ return [
     ],
     'label' => 'Adresse',
     'plural_label' => 'Adressen',
+    'model' => [
+        'label' => 'Adresse',
+        'plural' => 'Adressen',
+        'create' => 'Neue Adresse',
+    ],
 ];

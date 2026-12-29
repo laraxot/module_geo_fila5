@@ -121,4 +121,9 @@ return [
     ],
     'label' => 'Standort',
     'plural_label' => 'Standorte',
+    'model' => [
+        'label' => 'Ort',
+        'plural' => 'Orte',
+        'create' => 'Neuer Ort',
+    ],
 ];

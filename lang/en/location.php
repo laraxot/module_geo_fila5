@@ -94,4 +94,9 @@ return [
     'label' => 'location',
     'plural_label' => 'Locations',
     'title' => 'Locations',
+    'model' => [
+        'label' => 'location',
+        'plural' => 'Locations',
+        'create' => 'New location',
+    ],
 ];

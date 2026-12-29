@@ -19,6 +19,7 @@ use Illuminate\Support\Sleep;
 use Modules\Geo\Actions\Osm\QueryNominatimAction;
 use Modules\Geo\Support\OsmTiles;
 use Modules\Geo\Tests\TestCase;
+use Modules\Tenant\Actions\Config\GetTenantConfigArrayAction;
 
 uses(TestCase::class);
 
@@ -32,6 +33,8 @@ beforeEach(function (): void {
     Storage::fake('local');
     Cache::flush();
     RateLimiter::clear(QueryNominatimAction::RATE_LIMIT_KEY);
+    RateLimiter::clear(QueryNominatimAction::CLIENT_RATE_LIMIT_PREFIX.hash('xxh128', '127.0.0.1'));
+    RateLimiter::clear(QueryNominatimAction::CLIENT_RATE_LIMIT_PREFIX.hash('xxh128', '10.0.0.9'));
     Sleep::fake();
     config([
         'app.name' => 'CivicApp',
@@ -177,3 +180,29 @@ it('gives the maps the address of our proxy and never the one of OpenStreetMap',
         expect(str_contains(File::get($file), 'tile.openstreetmap.org'))->toBeFalse($file);
     }
 });
+
+it('gives each client its own budget of uncached lookups, before the site-wide slot, and keeps cached answers free', function (): void {
+    // Il limite e' un'impostazione del tenant (GeoConfigData): si sostituisce chi legge il file del tenant, senza scriverlo.
+    app()->instance(GetTenantConfigArrayAction::class, new class extends GetTenantConfigArrayAction
+    {
+        public function execute(string $name): array
+        {
+            return $name === 'geo' ? ['nominatim_per_client_per_minute' => 2] : [];
+        }
+    });
+    Http::fake(['nominatim.openstreetmap.org/*' => Http::response([['display_name' => 'Via Roma']])]);
+    $query = app(QueryNominatimAction::class);
+    $lookup = static function (string $q, string $client) use ($query): int {
+        RateLimiter::clear(QueryNominatimAction::RATE_LIMIT_KEY); // lo slot da 1/s ha il suo test (INV-1)
+
+        return $query->execute('search', ['q' => $q], 'it', $client)['status'];
+    };
+
+    expect($lookup('via roma 1', '127.0.0.1'))->toBe(200)
+        ->and($lookup('via roma 2', '127.0.0.1'))->toBe(200)
+        ->and($lookup('via roma 3', '127.0.0.1'))->toBe(429) // budget finito: non tocca lo slot di tutti
+        ->and($lookup('via roma 1', '127.0.0.1'))->toBe(200) // gia' in cache: gratis
+        ->and($lookup('via roma 3', '10.0.0.9'))->toBe(200); // un altro client ha il suo budget
+
+    Http::assertSentCount(3);
+})->group('GEO-NOMINATIM-INV-9');

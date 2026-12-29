@@ -179,6 +179,8 @@ return [
             'enabled' => (bool) Env::get('GEO_NOMINATIM_ENABLED', true),
             'upstream' => 'https://nominatim.openstreetmap.org',
             'cache_days' => 30,
+            // Il limite per client e' un'impostazione del tenant: GeoConfigData::$nominatim_per_client_per_minute,
+            // pagina Impostazioni di Geo (audit #783).
         ],
     ],
     /*
