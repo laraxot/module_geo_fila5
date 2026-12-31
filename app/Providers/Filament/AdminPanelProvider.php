@@ -9,6 +9,7 @@ use Filament\Support\Assets\Css;
 use Filament\Support\Assets\Js;
 use Filament\Support\Facades\FilamentAsset;
 use Illuminate\Support\Facades\File;
+use Illuminate\Support\Facades\Cache;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Vite;
 use Modules\Xot\Providers\Filament\XotBasePanelProvider;
@@ -47,9 +48,11 @@ class AdminPanelProvider extends XotBasePanelProvider
         }
 
         if (! static::assetsAreAvailable()) {
-            Log::warning('Geo: build Vite assente, coordinate picker non registrato.', [
+if (Cache::add('geo-vite-missing', true, now()->addHour())) {
+    Log::warning('Geo: build Vite assente, coordinate picker non registrato.', [
                 'manifest' => public_path(self::BUILD_DIRECTORY.'/manifest.json'),
             ]);
+        }
 
             return $panel;
         }
